@@ -1,0 +1,72 @@
+{
+  "id": "B08",
+  "titolo": "Gradient Waves",
+  "motore": "HyperFrames, SVG (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "tramonto": [
+      "#2a1b5c",
+      "#6c2a8f",
+      "#de4b7c",
+      "#ff965a",
+      "#ffe08a"
+    ],
+    "notte": [
+      "#06142e",
+      "#123a7d",
+      "#2a7fc2",
+      "#56c7c9",
+      "#d8f5c4"
+    ]
+  },
+  "composizione": "Orizzonte a nove fasce sovrapposte sotto un sole con alone; ogni fascia ha gradiente e filo di cresta; due scene identiche (tramonto e notte) separate da una maschera circolare.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "le fasce salgono dal basso una dopo l'altra (power3.out), il sole sorge"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.3,
+      "cosa": "onde viaggianti con frequenze e velocità diverse per fascia; i gradienti scorrono"
+    },
+    {
+      "nome": "hero",
+      "da": 3.3,
+      "a": 5.2,
+      "cosa": "una cresta attraversa da sinistra a destra a cascata (70 ms tra le fasce); dal sole si allarga un cerchio-maschera che ridipinge la scena in notte"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "il mare si calma (ampiezza −55%), stelle e luna-sole fermi"
+    }
+  ],
+  "tecniche": [
+    "onde come somma di seni a ritmi diversi",
+    "cresta viaggiante con ritardo per fascia (overlapping)",
+    "gradienti per livello con stop animati",
+    "maschera circolare che rivela la seconda tavolozza",
+    "alone radiale",
+    "grana animata"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.5,
+    "criteri": {
+      "estetica": 7,
+      "complessita": 7,
+      "fluidita": 9,
+      "originalita": 6,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Pulito ma è il 2D più convenzionale (onde al tramonto); il cerchio che ridipinge è il momento migliore."
+  }
+}

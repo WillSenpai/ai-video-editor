@@ -1,0 +1,222 @@
+{
+  "bounds": [
+    0,
+    9230,
+    21850,
+    35120,
+    48335,
+    60665,
+    73925,
+    86710
+  ],
+  "scenes": [
+    {
+      "cues": [
+        {
+          "at": 120,
+          "label": "Claude"
+        },
+        {
+          "at": 310,
+          "label": "Code"
+        },
+        {
+          "at": 830,
+          "label": "Domanda: cambio d’inquadratura"
+        },
+        {
+          "at": 3590,
+          "label": "Risposta: il marchio si scompone"
+        }
+      ],
+      "grade": {
+        "background": "#131b29",
+        "accent": "#97bdff",
+        "key": "#ffdfb9",
+        "exposure": 1.07,
+        "shadow": "#234379",
+        "highlight": "#bd775a"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 10690,
+          "label": "Chat: struttura del comando"
+        },
+        {
+          "at": 12370,
+          "label": "Risposta: breve enfasi"
+        },
+        {
+          "at": 14850,
+          "label": "Claude Code: inizia il percorso del comando"
+        },
+        {
+          "at": 20210,
+          "label": "File: le schede si attivano"
+        }
+      ],
+      "grade": {
+        "background": "#443126",
+        "accent": "#ffbc80",
+        "key": "#ffead3",
+        "exposure": 1.03,
+        "shadow": "#434a71",
+        "highlight": "#ef946d"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 24050,
+          "label": "Pagina web: compare il primo modulo"
+        },
+        {
+          "at": 26430,
+          "label": "File: prende forma il supporto"
+        },
+        {
+          "at": 28230,
+          "label": "Comandi: entra il modulo interazione"
+        },
+        {
+          "at": 30650,
+          "label": "Risultato: si compone l’anteprima"
+        }
+      ],
+      "grade": {
+        "background": "#344259",
+        "accent": "#b4d3ff",
+        "key": "#fff4df",
+        "exposure": 1.09,
+        "shadow": "#203865",
+        "highlight": "#c1a573"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 36200,
+          "label": "Codice: compare la pellicola"
+        },
+        {
+          "at": 39960,
+          "label": "Materiali: si muove il nastro"
+        },
+        {
+          "at": 41700,
+          "label": "Animazioni: la pellicola cambia angolo"
+        },
+        {
+          "at": 43320,
+          "label": "Video: la camera mostra l’insieme"
+        }
+      ],
+      "grade": {
+        "background": "#171e38",
+        "accent": "#c2a8ff",
+        "key": "#f8e8d4",
+        "exposure": 1.05,
+        "shadow": "#233975",
+        "highlight": "#8a6898"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 49975,
+          "label": "Istruzioni: compaiono le orbite"
+        },
+        {
+          "at": 57355,
+          "label": "Ricerca: primo compito leggibile"
+        },
+        {
+          "at": 58215,
+          "label": "Scrittura: secondo compito"
+        },
+        {
+          "at": 59035,
+          "label": "Grafica: terzo compito"
+        },
+        {
+          "at": 59715,
+          "label": "Revisione: ultimo compito"
+        }
+      ],
+      "grade": {
+        "background": "#3e2926",
+        "accent": "#ffbc89",
+        "key": "#ffe4c6",
+        "exposure": 1.12,
+        "shadow": "#293d58",
+        "highlight": "#ed8c58"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 62065,
+          "label": "Errore: la forma d’onda distorta è visibile"
+        },
+        {
+          "at": 64245,
+          "label": "Limiti: il segnale rallenta"
+        },
+        {
+          "at": 66545,
+          "label": "Correzione: subentra il tracciato pulito"
+        },
+        {
+          "at": 68685,
+          "label": "Codex: il segnale mostra un altro percorso"
+        }
+      ],
+      "grade": {
+        "background": "#231c34",
+        "accent": "#ffa6bd",
+        "key": "#fff0dc",
+        "exposure": 1.02,
+        "shadow": "#29355e",
+        "highlight": "#aa4262"
+      }
+    },
+    {
+      "cues": [
+        {
+          "at": 73925,
+          "label": "Domanda finale: campo di particelle"
+        },
+        {
+          "at": 76800,
+          "label": "Risposta: le particelle si ricompongono"
+        },
+        {
+          "at": 82500,
+          "label": "Tempo: primo criterio"
+        },
+        {
+          "at": 83060,
+          "label": "Costi: secondo criterio"
+        },
+        {
+          "at": 83500,
+          "label": "Qualità: terzo criterio"
+        },
+        {
+          "at": 85160,
+          "label": "Funziona per te: cartello finale"
+        }
+      ],
+      "grade": {
+        "background": "#192639",
+        "accent": "#a5e4e6",
+        "key": "#ffddb3",
+        "exposure": 1.1,
+        "shadow": "#245169",
+        "highlight": "#c78055"
+      }
+    }
+  ]
+}

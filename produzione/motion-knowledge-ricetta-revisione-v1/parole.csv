@@ -1,0 +1,3 @@
+id,scena,componente,tipo,parola,inizio,fine,origine_tempo,stato_verifica
+P1,S1,C1,testo a schermo,MOTION,00:00.033,00:02.567,"calcolato dalla ricetta: fotogrammi interi a 30 fps; inizio = primo fotogramma con pixel visibili, fine = primo fotogramma senza","verificato su fotogrammi fissi (0, 8, 16, 23, 40, 66, 72, 79) in Remotion e HyperFrames; non visto in riproduzione"
+P2,S1,C2,testo a schermo,DESIGN,00:00.367,00:02.500,"calcolato dalla ricetta: fotogrammi interi a 30 fps; inizio = primo fotogramma con pixel visibili, fine = primo fotogramma senza","verificato su fotogrammi fissi (0, 8, 16, 23, 40, 66, 72, 79) in Remotion e HyperFrames; non visto in riproduzione"

@@ -1,0 +1,16 @@
+{
+  "version": "claude-code-revisione-v1",
+  "status": "AWAITING_USER_REVIEW",
+  "approved_by": null,
+  "approval_message": null,
+  "approved_sources": null,
+  "export_video": false,
+  "export_project": false,
+  "sources": {
+    "videos\\claude-code-hyperframes\\index.html": "3d78a8666f807af52559b6803cde3da61363720ef8ab5bfe29ea8922bfb8ebe7",
+    "videos\\claude-code-hyperframes\\generate.py": "4f4c33ceddbc3566bc3c1668c249c0c029887c31dc73f9ef40170951e075422b",
+    "videos\\claude-code-hyperframes\\voce.m4a": "9cf14d740226c5966a56b091eb0c3b30f8bbb0448dceb38366c188fb7f9dec45",
+    "produzione\\claude-code-trascrizione.json": "e5627a26c4524372ab44432dc25f4c68708ccaff8ea10f69dd7e0c4cef4ff149",
+    "export\\claude-code-voce-william.mp4": "842f6cac034b7b91ecfdbc8c0aeb39bcbffd087db31e846774dbbf783064920d"
+  }
+}

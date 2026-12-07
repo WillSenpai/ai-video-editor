@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anteprima repertorio motion</title>
+<link rel="stylesheet" href="./textures.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #e6eafa; background: #151822; font: 16px system-ui, sans-serif; }
+  main { max-width: 760px; margin: 30px auto; padding: 0 20px 28px; }
+  label, #detail { display: block; margin: 12px 0; }
+  select, input { width: 100%; }
+  select, button { padding: 8px; font: inherit; }
+  #stage { position: relative; width: min(100%, 300px); aspect-ratio: 9 / 16; margin: 20px auto; overflow: hidden; border: 1px solid #6d7c9f; perspective: 520px; background: #1b253f; }
+  #back, #front { position: absolute; inset: 0; display: grid; place-items: center; }
+  .sky { width: 120%; height: 115%; background: repeating-linear-gradient(90deg, #7298bf28 0 1px, transparent 1px 28px), repeating-linear-gradient(0deg, #7298bf28 0 1px, transparent 1px 28px); }
+  #subject { position: relative; width: 52%; aspect-ratio: 1; border: 5px solid #f6b258; background: linear-gradient(35deg, #862c7b, #ec785a); border-radius: 32% 45% 40% 21%; box-shadow: 14px 14px #17234980; }
+  #subject::after { content: ''; position: absolute; inset: 22% 31%; border-radius: 50%; background: #ffeecf; }
+</style>
+<main>
+  <h1>Anteprima repertorio motion</h1>
+  <label for="recipe">Ricetta</label>
+  <select id="recipe"></select>
+  <p id="detail" aria-live="polite"></p>
+  <label for="progress">Progresso</label>
+  <input id="progress" type="range" min="0" max="1" step=".001" value="0">
+  <button id="play" type="button">Riproduci</button>
+  <div id="stage" aria-label="Dimostrazione verticale con due piani">
+    <div id="back"><div class="sky"></div></div>
+    <div id="front"><div id="subject"></div></div>
+    <div id="texture"></div>
+  </div>
+</main>
+<script type="module">
+  import { hasRecipe, sampleMotion, sampleTransition, transitions } from './motion.mjs';
+  const detail = document.getElementById('detail');
+  const select = document.getElementById('recipe');
+  const slider = document.getElementById('progress');
+  const button = document.getElementById('play');
+  const all = ['stage', 'back', 'front', 'subject', 'texture'];
+  const [stage, back, front, subject, texture] = all.map(id => document.getElementById(id));
+  let animation = 0;
+
+  function frame() {
+    const p = Number(slider.value);
+    for (const element of [back, front, stage, subject]) element.removeAttribute('style');
+    texture.removeAttribute('data-motion-texture');
+    if (select.value.startsWith('transition/')) {
+      const result = sampleTransition(select.value.split('/')[1], p);
+      Object.assign(back.style, result.from);
+      Object.assign(front.style, result.to);
+      return;
+    }
+    const foreground = sampleMotion(select.value, p);
+    if (foreground.stage) {
+      Object.assign(stage.style, foreground.stage);
+      Object.assign(subject.style, foreground.asset);
+      texture.dataset.motionTexture = foreground.texture;
+    } else if (select.value.startsWith('color-grade/')) {
+      Object.assign(stage.style, foreground);
+    } else {
+      Object.assign(front.style, foreground);
+      Object.assign(back.style, sampleMotion(select.value, p, { layer: 'background' }));
+    }
+  }
+
+  function stop() {
+    cancelAnimationFrame(animation);
+    animation = 0;
+    button.textContent = 'Riproduci';
+  }
+
+  function update() {
+    stop();
+    detail.textContent = select.value;
+    frame();
+  }
+
+  try {
+    const response = await fetch('./catalogo.json');
+    if (!response.ok) throw new Error('Catalogo irraggiungibile');
+    const catalog = await response.json();
+    for (const app of catalog.app) {
+      const options = app.opzioni.filter(option => hasRecipe(option.id));
+      if (!options.length) continue;
+      const group = document.createElement('optgroup');
+      group.label = app.nome;
+      for (const option of options) group.append(new Option(option.label, option.id));
+      select.append(group);
+    }
+    const group = document.createElement('optgroup');
+    group.label = 'Transizioni in codice';
+    for (const name of transitions) group.append(new Option(name, 'transition/' + name));
+    select.append(group);
+    update();
+    select.addEventListener('change', update);
+    slider.addEventListener('input', () => { stop(); frame(); });
+    button.addEventListener('click', () => {
+      if (animation) { stop(); return; }
+      const start = performance.now();
+      button.textContent = 'Ferma';
+      function tick(now) {
+        slider.value = Math.min(1, (now - start) / 1900);
+        frame();
+        if (Number(slider.value) < 1) animation = requestAnimationFrame(tick);
+        else stop();
+      }
+      animation = requestAnimationFrame(tick);
+    });
+  } catch (error) {
+    detail.textContent = error.message + '. Apri l’anteprima con il server locale indicato nel README.';
+  }
+</script>
+</html>

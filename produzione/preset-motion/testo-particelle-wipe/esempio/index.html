@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it" data-composition-variables="[{&quot;id&quot;:&quot;tpTesto&quot;,&quot;type&quot;:&quot;string&quot;,&quot;label&quot;:&quot;Testo · contenuto (a capo con ·)&quot;,&quot;default&quot;:&quot;Testo di esempio&quot;,&quot;maxLength&quot;:60},{&quot;id&quot;:&quot;tpFont&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Testo · font&quot;,&quot;default&quot;:&quot;Archivo Black&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Archivo Black&quot;,&quot;label&quot;:&quot;Archivo Black&quot;},{&quot;value&quot;:&quot;Inter&quot;,&quot;label&quot;:&quot;Inter&quot;},{&quot;value&quot;:&quot;Playfair Display&quot;,&quot;label&quot;:&quot;Playfair Display&quot;},{&quot;value&quot;:&quot;Space Mono&quot;,&quot;label&quot;:&quot;Space Mono&quot;},{&quot;value&quot;:&quot;EB Garamond&quot;,&quot;label&quot;:&quot;EB Garamond&quot;},{&quot;value&quot;:&quot;Oswald&quot;,&quot;label&quot;:&quot;Oswald&quot;},{&quot;value&quot;:&quot;Montserrat&quot;,&quot;label&quot;:&quot;Montserrat&quot;},{&quot;value&quot;:&quot;JetBrains Mono&quot;,&quot;label&quot;:&quot;JetBrains Mono&quot;}]},{&quot;id&quot;:&quot;tpDimensione&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Testo · dimensione (px)&quot;,&quot;default&quot;:78,&quot;min&quot;:20,&quot;max&quot;:220,&quot;step&quot;:1},{&quot;id&quot;:&quot;tpColore&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Testo · colore (le particelle nascono da qui)&quot;,&quot;default&quot;:&quot;#7FE3FF&quot;},{&quot;id&quot;:&quot;tpModo&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Effetto · direzione&quot;,&quot;default&quot;:&quot;out&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;out&quot;,&quot;label&quot;:&quot;Dissolvi in particelle&quot;},{&quot;value&quot;:&quot;in&quot;,&quot;label&quot;:&quot;Componi da particelle&quot;}]},{&quot;id&quot;:&quot;tpDurata&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Wipe · durata del fronte (s)&quot;,&quot;default&quot;:1.6,&quot;min&quot;:0.3,&quot;max&quot;:6,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpPiuma&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Wipe · piuma (sfumatura, frazione del testo)&quot;,&quot;default&quot;:0.12,&quot;min&quot;:0.01,&quot;max&quot;:0.6,&quot;step&quot;:0.01},{&quot;id&quot;:&quot;tpAngolo&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Wipe · direzione (gradi, 0 = da sinistra a destra)&quot;,&quot;default&quot;:0,&quot;min&quot;:-180,&quot;max&quot;:180,&quot;step&quot;:5},{&quot;id&quot;:&quot;tpVita&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Particelle · vita dopo il distacco (s)&quot;,&quot;default&quot;:1.2,&quot;min&quot;:0.2,&quot;max&quot;:6,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpIntensita&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Particelle · luminosità&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpScie&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Particelle · lunghezza delle scie&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:4,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpVento&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Particelle · vento&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpTurbolenza&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Particelle · turbolenza (Turbulent Displace)&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;tpQualita&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Particelle · quantità&quot;,&quot;default&quot;:&quot;Media&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Bassa&quot;,&quot;label&quot;:&quot;Bassa (38k)&quot;},{&quot;value&quot;:&quot;Media&quot;,&quot;label&quot;:&quot;Media (106k)&quot;},{&quot;value&quot;:&quot;Alta&quot;,&quot;label&quot;:&quot;Alta (212k)&quot;}]},{&quot;id&quot;:&quot;tpMisto&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Particelle · fusione&quot;,&quot;default&quot;:&quot;Additivo&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Additivo&quot;,&quot;label&quot;:&quot;Additivo (luminoso, per fondi scuri)&quot;},{&quot;value&quot;:&quot;Normale&quot;,&quot;label&quot;:&quot;Normale (per fondi chiari)&quot;}]},{&quot;id&quot;:&quot;tpOmbra&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Testo · ombra&quot;,&quot;default&quot;:&quot;si&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;si&quot;,&quot;label&quot;:&quot;Con ombra&quot;},{&quot;value&quot;:&quot;no&quot;,&quot;label&quot;:&quot;Senza ombra&quot;}]}]">
+<head>
+<meta charset="utf-8">
+<title>Preset · testo che si dissolve in particelle (esempio minimo)</title>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js"}}</script>
+<style>
+  html, body { margin: 0; background: #0b0909; }
+  #root { position: relative; width: 540px; height: 960px; overflow: hidden; background: #0f4357; }
+  #tp { position: absolute; left: 0; top: 190px; width: 540px; height: 580px; z-index: 5; }
+  /* Famiglie ammesse: dichiarate qui perché il compilatore incorpori i font. */
+  .f1 { font-family: "Archivo Black"; } .f2 { font-family: "Inter"; font-weight: 800; } .f3 { font-family: "Playfair Display"; font-weight: 700; }
+  .f4 { font-family: "Space Mono"; font-weight: 700; } .f5 { font-family: "EB Garamond"; font-weight: 700; } .f6 { font-family: "Oswald"; font-weight: 700; }
+  .f7 { font-family: "Montserrat"; font-weight: 800; } .f8 { font-family: "JetBrains Mono"; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="4" data-width="540" data-height="960" data-fps="100">
+  <!-- Il clip dell'effetto: data-start = inizio del wipe; data-duration = durata del wipe + vita delle particelle. -->
+  <canvas id="tp" class="clip" data-timeline-label="Testo e particelle" width="540" height="580" data-start="0.6" data-duration="2.8" data-track-index="1"></canvas>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="module">
+  import {createTextParticles} from './lib/testo-particelle.js';
+  const V = window.__hyperframes.getVariables();
+  const $ = id => document.getElementById(id);
+  const S = id => parseFloat($(id).dataset.start);
+
+  const fx = await createTextParticles($('tp'), {
+    text: V.tpTesto.replace(/·/g, '\n'), font: V.tpFont, size: V.tpDimensione, color: V.tpColore, mode: V.tpModo,
+    duration: V.tpDurata, feather: V.tpPiuma, angle: V.tpAngolo, life: V.tpVita,
+    intensity: V.tpIntensita, streak: V.tpScie, wind: V.tpVento, turbulence: V.tpTurbolenza, quality: V.tpQualita, blend: V.tpMisto,
+  });
+  if (V.tpOmbra === 'si') $('tp').style.filter = 'drop-shadow(0 6px 14px rgba(0,0,0,.45))';   // Drop Shadow del tutorial
+  window.addEventListener('hf-seek', e => fx.draw(e.detail.time - S('tp')));
+  fx.draw(0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = gsap.timeline({paused: true});
+</script>
+</body>
+</html>

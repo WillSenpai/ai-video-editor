@@ -1,0 +1,65 @@
+{
+  "id": "B01",
+  "titolo": "Memphis Geometry",
+  "motore": "HyperFrames, SVG (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "rosa": "#ff5fa2",
+    "arancio": "#ff9233",
+    "viola": "#6c4cff",
+    "blu": "#1f5bff",
+    "nero": "#1b1230",
+    "fondo": "#fff1e8"
+  },
+  "composizione": "Composizione sparsa a spirale attorno a un centro vuoto (angolo aureo), ombre piene nere spostate; poi una griglia 6 × 3 di piastrelle a tinta piena.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.3,
+      "cosa": "22 forme entrano con back(2,2).out sfalsato di 0,045 s; gli squiggle e gli zigzag si disegnano (trim path)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.3,
+      "a": 3.35,
+      "cosa": "rotazioni a velocità diverse, rimbalzi con squash, piccole orbite"
+    },
+    {
+      "nome": "hero",
+      "da": 3.35,
+      "a": 4.2,
+      "cosa": "ricomposizione: le piastrelle si aprono dal centro e ogni forma si incastra nella sua cella; le quattro in più escono dal quadro"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.2,
+      "a": 7,
+      "cosa": "onda di rotazioni a 90° che attraversa la griglia da sinistra (domino), poi equilibrio"
+    }
+  ],
+  "tecniche": [
+    "shape layer SVG con ombra piena",
+    "trim path (stroke-dashoffset)",
+    "stagger con back.out",
+    "rimbalzo con squash and stretch",
+    "ricomposizione con ritardo dalla distanza al centro",
+    "onda di rotazioni per colonna (pseudo-parenting tessera-forma)",
+    "pattern (puntini, righe a 45°) come repeater"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.4,
+    "criteri": {
+      "estetica": 9,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 9,
+      "transizioni": 9,
+      "pulizia": 8
+    },
+    "nota": "Memphis vero: ombre piene, ricomposizione a piastrelle e onda a domino."
+  }
+}

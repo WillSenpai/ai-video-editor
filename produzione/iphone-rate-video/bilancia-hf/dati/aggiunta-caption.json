@@ -1,0 +1,837 @@
+{
+ "fonte": "voce registrata",
+ "BIL0": 18.11,
+ "durata": 39.52,
+ "inizio": 0.35,
+ "durataVoce": 38.624,
+ "caption": [
+  {
+   "id": "ca0",
+   "words": [
+    {
+     "t": "Apple",
+     "k": false,
+     "start": 0.4,
+     "end": 0.76
+    },
+    {
+     "t": "questo",
+     "k": false,
+     "start": 0.76,
+     "end": 1.06
+    },
+    {
+     "t": "lo",
+     "k": false,
+     "start": 1.06,
+     "end": 1.28
+    },
+    {
+     "t": "sa",
+     "k": false,
+     "start": 1.28,
+     "end": 1.32
+    },
+    {
+     "t": "benissimo,",
+     "k": true,
+     "start": 1.32,
+     "end": 2.03
+    }
+   ],
+   "testo": "Apple questo lo sa benissimo,",
+   "start": 0.28,
+   "end": 1.91
+  },
+  {
+   "id": "ca1",
+   "words": [
+    {
+     "t": "l'ha",
+     "k": false,
+     "start": 2.03,
+     "end": 2.28
+    },
+    {
+     "t": "detto",
+     "k": false,
+     "start": 2.28,
+     "end": 2.6
+    },
+    {
+     "t": "lei",
+     "k": false,
+     "start": 2.6,
+     "end": 2.83
+    },
+    {
+     "t": "stessa",
+     "k": false,
+     "start": 2.83,
+     "end": 3.18
+    },
+    {
+     "t": "agli",
+     "k": false,
+     "start": 3.18,
+     "end": 3.5
+    },
+    {
+     "t": "investitori.",
+     "k": true,
+     "start": 3.5,
+     "end": 4.43
+    }
+   ],
+   "testo": "l'ha detto lei stessa agli investitori.",
+   "start": 1.91,
+   "end": 4.65
+  },
+  {
+   "id": "ca2",
+   "words": [
+    {
+     "t": "Nel",
+     "k": false,
+     "start": 4.77,
+     "end": 4.82
+    },
+    {
+     "t": "2019,",
+     "k": true,
+     "start": 4.82,
+     "end": 5.59
+    },
+    {
+     "t": "con",
+     "k": false,
+     "start": 5.59,
+     "end": 5.79
+    },
+    {
+     "t": "le",
+     "k": false,
+     "start": 5.79,
+     "end": 5.93
+    },
+    {
+     "t": "vendite",
+     "k": false,
+     "start": 5.93,
+     "end": 6.39
+    },
+    {
+     "t": "di",
+     "k": false,
+     "start": 6.39,
+     "end": 6.63
+    },
+    {
+     "t": "iPhone",
+     "k": false,
+     "start": 6.63,
+     "end": 6.93
+    },
+    {
+     "t": "in",
+     "k": false,
+     "start": 6.93,
+     "end": 7.06
+    },
+    {
+     "t": "calo,",
+     "k": false,
+     "start": 7.06,
+     "end": 7.57
+    }
+   ],
+   "testo": "Nel 2019, con le vendite di iPhone in calo,",
+   "start": 4.65,
+   "end": 7.45
+  },
+  {
+   "id": "ca3",
+   "words": [
+    {
+     "t": "Tim",
+     "k": false,
+     "start": 7.57,
+     "end": 7.92
+    },
+    {
+     "t": "Cook",
+     "k": false,
+     "start": 7.92,
+     "end": 8.2
+    },
+    {
+     "t": "ha",
+     "k": false,
+     "start": 8.2,
+     "end": 8.42
+    },
+    {
+     "t": "annunciato",
+     "k": false,
+     "start": 8.42,
+     "end": 9.26
+    },
+    {
+     "t": "più",
+     "k": false,
+     "start": 9.26,
+     "end": 9.53
+    },
+    {
+     "t": "rate",
+     "k": true,
+     "start": 9.53,
+     "end": 9.9
+    }
+   ],
+   "testo": "Tim Cook ha annunciato più rate",
+   "start": 7.45,
+   "end": 9.78
+  },
+  {
+   "id": "ca4",
+   "words": [
+    {
+     "t": "e",
+     "k": false,
+     "start": 9.9,
+     "end": 9.99
+    },
+    {
+     "t": "più",
+     "k": false,
+     "start": 9.99,
+     "end": 10.24
+    },
+    {
+     "t": "permute",
+     "k": true,
+     "start": 10.24,
+     "end": 10.83
+    },
+    {
+     "t": "per",
+     "k": false,
+     "start": 10.83,
+     "end": 10.99
+    },
+    {
+     "t": "farle",
+     "k": false,
+     "start": 10.99,
+     "end": 11.25
+    },
+    {
+     "t": "ripartire.",
+     "k": false,
+     "start": 11.25,
+     "end": 11.93
+    }
+   ],
+   "testo": "e più permute per farle ripartire.",
+   "start": 9.78,
+   "end": 12.29
+  },
+  {
+   "id": "ca5",
+   "words": [
+    {
+     "t": "Nel",
+     "k": false,
+     "start": 12.41,
+     "end": 12.46
+    },
+    {
+     "t": "2024",
+     "k": true,
+     "start": 12.46,
+     "end": 12.9
+    },
+    {
+     "t": "il",
+     "k": false,
+     "start": 12.9,
+     "end": 13.06
+    },
+    {
+     "t": "direttore",
+     "k": false,
+     "start": 13.06,
+     "end": 13.61
+    },
+    {
+     "t": "finanziario",
+     "k": false,
+     "start": 13.61,
+     "end": 14.33
+    }
+   ],
+   "testo": "Nel 2024 il direttore finanziario",
+   "start": 12.29,
+   "end": 14.21
+  },
+  {
+   "id": "ca6",
+   "words": [
+    {
+     "t": "ha",
+     "k": false,
+     "start": 14.33,
+     "end": 14.45
+    },
+    {
+     "t": "collegato",
+     "k": false,
+     "start": 14.45,
+     "end": 15.06
+    },
+    {
+     "t": "le",
+     "k": false,
+     "start": 15.06,
+     "end": 15.16
+    },
+    {
+     "t": "vendite",
+     "k": false,
+     "start": 15.16,
+     "end": 15.61
+    },
+    {
+     "t": "dei",
+     "k": false,
+     "start": 15.61,
+     "end": 15.8
+    },
+    {
+     "t": "modelli",
+     "k": false,
+     "start": 15.8,
+     "end": 16.25
+    },
+    {
+     "t": "Pro",
+     "k": false,
+     "start": 16.25,
+     "end": 16.25
+    }
+   ],
+   "testo": "ha collegato le vendite dei modelli Pro",
+   "start": 14.21,
+   "end": 16.13
+  },
+  {
+   "id": "ca7",
+   "words": [
+    {
+     "t": "proprio",
+     "k": false,
+     "start": 16.25,
+     "end": 16.83
+    },
+    {
+     "t": "ai",
+     "k": false,
+     "start": 16.83,
+     "end": 16.84
+    },
+    {
+     "t": "finanziamenti.",
+     "k": true,
+     "start": 16.84,
+     "end": 17.97
+    }
+   ],
+   "testo": "proprio ai finanziamenti.",
+   "start": 16.13,
+   "end": 18.29
+  },
+  {
+   "id": "ca8",
+   "words": [
+    {
+     "t": "Gli",
+     "k": false,
+     "start": 18.41,
+     "end": 18.46
+    },
+    {
+     "t": "economisti",
+     "k": false,
+     "start": 18.46,
+     "end": 18.72
+    },
+    {
+     "t": "lo",
+     "k": false,
+     "start": 18.72,
+     "end": 18.83
+    },
+    {
+     "t": "studiano",
+     "k": false,
+     "start": 18.83,
+     "end": 19.34
+    },
+    {
+     "t": "da",
+     "k": false,
+     "start": 19.34,
+     "end": 19.4
+    },
+    {
+     "t": "quasi",
+     "k": false,
+     "start": 19.4,
+     "end": 19.79
+    },
+    {
+     "t": "30",
+     "k": true,
+     "start": 19.79,
+     "end": 20.04
+    },
+    {
+     "t": "anni.",
+     "k": false,
+     "start": 20.04,
+     "end": 20.53
+    }
+   ],
+   "testo": "Gli economisti lo studiano da quasi 30 anni.",
+   "start": 18.29,
+   "end": 20.89
+  },
+  {
+   "id": "ca9",
+   "words": [
+    {
+     "t": "Lo",
+     "k": false,
+     "start": 21.01,
+     "end": 21.01
+    },
+    {
+     "t": "stesso",
+     "k": false,
+     "start": 21.01,
+     "end": 21.06
+    },
+    {
+     "t": "prezzo,",
+     "k": false,
+     "start": 21.06,
+     "end": 21.49
+    },
+    {
+     "t": "diviso",
+     "k": false,
+     "start": 21.49,
+     "end": 21.94
+    },
+    {
+     "t": "in",
+     "k": false,
+     "start": 21.94,
+     "end": 21.97
+    },
+    {
+     "t": "piccole",
+     "k": false,
+     "start": 21.97,
+     "end": 22.39
+    },
+    {
+     "t": "rate,",
+     "k": true,
+     "start": 22.39,
+     "end": 22.87
+    }
+   ],
+   "testo": "Lo stesso prezzo, diviso in piccole rate,",
+   "start": 20.89,
+   "end": 22.75
+  },
+  {
+   "id": "ca10",
+   "words": [
+    {
+     "t": "sembra",
+     "k": false,
+     "start": 22.87,
+     "end": 23.11
+    },
+    {
+     "t": "più",
+     "k": false,
+     "start": 23.11,
+     "end": 23.29
+    },
+    {
+     "t": "leggero",
+     "k": true,
+     "start": 23.29,
+     "end": 23.71
+    }
+   ],
+   "testo": "sembra più leggero",
+   "start": 22.75,
+   "end": 23.59
+  },
+  {
+   "id": "ca11",
+   "words": [
+    {
+     "t": "anche",
+     "k": false,
+     "start": 23.71,
+     "end": 24.01
+    },
+    {
+     "t": "se",
+     "k": false,
+     "start": 24.01,
+     "end": 24.16
+    },
+    {
+     "t": "alla",
+     "k": false,
+     "start": 24.16,
+     "end": 24.37
+    },
+    {
+     "t": "fine",
+     "k": false,
+     "start": 24.37,
+     "end": 24.63
+    },
+    {
+     "t": "in",
+     "k": false,
+     "start": 24.63,
+     "end": 24.74
+    },
+    {
+     "t": "realtà",
+     "k": false,
+     "start": 24.74,
+     "end": 25.09
+    },
+    {
+     "t": "paghi",
+     "k": false,
+     "start": 25.09,
+     "end": 25.44
+    },
+    {
+     "t": "uguale.",
+     "k": true,
+     "start": 25.44,
+     "end": 26.07
+    }
+   ],
+   "testo": "anche se alla fine in realtà paghi uguale.",
+   "start": 23.59,
+   "end": 26
+  },
+  {
+   "id": "ca12",
+   "words": [
+    {
+     "t": "E",
+     "k": false,
+     "start": 26.12,
+     "end": 26.13
+    },
+    {
+     "t": "uno",
+     "k": false,
+     "start": 26.13,
+     "end": 26.32
+    },
+    {
+     "t": "studio",
+     "k": false,
+     "start": 26.32,
+     "end": 26.72
+    },
+    {
+     "t": "americano",
+     "k": false,
+     "start": 26.72,
+     "end": 27.29
+    },
+    {
+     "t": "l'ha",
+     "k": false,
+     "start": 27.29,
+     "end": 27.53
+    },
+    {
+     "t": "misurato,",
+     "k": false,
+     "start": 27.53,
+     "end": 28.15
+    }
+   ],
+   "testo": "E uno studio americano l'ha misurato,",
+   "start": 26,
+   "end": 28.03
+  },
+  {
+   "id": "ca13",
+   "words": [
+    {
+     "t": "chi",
+     "k": false,
+     "start": 28.15,
+     "end": 28.34
+    },
+    {
+     "t": "comincia",
+     "k": false,
+     "start": 28.34,
+     "end": 28.85
+    },
+    {
+     "t": "a",
+     "k": false,
+     "start": 28.85,
+     "end": 28.9
+    },
+    {
+     "t": "pagare",
+     "k": false,
+     "start": 28.9,
+     "end": 29.29
+    },
+    {
+     "t": "a",
+     "k": false,
+     "start": 29.29,
+     "end": 29.35
+    },
+    {
+     "t": "rate",
+     "k": false,
+     "start": 29.35,
+     "end": 29.61
+    }
+   ],
+   "testo": "chi comincia a pagare a rate",
+   "start": 28.03,
+   "end": 29.49
+  },
+  {
+   "id": "ca14",
+   "words": [
+    {
+     "t": "spende",
+     "k": true,
+     "start": 29.61,
+     "end": 29.99
+    },
+    {
+     "t": "di",
+     "k": false,
+     "start": 29.99,
+     "end": 30.12
+    },
+    {
+     "t": "più,",
+     "k": true,
+     "start": 30.12,
+     "end": 30.5
+    },
+    {
+     "t": "soprattutto",
+     "k": false,
+     "start": 30.5,
+     "end": 31.03
+    },
+    {
+     "t": "nei",
+     "k": false,
+     "start": 31.03,
+     "end": 31.21
+    },
+    {
+     "t": "negozi.",
+     "k": false,
+     "start": 31.21,
+     "end": 31.93
+    }
+   ],
+   "testo": "spende di più, soprattutto nei negozi.",
+   "start": 29.49,
+   "end": 31.93
+  },
+  {
+   "id": "ca15",
+   "words": [
+    {
+     "t": "Cioè",
+     "k": false,
+     "start": 32.05,
+     "end": 32.21
+    },
+    {
+     "t": "praticamente",
+     "k": false,
+     "start": 32.21,
+     "end": 33.07
+    },
+    {
+     "t": "quei",
+     "k": false,
+     "start": 33.07,
+     "end": 33.36
+    },
+    {
+     "t": "68",
+     "k": true,
+     "start": 33.36,
+     "end": 33.78
+    },
+    {
+     "t": "euro",
+     "k": false,
+     "start": 33.78,
+     "end": 34.06
+    },
+    {
+     "t": "al",
+     "k": false,
+     "start": 34.06,
+     "end": 34.2
+    },
+    {
+     "t": "mese",
+     "k": false,
+     "start": 34.2,
+     "end": 34.53
+    }
+   ],
+   "testo": "Cioè praticamente quei 68 euro al mese",
+   "start": 31.93,
+   "end": 34.41
+  },
+  {
+   "id": "ca16",
+   "words": [
+    {
+     "t": "sono",
+     "k": false,
+     "start": 34.53,
+     "end": 34.76
+    },
+    {
+     "t": "il",
+     "k": false,
+     "start": 34.76,
+     "end": 34.9
+    },
+    {
+     "t": "modo",
+     "k": false,
+     "start": 34.9,
+     "end": 35.2
+    },
+    {
+     "t": "più",
+     "k": false,
+     "start": 35.2,
+     "end": 35.39
+    },
+    {
+     "t": "semplice",
+     "k": false,
+     "start": 35.39,
+     "end": 35.95
+    },
+    {
+     "t": "per",
+     "k": false,
+     "start": 35.95,
+     "end": 36.44
+    },
+    {
+     "t": "farti",
+     "k": false,
+     "start": 36.44,
+     "end": 36.51
+    },
+    {
+     "t": "dire",
+     "k": false,
+     "start": 36.51,
+     "end": 36.79
+    },
+    {
+     "t": "sì",
+     "k": true,
+     "start": 36.79,
+     "end": 36.93
+    }
+   ],
+   "testo": "sono il modo più semplice per farti dire sì",
+   "start": 34.41,
+   "end": 36.81
+  },
+  {
+   "id": "ca17",
+   "words": [
+    {
+     "t": "e",
+     "k": false,
+     "start": 36.93,
+     "end": 37.01
+    },
+    {
+     "t": "tu",
+     "k": false,
+     "start": 37.01,
+     "end": 37.14
+    },
+    {
+     "t": "neanche",
+     "k": false,
+     "start": 37.14,
+     "end": 37.63
+    },
+    {
+     "t": "te",
+     "k": false,
+     "start": 37.63,
+     "end": 37.77
+    },
+    {
+     "t": "ne",
+     "k": false,
+     "start": 37.77,
+     "end": 37.91
+    },
+    {
+     "t": "rendi",
+     "k": false,
+     "start": 37.91,
+     "end": 38.26
+    },
+    {
+     "t": "conto.",
+     "k": true,
+     "start": 38.26,
+     "end": 38.97
+    }
+   ],
+   "testo": "e tu neanche te ne rendi conto.",
+   "start": 36.81,
+   "end": 39.42
+  }
+ ]
+}

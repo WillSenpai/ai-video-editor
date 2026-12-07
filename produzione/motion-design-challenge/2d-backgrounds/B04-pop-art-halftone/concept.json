@@ -1,0 +1,63 @@
+{
+  "id": "B04",
+  "titolo": "Pop Art Halftone",
+  "motore": "HyperFrames, shader GLSL su quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#fff4d6",
+    "giallo": "#ffd21a",
+    "magenta": "#ff2d8e",
+    "ciano": "#12b2ff",
+    "inchiostro": "#141018"
+  },
+  "composizione": "Stampa a retino su carta: prima un campo libero, poi tre vignette con gronde nere (gradiente giallo-magenta, sfera ciano ombreggiata a punti, magenta), infine una stella a fumetto a tutto quadro con linee cinetiche.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.1,
+      "cosa": "il retino si carica (punti che crescono), una piccola stella pulsa al centro"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.9,
+      "a": 3.35,
+      "cosa": "si chiudono tre vignette, ognuna con i suoi inchiostri; i campi di valore scorrono, la sfera ondeggia"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.6,
+      "cosa": "la stella esplode (back.out), il passo del retino si ingrandisce dal centro come zoom-wipe e sotto lo zoom gli inchiostri si scambiano"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7,
+      "cosa": "esplosione stabile con linee cinetiche che ruotano, la stella si ritira appena"
+    }
+  ],
+  "tecniche": [
+    "retino Ben-Day a tre griglie ruotate (0°, 15°, 75°)",
+    "punti con raggio = √valore e antialias fwidth",
+    "stampa in moltiplicazione (CMY)",
+    "stella procedurale con contorno d'inchiostro",
+    "zoom del retino come transizione (matte)",
+    "linee cinetiche radiali"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Retini veri a tre griglie e zoom del retino come transizione."
+  }
+}

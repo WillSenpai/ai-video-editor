@@ -1,0 +1,68 @@
+{
+  "id": "C15",
+  "titolo": "Materia",
+  "combinazione": "Luxury Editorial × Abstract 3D",
+  "motore": "HyperFrames + Three.js r187 + impaginazione HTML (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "avorio": "#efe9df",
+    "nero": "#0d0c0b",
+    "oro": "#d8b36a",
+    "marmo": "#f4f1ec",
+    "grigio": "#b9b2a6"
+  },
+  "composizione": "Pagina da rivista di lusso: titolo serif «Materia» con sottotitolo in corsivo oro e didascalia a sinistra, scultura still life nel terzo destro su fondo avorio, numeri di pagina e filetti agli angoli.",
+  "elementi": {
+    "principale": "sfera d'oro lucidato in due emisferi su piedistallo di marmo",
+    "secondari": [
+      "due lastre di vetro fumé",
+      "tre anelli d'oro sottili",
+      "nove perle sospese",
+      "lama di luce dorata",
+      "titolo serif con tracking animato",
+      "sottotitolo in corsivo",
+      "didascalia",
+      "filetti e numeri di pagina"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "la sfera cresce, le lastre scorrono in posizione, il titolo sale in dissolvenza"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.45,
+      "cosa": "anelli e perle compaiono e orbitano, i filetti si tracciano, la didascalia entra"
+    },
+    {
+      "nome": "hero",
+      "da": 3.45,
+      "a": 5.3,
+      "cosa": "le lastre si aprono, la sfera si divide in due emisferi che ruotano, una lama di luce dorata li attraversa, il titolo apre il tracking"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.3,
+      "a": 7,
+      "cosa": "gli emisferi si richiudono, le lastre tornano, l'impaginazione si ricompone"
+    }
+  ],
+  "tecniche": [
+    "oro PBR con ambiente softbox",
+    "marmo da texture procedurale su canvas",
+    "vetro fumé con trasmissione",
+    "emisferi separabili",
+    "lama di luce additiva",
+    "impaginazione HTML sincronizzata alla scena 3D"
+  ],
+  "animazione_possibile": "emisferi, lastre, anelli, perle, lama e ogni elemento dell'impaginazione (titolo, sottotitolo, filetti, didascalia) sono separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "impaginazione e oro PBR eleganti; lama di luce discreta"
+  }
+}

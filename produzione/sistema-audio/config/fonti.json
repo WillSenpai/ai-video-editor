@@ -1,0 +1,89 @@
+{
+  "_nota": "Registro delle fonti. packEvidence contiene solo prove primarie effettivamente controllate (data e metodo). Senza prova gli asset restano pending_review.",
+  "allowedHosts": [
+    "raw.githubusercontent.com",
+    "api.openverse.org",
+    "api.github.com"
+  ],
+  "ogsfx": {
+    "repo": "Mcamento8/open-game-sfx-index",
+    "indexUrl": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/index.json",
+    "codeLicense": "MIT (codice, index.json, docs)",
+    "audioLicenseDeclared": "CC0-1.0 (Kenney + OpenGameArt)",
+    "packEvidence": {
+      "interface-sounds": {
+        "url": "https://kenney.nl/assets/interface-sounds",
+        "licenseConfirmed": "CC0-1.0",
+        "checkedAt": "2026-11-23",
+        "method": "pagina del pacchetto letta dall'agente (WebFetch): «Creative Commons CC0»"
+      },
+      "impact-sounds": {
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "licenseConfirmed": "CC0-1.0",
+        "checkedAt": "2026-11-23",
+        "method": "pagina del pacchetto letta dall'agente (WebFetch): «Creative Commons CC0»"
+      },
+      "sci-fi-sounds": {
+        "url": "https://kenney.nl/assets/sci-fi-sounds",
+        "licenseConfirmed": "CC0-1.0",
+        "checkedAt": "2026-11-23",
+        "method": "pagina del pacchetto letta dall'agente (WebFetch): «Creative Commons CC0»"
+      },
+      "ui-audio": {
+        "url": "https://kenney.nl/assets/ui-audio",
+        "licenseConfirmed": "CC0-1.0",
+        "checkedAt": "2026-11-23",
+        "method": "pagina del pacchetto letta dall'agente (WebFetch): «Creative Commons CC0»"
+      }
+    }
+  },
+  "openverse": {
+    "api": "https://api.openverse.org/v1/",
+    "accesso": "anonimo; token opzionale da OPENVERSE_TOKEN (non salvato)",
+    "stato": "HTTP 200 anonimo il 23/11/2026",
+    "regola": "solo metadati; import manuale dopo controllo della pagina d'origine; stato pending_review"
+  },
+  "sfxmint": {
+    "repo": "sfxmint/sfxmint-mcp",
+    "stato": "bloccato: il download richiede API key di un account (3 download/giorno). Decisione di William.",
+    "licenzaDichiarata": "CC0-1.0"
+  },
+  "kenney": {
+    "sito": "https://kenney.nl/assets/category:Audio",
+    "stato": "HTTP 403 a client automatici: verifica della licenza pacchetto per pacchetto da browser"
+  },
+  "pixabay": {
+    "stato": "solo import manuale; nessuna API audio; rischio Content ID per la musica",
+    "licenza": "Pixabay Content License"
+  },
+  "manuali": {
+    "freesound": "licenza per file; API gratuita non per uso commerciale",
+    "mixkit": "no redistribuzione né remix autonomi; import manuale",
+    "jamendo": "distinguere catalogo pubblico e licenze sync",
+    "incompetech": "spesso CC BY con attribuzione",
+    "youtube-audio-library": "condizioni non uguali su tutte le piattaforme",
+    "github-music-repos": "MOTE-MEDIA/Based-Music-for-Based-Creators, btahir/open-lofi: da valutare (licenza codice vs asset, AI generativa)"
+  },
+  "decisioniWilliam": {
+    "data": "2026-11-23",
+    "motoreMix": "solo FFmpeg (Real SFX non usato)",
+    "sfxmint": "no, nessun account",
+    "proveKenney": "le pagine dei pacchetti lette da un agente con WebFetch bastano per lo stato verified",
+    "pixabayMediaUse": "non usarli: sostituirli con effetti CC0 verificati",
+    "qualita": "solo suoni registrati o progettati da persone: niente librerie generate con AI (es. wyzowl/sfx-kit, sintetizzata con Claude: esclusa salvo nuova decisione)",
+    "musica": "fonte ancora da scegliere (William)",
+    "paperclip": "istruzioni dell'agente Audio e voce: aspettare",
+    "packUrFastEditor": "01/12/2026: William ha confermato che i suoni di Suoni_sfx.zip sono suoi. Le schede sono verified con licenza owned-by-william (prova: owner_declaration) e si possono pubblicare. Prima (24/11) restavano pending_review/unknown."
+  },
+  "candidati": {
+    "archive-org-SSE_Library_SWOOSHES": {
+      "url": "https://archive.org/details/SSE_Library_SWOOSHES",
+      "licenza": "CC0 1.0 (campo Usage della pagina, letto via WebFetch il 2026-11-23)",
+      "nota": "3 file lunghi digitalizzati da nastro (USC Cinema / Sunset Editorial), caricati da Jason Scott: vanno tagliati; catena dei diritti da valutare"
+    },
+    "opengameart-swishes-sound-pack": {
+      "url": "https://opengameart.org/content/swishes-sound-pack",
+      "nota": "CC0 secondo i risultati di ricerca; pagina non letta (HTTP 403 a WebFetch)"
+    }
+  }
+}

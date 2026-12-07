@@ -1,0 +1,68 @@
+{
+  "id": "C17",
+  "titolo": "Metropoli",
+  "combinazione": "Art Déco × Neon Sci-Fi",
+  "motore": "HyperFrames, SVG con filtri di bagliore (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "notte": "#0a0f2a",
+    "notte2": "#16205a",
+    "oro": "#e6c27a",
+    "ciano": "#3ff3ff",
+    "magenta": "#ff3fd8",
+    "crema": "#fff2d6"
+  },
+  "composizione": "Composizione simmetrica da manifesto Déco: grattacielo a gradoni al centro con guglia e corona, due torri laterali più basse, ventagli negli angoli in basso, chevron in alto, doppia cornice, targa, cielo stellato con navetta.",
+  "elementi": {
+    "principale": "grattacielo a gradoni con contorni al neon e corona a lame",
+    "secondari": [
+      "raggiera di 24 raggi al neon",
+      "due torri laterali in linea d'oro",
+      "ventagli Déco",
+      "chevron",
+      "doppia cornice",
+      "navetta con scia",
+      "stelle che pulsano",
+      "targa «Metropoli · MMCXXVI»"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "le linee d'oro si tracciano in sequenza dal basso, la raggiera si allunga"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.6,
+      "cosa": "i tubi al neon si accendono gradone per gradone con rampa morbida, compaiono corona e targa, la navetta entra"
+    },
+    {
+      "nome": "hero",
+      "da": 3.6,
+      "a": 5.2,
+      "cosa": "un'onda di luce sale lungo la torre, la corona si apre a ventaglio (back.out), la raggiera pulsa e il bagliore si allarga"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "il bagliore si assesta, la navetta esce a destra"
+    }
+  ],
+  "tecniche": [
+    "trim path su tracciati SVG (stroke-dashoffset)",
+    "bagliore neon con feGaussianBlur animato",
+    "accensione neon a rampa morbida",
+    "onda di luce gaussiana per gradone",
+    "apertura a ventaglio per rotazione attorno al perno"
+  ],
+  "animazione_possibile": "ogni linea d'oro, ogni tubo al neon, ogni lama della corona, ogni raggio, la navetta, le stelle e la targa sono elementi separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "simmetria Déco e neon a rampa; la corona a ventaglio chiude bene"
+  }
+}

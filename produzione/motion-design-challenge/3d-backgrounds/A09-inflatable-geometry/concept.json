@@ -1,0 +1,65 @@
+{
+  "id": "A09",
+  "titolo": "Inflatable 3D Geometry",
+  "motore": "Blender 4.4 Cycles (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "giallo": "#ffd84a",
+    "rosa": "#ff8fc2",
+    "azzurro": "#7fd3ff",
+    "viola": "#a68bff",
+    "corallo": "#ff7aa0",
+    "fondo": "#efe6ff"
+  },
+  "composizione": "Studio pastello lilla senza orizzonte (fondale curvo); vista tre quarti dall'alto; il cuscino grande nasce sgonfio al centro e diventa il punto focale.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.6,
+      "cosa": "quattro forme cadono una dopo l'altra (0,22 s di scarto) con stretch in volo e squash all'impatto"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.6,
+      "a": 3.5,
+      "cosa": "la sfera rotola e urta la ciambella, che si schiaccia; rimbalzi smorzati"
+    },
+    {
+      "nome": "hero",
+      "da": 3.55,
+      "a": 4.6,
+      "cosa": "il cuscino grande si gonfia con overshoot (back.out) e spinge via le altre, che saltano e si schiacciano di lato"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7.0,
+      "cosa": "assestamento, il cuscino respira, la camera si stabilizza"
+    }
+  ],
+  "tecniche": [
+    "superellissoidi parametrici (sfera, cuscino, capsula)",
+    "caduta libera con stretch proporzionale alla velocità",
+    "squash a molla smorzata e rimbalzi in forma chiusa",
+    "gonfiaggio con back.out",
+    "spinta con ritardo proporzionale alla distanza (overlapping)",
+    "plastica con coat e un filo di subsurface"
+  ],
+  "nota": "Il piano prevedeva una prova di cloth con pressione; ho scelto direttamente l'alternativa dichiarata (deformazioni analitiche), perché è controllabile fotogramma per fotogramma ed è deterministica. Non è una simulazione fisica.",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.15,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 9,
+      "originalita": 7,
+      "composizione": 8,
+      "timing": 9,
+      "transizioni": 8,
+      "pulizia": 9
+    },
+    "nota": "Look da product shot pastello, squash e spinta leggibili; fisica coreografata, non simulata."
+  }
+}

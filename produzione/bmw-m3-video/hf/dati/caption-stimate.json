@@ -1,0 +1,1612 @@
+[
+ {
+  "id": "c0",
+  "testo": "QUESTA È UNA BMW SERIE 3,",
+  "words": [
+   {
+    "t": "QUESTA",
+    "k": false,
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 0.2,
+    "end": 0.44
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 0.44,
+    "end": 0.62
+   },
+   {
+    "t": "BMW",
+    "k": false,
+    "start": 0.62,
+    "end": 0.82
+   },
+   {
+    "t": "SERIE",
+    "k": false,
+    "start": 0.82,
+    "end": 1.16
+   },
+   {
+    "t": "3,",
+    "k": false,
+    "start": 1.16,
+    "end": 1.44
+   }
+  ],
+  "start": 0,
+  "end": 1.36
+ },
+ {
+  "id": "c1",
+  "testo": "MENTRE QUESTA È UN M3 COMPETITION.",
+  "words": [
+   {
+    "t": "MENTRE",
+    "k": false,
+    "start": 1.48,
+    "end": 1.68
+   },
+   {
+    "t": "QUESTA",
+    "k": false,
+    "start": 1.68,
+    "end": 2.06
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 2.06,
+    "end": 2.4
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "t": "M3",
+    "k": true,
+    "start": 2.56,
+    "end": 2.9
+   },
+   {
+    "t": "COMPETITION.",
+    "k": false,
+    "start": 2.9,
+    "end": 3.34
+   }
+  ],
+  "start": 1.36,
+  "end": 3.42
+ },
+ {
+  "id": "c2",
+  "testo": "DA FUORI SEMBRANO UGUALI,",
+  "words": [
+   {
+    "t": "DA",
+    "k": false,
+    "start": 3.74,
+    "end": 4.18
+   },
+   {
+    "t": "FUORI",
+    "k": false,
+    "start": 4.18,
+    "end": 4.56
+   },
+   {
+    "t": "SEMBRANO",
+    "k": false,
+    "start": 4.56,
+    "end": 4.96
+   },
+   {
+    "t": "UGUALI,",
+    "k": false,
+    "start": 4.96,
+    "end": 5.46
+   }
+  ],
+  "start": 3.42,
+  "end": 5.36
+ },
+ {
+  "id": "c3",
+  "testo": "EPPURE QUESTA COSTA 120.000 EURO.",
+  "words": [
+   {
+    "t": "EPPURE",
+    "k": false,
+    "start": 5.48,
+    "end": 6.02
+   },
+   {
+    "t": "QUESTA",
+    "k": false,
+    "start": 6.02,
+    "end": 6.28
+   },
+   {
+    "t": "COSTA",
+    "k": false,
+    "start": 6.28,
+    "end": 6.74
+   },
+   {
+    "t": "120.000",
+    "k": true,
+    "start": 6.74,
+    "end": 7.52
+   },
+   {
+    "t": "EURO.",
+    "k": false,
+    "start": 7.52,
+    "end": 7.82
+   }
+  ],
+  "start": 5.36,
+  "end": 7.86
+ },
+ {
+  "id": "c4",
+  "testo": "E C'È CHI LA COMPRA",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 7.98,
+    "end": 8.46
+   },
+   {
+    "t": "C'È",
+    "k": false,
+    "start": 8.46,
+    "end": 8.72
+   },
+   {
+    "t": "CHI",
+    "k": false,
+    "start": 8.72,
+    "end": 8.78
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 8.78,
+    "end": 8.9
+   },
+   {
+    "t": "COMPRA",
+    "k": false,
+    "start": 8.9,
+    "end": 9.22
+   }
+  ],
+  "start": 7.86,
+  "end": 9.1
+ },
+ {
+  "id": "c5",
+  "testo": "ANCHE SE NON PUÒ PERMETTERSELA.",
+  "words": [
+   {
+    "t": "ANCHE",
+    "k": false,
+    "start": 9.22,
+    "end": 9.46
+   },
+   {
+    "t": "SE",
+    "k": false,
+    "start": 9.46,
+    "end": 9.56
+   },
+   {
+    "t": "NON",
+    "k": false,
+    "start": 9.56,
+    "end": 9.7
+   },
+   {
+    "t": "PUÒ",
+    "k": false,
+    "start": 9.7,
+    "end": 9.8
+   },
+   {
+    "t": "PERMETTERSELA.",
+    "k": false,
+    "start": 9.8,
+    "end": 10.62
+   }
+  ],
+  "start": 9.1,
+  "end": 10.6
+ },
+ {
+  "id": "c6",
+  "testo": "IL MOTIVO? UN COLPO DI GENIO DI BMW,",
+  "words": [
+   {
+    "t": "IL",
+    "k": false,
+    "start": 10.72,
+    "end": 10.94
+   },
+   {
+    "t": "MOTIVO?",
+    "k": false,
+    "start": 10.94,
+    "end": 11.38
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 11.5,
+    "end": 11.64
+   },
+   {
+    "t": "COLPO",
+    "k": false,
+    "start": 11.64,
+    "end": 12.04
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 12.04,
+    "end": 12.12
+   },
+   {
+    "t": "GENIO",
+    "k": true,
+    "start": 12.12,
+    "end": 12.46
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 12.46,
+    "end": 12.56
+   },
+   {
+    "t": "BMW,",
+    "k": false,
+    "start": 12.56,
+    "end": 12.82
+   }
+  ],
+  "start": 10.6,
+  "end": 12.9
+ },
+ {
+  "id": "c7",
+  "testo": "È UNA TRAPPOLA IN CUI CASCHI TU.",
+  "words": [
+   {
+    "t": "È",
+    "k": false,
+    "start": 13.02,
+    "end": 13.18
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 13.18,
+    "end": 13.34
+   },
+   {
+    "t": "TRAPPOLA",
+    "k": true,
+    "start": 13.34,
+    "end": 13.74
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 13.74,
+    "end": 13.86
+   },
+   {
+    "t": "CUI",
+    "k": false,
+    "start": 13.86,
+    "end": 13.98
+   },
+   {
+    "t": "CASCHI",
+    "k": false,
+    "start": 13.98,
+    "end": 14.34
+   },
+   {
+    "t": "TU.",
+    "k": false,
+    "start": 14.34,
+    "end": 14.48
+   }
+  ],
+  "start": 12.9,
+  "end": 14.46
+ },
+ {
+  "id": "c8",
+  "testo": "PRIMO, LA SUPERCAR TRAVESTITA.",
+  "words": [
+   {
+    "t": "PRIMO,",
+    "k": false,
+    "start": 14.58,
+    "end": 14.98
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 15,
+    "end": 15.2
+   },
+   {
+    "t": "SUPERCAR",
+    "k": true,
+    "start": 15.2,
+    "end": 15.66
+   },
+   {
+    "t": "TRAVESTITA.",
+    "k": false,
+    "start": 15.66,
+    "end": 16.24
+   }
+  ],
+  "start": 14.46,
+  "end": 16.32
+ },
+ {
+  "id": "c9",
+  "testo": "DENTRO C'È UN SEI CILINDRI BITURBO",
+  "words": [
+   {
+    "t": "DENTRO",
+    "k": false,
+    "start": 16.6,
+    "end": 17.08
+   },
+   {
+    "t": "C'È",
+    "k": false,
+    "start": 17.08,
+    "end": 17.26
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 17.26,
+    "end": 17.38
+   },
+   {
+    "t": "SEI",
+    "k": false,
+    "start": 17.38,
+    "end": 17.5
+   },
+   {
+    "t": "CILINDRI",
+    "k": false,
+    "start": 17.5,
+    "end": 17.94
+   },
+   {
+    "t": "BITURBO",
+    "k": false,
+    "start": 17.94,
+    "end": 18.46
+   }
+  ],
+  "start": 16.32,
+  "end": 18.34
+ },
+ {
+  "id": "c10",
+  "testo": "DA 530 CAVALLI,",
+  "words": [
+   {
+    "t": "DA",
+    "k": false,
+    "start": 18.46,
+    "end": 18.62
+   },
+   {
+    "t": "530",
+    "k": true,
+    "start": 18.62,
+    "end": 19.24
+   },
+   {
+    "t": "CAVALLI,",
+    "k": false,
+    "start": 19.24,
+    "end": 20.02
+   }
+  ],
+  "start": 18.34,
+  "end": 19.9
+ },
+ {
+  "id": "c11",
+  "testo": "DA ZERO A CENTO IN TRE SECONDI E MEZZO.",
+  "words": [
+   {
+    "t": "DA",
+    "k": false,
+    "start": 20.02,
+    "end": 20.38
+   },
+   {
+    "t": "ZERO",
+    "k": false,
+    "start": 20.38,
+    "end": 20.7
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 20.7,
+    "end": 20.8
+   },
+   {
+    "t": "CENTO",
+    "k": false,
+    "start": 20.8,
+    "end": 21.04
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 21.04,
+    "end": 21.26
+   },
+   {
+    "t": "TRE",
+    "k": true,
+    "start": 21.26,
+    "end": 21.4
+   },
+   {
+    "t": "SECONDI",
+    "k": false,
+    "start": 21.4,
+    "end": 21.86
+   },
+   {
+    "t": "E",
+    "k": false,
+    "start": 21.86,
+    "end": 21.86
+   },
+   {
+    "t": "MEZZO.",
+    "k": false,
+    "start": 21.86,
+    "end": 22.3
+   }
+  ],
+  "start": 19.9,
+  "end": 22.3
+ },
+ {
+  "id": "c12",
+  "testo": "HA QUATTRO PORTE, CINQUE POSTI",
+  "words": [
+   {
+    "t": "HA",
+    "k": false,
+    "start": 22.42,
+    "end": 22.78
+   },
+   {
+    "t": "QUATTRO",
+    "k": false,
+    "start": 22.78,
+    "end": 23.1
+   },
+   {
+    "t": "PORTE,",
+    "k": false,
+    "start": 23.1,
+    "end": 23.58
+   },
+   {
+    "t": "CINQUE",
+    "k": false,
+    "start": 23.68,
+    "end": 23.88
+   },
+   {
+    "t": "POSTI",
+    "k": false,
+    "start": 23.88,
+    "end": 24.46
+   }
+  ],
+  "start": 22.3,
+  "end": 24.34
+ },
+ {
+  "id": "c13",
+  "testo": "E IL SEGGIOLINO DIETRO.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 24.46,
+    "end": 24.58
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 24.58,
+    "end": 24.7
+   },
+   {
+    "t": "SEGGIOLINO",
+    "k": false,
+    "start": 24.7,
+    "end": 25.12
+   },
+   {
+    "t": "DIETRO.",
+    "k": false,
+    "start": 25.12,
+    "end": 25.54
+   }
+  ],
+  "start": 24.34,
+  "end": 25.54
+ },
+ {
+  "id": "c14",
+  "testo": "CIOÈ, BMW TI VENDE UNA SUPERCAR",
+  "words": [
+   {
+    "t": "CIOÈ,",
+    "k": false,
+    "start": 25.66,
+    "end": 26.1
+   },
+   {
+    "t": "BMW",
+    "k": false,
+    "start": 26.12,
+    "end": 26.44
+   },
+   {
+    "t": "TI",
+    "k": false,
+    "start": 26.44,
+    "end": 26.72
+   },
+   {
+    "t": "VENDE",
+    "k": false,
+    "start": 26.72,
+    "end": 26.96
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 26.96,
+    "end": 27.1
+   },
+   {
+    "t": "SUPERCAR",
+    "k": true,
+    "start": 27.1,
+    "end": 27.58
+   }
+  ],
+  "start": 25.54,
+  "end": 27.46
+ },
+ {
+  "id": "c15",
+  "testo": "CON LA SCUSA DELLA MACCHINA DA FAMIGLIA.",
+  "words": [
+   {
+    "t": "CON",
+    "k": false,
+    "start": 27.58,
+    "end": 27.76
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 27.76,
+    "end": 27.86
+   },
+   {
+    "t": "SCUSA",
+    "k": false,
+    "start": 27.86,
+    "end": 28.08
+   },
+   {
+    "t": "DELLA",
+    "k": false,
+    "start": 28.08,
+    "end": 28.26
+   },
+   {
+    "t": "MACCHINA",
+    "k": false,
+    "start": 28.26,
+    "end": 28.6
+   },
+   {
+    "t": "DA",
+    "k": false,
+    "start": 28.6,
+    "end": 28.74
+   },
+   {
+    "t": "FAMIGLIA.",
+    "k": false,
+    "start": 28.74,
+    "end": 29.22
+   }
+  ],
+  "start": 27.46,
+  "end": 29.1
+ },
+ {
+  "id": "c16",
+  "testo": "COSÌ TU SEI GIUSTIFICATO A COMPRARLA.",
+  "words": [
+   {
+    "t": "COSÌ",
+    "k": false,
+    "start": 29.22,
+    "end": 29.76
+   },
+   {
+    "t": "TU",
+    "k": false,
+    "start": 29.76,
+    "end": 29.86
+   },
+   {
+    "t": "SEI",
+    "k": false,
+    "start": 29.86,
+    "end": 30.04
+   },
+   {
+    "t": "GIUSTIFICATO",
+    "k": false,
+    "start": 30.04,
+    "end": 30.86
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 30.86,
+    "end": 30.94
+   },
+   {
+    "t": "COMPRARLA.",
+    "k": false,
+    "start": 30.94,
+    "end": 31.5
+   }
+  ],
+  "start": 29.1,
+  "end": 31.38
+ },
+ {
+  "id": "c17",
+  "testo": "E QUESTA COSA FUNZIONA: NEL 2024",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 31.5,
+    "end": 31.7
+   },
+   {
+    "t": "QUESTA",
+    "k": false,
+    "start": 31.7,
+    "end": 32
+   },
+   {
+    "t": "COSA",
+    "k": false,
+    "start": 32,
+    "end": 32.22
+   },
+   {
+    "t": "FUNZIONA:",
+    "k": false,
+    "start": 32.22,
+    "end": 32.76
+   },
+   {
+    "t": "NEL",
+    "k": false,
+    "start": 32.76,
+    "end": 33.24
+   },
+   {
+    "t": "2024",
+    "k": false,
+    "start": 33.24,
+    "end": 33.72
+   }
+  ],
+  "start": 31.38,
+  "end": 33.6
+ },
+ {
+  "id": "c18",
+  "testo": "BMW M HA CONSEGNATO OLTRE 206.000 AUTO.",
+  "words": [
+   {
+    "t": "BMW",
+    "k": false,
+    "start": 33.72,
+    "end": 34.44
+   },
+   {
+    "t": "M",
+    "k": false,
+    "start": 34.44,
+    "end": 34.82
+   },
+   {
+    "t": "HA",
+    "k": false,
+    "start": 34.82,
+    "end": 35
+   },
+   {
+    "t": "CONSEGNATO",
+    "k": false,
+    "start": 35,
+    "end": 35.5
+   },
+   {
+    "t": "OLTRE",
+    "k": false,
+    "start": 35.5,
+    "end": 35.92
+   },
+   {
+    "t": "206.000",
+    "k": true,
+    "start": 35.92,
+    "end": 36.76
+   },
+   {
+    "t": "AUTO.",
+    "k": false,
+    "start": 36.76,
+    "end": 37.06
+   }
+  ],
+  "start": 33.6,
+  "end": 36.94
+ },
+ {
+  "id": "c19",
+  "testo": "E ORA ARRIVIAMO ALLA PARTE PEGGIORE.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 37.06,
+    "end": 37.52
+   },
+   {
+    "t": "ORA",
+    "k": false,
+    "start": 37.52,
+    "end": 37.8
+   },
+   {
+    "t": "ARRIVIAMO",
+    "k": false,
+    "start": 37.8,
+    "end": 38.34
+   },
+   {
+    "t": "ALLA",
+    "k": false,
+    "start": 38.34,
+    "end": 38.48
+   },
+   {
+    "t": "PARTE",
+    "k": false,
+    "start": 38.48,
+    "end": 38.72
+   },
+   {
+    "t": "PEGGIORE.",
+    "k": false,
+    "start": 38.72,
+    "end": 39.28
+   }
+  ],
+  "start": 36.94,
+  "end": 39.16
+ },
+ {
+  "id": "c20",
+  "testo": "LA RATA.",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 39.28,
+    "end": 39.54
+   },
+   {
+    "t": "RATA.",
+    "k": true,
+    "start": 39.54,
+    "end": 39.92
+   }
+  ],
+  "start": 39.16,
+  "end": 39.8
+ },
+ {
+  "id": "c21",
+  "testo": "IN ITALIA 8 AUTO SU 10 SI COMPRANO A RATE.",
+  "words": [
+   {
+    "t": "IN",
+    "k": false,
+    "start": 39.92,
+    "end": 40.18
+   },
+   {
+    "t": "ITALIA",
+    "k": false,
+    "start": 40.18,
+    "end": 40.54
+   },
+   {
+    "t": "8",
+    "k": true,
+    "start": 40.54,
+    "end": 40.98
+   },
+   {
+    "t": "AUTO",
+    "k": false,
+    "start": 40.98,
+    "end": 41.32
+   },
+   {
+    "t": "SU",
+    "k": false,
+    "start": 41.32,
+    "end": 41.5
+   },
+   {
+    "t": "10",
+    "k": false,
+    "start": 41.5,
+    "end": 41.68
+   },
+   {
+    "t": "SI",
+    "k": false,
+    "start": 41.68,
+    "end": 41.92
+   },
+   {
+    "t": "COMPRANO",
+    "k": false,
+    "start": 41.92,
+    "end": 42.3
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 42.3,
+    "end": 42.38
+   },
+   {
+    "t": "RATE.",
+    "k": false,
+    "start": 42.38,
+    "end": 42.68
+   }
+  ],
+  "start": 39.8,
+  "end": 42.56
+ },
+ {
+  "id": "c22",
+  "testo": "E 4 CONCESSIONARI SU 10",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 42.68,
+    "end": 42.96
+   },
+   {
+    "t": "4",
+    "k": true,
+    "start": 42.96,
+    "end": 43.4
+   },
+   {
+    "t": "CONCESSIONARI",
+    "k": false,
+    "start": 43.4,
+    "end": 44.14
+   },
+   {
+    "t": "SU",
+    "k": false,
+    "start": 44.14,
+    "end": 44.28
+   },
+   {
+    "t": "10",
+    "k": false,
+    "start": 44.28,
+    "end": 44.48
+   }
+  ],
+  "start": 42.56,
+  "end": 44.36
+ },
+ {
+  "id": "c23",
+  "testo": "TI PROPONGONO SUBITO LA MAXI RATA FINALE,",
+  "words": [
+   {
+    "t": "TI",
+    "k": false,
+    "start": 44.48,
+    "end": 44.7
+   },
+   {
+    "t": "PROPONGONO",
+    "k": false,
+    "start": 44.7,
+    "end": 45.18
+   },
+   {
+    "t": "SUBITO",
+    "k": false,
+    "start": 45.18,
+    "end": 45.64
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 45.64,
+    "end": 45.72
+   },
+   {
+    "t": "MAXI",
+    "k": false,
+    "start": 45.72,
+    "end": 46.08
+   },
+   {
+    "t": "RATA",
+    "k": false,
+    "start": 46.08,
+    "end": 46.22
+   },
+   {
+    "t": "FINALE,",
+    "k": false,
+    "start": 46.22,
+    "end": 46.5
+   }
+  ],
+  "start": 44.36,
+  "end": 46.38
+ },
+ {
+  "id": "c24",
+  "testo": "CHE IN MEDIA RAPPRESENTA IL 40% DEL PREZZO.",
+  "words": [
+   {
+    "t": "CHE",
+    "k": false,
+    "start": 46.5,
+    "end": 46.94
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 46.94,
+    "end": 47.04
+   },
+   {
+    "t": "MEDIA",
+    "k": false,
+    "start": 47.04,
+    "end": 47.32
+   },
+   {
+    "t": "RAPPRESENTA",
+    "k": false,
+    "start": 47.32,
+    "end": 47.9
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 47.9,
+    "end": 48.08
+   },
+   {
+    "t": "40%",
+    "k": true,
+    "start": 48.08,
+    "end": 48.76
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 48.76,
+    "end": 49
+   },
+   {
+    "t": "PREZZO.",
+    "k": false,
+    "start": 49,
+    "end": 49.42
+   }
+  ],
+  "start": 46.38,
+  "end": 49.3
+ },
+ {
+  "id": "c25",
+  "testo": "FACCI CASO: SU UN M3 SONO 48.000 EURO.",
+  "words": [
+   {
+    "t": "FACCI",
+    "k": false,
+    "start": 49.42,
+    "end": 49.96
+   },
+   {
+    "t": "CASO:",
+    "k": false,
+    "start": 49.96,
+    "end": 50.2
+   },
+   {
+    "t": "SU",
+    "k": false,
+    "start": 50.2,
+    "end": 50.68
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 50.68,
+    "end": 50.78
+   },
+   {
+    "t": "M3",
+    "k": false,
+    "start": 50.78,
+    "end": 51.16
+   },
+   {
+    "t": "SONO",
+    "k": false,
+    "start": 51.16,
+    "end": 51.5
+   },
+   {
+    "t": "48.000",
+    "k": true,
+    "start": 51.5,
+    "end": 52.42
+   },
+   {
+    "t": "EURO.",
+    "k": false,
+    "start": 52.42,
+    "end": 52.7
+   }
+  ],
+  "start": 49.3,
+  "end": 52.58
+ },
+ {
+  "id": "c26",
+  "testo": "TUTTI INSIEME, FRA TRE O QUATTRO ANNI.",
+  "words": [
+   {
+    "t": "TUTTI",
+    "k": false,
+    "start": 52.7,
+    "end": 53.18
+   },
+   {
+    "t": "INSIEME,",
+    "k": false,
+    "start": 53.18,
+    "end": 53.62
+   },
+   {
+    "t": "FRA",
+    "k": false,
+    "start": 53.62,
+    "end": 53.78
+   },
+   {
+    "t": "TRE",
+    "k": false,
+    "start": 53.78,
+    "end": 54.06
+   },
+   {
+    "t": "O",
+    "k": false,
+    "start": 54.06,
+    "end": 54.28
+   },
+   {
+    "t": "QUATTRO",
+    "k": false,
+    "start": 54.28,
+    "end": 54.48
+   },
+   {
+    "t": "ANNI.",
+    "k": false,
+    "start": 54.48,
+    "end": 54.96
+   }
+  ],
+  "start": 52.58,
+  "end": 54.84
+ },
+ {
+  "id": "c27",
+  "testo": "OGGI LA RATA TI SEMBRA FATTIBILE,",
+  "words": [
+   {
+    "t": "OGGI",
+    "k": false,
+    "start": 54.96,
+    "end": 55.58
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 55.58,
+    "end": 55.86
+   },
+   {
+    "t": "RATA",
+    "k": false,
+    "start": 55.86,
+    "end": 56.1
+   },
+   {
+    "t": "TI",
+    "k": false,
+    "start": 56.1,
+    "end": 56.22
+   },
+   {
+    "t": "SEMBRA",
+    "k": false,
+    "start": 56.22,
+    "end": 56.5
+   },
+   {
+    "t": "FATTIBILE,",
+    "k": false,
+    "start": 56.5,
+    "end": 57
+   }
+  ],
+  "start": 54.84,
+  "end": 56.88
+ },
+ {
+  "id": "c28",
+  "testo": "MA POI ARRIVA LA SCADENZA:",
+  "words": [
+   {
+    "t": "MA",
+    "k": false,
+    "start": 57,
+    "end": 57.4
+   },
+   {
+    "t": "POI",
+    "k": false,
+    "start": 57.4,
+    "end": 57.66
+   },
+   {
+    "t": "ARRIVA",
+    "k": false,
+    "start": 57.66,
+    "end": 58.24
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 58.24,
+    "end": 58.32
+   },
+   {
+    "t": "SCADENZA:",
+    "k": false,
+    "start": 58.32,
+    "end": 58.88
+   }
+  ],
+  "start": 56.88,
+  "end": 58.76
+ },
+ {
+  "id": "c29",
+  "testo": "QUINDI O LA RESTITUISCI,",
+  "words": [
+   {
+    "t": "QUINDI",
+    "k": false,
+    "start": 58.88,
+    "end": 59.04
+   },
+   {
+    "t": "O",
+    "k": false,
+    "start": 59.04,
+    "end": 59.44
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 59.44,
+    "end": 59.6
+   },
+   {
+    "t": "RESTITUISCI,",
+    "k": false,
+    "start": 59.6,
+    "end": 60.38
+   }
+  ],
+  "start": 58.76,
+  "end": 60.26
+ },
+ {
+  "id": "c30",
+  "testo": "O FINANZI IL DEBITO E PAGHI ALTRI INTERESSI.",
+  "words": [
+   {
+    "t": "O",
+    "k": false,
+    "start": 60.38,
+    "end": 60.78
+   },
+   {
+    "t": "FINANZI",
+    "k": false,
+    "start": 60.78,
+    "end": 61.26
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 61.26,
+    "end": 61.32
+   },
+   {
+    "t": "DEBITO",
+    "k": false,
+    "start": 61.32,
+    "end": 61.64
+   },
+   {
+    "t": "E",
+    "k": false,
+    "start": 61.64,
+    "end": 61.68
+   },
+   {
+    "t": "PAGHI",
+    "k": false,
+    "start": 61.68,
+    "end": 62
+   },
+   {
+    "t": "ALTRI",
+    "k": false,
+    "start": 62,
+    "end": 62.14
+   },
+   {
+    "t": "INTERESSI.",
+    "k": false,
+    "start": 62.14,
+    "end": 62.82
+   }
+  ],
+  "start": 60.26,
+  "end": 62.7
+ },
+ {
+  "id": "c31",
+  "testo": "CIOÈ, TU GUIDI 530 CAVALLI COL CAPPIO AL COLLO.",
+  "words": [
+   {
+    "t": "CIOÈ,",
+    "k": false,
+    "start": 62.82,
+    "end": 63.22
+   },
+   {
+    "t": "TU",
+    "k": false,
+    "start": 63.22,
+    "end": 63.42
+   },
+   {
+    "t": "GUIDI",
+    "k": false,
+    "start": 63.42,
+    "end": 63.86
+   },
+   {
+    "t": "530",
+    "k": false,
+    "start": 63.86,
+    "end": 64.38
+   },
+   {
+    "t": "CAVALLI",
+    "k": false,
+    "start": 64.38,
+    "end": 65.08
+   },
+   {
+    "t": "COL",
+    "k": false,
+    "start": 65.08,
+    "end": 65.22
+   },
+   {
+    "t": "CAPPIO",
+    "k": true,
+    "start": 65.22,
+    "end": 65.62
+   },
+   {
+    "t": "AL",
+    "k": false,
+    "start": 65.62,
+    "end": 65.7
+   },
+   {
+    "t": "COLLO.",
+    "k": false,
+    "start": 65.7,
+    "end": 66.2
+   }
+  ],
+  "start": 62.7,
+  "end": 66.08
+ },
+ {
+  "id": "c32",
+  "testo": "E LA LASCI SOTTO CASA,",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 66.2,
+    "end": 66.4
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 66.4,
+    "end": 66.5
+   },
+   {
+    "t": "LASCI",
+    "k": false,
+    "start": 66.686,
+    "end": 66.88
+   },
+   {
+    "t": "SOTTO",
+    "k": false,
+    "start": 66.88,
+    "end": 66.98
+   },
+   {
+    "t": "CASA,",
+    "k": false,
+    "start": 66.98,
+    "end": 67.22
+   }
+  ],
+  "start": 66.08,
+  "end": 67.1
+ },
+ {
+  "id": "c33",
+  "testo": "PERCHÉ 10 LITRI OGNI 100 CHILOMETRI",
+  "words": [
+   {
+    "t": "PERCHÉ",
+    "k": false,
+    "start": 67.22,
+    "end": 67.64
+   },
+   {
+    "t": "10",
+    "k": false,
+    "start": 67.64,
+    "end": 67.94
+   },
+   {
+    "t": "LITRI",
+    "k": false,
+    "start": 67.94,
+    "end": 68.4
+   },
+   {
+    "t": "OGNI",
+    "k": false,
+    "start": 68.4,
+    "end": 68.54
+   },
+   {
+    "t": "100",
+    "k": false,
+    "start": 68.54,
+    "end": 68.78
+   },
+   {
+    "t": "CHILOMETRI",
+    "k": false,
+    "start": 68.78,
+    "end": 69.3
+   }
+  ],
+  "start": 67.1,
+  "end": 69.18
+ },
+ {
+  "id": "c34",
+  "testo": "NON TE LI PUOI PERMETTERE.",
+  "words": [
+   {
+    "t": "NON",
+    "k": false,
+    "start": 69.3,
+    "end": 69.46
+   },
+   {
+    "t": "TE",
+    "k": false,
+    "start": 69.46,
+    "end": 69.58
+   },
+   {
+    "t": "LI",
+    "k": false,
+    "start": 69.58,
+    "end": 69.66
+   },
+   {
+    "t": "PUOI",
+    "k": false,
+    "start": 69.66,
+    "end": 69.84
+   },
+   {
+    "t": "PERMETTERE.",
+    "k": false,
+    "start": 69.84,
+    "end": 70.5
+   }
+  ],
+  "start": 69.18,
+  "end": 70.38
+ },
+ {
+  "id": "c35",
+  "testo": "E TU, LA PRENDERESTI A RATE?",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 70.5,
+    "end": 71.1
+   },
+   {
+    "t": "TU,",
+    "k": false,
+    "start": 71.1,
+    "end": 71.32
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 71.32,
+    "end": 71.8
+   },
+   {
+    "t": "PRENDERESTI",
+    "k": false,
+    "start": 71.8,
+    "end": 72.32
+   },
+   {
+    "t": "A",
+    "k": true,
+    "start": 72.32,
+    "end": 72.42
+   },
+   {
+    "t": "RATE?",
+    "k": false,
+    "start": 72.42,
+    "end": 72.62
+   }
+  ],
+  "start": 70.38,
+  "end": 72.68
+ },
+ {
+  "id": "c36",
+  "testo": "SCRIVIMELO NEI COMMENTI.",
+  "words": [
+   {
+    "t": "SCRIVIMELO",
+    "k": false,
+    "start": 72.8,
+    "end": 73.38
+   },
+   {
+    "t": "NEI",
+    "k": false,
+    "start": 73.38,
+    "end": 73.54
+   },
+   {
+    "t": "COMMENTI.",
+    "k": false,
+    "start": 73.54,
+    "end": 74.14
+   }
+  ],
+  "start": 72.68,
+  "end": 75.24
+ }
+]

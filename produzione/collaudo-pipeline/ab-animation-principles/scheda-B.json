@@ -1,0 +1,143 @@
+{
+  "revision": "ab-B-animation-principles",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1",
+      "start_ms": 0,
+      "end_ms": 7000,
+      "family": "tipografia",
+      "objective": "Confronto A/B sulla scena S1: stessi cue, stessa composizione, stessa tecnica di reveal (maschera), cambiano solo curve, durate e stagger.",
+      "composition": "Blocchi coordinati in alto, risposta al centro e spazio per le caption.",
+      "acceptance": "Claude e Code entrano in successione. La domanda rimane leggibile fino alla risposta.",
+      "cues": [
+        {
+          "id": "S1-C01",
+          "text": "Claude",
+          "start_ms": 690,
+          "end_ms": 1210,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C02",
+          "text": "Code",
+          "start_ms": 1210,
+          "end_ms": 1550,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C03",
+          "text": "È davvero",
+          "start_ms": 1550,
+          "end_ms": 2190,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C04",
+          "text": "migliore",
+          "start_ms": 2190,
+          "end_ms": 2470,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C05",
+          "text": "dipende",
+          "start_ms": 4490,
+          "end_ms": 5170,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "S1-E01",
+          "cue": "S1-C01",
+          "technique": "rivelazione",
+          "target": "Claude",
+          "start_ms": 690,
+          "end_ms": 1130
+        },
+        {
+          "id": "S1-E02",
+          "cue": "S1-C02",
+          "technique": "rivelazione",
+          "target": "Code",
+          "start_ms": 1210,
+          "end_ms": 1650
+        },
+        {
+          "id": "S1-E02b",
+          "cue": "S1-C02",
+          "technique": "sottolineatura",
+          "target": "Code",
+          "start_ms": 1710,
+          "end_ms": 2010,
+          "sync_reason": "Follow-through: parte 60 ms dopo l'atterraggio di Code, come prescrive la skill."
+        },
+        {
+          "id": "S1-E03",
+          "cue": "S1-C03",
+          "technique": "rivelazione",
+          "target": "domanda",
+          "start_ms": 1550,
+          "end_ms": 2210
+        },
+        {
+          "id": "S1-E04",
+          "cue": "S1-C04",
+          "technique": "enfasi",
+          "target": "migliore",
+          "start_ms": 2100,
+          "end_ms": 2610,
+          "sync_reason": "Anticipazione di 90 ms prima della parola: il pop cade esattamente sul cue."
+        },
+        {
+          "id": "S1-E05",
+          "cue": "S1-C05",
+          "technique": "trasformazione",
+          "target": "risposta",
+          "start_ms": 4490,
+          "end_ms": 4990
+        }
+      ],
+      "text": [
+        {
+          "id": "S1-T01",
+          "text": "Claude Code",
+          "start_ms": 690,
+          "end_ms": 7000,
+          "box": [
+            105,
+            205,
+            870,
+            130
+          ]
+        },
+        {
+          "id": "S1-T02",
+          "text": "È davvero il migliore?",
+          "start_ms": 1550,
+          "end_ms": 7000,
+          "box": [
+            105,
+            360,
+            870,
+            175
+          ]
+        },
+        {
+          "id": "S1-T03",
+          "text": "Dipende dal compito",
+          "start_ms": 4490,
+          "end_ms": 7000,
+          "box": [
+            105,
+            680,
+            870,
+            140
+          ]
+        }
+      ]
+    }
+  ]
+}

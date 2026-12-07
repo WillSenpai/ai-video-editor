@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it" data-composition-variables="[{&quot;id&quot;:&quot;sbTestoA&quot;,&quot;type&quot;:&quot;string&quot;,&quot;label&quot;:&quot;Blocco A · testo&quot;,&quot;default&quot;:&quot;PRIMO TITOLO&quot;,&quot;maxLength&quot;:40},{&quot;id&quot;:&quot;sbTestoB&quot;,&quot;type&quot;:&quot;string&quot;,&quot;label&quot;:&quot;Blocco B · testo&quot;,&quot;default&quot;:&quot;SECONDO TITOLO&quot;,&quot;maxLength&quot;:40},{&quot;id&quot;:&quot;sbFont&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Testo · font&quot;,&quot;default&quot;:&quot;Archivo Black&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Archivo Black&quot;,&quot;label&quot;:&quot;Archivo Black&quot;},{&quot;value&quot;:&quot;Inter&quot;,&quot;label&quot;:&quot;Inter&quot;},{&quot;value&quot;:&quot;Playfair Display&quot;,&quot;label&quot;:&quot;Playfair Display&quot;},{&quot;value&quot;:&quot;Space Mono&quot;,&quot;label&quot;:&quot;Space Mono&quot;},{&quot;value&quot;:&quot;EB Garamond&quot;,&quot;label&quot;:&quot;EB Garamond&quot;},{&quot;value&quot;:&quot;Oswald&quot;,&quot;label&quot;:&quot;Oswald&quot;},{&quot;value&quot;:&quot;Montserrat&quot;,&quot;label&quot;:&quot;Montserrat&quot;},{&quot;value&quot;:&quot;JetBrains Mono&quot;,&quot;label&quot;:&quot;JetBrains Mono&quot;}]},{&quot;id&quot;:&quot;sbDimensione&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Testo · dimensione (px)&quot;,&quot;default&quot;:62,&quot;min&quot;:20,&quot;max&quot;:160,&quot;step&quot;:1},{&quot;id&quot;:&quot;sbColoreA&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Blocco A · sfondo&quot;,&quot;default&quot;:&quot;#1D3557&quot;},{&quot;id&quot;:&quot;sbColoreB&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Blocco B · sfondo&quot;,&quot;default&quot;:&quot;#E63946&quot;},{&quot;id&quot;:&quot;sbDirezione&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Scorrimento · direzione&quot;,&quot;default&quot;:&quot;sinistra&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;sinistra&quot;,&quot;label&quot;:&quot;Verso sinistra&quot;},{&quot;value&quot;:&quot;destra&quot;,&quot;label&quot;:&quot;Verso destra&quot;},{&quot;value&quot;:&quot;giu&quot;,&quot;label&quot;:&quot;Verso il basso&quot;},{&quot;value&quot;:&quot;su&quot;,&quot;label&quot;:&quot;Verso l alto&quot;}]},{&quot;id&quot;:&quot;sbDurata&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Scorrimento · durata (s, 20 fotogrammi a 30 fps = 0,667)&quot;,&quot;default&quot;:0.667,&quot;min&quot;:0.2,&quot;max&quot;:3,&quot;step&quot;:0.01},{&quot;id&quot;:&quot;sbInfluenza&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Scorrimento · influenza dell easy ease (almeno 0,7)&quot;,&quot;default&quot;:0.8,&quot;min&quot;:0.33,&quot;max&quot;:1,&quot;step&quot;:0.01},{&quot;id&quot;:&quot;sbSfocatura&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Sfocatura · raggio (px, riferito a 1920 di larghezza; 0 = spenta)&quot;,&quot;default&quot;:100,&quot;min&quot;:0,&quot;max&quot;:300,&quot;step&quot;:5}]">
+<head>
+<meta charset="utf-8">
+<title>Preset · scorrimento con sfocatura direzionale (esempio minimo)</title>
+<style>
+  html, body { margin: 0; background: #0b0909; }
+  #root { position: relative; width: 540px; height: 960px; overflow: hidden; background: #000; }
+  .blk { position: absolute; left: 0; top: 0; width: 540px; height: 960px; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; will-change: transform; }
+  .blk span { padding: 0 30px; line-height: 1.05; }
+  .f1 { font-family: "Archivo Black"; } .f2 { font-family: "Inter"; font-weight: 800; } .f3 { font-family: "Playfair Display"; font-weight: 700; }
+  .f4 { font-family: "Space Mono"; font-weight: 700; } .f5 { font-family: "EB Garamond"; font-weight: 700; } .f6 { font-family: "Oswald"; font-weight: 700; }
+  .f7 { font-family: "Montserrat"; font-weight: 800; } .f8 { font-family: "JetBrains Mono"; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="540" data-height="960" data-fps="100">
+  <!-- A resta fino alla fine dello scorrimento; B compare con lo scorrimento. Inizio dello scorrimento = data-start di B. -->
+  <div id="a" class="clip blk" data-timeline-label="Blocco A" data-start="0" data-duration="1.7" data-track-index="1"><span></span></div>
+  <div id="b" class="clip blk" data-timeline-label="Blocco B" data-start="1" data-duration="2" data-track-index="2"><span></span></div>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="module">
+  import {creaScorrimento} from './lib/scorrimento.js';
+  const V = window.__hyperframes.getVariables();
+  const $ = id => document.getElementById(id);
+  const S = id => parseFloat($(id).dataset.start);
+  await document.fonts.load('700 40px "' + V.sbFont + '"');
+  for (const [id, testo, col] of [['a', V.sbTestoA, V.sbColoreA], ['b', V.sbTestoB, V.sbColoreB]]) {
+    const el = $(id); el.style.background = col;
+    const sp = el.firstElementChild; sp.textContent = testo; sp.style.fontFamily = '"' + V.sbFont + '"'; sp.style.fontSize = V.sbDimensione + 'px';
+  }
+  const tl = gsap.timeline({paused: true});
+  creaScorrimento(tl, {A: $('a'), B: $('b'), inizio: S('b'), durata: V.sbDurata, direzione: V.sbDirezione,
+    influenza: V.sbInfluenza, sfocatura: V.sbSfocatura, larghezza: 540, altezza: 960});
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

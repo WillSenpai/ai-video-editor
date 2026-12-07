@@ -1,0 +1,63 @@
+{
+  "id": "A06",
+  "titolo": "Kinetic Silk Ribbons",
+  "motore": "Blender 4.4 Cycles (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "rosa": "#ff7aa8",
+    "oro": "#ffc65c",
+    "arancio": "#ff8a3d",
+    "azzurro": "#8fd0ff",
+    "fondo": "#0c1226"
+  },
+  "composizione": "Treccia orizzontale a tutta larghezza su fondo blu notte; luce calda da sinistra e controluce fredda che stacca le pieghe; profondità di campo stretta.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.9,
+      "cosa": "i quattro nastri si srotolano da sinistra uno dopo l'altro"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.9,
+      "a": 3.3,
+      "cosa": "la treccia gira su sé stessa, le pieghe scorrono lungo il raso"
+    },
+    {
+      "nome": "hero",
+      "da": 3.3,
+      "a": 5.0,
+      "cosa": "il nastro oro si stacca e passa davanti alla camera, sfocato, come un'onda"
+    },
+    {
+      "nome": "trasformazione e conclusione",
+      "da": 4.4,
+      "a": 7.0,
+      "cosa": "i nastri si raccolgono in un nodo torico (2,3) a quattro trefoli che gira lento"
+    }
+  ],
+  "tecniche": [
+    "linee centrali parametriche con morph treccia → nodo torico",
+    "riferimento mobile con torsione",
+    "sezione con pieghe animate",
+    "raso anisotropo con tangenti UV e sheen",
+    "srotolamento con easing power3",
+    "passaggio davanti alla camera con DOF"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.25,
+    "criteri": {
+      "estetica": 9,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 9
+    },
+    "nota": "Raso anisotropo e nodo torico molto riusciti; il nastro oro passa davanti alla camera."
+  }
+}

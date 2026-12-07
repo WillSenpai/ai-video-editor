@@ -1,0 +1,5 @@
+{
+ "hf-ergo": {"titolo": "Amazon Ergo is a frontier open-weights model", "params": "1.1 trillion parameter mixture-of-experts model", "bedrock": "Ergo is available on Amazon Bedrock at $1 per million input tokens", "output": "$3 per million output tokens", "proprio": "Your own hardware.", "gb626": "626 GB", "riga626": "Amazon-FMR/Ergo", "gratis": "The license is free of charge.", "commerciale": "build it into commercial products"},
+ "hf-licenza": {"titolo": ["Amazon Ergo Open-Weights License", 0], "gratis": "free of charge", "maas": "operates a Model as a Service business", "soglia": "exceeds US$20,000,000"},
+ "amazon-ergo": {"primo": "It ranks first among U.S. open-weights models on all seven coding benchmarks we report", "deepswe": ["DeepSWE", 1], "rank": "#2", "kimi": "Kimi K3.1 Pro", "k779": "77.9", "e742": ["74.2", 0], "trainium": "where it is served on AWS Trainium3", "costo": "It costs $1 per million input tokens and $3 per million output tokens", "scarica": "Download from Hugging Face"}
+}

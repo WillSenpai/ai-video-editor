@@ -1,0 +1,66 @@
+{
+  "original_sha256": "9cf14d740226c5966a56b091eb0c3b30f8bbb0448dceb38366c188fb7f9dec45",
+  "duration_ms": 89160,
+  "cuts": [
+    {
+      "from_ms": 0,
+      "to_ms": 900,
+      "at_ms": 0,
+      "reason": "Silenzio prima della prima parola"
+    },
+    {
+      "from_ms": 4515,
+      "to_ms": 4815,
+      "at_ms": 3615,
+      "reason": "Pausa prima della risposta"
+    },
+    {
+      "from_ms": 15935,
+      "to_ms": 16195,
+      "at_ms": 14735,
+      "reason": "Pausa tra frasi"
+    },
+    {
+      "from_ms": 32920,
+      "to_ms": 33410,
+      "at_ms": 31460,
+      "reason": "Pausa tra frasi"
+    },
+    {
+      "from_ms": 46130,
+      "to_ms": 47585,
+      "at_ms": 44180,
+      "reason": "Falsa partenza La capacità, seguita da le capacità"
+    },
+    {
+      "from_ms": 49540,
+      "to_ms": 49740,
+      "at_ms": 46135,
+      "reason": "Pausa nel passaggio sulle autorizzazioni"
+    },
+    {
+      "from_ms": 50130,
+      "to_ms": 50430,
+      "at_ms": 46525,
+      "reason": "Pausa nel passaggio sulle autorizzazioni"
+    },
+    {
+      "from_ms": 66800,
+      "to_ms": 67310,
+      "at_ms": 62895,
+      "reason": "Pausa prima dei limiti"
+    },
+    {
+      "from_ms": 83530,
+      "to_ms": 83815,
+      "at_ms": 79115,
+      "reason": "Pausa dopo la domanda finale"
+    },
+    {
+      "from_ms": 93860,
+      "to_ms": 95378,
+      "at_ms": 89160,
+      "reason": "Silenzio in coda"
+    }
+  ]
+}

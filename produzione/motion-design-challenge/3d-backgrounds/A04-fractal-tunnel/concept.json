@@ -1,0 +1,62 @@
+{
+  "id": "A04",
+  "titolo": "Fractal Tunnel",
+  "motore": "HyperFrames + Three.js r187, raymarching GLSL (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "viola": "#7a2cff",
+    "arancio": "#ff7a1a",
+    "fucsia": "#ff2d95",
+    "blu": "#1f4dff",
+    "fondo": "#05020c"
+  },
+  "composizione": "Prospettiva centrale: il punto di fuga è il focus; le pareti frattali scorrono ai bordi.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.5,
+      "cosa": "corridoio quadrato nella nebbia, la luce sale, la camera accelera"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.5,
+      "a": 3.5,
+      "cosa": "livelli di Menger crescono, fold ruotati, torsione e stringimento del corridoio"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 5.1,
+      "cosa": "roll di 90°, accelerazione, lampo a 4,3 s che nasconde la ricomposizione in caleidoscopio esagonale"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.1,
+      "a": 7,
+      "cosa": "decelerazione (power3.out) sul caleidoscopio stabile"
+    }
+  ],
+  "tecniche": [
+    "spugna di Menger infinita (formula Quilez) con livelli frazionari",
+    "rotazione per livello",
+    "settori polari specchiati senza cuciture",
+    "luce puntiforme che viaggia con la camera + AO dai passi",
+    "motion blur a 4 sotto-istanti (otturatore 126°)"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 9,
+      "fluidita": 7,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Menger con ricomposizione a caleidoscopio forte; pareti vicine piatte, molto movimento (differenza mediana 13,9)."
+  }
+}

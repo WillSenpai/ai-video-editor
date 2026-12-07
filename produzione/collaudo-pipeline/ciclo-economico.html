@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciclo economico · confronto dell’espansione</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2ea;color:#202520;font:16px system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:1rem}h1{margin:0 0 .35rem}p{margin:.3rem 0 1rem;max-width:66ch}
+.grid{display:grid;grid-template-columns:minmax(240px,340px) minmax(0,1fr);gap:1.5rem}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+.phone{aspect-ratio:9/16;position:relative;overflow:hidden;container-type:inline-size;background:#f2efe7;border-radius:12px}
+iframe{border:0;width:1080px;height:1920px;transform:scale(var(--scale,0.3));transform-origin:top left}
+.variant{position:absolute;inset:0;padding:11% 8%;background:#162d29;color:#f4eada}
+.variant small{font-size:4cqw}.variant h2{font:700 11cqw/1.02 Georgia,serif;margin:2cqw 0 5cqw}
+.row{position:relative;height:22cqw;margin:2cqw 0;border:1px solid #94a896;border-radius:2cqw;overflow:hidden}
+.row .label,.row .reveal{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:4cqw;font-size:5.1cqw;font-weight:700}
+.row .label{color:#e0e5ce}.row .reveal{background:#eac786;color:#162d29;clip-path:inset(0 100% 0 0)}
+.row:nth-of-type(2) .reveal{background:#aad0ad}.row:nth-of-type(3) .reveal{background:#f2a488}
+.caption{position:absolute;left:8%;right:8%;bottom:11%;min-height:12cqw;display:grid;place-items:center;border-radius:2cqw;background:#19211f;color:#fff;text-align:center;padding:2cqw;font-size:4.3cqw;font-weight:650}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+input[type=range]{width:100%}select,button{font:inherit;padding:.4rem;max-width:100%}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.3rem;border-bottom:1px solid #ccc}
+</style>
+<script src="ciclo-cue.js"></script>
+</head>
+<body><main><h1>Espansione economica</h1>
+<p>Estratto 00:17.400–00:23.000. A riprende la grafica HyperFrames esistente. B introduce tre passaggi illustrativi. Entrambe usano la stessa registrazione.</p>
+<div class="grid"><section aria-label="Anteprima">
+<div class="phone">
+<iframe id="base" title="Composizione base HyperFrames" src="../../videos/ciclo-economico-hyperframes/index.html"></iframe>
+<div class="variant" id="variant" hidden><small>IL CICLO ECONOMICO</small><h2>La fase di<br>espansione</h2>
+<div class="row"><span class="label">Produzione</span><span class="reveal">Produzione <span>↗</span></span></div>
+<div class="row"><span class="label">Investimenti</span><span class="reveal">Investimenti <span>↗</span></span></div>
+<div class="row"><span class="label">Occupazione</span><span class="reveal">Occupazione <span>↗</span></span></div>
+</div>
+<div class="caption" id="caption"></div>
+</div>
+<div class="controls">
+<label for="mode">Versione</label>
+<select id="mode"><option value="a">A · base</option><option value="b">B · tre passaggi</option></select>
+<button id="play" type="button">Riproduci</button>
+<output id="clock">00:17.400</output>
+<input id="seek" aria-label="Tempo nella composizione" type="range" min="17400" max="23000" step="1" value="17400">
+</div>
+<audio id="voice" preload="auto" data-src="../../videos/ciclo-economico-hyperframes/assets/voce.wav"></audio>
+<p id="status" role="status"></p>
+</section><section aria-label="Storyboard">
+<h2>Componenti dello storyboard</h2>
+<label for="component">Elemento</label><br>
+<select id="component">
+<option value="title">Titolo</option><option value="production">Produzione</option>
+<option value="investment">Investimenti</option><option value="employment">Occupazione</option>
+<option value="caption">Sottotitolo</option><option value="voice">Voce</option>
+</select>
+<p id="reason"></p>
+<h2>Trascrizione temporizzata</h2>
+<p>Tempi ASR stimati, con 1.000 ms di offset della composizione. Da verificare all’ascolto.</p>
+<table><thead><tr><th>ID</th><th>Parola</th><th>Inizio</th><th>Fine</th></tr></thead><tbody id="words"></tbody></table>
+</section></div></main>
+<script type="module">
+import { sampleTransition } from '../repertorio-motion-freefield/motion.mjs';
+const first = 17400;
+const last = 23000;
+const audioOffset = 1000;
+const $ = (id) => document.getElementById(id);
+const base = $('base');
+const variant = $('variant');
+const voice = $('voice');
+const seek = $('seek');
+const mode = $('mode');
+const play = $('play');
+play.disabled = true;
+const words = window.CICLO;
+const format = (ms) => `${String(Math.floor(ms / 60000)).padStart(2, '0')}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}.${String(ms % 1000).padStart(3, '0')}`;
+const events = [
+  {word:'producono',duration:460,reason:'Il primo settore prende evidenza quando la voce nomina la produzione.'},
+  {word:'investimenti',duration:450,reason:'Il secondo settore appare al passaggio sugli investimenti.'},
+  {word:"l'occupazione.",duration:410,reason:'Il terzo settore completa la sequenza sul riferimento all’occupazione.'},
+].map((event,i) => ({...event,...words.find(({text}) => text === event.word),layer:variant.querySelectorAll('.reveal')[i]}));
+const reasons = {
+  title:'00:17.400–00:23.000 · Il titolo mantiene il nome della fase leggibile durante tutti e tre gli esempi. Il modello visivo a settori e colori riprende l’idea delle stazioni di Lemo, lemo/assembly-line-diagram, con grafica originale.',
+  caption:'Stessa traccia di sottotitoli in A e B. I gruppi seguono le parole ASR e l’elenco sotto espone ogni intervallo.',
+  voice:'Stessa voce di William, dalla traccia HyperFrames esistente. Il tempo assoluto include 1.000 ms prima della traccia.',
+};
+for (const [key,event] of events.entries()) {
+  reasons[['production','investment','employment'][key]] = `${event.id} · ${format(event.start)}–${format(event.start + event.duration)} · transizione Freefield wipe · snapshot f3d32ce · ${event.reason}`;
+}
+for (const {id,text,start,end} of words) {
+  const row = $('words').insertRow();
+  for (const value of [id,text,format(start),format(end)]) row.insertCell().textContent = value;
+}
+const component = $('component');
+function describe() { $('reason').textContent = reasons[component.value]; }
+component.addEventListener('change', describe);
+describe();
+
+const captions = [];
+for (let i = 0; i < words.length; i += 4) {
+  const group = words.slice(i, i + 4);
+  captions.push({start:group[0].start,end:group.at(-1).end,text:group.map((word) => word.text).join(' ').replace(/\s+'/g,"'")});
+}
+function show(ms) {
+  const timeline = base.contentWindow.__timelines?.main;
+  if (timeline) {
+    timeline.seek(ms / 1000);
+    for (const scene of base.contentDocument.querySelectorAll('.scene')) {
+      const start = Number(scene.dataset.start) * 1000;
+      scene.style.visibility = (ms >= start && ms < start + Number(scene.dataset.duration) * 1000) ? 'visible' : 'hidden';
+    }
+    base.contentDocument.querySelectorAll('.caption').forEach((caption) => {caption.style.visibility = 'hidden';});
+  }
+  for (const event of events) {
+    Object.assign(event.layer.style, sampleTransition('wipe', (ms - event.start) / event.duration).to);
+  }
+  $('caption').textContent = captions.find(({start,end}) => ms >= start && ms < end)?.text ?? '';
+  $('caption').style.visibility = $('caption').textContent ? 'visible' : 'hidden';
+  seek.value = ms;
+  $('clock').value = format(ms);
+}
+function seekTo(ms) {
+  if (voice.readyState >= 1) voice.currentTime = (ms - audioOffset) / 1000;
+  show(ms);
+}
+function tick() {
+  if (voice.paused) return;
+  const ms = Math.round(voice.currentTime * 1000) + audioOffset;
+  if (ms >= last) { voice.pause(); seekTo(last); return; }
+  show(Math.max(first, ms));
+  requestAnimationFrame(tick);
+}
+base.addEventListener('load', () => show(Number(seek.value)));
+new ResizeObserver(([entry]) => base.style.setProperty('--scale',entry.contentRect.width / 1080)).observe(base.parentElement);
+mode.addEventListener('change', () => { variant.hidden = mode.value === 'a';base.hidden = mode.value === 'b'; });
+seek.addEventListener('input', () => seekTo(Number(seek.value)));
+play.addEventListener('click', async () => {
+  if (!voice.paused) { voice.pause(); return; }
+  seekTo(Number(seek.value) === last ? first : Number(seek.value));
+  try { await voice.play(); } catch (error) { $('status').textContent = error.message; }
+});
+voice.addEventListener('loadedmetadata', () => {seekTo(Number(seek.value)); play.disabled = false;});
+voice.addEventListener('play', () => { play.textContent = 'Pausa'; requestAnimationFrame(tick); });
+voice.addEventListener('pause', () => { play.textContent = 'Riproduci'; });
+voice.addEventListener('error', () => { $('status').textContent = 'Traccia audio non caricata.'; });
+show(first);
+try {
+  const response = await fetch(voice.dataset.src);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const objectUrl = URL.createObjectURL(await response.blob());
+  voice.src = objectUrl;
+  window.addEventListener('pagehide', () => URL.revokeObjectURL(objectUrl), {once:true});
+} catch (error) {
+  $('status').textContent = 'Traccia audio non disponibile. ' + error.message;
+}
+</script></body></html>

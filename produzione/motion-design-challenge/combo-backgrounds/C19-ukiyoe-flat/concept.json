@@ -1,0 +1,75 @@
+{
+  "id": "C19",
+  "titolo": "Onda XIX",
+  "combinazione": "Ukiyo-e × Flat Vector",
+  "motore": "HyperFrames, SVG (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "avorio": "#efe3c6",
+    "avorio2": "#f8f0dc",
+    "indaco": "#1c2f5c",
+    "cobalto": "#2b58a6",
+    "turchese": "#3d9caf",
+    "turchese2": "#9ccfca",
+    "sabbia": "#dcbd8c",
+    "sabbia2": "#b98a52",
+    "inchiostro": "#152140"
+  },
+  "composizione": "Stampa xilografica reinterpretata: onda monumentale che sale da sinistra e si arriccia verso destra fino a metà quadro, cresta spezzata in artigli di schiuma; nel cavo una barca con i rematori, sul fondo il mare lontano a motivo seigaiha e un monte innevato; tre onde minori in primo piano, mare a fasce con orlo di perle; bokashi in cielo, nuvole piatte, cartigli verticali con sigillo; carta washi, venatura del legno, fuori registro.",
+  "elementi": {
+    "principale": "onda monumentale a nastro (indaco, cobalto, turchese) con striature avorio e artigli di schiuma ramificati",
+    "secondari": [
+      "pizzo di schiuma nel cavo e perle sul dorso",
+      "spruzzi",
+      "mare lontano a seigaiha",
+      "monte innevato",
+      "due barche con rematori",
+      "tre onde in primo piano",
+      "mare vicino a tre fasce con orlo di perle",
+      "nuvole piatte",
+      "bokashi del cielo",
+      "cartigli e sigillo",
+      "carta: macchie, fibre washi, venatura"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.8,
+      "cosa": "l'onda sale dal mare, le fasce si alzano, il monte e le barche emergono, il bokashi si allunga, le nuvole entrano"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.8,
+      "a": 3.6,
+      "cosa": "la cresta comincia ad arricciarsi, gli artigli si aprono e oscillano, le striature scorrono dentro l'onda, il seigaiha scorre, compaiono i cartigli e il sigillo si timbra"
+    },
+    {
+      "nome": "hero",
+      "da": 3.6,
+      "a": 4.8,
+      "cosa": "la cresta si arriccia fino allo sbalzo, gli artigli si aprono con back.out, la schiuma si stacca in spruzzi balistici, la camera spinge"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.8,
+      "a": 7,
+      "cosa": "lo sbalzo si rilassa appena, gli spruzzi ricadono, le onde in primo piano continuano ad arricciarsi a turno"
+    }
+  ],
+  "tecniche": [
+    "spina analitica (bezier + spirale a raggio decrescente) con normali per un nastro a larghezza variabile",
+    "bande di colore come nastri annidati, striature tratteggiate che scorrono",
+    "artigli di schiuma procedurali ramificati con punta a uncino",
+    "pattern seigaiha e venatura del legno in clipPath",
+    "bordi di stampa con displacement fisso, fuori registro tra le matrici",
+    "generatore riusato e scalato per le onde in primo piano"
+  ],
+  "animazione_possibile": "ogni livello è un gruppo con id (cielo, nuvole, monte, mare-lontano, onda-principale, barche, mare-vicino, onde-primo-piano, spruzzi, cartigli, carta); l'onda ha parametri separati per arricciatura e apertura degli artigli",
+  "loop": false,
+  "punteggio": {
+    "totale": 9.0,
+    "nota": "v2 sui riferimenti di William: onda monumentale, artigli ramificati, seigaiha e carta; gli artigli potrebbero avere ancora più varietà di forma"
+  }
+}

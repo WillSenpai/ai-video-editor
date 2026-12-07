@@ -1,0 +1,63 @@
+{
+  "id": "A02",
+  "titolo": "Fluid Gradient Mesh",
+  "motore": "HyperFrames + Three.js r187, shader propri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "rosa": "#ff4fa3",
+    "arancio": "#ff8a3d",
+    "blu": "#2b5cff",
+    "viola": "#7b3cff",
+    "fondo": "#090414"
+  },
+  "composizione": "Quattro fasce traslucide diagonali su fondo viola-notte: il vuoto tra le fasce fa leggere la sovrapposizione; filo di luce sui bordi.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.6,
+      "cosa": "le fasce si rivelano una dopo l'altra con un fronte morbido e salgono in posizione"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.6,
+      "a": 3.15,
+      "cosa": "onde a ritmi diversi per livello, colori che scorrono"
+    },
+    {
+      "nome": "hero",
+      "da": 3.15,
+      "a": 4.75,
+      "cosa": "le quattro fasce si fondono in un'unica superficie; una cresta la attraversa"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.75,
+      "a": 7,
+      "cosa": "si risfogliano con torsione e assestamento (back.out), le onde si calmano"
+    }
+  ],
+  "tecniche": [
+    "displacement nel vertex shader (simplex a 2 ottave)",
+    "normali per differenze finite",
+    "gradiente a 4 colori ciclico",
+    "fusione e separazione per interpolazione di offset e rumore condiviso",
+    "fresnel e filo di bordo",
+    "grana deterministica"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.7,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 7,
+      "fluidita": 8,
+      "originalita": 7,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Setoso e stratificato; il più vicino a un gradiente decorativo, fusione molto veloce (picchi di differenza a 3,4 s)."
+  }
+}

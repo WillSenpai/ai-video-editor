@@ -1,0 +1,67 @@
+{
+  "id": "C12",
+  "titolo": "Ebru",
+  "combinazione": "Ink Marbling × Liquid Motion",
+  "motore": "HyperFrames, shader GLSL su quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "indaco": "#1d2d6b",
+    "ocra": "#e3a23b",
+    "cremisi": "#c4283f",
+    "crema": "#f4ead6",
+    "teal": "#167a7a",
+    "oro": "#f2c45a"
+  },
+  "composizione": "Vasca di marmorizzazione a tutto quadro: bande d'inchiostro sul fondo, un fiore di gocce concentriche al centro, gocce minori ai lati; la composizione diventa un vortice a piuma attorno al centro.",
+  "elementi": {
+    "principale": "fiore di quattro gocce concentriche (cremisi, crema, ocra, indaco)",
+    "secondari": [
+      "gocce minori teal e ocra",
+      "bande d'inchiostro di fondo",
+      "pettine orizzontale",
+      "due pettini incrociati",
+      "vortice",
+      "nuove gocce finali",
+      "pagliuzze d'oro",
+      "grana di carta"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "le gocce cadono e si allargano (expo.out) spingendo il pattern che c'è sotto"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.4,
+      "cosa": "una passata di pettine trascina tutto in onde, poi cadono altre tre gocce"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.2,
+      "cosa": "due pettini incrociati e il vortice formano il motivo a piuma attorno al centro"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "tre nuove gocce concentriche si posano intatte sul motivo; il vortice continua appena"
+    }
+  ],
+  "tecniche": [
+    "marmorizzazione esatta: spostamento radiale delle gocce p' = c + (p−c)·√(1 + r²/|p−c|²) applicato all'inverso",
+    "pettini come spostamenti periodici",
+    "vortice come rotazione dipendente dal raggio",
+    "ordine cronologico delle operazioni rispettato nello shader"
+  ],
+  "animazione_possibile": "ogni goccia (posizione, raggio, colore, istante), ogni pettine (ampiezza, passo, direzione) e il vortice sono parametri separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 9.0,
+    "nota": "marmorizzazione matematicamente esatta, il motivo a piuma è il migliore hero del set"
+  }
+}

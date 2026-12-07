@@ -1,0 +1,39 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code · prima scena motion V2</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#120f18;color:#f9eddf;font:16px/1.5 system-ui}main{max-width:1100px;margin:auto;padding:24px}a{color:#ffbb93}h1{font-size:clamp(25px,5vw,42px)}select,button{background:#30252f;color:inherit;border:1px solid #a98a82;border-radius:5px;padding:8px;font:inherit}select,audio{width:100%}.layout{display:grid;grid-template-columns:minmax(220px,330px) 1fr;gap:24px}.frames{display:flex;gap:12px;overflow:auto}.frames img{width:175px;max-width:100%;border:1px solid #684e55}.frames figure{margin:0}.frames figcaption{font-size:13px}.detail{border:1px solid #684e55;padding:16px}.table{overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:7px;text-align:left;border-bottom:1px solid #42353f;white-space:nowrap}svg{width:100%;max-height:200px}.muted{color:#c0b6ba}@media(max-width:650px){.layout{grid-template-columns:1fr}main{padding:16px}}</style>
+<main><h1>Claude Code · Prima scena motion V2</h1><p><strong>DA REVISIONARE</strong> · 00:00.000–00:09.230 · 9:16</p>
+<p><a href="http://localhost:3087/ClaudeCodeS1MotionV2">Apri l'anteprima animata in Remotion Studio</a> · <a href="../claude-code-atlante/storyboard.html">Versione precedente</a></p>
+<p>Prova realizzata dall'agente Animazione con Motion Design, Remotion Best Practices e GSAP Timeline. Cambia soltanto S1. Le altre scene e il mix restano nella versione precedente. Nessun video esportato.</p>
+<div class="frames" id="frames"></div><p class="muted">Fotogrammi dalla nuova anteprima. La riproduzione con audio resta da valutare in Studio. Tempi ASR stimati.</p>
+<div class="layout"><section><label for="component">Elemento da revisionare</label><select id="component"></select><svg id="diagram" viewBox="0 0 300 150" aria-label="Schema del componente"></svg><p class="muted">Schema isolato del componente, non fotogramma.</p></section><section class="detail"><h2 id="name"></h2><p id="interval"></p><p id="why"></p><p id="action"></p><button id="listen">Ascolta il passaggio</button></section></div>
+<h2>Audio</h2><p>Voce = registrazione umana di William, già montata. Il lettore riproduce il mix precedente con voce, musica ed effetti; non sono tracce isolate.</p><audio id="audio" controls preload="metadata" src="voce-sfx-cue.m4a"></audio>
+<h2>Testo a schermo e sottotitoli</h2><div class="table"><table><thead><tr><th>Tipo</th><th>Parola</th><th>Inizio</th><th>Fine</th></tr></thead><tbody id="visible"></tbody></table></div>
+<h2>Trascrizione della registrazione</h2><p class="muted">Ogni parola riporta inizio e fine sulla registrazione montata. Precisione ASR non verificata all'ascolto in questa revisione.</p><div class="table"><table><thead><tr><th>ID</th><th>Parola</th><th>Inizio</th><th>Fine</th><th></th></tr></thead><tbody id="words"></tbody></table></div>
+<details><summary>Cue e scelte dell'animatore</summary><pre id="cues" style="white-space:pre-wrap"></pre></details>
+<p><a href="revisione.md">Controlli eseguiti e limiti</a></p></main>
+<script>
+const components=[
+ ['S1-BG','Sfondo dinamico',0,9230,'Occupa tutto il fotogramma e crea profondità senza contenitore.','Movimento di luce e geometrie progettato per sostenere il logo, con aree calme per leggere.'],
+ ['S1-CAM','Camera e composizione',0,8290,'Avvicina lo spettatore al soggetto e guida il passaggio dalla solidità alla dispersione.','Ingresso, assestamento e avvicinamento coordinati; i soggetti restano nel fotogramma.'],
+ ['S1-LOGO','Logo Claude Code',120,4710,'Identifica subito il tema con il marchio autentico.','Marchio estruso; si disgrega dalla propria sagoma sul cue della risposta.'],
+ ['S1-DUST','Particelle del logo',3590,8290,'La perdita di solidità accompagna «dipende», senza ricostruire il marchio.','La mesh scompare entro 00:04.710; le particelle si disperdono e svaniscono entro 00:08.290.'],
+ ['S1-T1','Blocco Claude',120,3315,'Nomina il soggetto sulla prima parola.','Blocco intero, distinto da Code; resta durante la domanda per riconoscibilità.'],
+ ['S1-T2','Blocco Code',310,3315,'Completa il nome del soggetto sulla seconda parola.','Blocco intero coordinato a Claude; permanenza per leggibilità.'],
+ ['S1-Q','Domanda iniziale',650,3315,'Espone la domanda che il video svilupperà.','Un unico blocco editoriale leggibile; non duplicato in sovraimpressione.'],
+ ['S1-C1','Risposta',3590,5250,'Chiarisce che la scelta dipende dal compito.','Dipende da cosa devi farci.'],
+ ['S1-C2','Domanda successiva',5550,8195,'Collega il gancio al contenuto del video.','Perché interessa a tante persone?'],
+ ['S1-VO','Voce registrata',0,9230,'È la narrazione umana originale di William.','Stessi montaggio e tempi della versione precedente.'],
+ ['S1-MUS','Musica',0,9230,'Mantiene il tono del mix della versione precedente.','Presente nel mix esistente: nessuna nuova sostituzione.'],
+ ['S1-SFX','Effetto di smaterializzazione',3590,3970,'Sottolinea l’avvio della disgregazione.','Effetto precedente, stesso attacco e livello.']
+];
+const $=id=>document.getElementById(id), fmt=n=>`${Math.floor(n/60000).toString().padStart(2,'0')}:${Math.floor(n/1000)%60<10?'0':''}${Math.floor(n/1000)%60}.${String(n%1000).padStart(3,'0')}`;
+let until=9.23;$('audio').ontimeupdate=()=>{if($('audio').currentTime>=until)$('audio').pause()};
+function play(a,b){until=b/1000;$('audio').currentTime=a/1000;$('audio').play().catch(()=>{})}
+components.forEach((c,i)=>$('component').add(new Option(c[0]+' · '+c[1],i)));
+function update(){const c=components[$('component').value||0];$('name').textContent=c[1];$('interval').textContent=fmt(c[2])+'–'+fmt(c[3]);$('why').textContent='Perché: '+c[4];$('action').textContent=c[5];$('listen').onclick=()=>play(c[2],c[3]);$('diagram').innerHTML=`<rect x="15" y="10" width="270" height="130" rx="8" fill="#201722" stroke="#d89475"/><text x="150" y="85" text-anchor="middle" fill="#ffe7ca" font-size="24">${c[0]}</text>`} $('component').onchange=update;update();
+const visible=[['titolo','Claude',120,3315],['titolo','Code',310,3315],...['È davvero la migliore IA?','Dipende da cosa devi farci.','Perché interessa a tante persone?'].flatMap((s,i)=>s.split(' ').map(w=>['testo editoriale',w,[650,3590,5550][i],[3315,5250,8195][i]]))];
+visible.forEach(row=>{const tr=document.createElement('tr');row.forEach((x,i)=>{const td=document.createElement('td');td.textContent=i>1?fmt(x):x;tr.append(td)});$('visible').append(tr)});
+fetch('words.json').then(r=>r.json()).then(words=>words.forEach(w=>{const tr=document.createElement('tr');[w.id,w.text,fmt(w.start),fmt(w.end)].forEach(x=>{const td=document.createElement('td');td.textContent=x;tr.append(td)});const td=document.createElement('td'),b=document.createElement('button');b.textContent='Ascolta';b.onclick=()=>play(w.start,Math.min(9230,w.end+180));td.append(b);tr.append(td);$('words').append(tr)}));
+fetch('cue-map.json').then(r=>r.json()).then(x=>$('cues').textContent=JSON.stringify(x,null,2));
+[105,300,415,600,835].forEach(f=>{const figure=document.createElement('figure'),img=document.createElement('img');img.src='still-'+f+'.png';img.alt='Nuova scena a '+fmt(f*10);const label=document.createElement('figcaption');label.textContent=fmt(f*10);figure.append(img,label);$('frames').append(figure)});
+</script></html>

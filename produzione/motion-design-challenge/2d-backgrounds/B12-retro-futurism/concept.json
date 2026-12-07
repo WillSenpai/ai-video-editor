@@ -1,0 +1,64 @@
+{
+  "id": "B12",
+  "titolo": "Retro Futurism",
+  "motore": "HyperFrames, shader GLSL su quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "viola": "#2a0b4f",
+    "viola2": "#5a1a8c",
+    "rosa": "#ff3fa4",
+    "arancio": "#ff8a1f",
+    "giallo": "#ffd23f",
+    "ciano": "#2ee6ff"
+  },
+  "composizione": "Orizzonte basso: cielo stellato con sole a bande, due creste di montagne con filo neon, pavimento a griglia prospettica che fugge al centro; texture VHS su tutto.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 2.2,
+      "cosa": "la griglia si accende dalla camera verso l'orizzonte, il sole sorge, le montagne salgono"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.3,
+      "a": 3.4,
+      "cosa": "scorrimento costante della griglia, le fessure del sole scorrono e si allargano verso il basso, stelle che pulsano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.3,
+      "cosa": "strappo di tracking VHS, poi la griglia si piega in un half-pipe (ray-cast su y = −h + b·x²), la velocità sale e un disco eclissa il sole lasciando la corona"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.1,
+      "a": 7,
+      "cosa": "la griglia si riappiattisce con back.out, decelera; ultimo strappo di tracking a 6,75 s"
+    }
+  ],
+  "tecniche": [
+    "ray-cast analitico su piano/half-pipe (deformazione prospettica esatta)",
+    "griglia con antialias fwidth (in flusso uniforme)",
+    "sole a bande procedurali",
+    "eclissi con corona",
+    "VHS: sbavatura RGB, scanline, banda di tracking, tremolio di riga",
+    "velocità come chiavi di posizione"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.7,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 6,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Synthwave ben fatto (ray-cast esatto dell'half-pipe), ma il genere è molto visto."
+  }
+}

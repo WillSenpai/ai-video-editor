@@ -1,0 +1,67 @@
+{
+  "id": "C13",
+  "titolo": "Ritmo / Forma",
+  "combinazione": "Risograph × Experimental Typography",
+  "motore": "HyperFrames, canvas 2D (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#f1ece1",
+    "rosa": "#ff48b0",
+    "blu": "#0078bf",
+    "giallo": "#ffe800",
+    "verde": "#00a95c"
+  },
+  "composizione": "Parola gigante a tutta larghezza a metà quadro, ogni lettera in un inchiostro risograph diverso; macchie a retino giallo in alto a destra e blu in basso a sinistra; testo su cerchio, reticolo di «a» e fascia in contorno.",
+  "elementi": {
+    "principale": "«RITMO» → «FORMA», lettere che si stirano",
+    "secondari": [
+      "testo su cerchio rotante",
+      "fascia con la parola ripetuta in contorno",
+      "reticolo di 63 «a» che ondeggia",
+      "due macchie a retino",
+      "crocini di registro",
+      "numerazione della tiratura",
+      "grana di carta"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.9,
+      "cosa": "le lettere crescono dal basso una per una (back.out), le macchie respirano"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.9,
+      "a": 3.4,
+      "cosa": "le lettere si stirano a onda, il reticolo di «a» pulsa, la fascia scorre, il cerchio gira"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.1,
+      "cosa": "le lettere diventano barre verticali, sotto lo stiramento «RITMO» si dissolve in «FORMA», poi le lettere tornano con back.out"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.1,
+      "a": 7,
+      "cosa": "«FORMA» stampata, tutto il resto continua a muoversi piano"
+    }
+  ],
+  "tecniche": [
+    "un canvas per inchiostro stampato in multiply (risograph)",
+    "fuori registro per strato",
+    "scala non uniforme per lettera (stretch)",
+    "testo su cerchio",
+    "retino procedurale",
+    "dissolvenza di parola sotto deformazione"
+  ],
+  "animazione_possibile": "ogni lettera, ogni inchiostro, il cerchio, il reticolo, la fascia e le macchie sono disegnati separatamente",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "multiply e fuori registro rendono il risograph; il cambio RITMO→FORMA in dissolvenza sotto le barre"
+  }
+}

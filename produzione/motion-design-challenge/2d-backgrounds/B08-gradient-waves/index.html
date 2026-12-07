@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>B08 · Gradient Waves</title>
+<style>
+  @font-face { font-family: 'Inter'; font-weight: 400; src: url('lib/fonts/Inter-400.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; src: url('lib/fonts/Inter-700.woff2') format('woff2'); }
+  @font-face { font-family: 'Archivo Black'; src: url('lib/fonts/ArchivoBlack-Regular.ttf') format('truetype'); }
+  @font-face { font-family: 'JetBrains Mono'; src: url('lib/fonts/JetBrainsMono-400.woff2') format('woff2'); }
+  @font-face { font-family: 'EB Garamond'; font-weight: 400; src: url('lib/fonts/EBGaramond-400.woff2') format('woff2'); }
+  @font-face { font-family: 'EB Garamond'; font-weight: 700; src: url('lib/fonts/EBGaramond-700.woff2') format('woff2'); }
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  #scena { position: absolute; inset: 0; }
+  #scena > svg, #scena > canvas { position: absolute; inset: 0; width: 1920px; height: 1080px; display: block; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7" data-width="1920" data-height="1080" data-fps="60">
+  <div id="scena" class="clip" data-timeline-label="B08 · Gradient Waves" data-start="0" data-duration="7" data-track-index="1"></div>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js","three/addons/":"./lib/three/addons/"}}</script>
+<script type="module">
+  import { monta } from './lib/monta2d.mjs';
+  import costruisci from './scena.mjs';
+  const D = 7;
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = gsap.timeline({paused: true}).set({}, {}, D);
+  monta({chiave: 'b08', durata: D, costruisci: () => costruisci({D, w: 1920, h: 1080, root: document.getElementById('scena'), lib: './lib'})});
+</script>
+</body>
+</html>

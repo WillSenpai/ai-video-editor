@@ -1,0 +1,33 @@
+Ecco un'analisi cronologica dell'audio:
+
+00:00 - 00:02: Inizia il parlato. L'oratore è un uomo con voce decisa e dinamica.
+00:02 - 00:04: Continua il parlato, con lo stesso tono.
+00:04 - 00:05: L'oratore dice "shot by shot", intonato e incalzante.
+00:05 - 00:06: L'oratore dice "Give me one minute", tono colloquiale.
+00:06 - 00:08: L'oratore pone una domanda e dà una risposta.
+00:08 - 00:09: L'oratore dice "Code", il tono diventa più enfatico.
+00:09 - 00:10: L'oratore dice "A lot of it".
+00:10 - 00:11: L'oratore dice "You want easy".
+00:11 - 00:12: L'oratore dice "So don't copy me".
+00:12 - 00:14: L'oratore dice "Copy any reel".
+00:14 - 00:16: L'oratore spiega il primo passo.
+00:16 - 00:17: L'oratore dice "Step 2".
+00:17 - 00:22: L'oratore continua la spiegazione, tono informativo.
+00:22 - 00:23: L'oratore dice "It's free".
+00:23 - 00:25: L'oratore conclude la frase precedente.
+00:25 - 00:26: L'oratore dice "Step 3".
+00:26 - 00:29: L'oratore continua a spiegare, descrivendo il processo.
+00:29 - 00:32: L'oratore elenca vari formati.
+00:32 - 00:37: L'oratore continua la spiegazione, descrivendo le funzionalità.
+00:37 - 00:38: L'oratore dice "Then it hands you a plan...".
+00:38 - 00:40: L'oratore continua il discorso.
+00:40 - 00:41: L'oratore elenca cosa fare.
+00:41 - 00:42: L'oratore dice "What to code".
+00:42 - 00:44: L'oratore dà un consiglio, tono incoraggiante.
+00:44 - 00:46: L'oratore dice "Not their face, not their music".
+00:46 - 00:47: L'oratore dice "Your clips, your story".
+00:47 - 00:50: L'oratore cita l'autore del software.
+00:50 - 00:52: L'oratore dice "Everything's in the description".
+00:52 - 00:55: L'oratore invita a seguire e conclude il discorso.
+
+In tutto l'audio, è presente una musica di sottofondo ritmata con un tempo costante. Non si notano altri effetti sonori.

@@ -1,0 +1,67 @@
+{
+  "id": "C06",
+  "titolo": "Neo-Kyoto Works",
+  "combinazione": "Technical Blueprint × Cyberpunk",
+  "motore": "HyperFrames, SVG con filtri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "fondo": "#0b2a55",
+    "griglia": "#3d6aa8",
+    "linea": "#dfeaff",
+    "ciano": "#18f0ff",
+    "magenta": "#ff2bd1",
+    "giallo": "#ffe14d"
+  },
+  "composizione": "Tavola tecnica su griglia a due passi: turbina a iride al centro-sinistra con quote e richiami, ingranaggi in colonna a destra, dati scorrevoli al bordo, cartiglio in basso a sinistra, striscia di pericolo.",
+  "elementi": {
+    "principale": "turbina a iride in 5 strati (anello, 12 pale, anello medio, mozzo, perno)",
+    "secondari": [
+      "quote e richiami con etichette",
+      "tre ingranaggi",
+      "colonna di dati esadecimali",
+      "mirino HUD",
+      "cartiglio",
+      "striscia di pericolo in scorrimento",
+      "griglia a due passi"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "il disegno si traccia a linee (trim sfalsato), compaiono cartiglio e dati"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.5,
+      "cosa": "le pale girano, le quote si disegnano, gli ingranaggi si accendono, il mirino insegue e aggancia il mozzo"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 5.2,
+      "cosa": "vista esplosa: gli strati si separano lungo l'asse in prospettiva e il blueprint si accende in neon ciano e magenta con bagliore"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "il pezzo si ricompone (back.inOut), il neon resta acceso al 65%"
+    }
+  ],
+  "tecniche": [
+    "trim path su tutte le linee",
+    "vista esplosa con trasformazione isometrica",
+    "colore e bagliore interpolati (feGaussianBlur animato)",
+    "testo su dati che scorre",
+    "pattern a strisce in scorrimento"
+  ],
+  "animazione_possibile": "ogni strato della turbina, ogni quota, ogni ingranaggio, il mirino e le colonne di dati sono gruppi separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "il passaggio da progetto a neon con colore interpolato è morbido"
+  }
+}

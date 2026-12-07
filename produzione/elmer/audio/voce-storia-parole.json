@@ -1,0 +1,2537 @@
+[
+ {
+  "parola": "C'era",
+  "inizio": 0.05,
+  "fine": 0.4
+ },
+ {
+  "parola": "una",
+  "inizio": 0.4,
+  "fine": 0.64
+ },
+ {
+  "parola": "volta",
+  "inizio": 0.64,
+  "fine": 1.21
+ },
+ {
+  "parola": "un",
+  "inizio": 1.21,
+  "fine": 1.23
+ },
+ {
+  "parola": "branco",
+  "inizio": 1.23,
+  "fine": 1.73
+ },
+ {
+  "parola": "di",
+  "inizio": 1.73,
+  "fine": 1.9
+ },
+ {
+  "parola": "elefanti.",
+  "inizio": 1.9,
+  "fine": 3.14
+ },
+ {
+  "parola": "Elefanti",
+  "inizio": 3.14,
+  "fine": 3.65
+ },
+ {
+  "parola": "giovani,",
+  "inizio": 3.65,
+  "fine": 4.48
+ },
+ {
+  "parola": "vecchi,",
+  "inizio": 4.48,
+  "fine": 5.36
+ },
+ {
+  "parola": "alti,",
+  "inizio": 5.36,
+  "fine": 5.93
+ },
+ {
+  "parola": "bassi,",
+  "inizio": 5.93,
+  "fine": 6.65
+ },
+ {
+  "parola": "magri",
+  "inizio": 6.65,
+  "fine": 6.96
+ },
+ {
+  "parola": "o",
+  "inizio": 6.96,
+  "fine": 7.01
+ },
+ {
+  "parola": "grassi.",
+  "inizio": 7.01,
+  "fine": 7.78
+ },
+ {
+  "parola": "Elefanti",
+  "inizio": 8.38,
+  "fine": 8.53
+ },
+ {
+  "parola": "differenti,",
+  "inizio": 8.53,
+  "fine": 9.67
+ },
+ {
+  "parola": "felici",
+  "inizio": 9.67,
+  "fine": 10.23
+ },
+ {
+  "parola": "e",
+  "inizio": 10.23,
+  "fine": 10.32
+ },
+ {
+  "parola": "tutti",
+  "inizio": 10.32,
+  "fine": 10.78
+ },
+ {
+  "parola": "dello",
+  "inizio": 10.78,
+  "fine": 11.6
+ },
+ {
+  "parola": "stesso",
+  "inizio": 11.6,
+  "fine": 11.83
+ },
+ {
+  "parola": "colore.",
+  "inizio": 11.83,
+  "fine": 12.86
+ },
+ {
+  "parola": "Tutti,",
+  "inizio": 12.86,
+  "fine": 13.74
+ },
+ {
+  "parola": "tranne",
+  "inizio": 13.74,
+  "fine": 14.34
+ },
+ {
+  "parola": "Elmer.",
+  "inizio": 14.34,
+  "fine": 15.34
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 16.04,
+  "fine": 16.09
+ },
+ {
+  "parola": "era",
+  "inizio": 16.09,
+  "fine": 16.14
+ },
+ {
+  "parola": "diverso.",
+  "inizio": 16.14,
+  "fine": 17.27
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 17.27,
+  "fine": 17.65
+ },
+ {
+  "parola": "era",
+  "inizio": 17.65,
+  "fine": 17.95
+ },
+ {
+  "parola": "multicolore.",
+  "inizio": 17.95,
+  "fine": 19.36
+ },
+ {
+  "parola": "Giallo,",
+  "inizio": 19.36,
+  "fine": 20.16
+ },
+ {
+  "parola": "arancione,",
+  "inizio": 20.16,
+  "fine": 21.4
+ },
+ {
+  "parola": "rosso,",
+  "inizio": 21.4,
+  "fine": 21.99
+ },
+ {
+  "parola": "rosa,",
+  "inizio": 21.99,
+  "fine": 22.69
+ },
+ {
+  "parola": "blu,",
+  "inizio": 22.69,
+  "fine": 23.22
+ },
+ {
+  "parola": "viola,",
+  "inizio": 23.22,
+  "fine": 24.39
+ },
+ {
+  "parola": "verde,",
+  "inizio": 24.39,
+  "fine": 24.66
+ },
+ {
+  "parola": "bianco",
+  "inizio": 24.66,
+  "fine": 25.29
+ },
+ {
+  "parola": "e",
+  "inizio": 25.29,
+  "fine": 25.39
+ },
+ {
+  "parola": "nero.",
+  "inizio": 25.39,
+  "fine": 26.16
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 26.53,
+  "fine": 26.88
+ },
+ {
+  "parola": "non",
+  "inizio": 26.88,
+  "fine": 27.12
+ },
+ {
+  "parola": "era",
+  "inizio": 27.12,
+  "fine": 27.4
+ },
+ {
+  "parola": "colore",
+  "inizio": 27.4,
+  "fine": 27.84
+ },
+ {
+  "parola": "elefante.",
+  "inizio": 27.84,
+  "fine": 28.72
+ },
+ {
+  "parola": "Era",
+  "inizio": 28.72,
+  "fine": 28.97
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 28.97,
+  "fine": 29.6
+ },
+ {
+  "parola": "che",
+  "inizio": 29.6,
+  "fine": 29.7
+ },
+ {
+  "parola": "intratteneva",
+  "inizio": 29.7,
+  "fine": 30.56
+ },
+ {
+  "parola": "il",
+  "inizio": 30.56,
+  "fine": 30.72
+ },
+ {
+  "parola": "branco.",
+  "inizio": 30.72,
+  "fine": 31.46
+ },
+ {
+  "parola": "Talvolta",
+  "inizio": 31.46,
+  "fine": 32.27
+ },
+ {
+  "parola": "scherzava",
+  "inizio": 32.27,
+  "fine": 33.13
+ },
+ {
+  "parola": "con",
+  "inizio": 33.13,
+  "fine": 33.24
+ },
+ {
+  "parola": "gli",
+  "inizio": 33.24,
+  "fine": 33.44
+ },
+ {
+  "parola": "altri",
+  "inizio": 33.44,
+  "fine": 33.66
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 33.66,
+  "fine": 34.12
+ },
+ {
+  "parola": "e",
+  "inizio": 34.12,
+  "fine": 34.17
+ },
+ {
+  "parola": "qualche",
+  "inizio": 34.17,
+  "fine": 34.86
+ },
+ {
+  "parola": "volta",
+  "inizio": 34.86,
+  "fine": 34.98
+ },
+ {
+  "parola": "erano",
+  "inizio": 34.98,
+  "fine": 35.31
+ },
+ {
+  "parola": "gli",
+  "inizio": 35.31,
+  "fine": 35.61
+ },
+ {
+  "parola": "altri",
+  "inizio": 35.61,
+  "fine": 35.84
+ },
+ {
+  "parola": "a",
+  "inizio": 35.84,
+  "fine": 35.9
+ },
+ {
+  "parola": "scherzare",
+  "inizio": 35.9,
+  "fine": 36.49
+ },
+ {
+  "parola": "con",
+  "inizio": 36.49,
+  "fine": 36.69
+ },
+ {
+  "parola": "lui.",
+  "inizio": 36.69,
+  "fine": 37.16
+ },
+ {
+  "parola": "Ma",
+  "inizio": 37.72,
+  "fine": 37.72
+ },
+ {
+  "parola": "dovunque",
+  "inizio": 37.72,
+  "fine": 38.0
+ },
+ {
+  "parola": "ci",
+  "inizio": 38.0,
+  "fine": 38.17
+ },
+ {
+  "parola": "fosse",
+  "inizio": 38.17,
+  "fine": 38.64
+ },
+ {
+  "parola": "un",
+  "inizio": 38.64,
+  "fine": 38.95
+ },
+ {
+  "parola": "sorriso,",
+  "inizio": 38.95,
+  "fine": 39.51
+ },
+ {
+  "parola": "era",
+  "inizio": 39.51,
+  "fine": 39.76
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 39.76,
+  "fine": 40.17
+ },
+ {
+  "parola": "ad",
+  "inizio": 40.17,
+  "fine": 40.35
+ },
+ {
+  "parola": "averlo",
+  "inizio": 40.35,
+  "fine": 40.94
+ },
+ {
+  "parola": "provocato.",
+  "inizio": 40.94,
+  "fine": 41.94
+ },
+ {
+  "parola": "Una",
+  "inizio": 42.72,
+  "fine": 42.72
+ },
+ {
+  "parola": "notte",
+  "inizio": 42.72,
+  "fine": 42.77
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 42.77,
+  "fine": 43.11
+ },
+ {
+  "parola": "non",
+  "inizio": 43.11,
+  "fine": 43.38
+ },
+ {
+  "parola": "riuscì",
+  "inizio": 43.38,
+  "fine": 43.95
+ },
+ {
+  "parola": "ad",
+  "inizio": 43.95,
+  "fine": 44.1
+ },
+ {
+  "parola": "addormentarsi",
+  "inizio": 44.1,
+  "fine": 45.27
+ },
+ {
+  "parola": "perché",
+  "inizio": 45.27,
+  "fine": 45.94
+ },
+ {
+  "parola": "aveva",
+  "inizio": 45.94,
+  "fine": 46.26
+ },
+ {
+  "parola": "un",
+  "inizio": 46.26,
+  "fine": 46.44
+ },
+ {
+  "parola": "pensiero",
+  "inizio": 46.44,
+  "fine": 47.2
+ },
+ {
+  "parola": "sciocco.",
+  "inizio": 47.2,
+  "fine": 48.08
+ },
+ {
+  "parola": "Era",
+  "inizio": 48.08,
+  "fine": 48.33
+ },
+ {
+  "parola": "stanco",
+  "inizio": 48.33,
+  "fine": 48.88
+ },
+ {
+  "parola": "di",
+  "inizio": 48.88,
+  "fine": 49.05
+ },
+ {
+  "parola": "essere",
+  "inizio": 49.05,
+  "fine": 49.59
+ },
+ {
+  "parola": "diverso.",
+  "inizio": 49.59,
+  "fine": 50.58
+ },
+ {
+  "parola": "Non",
+  "inizio": 50.63,
+  "fine": 50.83
+ },
+ {
+  "parola": "si",
+  "inizio": 50.83,
+  "fine": 50.99
+ },
+ {
+  "parola": "è",
+  "inizio": 50.99,
+  "fine": 51.07
+ },
+ {
+  "parola": "mai",
+  "inizio": 51.07,
+  "fine": 51.32
+ },
+ {
+  "parola": "sentito",
+  "inizio": 51.32,
+  "fine": 51.9
+ },
+ {
+  "parola": "di",
+  "inizio": 51.9,
+  "fine": 52.06
+ },
+ {
+  "parola": "un",
+  "inizio": 52.06,
+  "fine": 52.22
+ },
+ {
+  "parola": "elefante",
+  "inizio": 52.22,
+  "fine": 52.87
+ },
+ {
+  "parola": "multicolore,",
+  "inizio": 52.87,
+  "fine": 54.01
+ },
+ {
+  "parola": "pensava.",
+  "inizio": 54.01,
+  "fine": 54.78
+ },
+ {
+  "parola": "Ecco",
+  "inizio": 54.78,
+  "fine": 55.17
+ },
+ {
+  "parola": "perché",
+  "inizio": 55.17,
+  "fine": 55.94
+ },
+ {
+  "parola": "tutti",
+  "inizio": 55.94,
+  "fine": 56.09
+ },
+ {
+  "parola": "ridono",
+  "inizio": 56.09,
+  "fine": 56.59
+ },
+ {
+  "parola": "di",
+  "inizio": 56.59,
+  "fine": 56.76
+ },
+ {
+  "parola": "me.",
+  "inizio": 56.76,
+  "fine": 57.22
+ },
+ {
+  "parola": "All'alba,",
+  "inizio": 58.12,
+  "fine": 58.17
+ },
+ {
+  "parola": "prima",
+  "inizio": 58.17,
+  "fine": 58.51
+ },
+ {
+  "parola": "che",
+  "inizio": 58.51,
+  "fine": 58.77
+ },
+ {
+  "parola": "gli",
+  "inizio": 58.77,
+  "fine": 59.04
+ },
+ {
+  "parola": "altri",
+  "inizio": 59.04,
+  "fine": 59.47
+ },
+ {
+  "parola": "si",
+  "inizio": 59.47,
+  "fine": 59.64
+ },
+ {
+  "parola": "svegliassero,",
+  "inizio": 59.64,
+  "fine": 60.84
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 60.84,
+  "fine": 61.34
+ },
+ {
+  "parola": "andò",
+  "inizio": 61.34,
+  "fine": 61.61
+ },
+ {
+  "parola": "via.",
+  "inizio": 61.61,
+  "fine": 62.28
+ },
+ {
+  "parola": "Gironzolando",
+  "inizio": 63.22,
+  "fine": 63.27
+ },
+ {
+  "parola": "nella",
+  "inizio": 63.27,
+  "fine": 63.64
+ },
+ {
+  "parola": "giungla,",
+  "inizio": 63.64,
+  "fine": 64.45
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 64.45,
+  "fine": 64.76
+ },
+ {
+  "parola": "incontrò",
+  "inizio": 64.76,
+  "fine": 65.38
+ },
+ {
+  "parola": "molti",
+  "inizio": 65.38,
+  "fine": 65.8
+ },
+ {
+  "parola": "animali.",
+  "inizio": 65.8,
+  "fine": 66.64
+ },
+ {
+  "parola": "Tutti",
+  "inizio": 67.22,
+  "fine": 67.27
+ },
+ {
+  "parola": "dicevano,",
+  "inizio": 67.27,
+  "fine": 68.14
+ },
+ {
+  "parola": "buongiorno",
+  "inizio": 68.14,
+  "fine": 68.78
+ },
+ {
+  "parola": "Elmer!",
+  "inizio": 68.78,
+  "fine": 69.38
+ },
+ {
+  "parola": "E",
+  "inizio": 69.82,
+  "fine": 69.82
+ },
+ {
+  "parola": "ogni",
+  "inizio": 69.82,
+  "fine": 69.87
+ },
+ {
+  "parola": "volta",
+  "inizio": 69.87,
+  "fine": 70.25
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 70.25,
+  "fine": 70.74
+ },
+ {
+  "parola": "faceva",
+  "inizio": 70.74,
+  "fine": 71.2
+ },
+ {
+  "parola": "un",
+  "inizio": 71.2,
+  "fine": 71.37
+ },
+ {
+  "parola": "sorriso",
+  "inizio": 71.37,
+  "fine": 71.99
+ },
+ {
+  "parola": "e",
+  "inizio": 71.99,
+  "fine": 72.05
+ },
+ {
+  "parola": "rispondeva,",
+  "inizio": 72.05,
+  "fine": 73.08
+ },
+ {
+  "parola": "buongiorno.",
+  "inizio": 73.08,
+  "fine": 74.34
+ },
+ {
+  "parola": "Dopo",
+  "inizio": 74.63,
+  "fine": 74.87
+ },
+ {
+  "parola": "una",
+  "inizio": 74.87,
+  "fine": 75.09
+ },
+ {
+  "parola": "lunga",
+  "inizio": 75.09,
+  "fine": 75.5
+ },
+ {
+  "parola": "passeggiata,",
+  "inizio": 75.5,
+  "fine": 76.4
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 76.4,
+  "fine": 76.74
+ },
+ {
+  "parola": "trovò",
+  "inizio": 76.74,
+  "fine": 77.12
+ },
+ {
+  "parola": "quello",
+  "inizio": 77.12,
+  "fine": 77.77
+ },
+ {
+  "parola": "che",
+  "inizio": 77.77,
+  "fine": 77.8
+ },
+ {
+  "parola": "stava",
+  "inizio": 77.8,
+  "fine": 78.14
+ },
+ {
+  "parola": "cercando.",
+  "inizio": 78.14,
+  "fine": 79.04
+ },
+ {
+  "parola": "Un",
+  "inizio": 79.6,
+  "fine": 79.65
+ },
+ {
+  "parola": "grande",
+  "inizio": 79.65,
+  "fine": 79.79
+ },
+ {
+  "parola": "arbusto",
+  "inizio": 79.79,
+  "fine": 80.52
+ },
+ {
+  "parola": "pieno",
+  "inizio": 80.52,
+  "fine": 80.9
+ },
+ {
+  "parola": "di",
+  "inizio": 80.9,
+  "fine": 81.09
+ },
+ {
+  "parola": "bacche.",
+  "inizio": 81.09,
+  "fine": 81.98
+ },
+ {
+  "parola": "Bacche",
+  "inizio": 82.62,
+  "fine": 82.67
+ },
+ {
+  "parola": "color",
+  "inizio": 82.67,
+  "fine": 83.13
+ },
+ {
+  "parola": "elefante.",
+  "inizio": 83.13,
+  "fine": 84.32
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 84.96,
+  "fine": 84.97
+ },
+ {
+  "parola": "afferrò",
+  "inizio": 84.97,
+  "fine": 85.29
+ },
+ {
+  "parola": "l'arbusto",
+  "inizio": 85.29,
+  "fine": 86.19
+ },
+ {
+  "parola": "con",
+  "inizio": 86.19,
+  "fine": 86.27
+ },
+ {
+  "parola": "la",
+  "inizio": 86.27,
+  "fine": 86.43
+ },
+ {
+  "parola": "proboscide",
+  "inizio": 86.43,
+  "fine": 87.23
+ },
+ {
+  "parola": "e",
+  "inizio": 87.23,
+  "fine": 87.32
+ },
+ {
+  "parola": "lo",
+  "inizio": 87.32,
+  "fine": 87.48
+ },
+ {
+  "parola": "scosse,",
+  "inizio": 87.48,
+  "fine": 88.24
+ },
+ {
+  "parola": "fino",
+  "inizio": 88.24,
+  "fine": 88.52
+ },
+ {
+  "parola": "a",
+  "inizio": 88.52,
+  "fine": 88.62
+ },
+ {
+  "parola": "far",
+  "inizio": 88.62,
+  "fine": 88.8
+ },
+ {
+  "parola": "cadere",
+  "inizio": 88.8,
+  "fine": 89.19
+ },
+ {
+  "parola": "a",
+  "inizio": 89.19,
+  "fine": 89.28
+ },
+ {
+  "parola": "terra",
+  "inizio": 89.28,
+  "fine": 89.62
+ },
+ {
+  "parola": "tutte",
+  "inizio": 89.62,
+  "fine": 89.95
+ },
+ {
+  "parola": "le",
+  "inizio": 89.95,
+  "fine": 90.31
+ },
+ {
+  "parola": "bacche.",
+  "inizio": 90.31,
+  "fine": 90.76
+ },
+ {
+  "parola": "Quando",
+  "inizio": 91.42,
+  "fine": 91.42
+ },
+ {
+  "parola": "il",
+  "inizio": 91.42,
+  "fine": 91.47
+ },
+ {
+  "parola": "terreno",
+  "inizio": 91.47,
+  "fine": 91.91
+ },
+ {
+  "parola": "fu",
+  "inizio": 91.91,
+  "fine": 92.06
+ },
+ {
+  "parola": "coperto",
+  "inizio": 92.06,
+  "fine": 92.65
+ },
+ {
+  "parola": "di",
+  "inizio": 92.65,
+  "fine": 92.75
+ },
+ {
+  "parola": "bacche,",
+  "inizio": 92.75,
+  "fine": 93.36
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 93.36,
+  "fine": 93.74
+ },
+ {
+  "parola": "ci",
+  "inizio": 93.74,
+  "fine": 93.88
+ },
+ {
+  "parola": "si",
+  "inizio": 93.88,
+  "fine": 94.04
+ },
+ {
+  "parola": "rotolò",
+  "inizio": 94.04,
+  "fine": 94.64
+ },
+ {
+  "parola": "in",
+  "inizio": 94.64,
+  "fine": 94.64
+ },
+ {
+  "parola": "mezzo.",
+  "inizio": 94.64,
+  "fine": 95.36
+ },
+ {
+  "parola": "Poi,",
+  "inizio": 95.6,
+  "fine": 95.76
+ },
+ {
+  "parola": "con",
+  "inizio": 95.76,
+  "fine": 96.0
+ },
+ {
+  "parola": "la",
+  "inizio": 96.0,
+  "fine": 96.15
+ },
+ {
+  "parola": "proboscide,",
+  "inizio": 96.15,
+  "fine": 97.13
+ },
+ {
+  "parola": "afferrò",
+  "inizio": 97.13,
+  "fine": 97.69
+ },
+ {
+  "parola": "i",
+  "inizio": 97.69,
+  "fine": 97.71
+ },
+ {
+  "parola": "grappoli",
+  "inizio": 97.71,
+  "fine": 98.4
+ },
+ {
+  "parola": "e",
+  "inizio": 98.4,
+  "fine": 98.5
+ },
+ {
+  "parola": "se",
+  "inizio": 98.5,
+  "fine": 98.82
+ },
+ {
+  "parola": "li",
+  "inizio": 98.82,
+  "fine": 98.82
+ },
+ {
+  "parola": "strofinò",
+  "inizio": 98.82,
+  "fine": 99.47
+ },
+ {
+  "parola": "addosso,",
+  "inizio": 99.47,
+  "fine": 100.32
+ },
+ {
+  "parola": "fino",
+  "inizio": 100.72,
+  "fine": 100.72
+ },
+ {
+  "parola": "a",
+  "inizio": 100.72,
+  "fine": 100.77
+ },
+ {
+  "parola": "far",
+  "inizio": 100.77,
+  "fine": 100.88
+ },
+ {
+  "parola": "sparire",
+  "inizio": 100.88,
+  "fine": 101.37
+ },
+ {
+  "parola": "ogni",
+  "inizio": 101.37,
+  "fine": 101.65
+ },
+ {
+  "parola": "traccia",
+  "inizio": 101.65,
+  "fine": 102.14
+ },
+ {
+  "parola": "di",
+  "inizio": 102.14,
+  "fine": 102.28
+ },
+ {
+  "parola": "colore",
+  "inizio": 102.28,
+  "fine": 102.7
+ },
+ {
+  "parola": "dalla",
+  "inizio": 102.7,
+  "fine": 103.05
+ },
+ {
+  "parola": "sua",
+  "inizio": 103.05,
+  "fine": 103.26
+ },
+ {
+  "parola": "pelle.",
+  "inizio": 103.26,
+  "fine": 103.92
+ },
+ {
+  "parola": "Alla",
+  "inizio": 104.63,
+  "fine": 104.86
+ },
+ {
+  "parola": "fine,",
+  "inizio": 104.86,
+  "fine": 105.28
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 105.28,
+  "fine": 105.81
+ },
+ {
+  "parola": "sembrava",
+  "inizio": 105.81,
+  "fine": 106.19
+ },
+ {
+  "parola": "un",
+  "inizio": 106.19,
+  "fine": 106.33
+ },
+ {
+  "parola": "elefante",
+  "inizio": 106.33,
+  "fine": 106.89
+ },
+ {
+  "parola": "qualsiasi.",
+  "inizio": 106.89,
+  "fine": 107.8
+ },
+ {
+  "parola": "Si",
+  "inizio": 108.48,
+  "fine": 108.48
+ },
+ {
+  "parola": "incamminò",
+  "inizio": 108.48,
+  "fine": 108.59
+ },
+ {
+  "parola": "per",
+  "inizio": 108.59,
+  "fine": 108.81
+ },
+ {
+  "parola": "tornare",
+  "inizio": 108.81,
+  "fine": 109.4
+ },
+ {
+  "parola": "al",
+  "inizio": 109.4,
+  "fine": 109.46
+ },
+ {
+  "parola": "suo",
+  "inizio": 109.46,
+  "fine": 109.71
+ },
+ {
+  "parola": "branco.",
+  "inizio": 109.71,
+  "fine": 110.38
+ },
+ {
+  "parola": "Sulla",
+  "inizio": 110.9,
+  "fine": 110.95
+ },
+ {
+  "parola": "strada",
+  "inizio": 110.95,
+  "fine": 111.19
+ },
+ {
+  "parola": "incontrò",
+  "inizio": 111.19,
+  "fine": 111.82
+ },
+ {
+  "parola": "molti",
+  "inizio": 111.82,
+  "fine": 112.14
+ },
+ {
+  "parola": "animali",
+  "inizio": 112.14,
+  "fine": 112.66
+ },
+ {
+  "parola": "che",
+  "inizio": 112.66,
+  "fine": 112.88
+ },
+ {
+  "parola": "gli",
+  "inizio": 112.88,
+  "fine": 113.08
+ },
+ {
+  "parola": "dissero,",
+  "inizio": 113.08,
+  "fine": 113.85
+ },
+ {
+  "parola": "buongiorno",
+  "inizio": 113.85,
+  "fine": 114.56
+ },
+ {
+  "parola": "elefante!",
+  "inizio": 114.56,
+  "fine": 115.32
+ },
+ {
+  "parola": "E",
+  "inizio": 115.8,
+  "fine": 115.8
+ },
+ {
+  "parola": "ogni",
+  "inizio": 115.8,
+  "fine": 115.85
+ },
+ {
+  "parola": "volta",
+  "inizio": 115.85,
+  "fine": 116.25
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 116.25,
+  "fine": 116.72
+ },
+ {
+  "parola": "sorrise,",
+  "inizio": 116.72,
+  "fine": 117.55
+ },
+ {
+  "parola": "dicendo,",
+  "inizio": 117.55,
+  "fine": 118.38
+ },
+ {
+  "parola": "buongiorno!",
+  "inizio": 118.38,
+  "fine": 119.68
+ },
+ {
+  "parola": "Era",
+  "inizio": 120.28,
+  "fine": 120.28
+ },
+ {
+  "parola": "felice",
+  "inizio": 120.28,
+  "fine": 120.37
+ },
+ {
+  "parola": "di",
+  "inizio": 120.37,
+  "fine": 120.52
+ },
+ {
+  "parola": "non",
+  "inizio": 120.52,
+  "fine": 120.75
+ },
+ {
+  "parola": "essere",
+  "inizio": 120.75,
+  "fine": 121.22
+ },
+ {
+  "parola": "stato",
+  "inizio": 121.22,
+  "fine": 121.61
+ },
+ {
+  "parola": "riconosciuto.",
+  "inizio": 121.61,
+  "fine": 122.86
+ },
+ {
+  "parola": "Quando",
+  "inizio": 123.26,
+  "fine": 123.31
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 123.31,
+  "fine": 123.68
+ },
+ {
+  "parola": "raggiunse",
+  "inizio": 123.68,
+  "fine": 124.49
+ },
+ {
+  "parola": "il",
+  "inizio": 124.49,
+  "fine": 124.5
+ },
+ {
+  "parola": "branco,",
+  "inizio": 124.5,
+  "fine": 125.1
+ },
+ {
+  "parola": "tutti",
+  "inizio": 125.1,
+  "fine": 125.48
+ },
+ {
+  "parola": "gli",
+  "inizio": 125.48,
+  "fine": 125.71
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 125.71,
+  "fine": 126.48
+ },
+ {
+  "parola": "dormivano",
+  "inizio": 126.48,
+  "fine": 127.08
+ },
+ {
+  "parola": "e",
+  "inizio": 127.08,
+  "fine": 127.13
+ },
+ {
+  "parola": "nessuno",
+  "inizio": 127.13,
+  "fine": 127.74
+ },
+ {
+  "parola": "fece",
+  "inizio": 127.74,
+  "fine": 127.97
+ },
+ {
+  "parola": "caso",
+  "inizio": 127.97,
+  "fine": 128.27
+ },
+ {
+  "parola": "a",
+  "inizio": 128.27,
+  "fine": 128.35
+ },
+ {
+  "parola": "lui.",
+  "inizio": 128.35,
+  "fine": 128.88
+ },
+ {
+  "parola": "Dopo",
+  "inizio": 129.6,
+  "fine": 129.6
+ },
+ {
+  "parola": "un",
+  "inizio": 129.6,
+  "fine": 129.6
+ },
+ {
+  "parola": "po',",
+  "inizio": 129.6,
+  "fine": 129.76
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 129.76,
+  "fine": 130.15
+ },
+ {
+  "parola": "si",
+  "inizio": 130.15,
+  "fine": 130.32
+ },
+ {
+  "parola": "accorse",
+  "inizio": 130.32,
+  "fine": 130.88
+ },
+ {
+  "parola": "che",
+  "inizio": 130.88,
+  "fine": 131.12
+ },
+ {
+  "parola": "c'era",
+  "inizio": 131.12,
+  "fine": 131.52
+ },
+ {
+  "parola": "qualcosa",
+  "inizio": 131.52,
+  "fine": 132.15
+ },
+ {
+  "parola": "che",
+  "inizio": 132.15,
+  "fine": 132.39
+ },
+ {
+  "parola": "non",
+  "inizio": 132.39,
+  "fine": 132.82
+ },
+ {
+  "parola": "andava.",
+  "inizio": 132.82,
+  "fine": 133.38
+ },
+ {
+  "parola": "Ma",
+  "inizio": 134.21,
+  "fine": 134.28
+ },
+ {
+  "parola": "cosa?",
+  "inizio": 134.28,
+  "fine": 134.72
+ },
+ {
+  "parola": "Si",
+  "inizio": 135.54,
+  "fine": 135.54
+ },
+ {
+  "parola": "guardò",
+  "inizio": 135.54,
+  "fine": 135.59
+ },
+ {
+  "parola": "in",
+  "inizio": 135.59,
+  "fine": 135.78
+ },
+ {
+  "parola": "giro.",
+  "inizio": 135.78,
+  "fine": 136.58
+ },
+ {
+  "parola": "La",
+  "inizio": 137.14,
+  "fine": 137.14
+ },
+ {
+  "parola": "solita",
+  "inizio": 137.14,
+  "fine": 137.3
+ },
+ {
+  "parola": "giungla,",
+  "inizio": 137.3,
+  "fine": 138.16
+ },
+ {
+  "parola": "il",
+  "inizio": 138.16,
+  "fine": 138.37
+ },
+ {
+  "parola": "solito",
+  "inizio": 138.37,
+  "fine": 138.81
+ },
+ {
+  "parola": "cielo,",
+  "inizio": 138.81,
+  "fine": 139.41
+ },
+ {
+  "parola": "le",
+  "inizio": 139.41,
+  "fine": 139.56
+ },
+ {
+  "parola": "solite",
+  "inizio": 139.56,
+  "fine": 139.95
+ },
+ {
+  "parola": "nuvole",
+  "inizio": 139.95,
+  "fine": 140.4
+ },
+ {
+  "parola": "che",
+  "inizio": 140.4,
+  "fine": 140.61
+ },
+ {
+  "parola": "si",
+  "inizio": 140.61,
+  "fine": 140.79
+ },
+ {
+  "parola": "rincorrevano",
+  "inizio": 140.79,
+  "fine": 141.62
+ },
+ {
+  "parola": "tranquille",
+  "inizio": 141.62,
+  "fine": 142.5
+ },
+ {
+  "parola": "e,",
+  "inizio": 142.5,
+  "fine": 143.09
+ },
+ {
+  "parola": "infine,",
+  "inizio": 143.09,
+  "fine": 143.48
+ },
+ {
+  "parola": "i",
+  "inizio": 143.48,
+  "fine": 143.56
+ },
+ {
+  "parola": "soliti",
+  "inizio": 143.56,
+  "fine": 144.1
+ },
+ {
+  "parola": "elefanti.",
+  "inizio": 144.1,
+  "fine": 145.02
+ },
+ {
+  "parola": "Gli",
+  "inizio": 145.72,
+  "fine": 145.72
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 145.72,
+  "fine": 146.06
+ },
+ {
+  "parola": "se",
+  "inizio": 146.06,
+  "fine": 146.25
+ },
+ {
+  "parola": "ne",
+  "inizio": 146.25,
+  "fine": 146.44
+ },
+ {
+  "parola": "stavano",
+  "inizio": 146.44,
+  "fine": 147.1
+ },
+ {
+  "parola": "fermi,",
+  "inizio": 147.1,
+  "fine": 147.76
+ },
+ {
+  "parola": "fermi.",
+  "inizio": 147.76,
+  "fine": 148.6
+ },
+ {
+  "parola": "Elmer",
+  "inizio": 149.34,
+  "fine": 149.34
+ },
+ {
+  "parola": "non",
+  "inizio": 149.34,
+  "fine": 149.34
+ },
+ {
+  "parola": "li",
+  "inizio": 149.34,
+  "fine": 149.39
+ },
+ {
+  "parola": "aveva",
+  "inizio": 149.39,
+  "fine": 149.71
+ },
+ {
+  "parola": "mai",
+  "inizio": 149.71,
+  "fine": 149.92
+ },
+ {
+  "parola": "visti",
+  "inizio": 149.92,
+  "fine": 150.3
+ },
+ {
+  "parola": "tanto",
+  "inizio": 150.3,
+  "fine": 150.67
+ },
+ {
+  "parola": "seri",
+  "inizio": 150.67,
+  "fine": 150.96
+ },
+ {
+  "parola": "prima",
+  "inizio": 150.96,
+  "fine": 151.33
+ },
+ {
+  "parola": "di",
+  "inizio": 151.33,
+  "fine": 151.44
+ },
+ {
+  "parola": "quel",
+  "inizio": 151.44,
+  "fine": 151.77
+ },
+ {
+  "parola": "giorno.",
+  "inizio": 151.77,
+  "fine": 152.54
+ },
+ {
+  "parola": "E",
+  "inizio": 153.25,
+  "fine": 153.28
+ },
+ {
+  "parola": "più",
+  "inizio": 153.28,
+  "fine": 153.52
+ },
+ {
+  "parola": "guardava",
+  "inizio": 153.52,
+  "fine": 154.16
+ },
+ {
+  "parola": "quei",
+  "inizio": 154.16,
+  "fine": 154.48
+ },
+ {
+  "parola": "seri,",
+  "inizio": 154.48,
+  "fine": 154.96
+ },
+ {
+  "parola": "silenziosi,",
+  "inizio": 154.96,
+  "fine": 155.92
+ },
+ {
+  "parola": "immobili",
+  "inizio": 155.92,
+  "fine": 156.56
+ },
+ {
+  "parola": "elefanti,",
+  "inizio": 156.56,
+  "fine": 157.36
+ },
+ {
+  "parola": "più",
+  "inizio": 157.36,
+  "fine": 157.68
+ },
+ {
+  "parola": "aveva",
+  "inizio": 157.68,
+  "fine": 158.11
+ },
+ {
+  "parola": "voglia",
+  "inizio": 158.11,
+  "fine": 158.56
+ },
+ {
+  "parola": "di",
+  "inizio": 158.56,
+  "fine": 158.64
+ },
+ {
+  "parola": "ridere.",
+  "inizio": 158.64,
+  "fine": 159.42
+ },
+ {
+  "parola": "Alla",
+  "inizio": 160.02,
+  "fine": 160.07
+ },
+ {
+  "parola": "fine,",
+  "inizio": 160.07,
+  "fine": 160.37
+ },
+ {
+  "parola": "alzò",
+  "inizio": 160.37,
+  "fine": 160.74
+ },
+ {
+  "parola": "la",
+  "inizio": 160.74,
+  "fine": 160.94
+ },
+ {
+  "parola": "proboscide",
+  "inizio": 160.94,
+  "fine": 161.87
+ },
+ {
+  "parola": "e",
+  "inizio": 161.87,
+  "fine": 161.96
+ },
+ {
+  "parola": "urlò",
+  "inizio": 161.96,
+  "fine": 162.33
+ },
+ {
+  "parola": "forte,",
+  "inizio": 162.33,
+  "fine": 162.92
+ },
+ {
+  "parola": "BOOM!",
+  "inizio": 162.92,
+  "fine": 164.08
+ },
+ {
+  "parola": "Colti",
+  "inizio": 164.77,
+  "fine": 165.05
+ },
+ {
+  "parola": "di",
+  "inizio": 165.05,
+  "fine": 165.18
+ },
+ {
+  "parola": "sorpresa,",
+  "inizio": 165.18,
+  "fine": 165.95
+ },
+ {
+  "parola": "gli",
+  "inizio": 165.95,
+  "fine": 166.05
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 166.05,
+  "fine": 166.62
+ },
+ {
+  "parola": "saltarono",
+  "inizio": 166.62,
+  "fine": 167.18
+ },
+ {
+  "parola": "in",
+  "inizio": 167.18,
+  "fine": 167.31
+ },
+ {
+  "parola": "su",
+  "inizio": 167.31,
+  "fine": 167.44
+ },
+ {
+  "parola": "e",
+  "inizio": 167.44,
+  "fine": 167.5
+ },
+ {
+  "parola": "in",
+  "inizio": 167.5,
+  "fine": 167.63
+ },
+ {
+  "parola": "giù",
+  "inizio": 167.63,
+  "fine": 167.88
+ },
+ {
+  "parola": "e",
+  "inizio": 167.88,
+  "fine": 167.94
+ },
+ {
+  "parola": "caddero",
+  "inizio": 167.94,
+  "fine": 168.37
+ },
+ {
+  "parola": "da",
+  "inizio": 168.37,
+  "fine": 168.47
+ },
+ {
+  "parola": "tutte",
+  "inizio": 168.47,
+  "fine": 168.84
+ },
+ {
+  "parola": "le",
+  "inizio": 168.84,
+  "fine": 168.93
+ },
+ {
+  "parola": "parti.",
+  "inizio": 168.93,
+  "fine": 169.66
+ },
+ {
+  "parola": "Poi",
+  "inizio": 170.24,
+  "fine": 170.24
+ },
+ {
+  "parola": "videro",
+  "inizio": 170.24,
+  "fine": 170.39
+ },
+ {
+  "parola": "Elmer,",
+  "inizio": 170.39,
+  "fine": 170.96
+ },
+ {
+  "parola": "che",
+  "inizio": 170.96,
+  "fine": 171.21
+ },
+ {
+  "parola": "scoppiava",
+  "inizio": 171.21,
+  "fine": 171.97
+ },
+ {
+  "parola": "dalle",
+  "inizio": 171.97,
+  "fine": 172.34
+ },
+ {
+  "parola": "risate.",
+  "inizio": 172.34,
+  "fine": 173.18
+ },
+ {
+  "parola": "Elmer,",
+  "inizio": 173.83,
+  "fine": 174.31
+ },
+ {
+  "parola": "dissero",
+  "inizio": 174.31,
+  "fine": 175.01
+ },
+ {
+  "parola": "gli",
+  "inizio": 175.01,
+  "fine": 175.08
+ },
+ {
+  "parola": "elefanti.",
+  "inizio": 175.08,
+  "fine": 175.96
+ },
+ {
+  "parola": "Questo",
+  "inizio": 176.44,
+  "fine": 176.49
+ },
+ {
+  "parola": "deve",
+  "inizio": 176.49,
+  "fine": 176.64
+ },
+ {
+  "parola": "essere",
+  "inizio": 176.64,
+  "fine": 177.05
+ },
+ {
+  "parola": "uno",
+  "inizio": 177.05,
+  "fine": 177.24
+ },
+ {
+  "parola": "scherzo",
+  "inizio": 177.24,
+  "fine": 177.71
+ },
+ {
+  "parola": "di",
+  "inizio": 177.71,
+  "fine": 177.84
+ },
+ {
+  "parola": "Elmer!",
+  "inizio": 177.84,
+  "fine": 178.46
+ },
+ {
+  "parola": "Tutti",
+  "inizio": 179.04,
+  "fine": 179.09
+ },
+ {
+  "parola": "si",
+  "inizio": 179.09,
+  "fine": 179.1
+ },
+ {
+  "parola": "misero",
+  "inizio": 179.1,
+  "fine": 179.66
+ },
+ {
+  "parola": "a",
+  "inizio": 179.66,
+  "fine": 179.75
+ },
+ {
+  "parola": "ridere",
+  "inizio": 179.75,
+  "fine": 180.31
+ },
+ {
+  "parola": "e",
+  "inizio": 180.31,
+  "fine": 180.4
+ },
+ {
+  "parola": "risero",
+  "inizio": 180.4,
+  "fine": 180.96
+ },
+ {
+  "parola": "come",
+  "inizio": 180.96,
+  "fine": 181.33
+ },
+ {
+  "parola": "non",
+  "inizio": 181.33,
+  "fine": 181.61
+ },
+ {
+  "parola": "avevano",
+  "inizio": 181.61,
+  "fine": 182.26
+ },
+ {
+  "parola": "mai",
+  "inizio": 182.26,
+  "fine": 182.54
+ },
+ {
+  "parola": "riso",
+  "inizio": 182.54,
+  "fine": 182.91
+ },
+ {
+  "parola": "prima.",
+  "inizio": 182.91,
+  "fine": 183.72
+ },
+ {
+  "parola": "Cominciò",
+  "inizio": 184.16,
+  "fine": 184.46
+ },
+ {
+  "parola": "a",
+  "inizio": 184.46,
+  "fine": 184.55
+ },
+ {
+  "parola": "piovere",
+  "inizio": 184.55,
+  "fine": 185.19
+ },
+ {
+  "parola": "e",
+  "inizio": 185.19,
+  "fine": 185.39
+ },
+ {
+  "parola": "la",
+  "inizio": 185.39,
+  "fine": 185.46
+ },
+ {
+  "parola": "pioggia",
+  "inizio": 185.46,
+  "fine": 186.09
+ },
+ {
+  "parola": "lavò",
+  "inizio": 186.09,
+  "fine": 186.45
+ },
+ {
+  "parola": "Elmer,",
+  "inizio": 186.45,
+  "fine": 187.38
+ },
+ {
+  "parola": "che",
+  "inizio": 187.38,
+  "fine": 187.41
+ },
+ {
+  "parola": "ritrovò",
+  "inizio": 187.41,
+  "fine": 187.98
+ },
+ {
+  "parola": "tutti",
+  "inizio": 187.98,
+  "fine": 188.32
+ },
+ {
+  "parola": "i",
+  "inizio": 188.32,
+  "fine": 188.4
+ },
+ {
+  "parola": "suoi",
+  "inizio": 188.4,
+  "fine": 188.7
+ },
+ {
+  "parola": "colori.",
+  "inizio": 188.7,
+  "fine": 189.48
+ },
+ {
+  "parola": "E",
+  "inizio": 190.17,
+  "fine": 190.19
+ },
+ {
+  "parola": "gli",
+  "inizio": 190.19,
+  "fine": 190.41
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 190.41,
+  "fine": 191.04
+ },
+ {
+  "parola": "risero",
+  "inizio": 191.04,
+  "fine": 191.43
+ },
+ {
+  "parola": "ancora",
+  "inizio": 191.43,
+  "fine": 191.87
+ },
+ {
+  "parola": "più",
+  "inizio": 191.87,
+  "fine": 192.09
+ },
+ {
+  "parola": "forte.",
+  "inizio": 192.09,
+  "fine": 192.7
+ },
+ {
+  "parola": "Oh,",
+  "inizio": 193.18,
+  "fine": 193.23
+ },
+ {
+  "parola": "Elmer,",
+  "inizio": 193.23,
+  "fine": 193.69
+ },
+ {
+  "parola": "disse",
+  "inizio": 193.69,
+  "fine": 194.14
+ },
+ {
+  "parola": "un",
+  "inizio": 194.14,
+  "fine": 194.41
+ },
+ {
+  "parola": "vecchio",
+  "inizio": 194.41,
+  "fine": 194.94
+ },
+ {
+  "parola": "elefante.",
+  "inizio": 194.94,
+  "fine": 195.96
+ },
+ {
+  "parola": "Ci",
+  "inizio": 196.38,
+  "fine": 196.38
+ },
+ {
+  "parola": "hai",
+  "inizio": 196.38,
+  "fine": 196.43
+ },
+ {
+  "parola": "sempre",
+  "inizio": 196.43,
+  "fine": 196.89
+ },
+ {
+  "parola": "fatto",
+  "inizio": 196.89,
+  "fine": 197.32
+ },
+ {
+  "parola": "divertire,",
+  "inizio": 197.32,
+  "fine": 198.28
+ },
+ {
+  "parola": "ma",
+  "inizio": 198.28,
+  "fine": 198.42
+ },
+ {
+  "parola": "questa",
+  "inizio": 198.42,
+  "fine": 198.93
+ },
+ {
+  "parola": "risata",
+  "inizio": 198.93,
+  "fine": 199.51
+ },
+ {
+  "parola": "è",
+  "inizio": 199.51,
+  "fine": 199.6
+ },
+ {
+  "parola": "la",
+  "inizio": 199.6,
+  "fine": 199.68
+ },
+ {
+  "parola": "più",
+  "inizio": 199.68,
+  "fine": 199.93
+ },
+ {
+  "parola": "bella",
+  "inizio": 199.93,
+  "fine": 200.35
+ },
+ {
+  "parola": "di",
+  "inizio": 200.35,
+  "fine": 200.51
+ },
+ {
+  "parola": "tutte.",
+  "inizio": 200.51,
+  "fine": 201.3
+ },
+ {
+  "parola": "Non",
+  "inizio": 201.88,
+  "fine": 201.88
+ },
+ {
+  "parola": "ci",
+  "inizio": 201.88,
+  "fine": 201.88
+ },
+ {
+  "parola": "hai",
+  "inizio": 201.88,
+  "fine": 201.93
+ },
+ {
+  "parola": "messo",
+  "inizio": 201.93,
+  "fine": 202.21
+ },
+ {
+  "parola": "molto",
+  "inizio": 202.21,
+  "fine": 202.55
+ },
+ {
+  "parola": "a",
+  "inizio": 202.55,
+  "fine": 202.63
+ },
+ {
+  "parola": "tornare",
+  "inizio": 202.63,
+  "fine": 203.12
+ },
+ {
+  "parola": "variopinto.",
+  "inizio": 203.12,
+  "fine": 204.04
+ },
+ {
+  "parola": "Dobbiamo",
+  "inizio": 204.54,
+  "fine": 204.63
+ },
+ {
+  "parola": "festeggiare",
+  "inizio": 204.63,
+  "fine": 205.46
+ },
+ {
+  "parola": "questo",
+  "inizio": 205.46,
+  "fine": 205.9
+ },
+ {
+  "parola": "giorno",
+  "inizio": 205.9,
+  "fine": 206.35
+ },
+ {
+  "parola": "ogni",
+  "inizio": 206.35,
+  "fine": 206.64
+ },
+ {
+  "parola": "anno,",
+  "inizio": 206.64,
+  "fine": 207.1
+ },
+ {
+  "parola": "disse",
+  "inizio": 207.1,
+  "fine": 207.46
+ },
+ {
+  "parola": "un",
+  "inizio": 207.46,
+  "fine": 207.76
+ },
+ {
+  "parola": "altro",
+  "inizio": 207.76,
+  "fine": 207.99
+ },
+ {
+  "parola": "elefante.",
+  "inizio": 207.99,
+  "fine": 208.9
+ },
+ {
+  "parola": "Questo",
+  "inizio": 209.3,
+  "fine": 209.43
+ },
+ {
+  "parola": "sarà",
+  "inizio": 209.43,
+  "fine": 209.78
+ },
+ {
+  "parola": "il",
+  "inizio": 209.78,
+  "fine": 209.95
+ },
+ {
+  "parola": "giorno",
+  "inizio": 209.95,
+  "fine": 210.53
+ },
+ {
+  "parola": "di",
+  "inizio": 210.53,
+  "fine": 210.65
+ },
+ {
+  "parola": "Elmer.",
+  "inizio": 210.65,
+  "fine": 211.4
+ },
+ {
+  "parola": "Tutti",
+  "inizio": 211.94,
+  "fine": 211.94
+ },
+ {
+  "parola": "si",
+  "inizio": 211.94,
+  "fine": 211.99
+ },
+ {
+  "parola": "tingeranno",
+  "inizio": 211.99,
+  "fine": 212.7
+ },
+ {
+  "parola": "con",
+  "inizio": 212.7,
+  "fine": 212.94
+ },
+ {
+  "parola": "i",
+  "inizio": 212.94,
+  "fine": 213.17
+ },
+ {
+  "parola": "colori",
+  "inizio": 213.17,
+  "fine": 213.48
+ },
+ {
+  "parola": "di",
+  "inizio": 213.48,
+  "fine": 213.67
+ },
+ {
+  "parola": "Elmer,",
+  "inizio": 213.67,
+  "fine": 214.25
+ },
+ {
+  "parola": "mentre",
+  "inizio": 214.25,
+  "fine": 214.7
+ },
+ {
+  "parola": "lui",
+  "inizio": 214.7,
+  "fine": 215.16
+ },
+ {
+  "parola": "diventerà",
+  "inizio": 215.16,
+  "fine": 215.76
+ },
+ {
+  "parola": "colore",
+  "inizio": 215.76,
+  "fine": 216.2
+ },
+ {
+  "parola": "elefante.",
+  "inizio": 216.2,
+  "fine": 217.14
+ },
+ {
+  "parola": "Da",
+  "inizio": 217.19,
+  "fine": 217.31
+ },
+ {
+  "parola": "quel",
+  "inizio": 217.31,
+  "fine": 217.65
+ },
+ {
+  "parola": "giorno,",
+  "inizio": 217.65,
+  "fine": 218.37
+ },
+ {
+  "parola": "una",
+  "inizio": 218.37,
+  "fine": 218.58
+ },
+ {
+  "parola": "volta",
+  "inizio": 218.58,
+  "fine": 219.04
+ },
+ {
+  "parola": "all'anno,",
+  "inizio": 219.04,
+  "fine": 219.82
+ },
+ {
+  "parola": "gli",
+  "inizio": 219.82,
+  "fine": 220.33
+ },
+ {
+  "parola": "elefanti",
+  "inizio": 220.33,
+  "fine": 220.8
+ },
+ {
+  "parola": "si",
+  "inizio": 220.8,
+  "fine": 220.96
+ },
+ {
+  "parola": "tingono",
+  "inizio": 220.96,
+  "fine": 221.62
+ },
+ {
+  "parola": "da",
+  "inizio": 221.62,
+  "fine": 221.69
+ },
+ {
+  "parola": "capo",
+  "inizio": 221.69,
+  "fine": 222.05
+ },
+ {
+  "parola": "a",
+  "inizio": 222.05,
+  "fine": 222.1
+ },
+ {
+  "parola": "piedi",
+  "inizio": 222.1,
+  "fine": 222.62
+ },
+ {
+  "parola": "e",
+  "inizio": 222.62,
+  "fine": 222.69
+ },
+ {
+  "parola": "stanno",
+  "inizio": 222.69,
+  "fine": 223.14
+ },
+ {
+  "parola": "in",
+  "inizio": 223.14,
+  "fine": 223.3
+ },
+ {
+  "parola": "parata.",
+  "inizio": 223.3,
+  "fine": 223.98
+ },
+ {
+  "parola": "Ricorda",
+  "inizio": 224.78,
+  "fine": 224.83
+ },
+ {
+  "parola": "bene,",
+  "inizio": 224.83,
+  "fine": 225.15
+ },
+ {
+  "parola": "se",
+  "inizio": 225.15,
+  "fine": 225.32
+ },
+ {
+  "parola": "ti",
+  "inizio": 225.32,
+  "fine": 225.51
+ },
+ {
+  "parola": "capita",
+  "inizio": 225.51,
+  "fine": 226.05
+ },
+ {
+  "parola": "di",
+  "inizio": 226.05,
+  "fine": 226.24
+ },
+ {
+  "parola": "vedere",
+  "inizio": 226.24,
+  "fine": 226.77
+ },
+ {
+  "parola": "un",
+  "inizio": 226.77,
+  "fine": 226.94
+ },
+ {
+  "parola": "elefante",
+  "inizio": 226.94,
+  "fine": 227.94
+ },
+ {
+  "parola": "colore",
+  "inizio": 227.94,
+  "fine": 228.21
+ },
+ {
+  "parola": "elefante,",
+  "inizio": 228.21,
+  "fine": 229.26
+ },
+ {
+  "parola": "sai",
+  "inizio": 229.26,
+  "fine": 229.51
+ },
+ {
+  "parola": "che",
+  "inizio": 229.51,
+  "fine": 229.82
+ },
+ {
+  "parola": "si",
+  "inizio": 229.82,
+  "fine": 230.14
+ },
+ {
+  "parola": "chiama",
+  "inizio": 230.14,
+  "fine": 230.73
+ },
+ {
+  "parola": "Elmer.",
+  "inizio": 230.73,
+  "fine": 231.5
+ }
+]

@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "skills": {
+    "hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "computedHash": "c1306398a0593a57fa56711d6dd809b3d0198055551c68201cccb593d6916c2d",
+      "commit": "f00e93479546eca4c7d841859174fe32d53b2564"
+    },
+    "kinetic-typography": {
+      "source": "iart-ai/kinetic-typography-skills",
+      "commit": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+      "sourceType": "github",
+      "skillPath": "skills/kinetic-typography/SKILL.md",
+      "computedHash": "7f5a42a68017f67a8dc140ecf676820319cd22b98b909f9e8b615448baf19d8c"
+    },
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/media-use/SKILL.md",
+      "computedHash": "792b13481ada03ec83a2be66f6c616ce46ad3fb82cead048019e98350efc8eb0",
+      "commit": "f00e93479546eca4c7d841859174fe32d53b2564"
+    },
+    "remotion-video-reviewer": {
+      "source": "ncklrs/startup-os-skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-video-reviewer/SKILL.md",
+      "computedHash": "4a8307286be48007ea7e39ae08bc366d5bacccc96a2e7ca2e3a1102b4484219d",
+      "commit": "916259640e86c4cdb64e69a2aee35e78a638a487"
+    },
+    "technical-video-script": {
+      "source": "samber/developer-relations-skills",
+      "sourceType": "github",
+      "skillPath": "skills/technical-video-script/SKILL.md",
+      "computedHash": "9f40b19dc2af07f784b5bcbc6754830939bb97538f2ebee50945f7b5cdd1361b",
+      "commit": "c3a1b6912791539567727723baf626b4fec5ac7a"
+    },
+    "voicestudio": {
+      "source": "debpalash/VoiceStudio",
+      "sourceType": "github",
+      "skillPath": "skills/voicestudio/SKILL.md",
+      "computedHash": "6be5d454355930839c1b2636f64199ce4087dc8e0243da74bd1fc5b90918932a",
+      "commit": "8f6c113433faa1c39d0584534d7d20f469a2a419"
+    }
+  }
+}

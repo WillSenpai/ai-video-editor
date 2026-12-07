@@ -1,0 +1,188 @@
+<title>Revisione Ore libere</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: una colonna da telefono — stato della versione, video intero, campo per le indicazioni, indicazioni inviate. Palette e font del video. */
+:root {
+  --bg: #f4efe6; --surface: #fffdf8; --ink: #121010; --muted: #6f675d; --line: #e0d8ca;
+  --accent: #d2551d; --accent-soft: #f6dccb; --ok: #2f7a4b; --ok-soft: #d9eedf; --warn-soft: #f3e6c4; --warn: #8a6410;
+  --display: 'Archivo Black', 'Arial Black', system-ui, sans-serif;
+  --text: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14131f; --surface: #1e1d2c; --ink: #f4efe6; --muted: #a8a1b3; --line: #2f2d42;
+  --accent: #f08a4b; --accent-soft: #3a2a26; --ok: #7fd29c; --ok-soft: #1f3328; --warn-soft: #3a3220; --warn: #e6c46a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #14131f; --surface: #1e1d2c; --ink: #f4efe6; --muted: #a8a1b3; --line: #2f2d42;
+  --accent: #f08a4b; --accent-soft: #3a2a26; --ok: #7fd29c; --ok-soft: #1f3328; --warn-soft: #3a3220; --warn: #e6c46a; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px }
+.wrap { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px }
+h1, h2 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance; letter-spacing: 0.01em }
+h1 { font-size: 2rem; line-height: 1.05 }
+h2 { font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.04em }
+.head { display: flex; flex-direction: column; gap: 10px }
+.eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted) }
+.facts { display: flex; flex-wrap: wrap; gap: 8px }
+.chip { font-size: 0.82rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-variant-numeric: tabular-nums }
+.chip.wait { background: var(--warn-soft); border-color: transparent; color: var(--warn) }
+.lede { margin: 0; color: var(--muted); max-width: 60ch }
+
+form { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px }
+label { font-weight: 700; font-size: 0.9rem }
+textarea { width: 100%; min-height: 120px; resize: vertical; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px }
+textarea:focus-visible, input:focus-visible, button:focus-visible, video:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
+.moment { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--muted) }
+.moment input { width: 5.5em; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; font-variant-numeric: tabular-nums }
+.thumb { width: 44px; aspect-ratio: 9 / 16; border-radius: 6px; object-fit: cover; border: 1px solid var(--line) }
+button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 12px 18px; cursor: pointer }
+.send { background: var(--accent); color: #fffdf8; margin-left: auto }
+.send:disabled { opacity: 0.5; cursor: default }
+.ghost { background: transparent; color: var(--muted); padding: 6px 8px; font-weight: 600 }
+.status { min-height: 1.4em; margin: 0; font-size: 0.88rem; color: var(--muted) }
+
+.player { display: flex; flex-direction: column; gap: 10px; align-items: center }
+.player video { width: 100%; max-width: 360px; aspect-ratio: 9 / 16; border-radius: 18px; background: #000; display: block }
+.mark { background: var(--surface); color: var(--ink); border: 1px solid var(--line) }
+.hint { margin: 0; font-size: 0.88rem; color: var(--muted); text-align: center; max-width: 46ch }
+.notes { display: flex; flex-direction: column; gap: 10px; padding: 0; margin: 0; list-style: none }
+.note { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px }
+.note .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums }
+.note p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere }
+.note .reply { font-size: 0.9rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px }
+.pill { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px }
+.pill.nuova { background: var(--accent-soft); color: var(--accent) }
+.pill.letta { background: var(--warn-soft); color: var(--warn) }
+.pill.fatta { background: var(--ok-soft); color: var(--ok) }
+.empty { color: var(--muted); font-size: 0.92rem; margin: 0 }
+@media (prefers-reduced-motion: no-preference) { .frame img { transition: border-color .15s } }
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <span class="eyebrow">Video in lavorazione</span>
+    <h1>Ore libere</h1>
+    <div class="facts">
+      <span class="chip">Versione 4.7</span>
+      <span class="chip">1:04 · 9:16</span>
+      <span class="chip">Prova MP4 · bozza</span>
+      <span class="chip wait">In attesa del tuo ok per il render</span>
+    </div>
+    <p class="lede">Guarda il video intero. Quando qualcosa non va, mettilo in pausa, tocca «Segna questo momento» e scrivi cosa cambiare. Le indicazioni arrivano a Claude, che le legge e le applica nel progetto.</p>
+  </header>
+
+  <section class="player">
+    <video id="video" src="video.mp4" controls playsinline preload="metadata"></video>
+    <button type="button" class="mark" id="mark">Segna questo momento</button>
+  </section>
+
+  <form id="form" autocomplete="off">
+    <label for="testo">Nuova indicazione</label>
+    <textarea id="testo" placeholder="Es. la caption a 0:23 va troppo veloce, oppure la griglia deve entrare più lenta"></textarea>
+    <div class="row">
+      <div class="moment">
+        <label for="momento" style="font-weight:600">Momento</label>
+        <input id="momento" inputmode="decimal" placeholder="0:00">
+        <button type="button" id="clear" class="ghost" hidden>Togli</button>
+      </div>
+      <button type="submit" class="send" id="send">Invia</button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+  </form>
+
+  <section style="display:flex;flex-direction:column;gap:14px">
+    <h2>Le tue indicazioni</h2>
+    <ul class="notes" id="notes"><li class="empty" id="notes-empty">Caricamento…</li></ul>
+  </section>
+</div>
+
+<script>
+const mmss = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`;
+const parseMoment = (v) => {
+  v = v.trim().replace(',', '.');
+  if (!v) return null;
+  const m = v.match(/^(\d+):(\d+(?:\.\d+)?)$/);
+  const n = m ? Number(m[1]) * 60 + Number(m[2]) : Number(v);
+  return Number.isFinite(n) && n >= 0 ? Math.round(n * 10) / 10 : NaN;
+};
+
+const video = document.getElementById('video');
+const momento = document.getElementById('momento'), clearBtn = document.getElementById('clear');
+document.getElementById('mark').addEventListener('click', () => {
+  video.pause();
+  momento.value = mmss(Math.round(video.currentTime * 10) / 10);
+  clearBtn.hidden = false;
+  document.getElementById('testo').focus();
+});
+clearBtn.addEventListener('click', () => { momento.value = ''; clearBtn.hidden = true; });
+momento.addEventListener('input', () => { clearBtn.hidden = !momento.value; });
+
+const statusEl = document.getElementById('status'), sendBtn = document.getElementById('send');
+const notesEl = document.getElementById('notes');
+const STATI = {nuova: 'Nuova', letta: 'Letta da Claude', fatta: 'Fatta'};
+let db = null;
+
+function renderNotes(docs) {
+  notesEl.textContent = '';
+  if (!docs.length) {
+    const li = document.createElement('li'); li.className = 'empty';
+    li.textContent = 'Nessuna indicazione ancora. Scrivi la prima nel campo qui sopra.';
+    notesEl.append(li); return;
+  }
+  for (const d of docs) {
+    const n = d.data();
+    const li = document.createElement('li'); li.className = 'note';
+    const meta = document.createElement('div'); meta.className = 'meta';
+    const pill = document.createElement('span'); const st = STATI[n.stato] ? n.stato : 'nuova';
+    pill.className = 'pill ' + st; pill.textContent = STATI[st];
+    meta.append(pill);
+    if (typeof n.momento === 'number') { const m = document.createElement('button'); m.type = 'button'; m.className = 'ghost'; m.style.padding = '0'; m.textContent = 'a ' + mmss(n.momento); m.addEventListener('click', () => { video.currentTime = n.momento; video.scrollIntoView({behavior: 'smooth', block: 'center'}); }); meta.append(m); }
+    if (typeof n.creato === 'number') { const c = document.createElement('span'); c.textContent = new Date(n.creato).toLocaleString('it-IT', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}); meta.append(c); }
+    const p = document.createElement('p'); p.textContent = String(n.testo ?? '');
+    li.append(meta, p);
+    if (n.risposta) { const r = document.createElement('div'); r.className = 'reply'; r.textContent = 'Claude: ' + String(n.risposta); li.append(r); }
+    notesEl.append(li);
+  }
+}
+
+(async () => {
+  const timer = setTimeout(() => { if (!db) { notesEl.textContent = ''; const li = document.createElement('li'); li.className = 'empty'; li.textContent = 'Le indicazioni non si possono caricare in questo momento. Riprova tra poco.'; notesEl.append(li); } }, 10000);
+  try { db = await window.claude?.use?.('db'); } catch { db = null; }
+  if (!db) {
+    clearTimeout(timer);
+    notesEl.textContent = '';
+    const li = document.createElement('li'); li.className = 'empty';
+    li.textContent = 'Per inviare e leggere le indicazioni apri la pagina da claude.ai con il tuo account.';
+    notesEl.append(li); sendBtn.disabled = true; return;
+  }
+  let loadTimer = setTimeout(() => { statusEl.textContent = 'Le indicazioni potrebbero non essere aggiornate: la connessione è lenta.'; }, 10000);
+  clearTimeout(timer);
+  db.collection('note').orderBy('creato', 'desc').limit(200).onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) { clearTimeout(loadTimer); if (statusEl.textContent.startsWith('Le indicazioni potrebbero')) statusEl.textContent = ''; }
+    renderNotes(snap.docs);
+  }, (e) => {
+    clearTimeout(loadTimer);
+    statusEl.textContent = 'Le indicazioni non si possono caricare (' + e.code + ').';
+  });
+})();
+
+document.getElementById('form').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const testo = document.getElementById('testo').value.trim();
+  if (!testo) { statusEl.textContent = 'Scrivi cosa cambiare prima di inviare.'; return; }
+  const m = parseMoment(momento.value);
+  if (Number.isNaN(m)) { statusEl.textContent = 'Il momento va scritto come 0:23 oppure 23.5 (secondi).'; return; }
+  if (!db) return;
+  sendBtn.disabled = true; statusEl.textContent = 'Invio…';
+  try {
+    await db.collection('note').add({testo: testo.slice(0, 4000), momento: m, versione: '4.7', creato: Date.now(), stato: 'nuova', risposta: ''});
+    document.getElementById('testo').value = ''; momento.value = ''; clearBtn.hidden = true;
+    statusEl.textContent = 'Inviata. Dimmi in chat di leggere le indicazioni e le applico.';
+  } catch (e) {
+    statusEl.textContent = e?.code === 'quota_exceeded' ? 'Lo spazio per le indicazioni è pieno: chiedi a Claude di archiviare quelle fatte.' : 'Non è stato possibile inviare. Riprova tra qualche secondo.';
+  } finally { sendBtn.disabled = false; }
+});
+</script>

@@ -1,0 +1,355 @@
+{
+  "revision": "pilot-schema-v2",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1",
+      "start_ms": 0,
+      "end_ms": 10400,
+      "family": "tipografia",
+      "objective": "Aprire con la domanda e dare peso alla risposta.",
+      "composition": "Blocchi coordinati in alto, risposta al centro e spazio per le caption.",
+      "acceptance": "Claude e Code entrano in successione. La domanda rimane leggibile fino alla risposta.",
+      "cues": [
+        {
+          "id": "S1-C01",
+          "text": "Claude",
+          "start_ms": 690,
+          "end_ms": 1210,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C02",
+          "text": "Code",
+          "start_ms": 1210,
+          "end_ms": 1550,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C03",
+          "text": "È davvero",
+          "start_ms": 1550,
+          "end_ms": 2190,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C04",
+          "text": "migliore",
+          "start_ms": 2190,
+          "end_ms": 2470,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C05",
+          "text": "dipende",
+          "start_ms": 4490,
+          "end_ms": 5170,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "S1-E01",
+          "cue": "S1-C01",
+          "technique": "rivelazione",
+          "target": "Claude",
+          "start_ms": 690,
+          "end_ms": 1110
+        },
+        {
+          "id": "S1-E02",
+          "cue": "S1-C02",
+          "technique": "rivelazione",
+          "target": "Code",
+          "start_ms": 1210,
+          "end_ms": 1630
+        },
+        {
+          "id": "S1-E03",
+          "cue": "S1-C03",
+          "technique": "rivelazione",
+          "target": "domanda",
+          "start_ms": 1550,
+          "end_ms": 1970
+        },
+        {
+          "id": "S1-E04",
+          "cue": "S1-C04",
+          "technique": "enfasi",
+          "target": "migliore",
+          "start_ms": 2190,
+          "end_ms": 2610
+        },
+        {
+          "id": "S1-E05",
+          "cue": "S1-C05",
+          "technique": "trasformazione",
+          "target": "risposta",
+          "start_ms": 4490,
+          "end_ms": 4910
+        }
+      ],
+      "text": [
+        {
+          "id": "S1-T01",
+          "text": "Claude Code",
+          "start_ms": 1210,
+          "end_ms": 6600,
+          "box": [
+            105,
+            205,
+            870,
+            130
+          ]
+        },
+        {
+          "id": "S1-T02",
+          "text": "È davvero il migliore?",
+          "start_ms": 2190,
+          "end_ms": 6800,
+          "box": [
+            105,
+            360,
+            870,
+            175
+          ]
+        },
+        {
+          "id": "S1-T03",
+          "text": "Dipende dal compito",
+          "start_ms": 4490,
+          "end_ms": 10400,
+          "box": [
+            105,
+            680,
+            870,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "start_ms": 23300,
+      "end_ms": 37100,
+      "family": "propagazione-file",
+      "objective": "Far seguire il cambiamento da un file al risultato visivo.",
+      "composition": "File sorgente, percorso e pagina in strati distinti.",
+      "acceptance": "La propagazione parte dalla modifica e arriva alla pagina prima della verifica.",
+      "cues": [
+        {
+          "id": "S3-C01",
+          "text": "costruire",
+          "start_ms": 24830,
+          "end_ms": 25330,
+          "source": "estimated"
+        },
+        {
+          "id": "S3-C02",
+          "text": "esplorare",
+          "start_ms": 26770,
+          "end_ms": 27190,
+          "source": "estimated"
+        },
+        {
+          "id": "S3-C03",
+          "text": "modificare",
+          "start_ms": 27890,
+          "end_ms": 28510,
+          "source": "estimated"
+        },
+        {
+          "id": "S3-C04",
+          "text": "eseguire",
+          "start_ms": 29410,
+          "end_ms": 29690,
+          "source": "estimated"
+        },
+        {
+          "id": "S3-C05",
+          "text": "controllare",
+          "start_ms": 30930,
+          "end_ms": 31530,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "S3-E01",
+          "cue": "S3-C01",
+          "technique": "rivelazione",
+          "target": "pagina",
+          "start_ms": 24830,
+          "end_ms": 25250
+        },
+        {
+          "id": "S3-E02",
+          "cue": "S3-C02",
+          "technique": "enfasi",
+          "target": "esplorazione",
+          "start_ms": 26770,
+          "end_ms": 27190
+        },
+        {
+          "id": "S3-E03",
+          "cue": "S3-C03",
+          "technique": "propagazione",
+          "target": "file",
+          "start_ms": 27890,
+          "end_ms": 28310
+        },
+        {
+          "id": "S3-E04",
+          "cue": "S3-C04",
+          "technique": "propagazione",
+          "target": "pagina",
+          "start_ms": 29410,
+          "end_ms": 29830
+        },
+        {
+          "id": "S3-E05",
+          "cue": "S3-C05",
+          "technique": "enfasi",
+          "target": "risultato",
+          "start_ms": 30930,
+          "end_ms": 31350
+        }
+      ],
+      "text": [
+        {
+          "id": "S3-T01",
+          "text": "Una pagina prende forma",
+          "start_ms": 24830,
+          "end_ms": 37100,
+          "box": [
+            95,
+            205,
+            890,
+            125
+          ]
+        },
+        {
+          "id": "S3-T02",
+          "text": "Modifica",
+          "start_ms": 27890,
+          "end_ms": 30930,
+          "box": [
+            100,
+            705,
+            395,
+            110
+          ]
+        },
+        {
+          "id": "S3-T03",
+          "text": "Controlla",
+          "start_ms": 30930,
+          "end_ms": 37100,
+          "box": [
+            560,
+            705,
+            395,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "start_ms": 67500,
+      "end_ms": 80800,
+      "family": "correzione",
+      "objective": "Rendere visibile la necessità di verificare il risultato.",
+      "composition": "Documento in primo piano, indicatore dei limiti separato.",
+      "acceptance": "La correzione coincide con il cue e il risultato corretto rimane leggibile.",
+      "cues": [
+        {
+          "id": "S6-C01",
+          "text": "sbagliare",
+          "start_ms": 68930,
+          "end_ms": 69930,
+          "source": "estimated"
+        },
+        {
+          "id": "S6-C02",
+          "text": "consumare",
+          "start_ms": 69930,
+          "end_ms": 70330,
+          "source": "estimated"
+        },
+        {
+          "id": "S6-C03",
+          "text": "correggere",
+          "start_ms": 73410,
+          "end_ms": 74050,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "S6-E01",
+          "cue": "S6-C01",
+          "technique": "rivelazione",
+          "target": "esito",
+          "start_ms": 68930,
+          "end_ms": 69350
+        },
+        {
+          "id": "S6-E02",
+          "cue": "S6-C02",
+          "technique": "variazione",
+          "target": "indicatore",
+          "start_ms": 69930,
+          "end_ms": 70350
+        },
+        {
+          "id": "S6-E03",
+          "cue": "S6-C03",
+          "technique": "correzione",
+          "target": "esito",
+          "start_ms": 73410,
+          "end_ms": 73830
+        }
+      ],
+      "text": [
+        {
+          "id": "S6-T01",
+          "text": "Risultato",
+          "start_ms": 68930,
+          "end_ms": 73410,
+          "box": [
+            110,
+            460,
+            860,
+            115
+          ]
+        },
+        {
+          "id": "S6-T02",
+          "text": "Da verificare",
+          "start_ms": 73410,
+          "end_ms": 80800,
+          "box": [
+            110,
+            460,
+            860,
+            115
+          ]
+        },
+        {
+          "id": "S6-T03",
+          "text": "Limiti di utilizzo",
+          "start_ms": 69930,
+          "end_ms": 80800,
+          "box": [
+            110,
+            750,
+            860,
+            110
+          ]
+        }
+      ]
+    }
+  ]
+}

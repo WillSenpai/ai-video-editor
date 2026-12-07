@@ -1,0 +1,1416 @@
+{
+  "file": "Comment 'edit' to get the free guide on how to set your AI video editor with Claude and @higgsfield..mp4",
+  "language": "en",
+  "language_probability": 0.997891366481781,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.26,
+      "text": " I didn't edit a single second of this video, Claude did.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.12,
+          "word": " I"
+        },
+        {
+          "start": 0.12,
+          "end": 0.4,
+          "word": " didn't"
+        },
+        {
+          "start": 0.4,
+          "end": 0.54,
+          "word": " edit"
+        },
+        {
+          "start": 0.54,
+          "end": 0.76,
+          "word": " a"
+        },
+        {
+          "start": 0.76,
+          "end": 1.16,
+          "word": " single"
+        },
+        {
+          "start": 1.16,
+          "end": 1.58,
+          "word": " second"
+        },
+        {
+          "start": 1.58,
+          "end": 1.98,
+          "word": " of"
+        },
+        {
+          "start": 1.98,
+          "end": 2.14,
+          "word": " this"
+        },
+        {
+          "start": 2.14,
+          "end": 2.44,
+          "word": " video,"
+        },
+        {
+          "start": 2.86,
+          "end": 3.12,
+          "word": " Claude"
+        },
+        {
+          "start": 3.12,
+          "end": 3.26,
+          "word": " did."
+        }
+      ]
+    },
+    {
+      "start": 3.48,
+      "end": 6.18,
+      "text": " No cop cut, no after effects, just a single prompt",
+      "words": [
+        {
+          "start": 3.48,
+          "end": 3.6,
+          "word": " No"
+        },
+        {
+          "start": 3.6,
+          "end": 3.8,
+          "word": " cop"
+        },
+        {
+          "start": 3.8,
+          "end": 4.02,
+          "word": " cut,"
+        },
+        {
+          "start": 4.32,
+          "end": 4.44,
+          "word": " no"
+        },
+        {
+          "start": 4.44,
+          "end": 4.7,
+          "word": " after"
+        },
+        {
+          "start": 4.7,
+          "end": 5.0,
+          "word": " effects,"
+        },
+        {
+          "start": 5.18,
+          "end": 5.32,
+          "word": " just"
+        },
+        {
+          "start": 5.32,
+          "end": 5.5,
+          "word": " a"
+        },
+        {
+          "start": 5.5,
+          "end": 5.8,
+          "word": " single"
+        },
+        {
+          "start": 5.8,
+          "end": 6.18,
+          "word": " prompt"
+        }
+      ]
+    },
+    {
+      "start": 6.18,
+      "end": 7.92,
+      "text": " and the entire video is edited.",
+      "words": [
+        {
+          "start": 6.18,
+          "end": 6.44,
+          "word": " and"
+        },
+        {
+          "start": 6.44,
+          "end": 6.6,
+          "word": " the"
+        },
+        {
+          "start": 6.6,
+          "end": 6.96,
+          "word": " entire"
+        },
+        {
+          "start": 6.96,
+          "end": 7.42,
+          "word": " video"
+        },
+        {
+          "start": 7.42,
+          "end": 7.72,
+          "word": " is"
+        },
+        {
+          "start": 7.72,
+          "end": 7.92,
+          "word": " edited."
+        }
+      ]
+    },
+    {
+      "start": 8.1,
+      "end": 9.68,
+      "text": " I can add fancy captions like this,",
+      "words": [
+        {
+          "start": 8.1,
+          "end": 8.2,
+          "word": " I"
+        },
+        {
+          "start": 8.2,
+          "end": 8.3,
+          "word": " can"
+        },
+        {
+          "start": 8.3,
+          "end": 8.4,
+          "word": " add"
+        },
+        {
+          "start": 8.4,
+          "end": 8.64,
+          "word": " fancy"
+        },
+        {
+          "start": 8.64,
+          "end": 8.96,
+          "word": " captions"
+        },
+        {
+          "start": 8.96,
+          "end": 9.38,
+          "word": " like"
+        },
+        {
+          "start": 9.38,
+          "end": 9.68,
+          "word": " this,"
+        }
+      ]
+    },
+    {
+      "start": 10.0,
+      "end": 11.8,
+      "text": " put a title behind my head like this,",
+      "words": [
+        {
+          "start": 10.0,
+          "end": 10.2,
+          "word": " put"
+        },
+        {
+          "start": 10.2,
+          "end": 10.3,
+          "word": " a"
+        },
+        {
+          "start": 10.3,
+          "end": 10.54,
+          "word": " title"
+        },
+        {
+          "start": 10.54,
+          "end": 10.78,
+          "word": " behind"
+        },
+        {
+          "start": 10.78,
+          "end": 10.98,
+          "word": " my"
+        },
+        {
+          "start": 10.98,
+          "end": 11.16,
+          "word": " head"
+        },
+        {
+          "start": 11.16,
+          "end": 11.46,
+          "word": " like"
+        },
+        {
+          "start": 11.46,
+          "end": 11.8,
+          "word": " this,"
+        }
+      ]
+    },
+    {
+      "start": 12.18,
+      "end": 14.56,
+      "text": " color grade my footage and add any visual effect",
+      "words": [
+        {
+          "start": 12.18,
+          "end": 12.36,
+          "word": " color"
+        },
+        {
+          "start": 12.36,
+          "end": 12.56,
+          "word": " grade"
+        },
+        {
+          "start": 12.56,
+          "end": 12.72,
+          "word": " my"
+        },
+        {
+          "start": 12.72,
+          "end": 12.94,
+          "word": " footage"
+        },
+        {
+          "start": 12.94,
+          "end": 13.56,
+          "word": " and"
+        },
+        {
+          "start": 13.56,
+          "end": 13.72,
+          "word": " add"
+        },
+        {
+          "start": 13.72,
+          "end": 13.98,
+          "word": " any"
+        },
+        {
+          "start": 13.98,
+          "end": 14.24,
+          "word": " visual"
+        },
+        {
+          "start": 14.24,
+          "end": 14.56,
+          "word": " effect"
+        }
+      ]
+    },
+    {
+      "start": 14.56,
+      "end": 16.18,
+      "text": " or motion graphic that I want.",
+      "words": [
+        {
+          "start": 14.56,
+          "end": 14.9,
+          "word": " or"
+        },
+        {
+          "start": 14.9,
+          "end": 15.18,
+          "word": " motion"
+        },
+        {
+          "start": 15.18,
+          "end": 15.5,
+          "word": " graphic"
+        },
+        {
+          "start": 15.5,
+          "end": 15.86,
+          "word": " that"
+        },
+        {
+          "start": 15.86,
+          "end": 15.96,
+          "word": " I"
+        },
+        {
+          "start": 15.96,
+          "end": 16.18,
+          "word": " want."
+        }
+      ]
+    },
+    {
+      "start": 16.48,
+      "end": 18.96,
+      "text": " All of this with zero editing experience.",
+      "words": [
+        {
+          "start": 16.48,
+          "end": 16.66,
+          "word": " All"
+        },
+        {
+          "start": 16.66,
+          "end": 16.78,
+          "word": " of"
+        },
+        {
+          "start": 16.78,
+          "end": 16.96,
+          "word": " this"
+        },
+        {
+          "start": 16.96,
+          "end": 17.22,
+          "word": " with"
+        },
+        {
+          "start": 17.22,
+          "end": 17.72,
+          "word": " zero"
+        },
+        {
+          "start": 17.72,
+          "end": 18.16,
+          "word": " editing"
+        },
+        {
+          "start": 18.16,
+          "end": 18.96,
+          "word": " experience."
+        }
+      ]
+    },
+    {
+      "start": 19.2,
+      "end": 21.54,
+      "text": " And since I'm tired of gurus gate keeping this",
+      "words": [
+        {
+          "start": 19.2,
+          "end": 19.3,
+          "word": " And"
+        },
+        {
+          "start": 19.3,
+          "end": 19.48,
+          "word": " since"
+        },
+        {
+          "start": 19.48,
+          "end": 19.8,
+          "word": " I'm"
+        },
+        {
+          "start": 19.8,
+          "end": 20.22,
+          "word": " tired"
+        },
+        {
+          "start": 20.22,
+          "end": 20.56,
+          "word": " of"
+        },
+        {
+          "start": 20.56,
+          "end": 20.9,
+          "word": " gurus"
+        },
+        {
+          "start": 20.9,
+          "end": 21.08,
+          "word": " gate"
+        },
+        {
+          "start": 21.08,
+          "end": 21.32,
+          "word": " keeping"
+        },
+        {
+          "start": 21.32,
+          "end": 21.54,
+          "word": " this"
+        }
+      ]
+    },
+    {
+      "start": 21.54,
+      "end": 23.4,
+      "text": " behind a paywall, here's how you can make",
+      "words": [
+        {
+          "start": 21.54,
+          "end": 21.76,
+          "word": " behind"
+        },
+        {
+          "start": 21.76,
+          "end": 21.92,
+          "word": " a"
+        },
+        {
+          "start": 21.92,
+          "end": 22.26,
+          "word": " paywall,"
+        },
+        {
+          "start": 22.64,
+          "end": 22.82,
+          "word": " here's"
+        },
+        {
+          "start": 22.82,
+          "end": 22.92,
+          "word": " how"
+        },
+        {
+          "start": 22.92,
+          "end": 23.12,
+          "word": " you"
+        },
+        {
+          "start": 23.12,
+          "end": 23.26,
+          "word": " can"
+        },
+        {
+          "start": 23.26,
+          "end": 23.4,
+          "word": " make"
+        }
+      ]
+    },
+    {
+      "start": 23.4,
+      "end": 25.48,
+      "text": " your own AI video editor with Claude",
+      "words": [
+        {
+          "start": 23.4,
+          "end": 23.54,
+          "word": " your"
+        },
+        {
+          "start": 23.54,
+          "end": 23.72,
+          "word": " own"
+        },
+        {
+          "start": 23.72,
+          "end": 23.94,
+          "word": " AI"
+        },
+        {
+          "start": 23.94,
+          "end": 24.16,
+          "word": " video"
+        },
+        {
+          "start": 24.16,
+          "end": 24.52,
+          "word": " editor"
+        },
+        {
+          "start": 24.52,
+          "end": 24.86,
+          "word": " with"
+        },
+        {
+          "start": 24.86,
+          "end": 25.48,
+          "word": " Claude"
+        }
+      ]
+    },
+    {
+      "start": 25.48,
+      "end": 27.14,
+      "text": " and Higgsfield's new short studio.",
+      "words": [
+        {
+          "start": 25.48,
+          "end": 25.74,
+          "word": " and"
+        },
+        {
+          "start": 25.74,
+          "end": 26.28,
+          "word": " Higgsfield's"
+        },
+        {
+          "start": 26.28,
+          "end": 26.38,
+          "word": " new"
+        },
+        {
+          "start": 26.38,
+          "end": 26.7,
+          "word": " short"
+        },
+        {
+          "start": 26.7,
+          "end": 27.14,
+          "word": " studio."
+        }
+      ]
+    },
+    {
+      "start": 27.14,
+      "end": 29.96,
+      "text": " First, go to Higgsfield.ai slash MCP",
+      "words": [
+        {
+          "start": 27.14,
+          "end": 27.56,
+          "word": " First,"
+        },
+        {
+          "start": 27.8,
+          "end": 27.9,
+          "word": " go"
+        },
+        {
+          "start": 27.9,
+          "end": 28.02,
+          "word": " to"
+        },
+        {
+          "start": 28.02,
+          "end": 28.4,
+          "word": " Higgsfield"
+        },
+        {
+          "start": 28.4,
+          "end": 28.78,
+          "word": ".ai"
+        },
+        {
+          "start": 28.78,
+          "end": 29.2,
+          "word": " slash"
+        },
+        {
+          "start": 29.2,
+          "end": 29.96,
+          "word": " MCP"
+        }
+      ]
+    },
+    {
+      "start": 29.96,
+      "end": 31.54,
+      "text": " and connect Claude to Higgsfield.",
+      "words": [
+        {
+          "start": 29.96,
+          "end": 30.2,
+          "word": " and"
+        },
+        {
+          "start": 30.2,
+          "end": 30.52,
+          "word": " connect"
+        },
+        {
+          "start": 30.52,
+          "end": 30.94,
+          "word": " Claude"
+        },
+        {
+          "start": 30.94,
+          "end": 31.14,
+          "word": " to"
+        },
+        {
+          "start": 31.14,
+          "end": 31.54,
+          "word": " Higgsfield."
+        }
+      ]
+    },
+    {
+      "start": 31.68,
+      "end": 34.26,
+      "text": " Now type slash short studio, upload your raw footage,",
+      "words": [
+        {
+          "start": 31.68,
+          "end": 31.78,
+          "word": " Now"
+        },
+        {
+          "start": 31.78,
+          "end": 32.04,
+          "word": " type"
+        },
+        {
+          "start": 32.04,
+          "end": 32.4,
+          "word": " slash"
+        },
+        {
+          "start": 32.4,
+          "end": 32.68,
+          "word": " short"
+        },
+        {
+          "start": 32.68,
+          "end": 33.1,
+          "word": " studio,"
+        },
+        {
+          "start": 33.38,
+          "end": 33.6,
+          "word": " upload"
+        },
+        {
+          "start": 33.6,
+          "end": 33.8,
+          "word": " your"
+        },
+        {
+          "start": 33.8,
+          "end": 33.94,
+          "word": " raw"
+        },
+        {
+          "start": 33.94,
+          "end": 34.26,
+          "word": " footage,"
+        }
+      ]
+    },
+    {
+      "start": 34.66,
+      "end": 36.18,
+      "text": " your script and editing reference",
+      "words": [
+        {
+          "start": 34.66,
+          "end": 34.74,
+          "word": " your"
+        },
+        {
+          "start": 34.74,
+          "end": 35.0,
+          "word": " script"
+        },
+        {
+          "start": 35.0,
+          "end": 35.56,
+          "word": " and"
+        },
+        {
+          "start": 35.56,
+          "end": 35.8,
+          "word": " editing"
+        },
+        {
+          "start": 35.8,
+          "end": 36.18,
+          "word": " reference"
+        }
+      ]
+    },
+    {
+      "start": 36.18,
+      "end": 38.1,
+      "text": " and any other assets you need.",
+      "words": [
+        {
+          "start": 36.18,
+          "end": 36.86,
+          "word": " and"
+        },
+        {
+          "start": 36.86,
+          "end": 37.12,
+          "word": " any"
+        },
+        {
+          "start": 37.12,
+          "end": 37.28,
+          "word": " other"
+        },
+        {
+          "start": 37.28,
+          "end": 37.64,
+          "word": " assets"
+        },
+        {
+          "start": 37.64,
+          "end": 37.94,
+          "word": " you"
+        },
+        {
+          "start": 37.94,
+          "end": 38.1,
+          "word": " need."
+        }
+      ]
+    },
+    {
+      "start": 38.22,
+      "end": 40.48,
+      "text": " Then just tell Claude what you want in plain English.",
+      "words": [
+        {
+          "start": 38.22,
+          "end": 38.36,
+          "word": " Then"
+        },
+        {
+          "start": 38.36,
+          "end": 38.56,
+          "word": " just"
+        },
+        {
+          "start": 38.56,
+          "end": 38.78,
+          "word": " tell"
+        },
+        {
+          "start": 38.78,
+          "end": 39.06,
+          "word": " Claude"
+        },
+        {
+          "start": 39.06,
+          "end": 39.18,
+          "word": " what"
+        },
+        {
+          "start": 39.18,
+          "end": 39.32,
+          "word": " you"
+        },
+        {
+          "start": 39.32,
+          "end": 39.58,
+          "word": " want"
+        },
+        {
+          "start": 39.58,
+          "end": 39.78,
+          "word": " in"
+        },
+        {
+          "start": 39.78,
+          "end": 40.02,
+          "word": " plain"
+        },
+        {
+          "start": 40.02,
+          "end": 40.48,
+          "word": " English."
+        }
+      ]
+    },
+    {
+      "start": 40.64,
+      "end": 41.86,
+      "text": " After that, you can just take a nap",
+      "words": [
+        {
+          "start": 40.64,
+          "end": 40.82,
+          "word": " After"
+        },
+        {
+          "start": 40.82,
+          "end": 41.0,
+          "word": " that,"
+        },
+        {
+          "start": 41.1,
+          "end": 41.18,
+          "word": " you"
+        },
+        {
+          "start": 41.18,
+          "end": 41.28,
+          "word": " can"
+        },
+        {
+          "start": 41.28,
+          "end": 41.42,
+          "word": " just"
+        },
+        {
+          "start": 41.42,
+          "end": 41.56,
+          "word": " take"
+        },
+        {
+          "start": 41.56,
+          "end": 41.68,
+          "word": " a"
+        },
+        {
+          "start": 41.68,
+          "end": 41.86,
+          "word": " nap"
+        }
+      ]
+    },
+    {
+      "start": 41.86,
+      "end": 43.84,
+      "text": " while Claude does all the hard work for you.",
+      "words": [
+        {
+          "start": 41.86,
+          "end": 42.08,
+          "word": " while"
+        },
+        {
+          "start": 42.08,
+          "end": 42.46,
+          "word": " Claude"
+        },
+        {
+          "start": 42.46,
+          "end": 42.58,
+          "word": " does"
+        },
+        {
+          "start": 42.58,
+          "end": 42.84,
+          "word": " all"
+        },
+        {
+          "start": 42.84,
+          "end": 42.96,
+          "word": " the"
+        },
+        {
+          "start": 42.96,
+          "end": 43.1,
+          "word": " hard"
+        },
+        {
+          "start": 43.1,
+          "end": 43.34,
+          "word": " work"
+        },
+        {
+          "start": 43.34,
+          "end": 43.64,
+          "word": " for"
+        },
+        {
+          "start": 43.64,
+          "end": 43.84,
+          "word": " you."
+        }
+      ]
+    },
+    {
+      "start": 43.9,
+      "end": 45.18,
+      "text": " Don't have an editing style in mind,",
+      "words": [
+        {
+          "start": 43.9,
+          "end": 44.02,
+          "word": " Don't"
+        },
+        {
+          "start": 44.02,
+          "end": 44.22,
+          "word": " have"
+        },
+        {
+          "start": 44.22,
+          "end": 44.34,
+          "word": " an"
+        },
+        {
+          "start": 44.34,
+          "end": 44.54,
+          "word": " editing"
+        },
+        {
+          "start": 44.54,
+          "end": 44.82,
+          "word": " style"
+        },
+        {
+          "start": 44.82,
+          "end": 45.0,
+          "word": " in"
+        },
+        {
+          "start": 45.0,
+          "end": 45.18,
+          "word": " mind,"
+        }
+      ]
+    },
+    {
+      "start": 45.34,
+      "end": 46.4,
+      "text": " just use one of their presets.",
+      "words": [
+        {
+          "start": 45.34,
+          "end": 45.52,
+          "word": " just"
+        },
+        {
+          "start": 45.52,
+          "end": 45.74,
+          "word": " use"
+        },
+        {
+          "start": 45.74,
+          "end": 45.94,
+          "word": " one"
+        },
+        {
+          "start": 45.94,
+          "end": 46.02,
+          "word": " of"
+        },
+        {
+          "start": 46.02,
+          "end": 46.14,
+          "word": " their"
+        },
+        {
+          "start": 46.14,
+          "end": 46.4,
+          "word": " presets."
+        }
+      ]
+    },
+    {
+      "start": 46.7,
+      "end": 47.06,
+      "text": " Need changes?",
+      "words": [
+        {
+          "start": 46.7,
+          "end": 46.84,
+          "word": " Need"
+        },
+        {
+          "start": 46.84,
+          "end": 47.06,
+          "word": " changes?"
+        }
+      ]
+    },
+    {
+      "start": 47.42,
+      "end": 48.58,
+      "text": " Just tell Claude what to fix.",
+      "words": [
+        {
+          "start": 47.42,
+          "end": 47.56,
+          "word": " Just"
+        },
+        {
+          "start": 47.56,
+          "end": 47.74,
+          "word": " tell"
+        },
+        {
+          "start": 47.74,
+          "end": 48.1,
+          "word": " Claude"
+        },
+        {
+          "start": 48.1,
+          "end": 48.26,
+          "word": " what"
+        },
+        {
+          "start": 48.26,
+          "end": 48.42,
+          "word": " to"
+        },
+        {
+          "start": 48.42,
+          "end": 48.58,
+          "word": " fix."
+        }
+      ]
+    },
+    {
+      "start": 48.78,
+      "end": 50.34,
+      "text": " And if you don't like talking to the camera,",
+      "words": [
+        {
+          "start": 48.78,
+          "end": 48.92,
+          "word": " And"
+        },
+        {
+          "start": 48.92,
+          "end": 49.04,
+          "word": " if"
+        },
+        {
+          "start": 49.04,
+          "end": 49.16,
+          "word": " you"
+        },
+        {
+          "start": 49.16,
+          "end": 49.36,
+          "word": " don't"
+        },
+        {
+          "start": 49.36,
+          "end": 49.52,
+          "word": " like"
+        },
+        {
+          "start": 49.52,
+          "end": 49.74,
+          "word": " talking"
+        },
+        {
+          "start": 49.74,
+          "end": 49.92,
+          "word": " to"
+        },
+        {
+          "start": 49.92,
+          "end": 50.04,
+          "word": " the"
+        },
+        {
+          "start": 50.04,
+          "end": 50.34,
+          "word": " camera,"
+        }
+      ]
+    },
+    {
+      "start": 50.58,
+      "end": 51.7,
+      "text": " just upload a photo of yourself",
+      "words": [
+        {
+          "start": 50.58,
+          "end": 50.66,
+          "word": " just"
+        },
+        {
+          "start": 50.66,
+          "end": 50.96,
+          "word": " upload"
+        },
+        {
+          "start": 50.96,
+          "end": 51.08,
+          "word": " a"
+        },
+        {
+          "start": 51.08,
+          "end": 51.26,
+          "word": " photo"
+        },
+        {
+          "start": 51.26,
+          "end": 51.4,
+          "word": " of"
+        },
+        {
+          "start": 51.4,
+          "end": 51.7,
+          "word": " yourself"
+        }
+      ]
+    },
+    {
+      "start": 51.7,
+      "end": 54.22,
+      "text": " and it'll turn it into a realistic talking video.",
+      "words": [
+        {
+          "start": 51.7,
+          "end": 51.96,
+          "word": " and"
+        },
+        {
+          "start": 51.96,
+          "end": 52.14,
+          "word": " it'll"
+        },
+        {
+          "start": 52.14,
+          "end": 52.34,
+          "word": " turn"
+        },
+        {
+          "start": 52.34,
+          "end": 52.44,
+          "word": " it"
+        },
+        {
+          "start": 52.44,
+          "end": 52.64,
+          "word": " into"
+        },
+        {
+          "start": 52.64,
+          "end": 52.82,
+          "word": " a"
+        },
+        {
+          "start": 52.82,
+          "end": 53.28,
+          "word": " realistic"
+        },
+        {
+          "start": 53.28,
+          "end": 53.78,
+          "word": " talking"
+        },
+        {
+          "start": 53.78,
+          "end": 54.22,
+          "word": " video."
+        }
+      ]
+    },
+    {
+      "start": 54.42,
+      "end": 56.8,
+      "text": " So stop spending months learning Premiere Pro",
+      "words": [
+        {
+          "start": 54.42,
+          "end": 54.62,
+          "word": " So"
+        },
+        {
+          "start": 54.62,
+          "end": 55.04,
+          "word": " stop"
+        },
+        {
+          "start": 55.04,
+          "end": 55.46,
+          "word": " spending"
+        },
+        {
+          "start": 55.46,
+          "end": 55.82,
+          "word": " months"
+        },
+        {
+          "start": 55.82,
+          "end": 56.2,
+          "word": " learning"
+        },
+        {
+          "start": 56.2,
+          "end": 56.5,
+          "word": " Premiere"
+        },
+        {
+          "start": 56.5,
+          "end": 56.8,
+          "word": " Pro"
+        }
+      ]
+    },
+    {
+      "start": 56.8,
+      "end": 58.78,
+      "text": " or thousands of dollars on a video editor.",
+      "words": [
+        {
+          "start": 56.8,
+          "end": 57.08,
+          "word": " or"
+        },
+        {
+          "start": 57.08,
+          "end": 57.42,
+          "word": " thousands"
+        },
+        {
+          "start": 57.42,
+          "end": 57.6,
+          "word": " of"
+        },
+        {
+          "start": 57.6,
+          "end": 57.84,
+          "word": " dollars"
+        },
+        {
+          "start": 57.84,
+          "end": 58.16,
+          "word": " on"
+        },
+        {
+          "start": 58.16,
+          "end": 58.26,
+          "word": " a"
+        },
+        {
+          "start": 58.26,
+          "end": 58.44,
+          "word": " video"
+        },
+        {
+          "start": 58.44,
+          "end": 58.78,
+          "word": " editor."
+        }
+      ]
+    },
+    {
+      "start": 58.98,
+      "end": 60.2,
+      "text": " Just comment, edit on this video",
+      "words": [
+        {
+          "start": 58.98,
+          "end": 59.06,
+          "word": " Just"
+        },
+        {
+          "start": 59.06,
+          "end": 59.26,
+          "word": " comment,"
+        },
+        {
+          "start": 59.4,
+          "end": 59.54,
+          "word": " edit"
+        },
+        {
+          "start": 59.54,
+          "end": 59.78,
+          "word": " on"
+        },
+        {
+          "start": 59.78,
+          "end": 59.94,
+          "word": " this"
+        },
+        {
+          "start": 59.94,
+          "end": 60.2,
+          "word": " video"
+        }
+      ]
+    },
+    {
+      "start": 60.2,
+      "end": 62.48,
+      "text": " and I will send you a free step-by-step guide",
+      "words": [
+        {
+          "start": 60.2,
+          "end": 60.46,
+          "word": " and"
+        },
+        {
+          "start": 60.46,
+          "end": 60.6,
+          "word": " I"
+        },
+        {
+          "start": 60.6,
+          "end": 60.74,
+          "word": " will"
+        },
+        {
+          "start": 60.74,
+          "end": 60.94,
+          "word": " send"
+        },
+        {
+          "start": 60.94,
+          "end": 61.06,
+          "word": " you"
+        },
+        {
+          "start": 61.06,
+          "end": 61.22,
+          "word": " a"
+        },
+        {
+          "start": 61.22,
+          "end": 61.58,
+          "word": " free"
+        },
+        {
+          "start": 61.58,
+          "end": 61.88,
+          "word": " step"
+        },
+        {
+          "start": 61.88,
+          "end": 62.04,
+          "word": "-by"
+        },
+        {
+          "start": 62.04,
+          "end": 62.18,
+          "word": "-step"
+        },
+        {
+          "start": 62.18,
+          "end": 62.48,
+          "word": " guide"
+        }
+      ]
+    },
+    {
+      "start": 62.48,
+      "end": 63.94,
+      "text": " with all the links to set this up.",
+      "words": [
+        {
+          "start": 62.48,
+          "end": 62.74,
+          "word": " with"
+        },
+        {
+          "start": 62.74,
+          "end": 62.96,
+          "word": " all"
+        },
+        {
+          "start": 62.96,
+          "end": 63.06,
+          "word": " the"
+        },
+        {
+          "start": 63.06,
+          "end": 63.28,
+          "word": " links"
+        },
+        {
+          "start": 63.28,
+          "end": 63.52,
+          "word": " to"
+        },
+        {
+          "start": 63.52,
+          "end": 63.68,
+          "word": " set"
+        },
+        {
+          "start": 63.68,
+          "end": 63.82,
+          "word": " this"
+        },
+        {
+          "start": 63.82,
+          "end": 63.94,
+          "word": " up."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "assetId": "music-letto-generato-100-bpm-test-183ab84d",
+    "title": "letto generato 100 BPM (test)",
+    "score": 5.5,
+    "why": [
+      "mood «steady»",
+      "energia medium",
+      "BPM stimato 99.93 nel range"
+    ],
+    "warnings": [],
+    "bpm": 99.93,
+    "durationSeconds": 32.0,
+    "license": {
+      "assetId": "music-letto-generato-100-bpm-test-183ab84d",
+      "usage": "review_preview",
+      "ok": true,
+      "reasons": [],
+      "attribution": null
+    }
+  }
+]

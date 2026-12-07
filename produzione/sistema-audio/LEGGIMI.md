@@ -1,0 +1,138 @@
+# Sistema Intelligente di Produzione Audio — guida operativa
+
+Stato al 23/11/2026. Il codice è in `audiosys/`, la CLI unica è `audio.cmd` (Windows) e i test si lanciano con `audio-test.cmd`. Quanto è stato verificato e quanto resta aperto è riportato in `report-conclusivo.md`.
+
+## Architettura
+
+```
+scheda di scena (controllo-motion)  ──►  Pianificatore timeline (timeline.py) ──► piano cue (frame → campioni)
+          ▲                                      │ regole-sfx.json, densità, voice-safe
+trascrizione / VAD voce (analysis.py) ──────────┤
+                                                 ▼
+Fonti ─► Connettori (sources.py) ─► Registro (registry.py) ◄─► Ricerca (search.py) / Musica (recommend.py)
+ OGSFX, Openverse, locali             originali immutabili + schede JSON + SQLite       licenze (licensing.py)
+                                                 │
+                                                 ▼
+                          audio-plan.json ─► Mix FFmpeg (mix.py): bus Voice/Music/SFX/Ambience → Master
+                                             ducking a inviluppo · guadagno + limiter · stem
+                                                 │
+                                                 ▼
+                          report-tecnico.json (QC misurato sul file) · crediti (recommend.credits)
+                                                 │
+                                                 ▼   dopo l'approvazione di William
+                          Remotion <Audio src=master.wav> / mux FFmpeg per HyperFrames
+```
+
+| Modulo del master prompt | Dove |
+|---|---|
+| 1 Registro · 3 Acquisizione | `audiosys/registry.py` |
+| 2 Connettori | `audiosys/sources.py`, `config/fonti.json` |
+| 4 Analisi | `audiosys/analysis.py` |
+| 5 Selezione SFX · 9 Timeline | `audiosys/timeline.py`, `config/regole-sfx.json`, `audiosys/search.py` |
+| 6–7 Musica | `audiosys/recommend.py`, `analysis.musical` (parziale) |
+| 8 Voce · 10 Mix · 11 QC | `audiosys/mix.py` |
+| 12 Conoscenza | vault `motion-knowledge/knowledge/audio-*.md` |
+| 13 Licenze | `audiosys/licensing.py`, `recommend.credits` |
+| 14 Agenti | skill `audio-production`, `.codex/agents/audio_video.toml` |
+
+## Requisiti e installazione
+
+Non serve nessuna installazione nuova. Il sistema riusa:
+- l'interprete Python 3.11 di uv in `%APPDATA%\uv\python\cpython-3.11-windows-x86_64-none\python.exe`. La `.venv` di `audio-pipeline` è bloccata dal controllo applicazioni di Windows;
+- le librerie in `produzione/audio-pipeline/.deps`: numpy, scipy, soundfile, pyloudnorm, librosa. `audio.py` le aggiunge da solo a `sys.path`;
+- FFmpeg e ffprobe installati da WinGet (versione 9.0.2 full).
+
+Verifica:
+
+```powershell
+cd "produzione\sistema-audio"
+.\audio.cmd doctor          # versioni, filtri FFmpeg, numero di asset
+.\audio-test.cmd            # 24 test (archivio temporaneo)
+```
+
+Variabili d'ambiente, tutte facoltative:
+
+| Variabile | Uso |
+|---|---|
+| `AUDIOSYS_ARCHIVE` | Sposta l'archivio |
+| `AUDIOSYS_CACHE` | Sposta la cache |
+| `OPENVERSE_TOKEN` | Token Openverse. Non viene mai scritto su file |
+
+## Catalogo
+
+- **Originali**: `archivio/originali/<sha[:2]>/<sha>.<ext>`. Sono in sola lettura e indirizzati per contenuto, quindi un file identico si archivia una volta sola.
+- **Schede**: `archivio/schede/<assetId>.json`. Sono la fonte di verità. Lo schema è in `schema/asset.schema.json`.
+- **Indice**: `archivio/catalogo.sqlite`. Si ricostruisce con `audio.cmd rebuild-index`.
+- **Integrità**: `audio.cmd integrity` ricalcola tutti gli SHA-256.
+- **Backup**: basta copiare `archivio/`. L'indice SQLite si rigenera.
+- **Migrazioni**: `schemaVersion` sta nelle schede e nella tabella `meta`. Una versione nuova richiede una funzione di migrazione sulle schede, poi `rebuild-index`.
+
+### Importare
+
+```powershell
+.\audio.cmd import "C:\percorso\suono.wav" --type sfx --tags whoosh,transition --intensity low --license CC0-1.0 --license-status pending_review --source-url https://...
+.\audio.cmd import ... --dry-run                     # mostra la scheda senza scrivere nulla
+.\audio.cmd sources refresh                          # scarica solo index.json dell'Open Game SFX Index (~2,5 MB)
+.\audio.cmd search "click moderno per UI" --external # cerca nel catalogo locale e poi nell'indice in cache
+.\audio.cmd sources import interface-sounds_back_001 # scarica UN file e verifica lo SHA-256 dell'indice
+.\audio.cmd sources openverse "soft whoosh"          # solo metadati; import manuale dopo il controllo della pagina d'origine
+python popola.py                                     # set iniziale (idempotente)
+```
+
+### Diritti
+
+Uno stato di licenza si cambia solo con una prova:
+
+```powershell
+.\audio.cmd set-license <assetId> verified --evidence-url https://... --note "pagina controllata il ..."
+```
+
+Controlli per contesto d'uso: `.\audio.cmd verify-license <assetId> commercial_publish`. I contesti disponibili sono `internal_test`, `review_preview`, `commercial_publish`, `noncommercial_publish` e `client_delivery`.
+
+Per i pacchetti dell'OGSFX la prova primaria (la pagina Kenney) si registra in `config/fonti.json` → `packEvidence`. Senza prova gli asset restano `pending_review`.
+
+## Produzione
+
+1. **Finestre di parlato**: si ricavano dalla voce effettiva (VAD energetico in `analysis.speech_windows`) oppure dalla trascrizione verificata.
+2. **Piano dei cue**: `.\audio.cmd plan scena.json --fps 30000/1001 --voice-windows finestre.json --usage review_preview --out piano-sfx.json`.
+   - Per correggere un evento senza rifare il resto usa `--pins pins.json` (`{"E05": "<assetId>"}`) oppure `--disable E03`.
+3. **Musica**: `.\audio.cmd recommend-music contesto.json`. Il contesto contiene `mood`, `energy`, `bpmRange`, `durationSeconds` e `voiceOver`.
+4. **Piano audio**: `audio-plan.json`. Un esempio completo è `prove/e2e-fixture/audio-plan.json`. Contiene:
+   - voce con la catena `process`;
+   - musica con fade e automazione d'intensità;
+   - ducking con `mode` envelope o sidechain, `reductionDb`, `attack`, `hold` e `release`;
+   - SFX dal piano dei cue;
+   - profilo di loudness (`config/profili-loudness.json`).
+5. **Mix**: `.\audio.cmd render-mix audio-plan.json <cartella>`, oppure `--dry-run` per vedere solo il comando FFmpeg. L'uscita comprende:
+   - `master.wav` (24 bit, 48 kHz);
+   - gli stem `stem_voice`, `stem_music`, `stem_music_dry`, `stem_sfx` e, se presente, `stem_ambience`;
+   - `premaster.wav`, `report-tecnico.json` e una copia di `audio-plan.json`.
+6. **Crediti**: `.\audio.cmd credits audio-plan.json --usage commercial_publish`. Se un asset non è idoneo, `exportAllowed` vale `false` e l'asset compare in `blocked`.
+7. **Audit**: `.\audio.cmd audit-mix <file> --profile preview` controlla qualunque file, anche l'MP4 finale dopo il render approvato.
+
+### Chi fa cosa
+
+| Componente | Compiti |
+|---|---|
+| FFmpeg | Unico motore di mix e di normalizzazione |
+| Remotion / HyperFrames | Riproducono o affiancano `master.wav`, senza normalizzarlo di nuovo |
+| Real SFX (`audio-pipeline`) | Resta disponibile per la critica dei cue. Il suo mix è alternativo a questo: decisione di William |
+
+### Voce
+
+La catena (`highpass`, `acompressor`, `deesser` opzionale) si applica nel grafo del mix e lavora sempre su copie.
+
+Opzioni ricavate dal corso Envato (`report-corso-envato.md`), tutte spente di default:
+- `process.denoiseDb` (6-8 consigliati, massimo 12) applica `afftdn`;
+- `process.expander: true` (con `expanderThresholdDb`, default -35) applica `agate` con rapporto 1,5:1 e abbassa i silenzi tra le frasi;
+- sulla musica, `music[].carveDb` (circa 5) toglie qualche dB tra 1,5 e 7 kHz per lasciare spazio alla voce. DeepFilterNet resta in `audio-pipeline/voice_ab.py`: si usa prima del mix, sull'estratto, con confronto A/B e ascolto. La copia trattata va importata come `voice` o `derived`.
+
+## Diagnostica
+
+| Problema | Cosa fare |
+|---|---|
+| «Permission denied» su python | Usare `audio.cmd`, non la `.venv` |
+| `sources refresh` restituisce HTTP 403 o un errore di rete | Il catalogo locale e la cache continuano a funzionare |
+| `checksum diverso dall'indice` | Il download viene scartato. Ripetere più tardi o segnalarlo al manutentore dell'indice |
+| `report-tecnico.json` con `automaticPass: false` | Leggere `checks`. Non alzare il master per compensare: correggere il rapporto fra i bus |
+| Unicode nella console | `$env:PYTHONIOENCODING="utf-8"` |

@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Il dubbio",
+    "from": 0,
+    "to": 9230,
+    "elements": [
+      [
+        120,
+        "Claude",
+        "Il nome entra in campo sul primo accento."
+      ],
+      [
+        310,
+        "Code",
+        "Il secondo blocco completa il nome insieme alla voce."
+      ],
+      [
+        650,
+        "È davvero il migliore?",
+        "L'apertura del diaframma introduce la domanda."
+      ],
+      [
+        3590,
+        "Dipende dal compito",
+        "Il cambio di fuoco ferma lo sguardo sulla risposta."
+      ]
+    ]
+  },
+  {
+    "name": "Dalla risposta all’azione",
+    "from": 9230,
+    "to": 21850,
+    "elements": [
+      [
+        10690,
+        "La risposta",
+        "Un rettangolo di proiezione mostra lo scambio in chat."
+      ],
+      [
+        14110,
+        "Il resto",
+        "La coda del fascio lascia spazio al lavoro da fare."
+      ],
+      [
+        14850,
+        "Il progetto",
+        "Una traccia luminosa collega i file e mostra dove agisce l’agente."
+      ],
+      [
+        20210,
+        "I file",
+        "Tre percorsi convergono nella cartella di progetto."
+      ]
+    ]
+  },
+  {
+    "name": "La pagina prende corpo",
+    "from": 21850,
+    "to": 35120,
+    "elements": [
+      [
+        24050,
+        "Una pagina web",
+        "Un foglio in prospettiva anticipa il risultato."
+      ],
+      [
+        26430,
+        "Modifica",
+        "I livelli della pagina si sollevano quando la voce cita i file."
+      ],
+      [
+        28230,
+        "Comandi",
+        "Una riga luminosa attraversa i livelli e ne lega le modifiche."
+      ],
+      [
+        30650,
+        "Il risultato",
+        "I livelli si ricompongono in una pagina leggibile."
+      ]
+    ]
+  },
+  {
+    "name": "Dal codice al video",
+    "from": 35120,
+    "to": 50785,
+    "elements": [
+      [
+        35120,
+        "Oltre il codice",
+        "Un cambio di contesto apre la scena come un’inquadratura nuova."
+      ],
+      [
+        37420,
+        "Strumenti",
+        "L’asse della proiezione ruota mentre il racconto introduce le integrazioni."
+      ],
+      [
+        41700,
+        "Animazioni e video",
+        "Una sequenza di fotogrammi attraversa l’inquadratura."
+      ],
+      [
+        49505,
+        "Autorizzazioni",
+        "Una cornice delimita ciò che si può fare con strumenti e permessi."
+      ]
+    ]
+  },
+  {
+    "name": "Il lavoro si divide",
+    "from": 50785,
+    "to": 63115,
+    "elements": [
+      [
+        50785,
+        "Ruoli distinti",
+        "Quattro tracce escono da un’unica sequenza."
+      ],
+      [
+        59805,
+        "Ricerca",
+        "La prima traccia identifica il contributo della ricerca."
+      ],
+      [
+        60665,
+        "Scrittura e grafica",
+        "Le due tracce centrali affiancano i contributi."
+      ],
+      [
+        62165,
+        "Revisione",
+        "La quarta traccia chiude il montaggio sulla parola corrispondente."
+      ]
+    ]
+  },
+  {
+    "name": "Il costo della correzione",
+    "from": 63115,
+    "to": 76375,
+    "elements": [
+      [
+        64515,
+        "Può sbagliare",
+        "Una sfasatura visiva segnala l’errore."
+      ],
+      [
+        66695,
+        "Limiti",
+        "Una linea si accorcia per indicare il consumo, senza una scala inventata."
+      ],
+      [
+        68995,
+        "Da correggere",
+        "Le due immagini tornano a registro."
+      ],
+      [
+        71135,
+        "Altri strumenti",
+        "Le due proiezioni affiancate lasciano aperta la scelta."
+      ]
+    ]
+  },
+  {
+    "name": "La prova finale",
+    "from": 76375,
+    "to": 89160,
+    "elements": [
+      [
+        76375,
+        "Il migliore in assoluto?",
+        "Un’inquadratura spoglia riporta l’attenzione alla domanda."
+      ],
+      [
+        79250,
+        "Dipende",
+        "L’immagine si amplia e lascia spazio ai tre criteri."
+      ],
+      [
+        84950,
+        "Tempo · Costo · Qualità",
+        "Tre fasci di luce separano i criteri per il confronto."
+      ],
+      [
+        87610,
+        "Funziona per te?",
+        "L’immagine si spegne gradualmente sulla domanda finale."
+      ]
+    ]
+  }
+]

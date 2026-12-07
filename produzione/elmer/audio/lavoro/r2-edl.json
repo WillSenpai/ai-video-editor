@@ -1,0 +1,39 @@
+{
+ "tenuti": [
+  [
+   0.0,
+   29.6,
+   0.0
+  ],
+  [
+   30.88,
+   41.03,
+   29.6
+  ],
+  [
+   41.89,
+   58.4,
+   39.742
+  ]
+ ],
+ "report": {
+  "durataOriginale": 58.4,
+  "durataMontata": 56.244,
+  "risparmiati": 2.156,
+  "pauseAccorciate": 2,
+  "ripetizioniTolte": [],
+  "ripetizioniVoluteTenute": [
+   "piccolo piccolo"
+  ],
+  "sogliaSilenzioDb": -44.7,
+  "pausaMax": 1.2,
+  "sogliaRelativaDb": 28.0,
+  "pausaTenuta": 1.0,
+  "controllo": {
+   "pauseResidue": [],
+   "ripetizioniResidue": [],
+   "ok": true
+  },
+  "trascrizioneMontata": "lavoro\\r2-montata.json"
+ }
+}

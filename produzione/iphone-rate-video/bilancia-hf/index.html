@@ -1,0 +1,184 @@
+<!doctype html>
+<!-- GENERATO da build.mjs: modificare build.mjs, scena.mjs o tempi.mjs e rigenerare. -->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Bilancia: la rata pesa meno del prezzo</title>
+<style>
+  html, body { margin: 0; background: #e4d9c9; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #e4d9c9; }
+  #c3d { display: block; width: 1080px; height: 1920px; }
+  .bil-tit { position: absolute; left: 0; width: 1080px; text-align: center; color: #141414; font-family: 'Archivo Black', sans-serif; }
+  .bil-riga { overflow: hidden; padding: 4px 0; }
+  .bil-r { display: inline-block; opacity: 0; }
+  .bil-eti { font-size: 30px; letter-spacing: 0.32em; color: rgba(20,20,20,0.72); text-shadow: 0 0 18px rgba(255,250,240,0.95), 0 0 6px rgba(255,250,240,0.9); }
+  .bil-val { font-size: 92px; line-height: 1; text-shadow: 0 0 26px rgba(255,250,240,0.95), 0 0 10px rgba(255,250,240,0.9), 0 6px 18px rgba(0,0,0,0.18); }
+  .bil-medio { font-size: 76px; } .bil-fonte { font-size: 26px; font-family: Arial, sans-serif; font-weight: 700; color: rgba(20,20,20,0.66); text-shadow: 0 0 14px rgba(255,250,240,0.95); }
+  .bil-rosso { color: #d3343b; } .bil-oro { color: #8f5f16; }
+  #bil-cont { position: absolute; left: 0; top: 200px; width: 1080px; text-align: center; color: #141414; opacity: 0; font-family: 'Archivo Black', sans-serif; }
+  #bil-cont .bil-eti { display: block; margin-bottom: 8px; }
+  #bil-cont .bil-riga2 { display: flex; justify-content: center; align-items: baseline; gap: 14px; text-shadow: 0 0 26px rgba(255,250,240,0.95), 0 0 10px rgba(255,250,240,0.9); }
+  #bil-cont .bil-box { position: relative; display: block; width: 170px; height: 130px; font-size: 124px; line-height: 130px; }
+  #bil-cont .bil-num { position: absolute; left: 0; top: 0; width: 170px; text-align: right; opacity: 0; transform-origin: 85% 55%; }
+  #bil-cont .bil-di { display: block; width: 130px; text-align: left; font-size: 56px; color: rgba(20,20,20,0.55); }
+  #bil-t3 .bil-linea { width: 560px; height: 4px; margin: 18px auto 0; background: #b8862f; transform-origin: 50% 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="21.41" data-width="1080" data-height="1920" data-fps="30">
+  <div id="scena3d" class="clip" data-start="0" data-duration="21.41" data-track-index="1" data-timeline-label="bilancia 3D (scena.mjs)" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><canvas id="c3d" width="1080" height="1920"></canvas></div>
+  <div id="bil-scritte" class="clip" data-start="0" data-duration="21.41" data-track-index="26" data-timeline-label="bilancia: scritte" style="position:absolute;inset:0;z-index:6">
+    <div id="bil-t1" class="bil-tit" style="top:210px"><div class="bil-riga"><span class="bil-r bil-eti">IL PREZZO INTERO</span></div><div class="bil-riga"><span class="bil-r bil-val bil-rosso">1.639 €</span></div></div>
+    <div id="bil-t2" class="bil-tit" style="top:210px"><div class="bil-riga"><span class="bil-r bil-eti">UNA RATA</span></div><div class="bil-riga"><span class="bil-r bil-val">68,29 €</span></div></div>
+    <div id="bil-cont"><span class="bil-eti">RATE</span><span class="bil-riga2"><span class="bil-box"><span id="bil-n1" class="bil-num">1</span><span id="bil-n2" class="bil-num">2</span><span id="bil-n3" class="bil-num">3</span><span id="bil-n4" class="bil-num">4</span><span id="bil-n5" class="bil-num">5</span><span id="bil-n6" class="bil-num">6</span><span id="bil-n7" class="bil-num">7</span><span id="bil-n8" class="bil-num">8</span><span id="bil-n9" class="bil-num">9</span><span id="bil-n10" class="bil-num">10</span><span id="bil-n11" class="bil-num">11</span><span id="bil-n12" class="bil-num">12</span><span id="bil-n13" class="bil-num">13</span><span id="bil-n14" class="bil-num">14</span><span id="bil-n15" class="bil-num">15</span><span id="bil-n16" class="bil-num">16</span><span id="bil-n17" class="bil-num">17</span><span id="bil-n18" class="bil-num">18</span><span id="bil-n19" class="bil-num">19</span><span id="bil-n20" class="bil-num">20</span><span id="bil-n21" class="bil-num">21</span><span id="bil-n22" class="bil-num">22</span><span id="bil-n23" class="bil-num">23</span><span id="bil-n24" class="bil-num">24</span></span><span class="bil-di">/ 24</span></span></div>
+    <div id="bil-t4" class="bil-tit" style="top:190px"><div class="bil-riga"><span class="bil-r bil-eti">STUDIO USA · NBER 2022</span></div><div class="bil-riga"><span class="bil-r bil-val bil-medio">CHI PAGA A RATE</span></div><div class="bil-riga"><span class="bil-r bil-val bil-medio bil-rosso">SPENDE DI PIÙ</span></div><div class="bil-riga"><span class="bil-r bil-fonte">Di Maggio, Williams, Katz · working paper 30508</span></div></div>
+    <div id="bil-si" style="position:absolute;left:0;top:250px;width:1080px;text-align:center;font-family:'Archivo Black',sans-serif;font-size:230px;line-height:1;color:#e5484d;opacity:0;text-shadow:0 0 40px rgba(255,250,240,0.95),0 10px 30px rgba(0,0,0,0.25)">SÌ</div>
+    <div id="bil-t3" class="bil-tit" style="top:190px"><div class="bil-riga"><span class="bil-r bil-eti">24 RATE × 68,29 €</span></div><div class="bil-riga"><span class="bil-r bil-val bil-oro">= 1.638,96 €</span></div><div class="bil-linea"></div></div>
+  </div>
+  <audio id="bil-musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="21.41" data-track-index="20" data-volume="0.72" data-timeline-label="bilancia: musica tesa (Dark Fog), estratto"></audio>
+  <audio id="bil-sfx-0" class="clip" src="assets/sfx/whoosh-a.wav" data-start="0.86" data-duration="0.764" data-track-index="21" data-volume="0.525" data-timeline-label="bilancia, whoosh-a: camera verso il piatto sinistro, il prezzo comincia a cadere"></audio>
+  <audio id="bil-sfx-1" class="clip" src="assets/sfx/sub.wav" data-start="1.71" data-duration="2.6" data-track-index="21" data-volume="0.938" data-timeline-label="bilancia, sub: il piatto sprofonda"></audio>
+  <audio id="bil-sfx-2" class="clip" src="assets/sfx/incudine.wav" data-start="1.75" data-duration="0.753" data-track-index="22" data-volume="1" data-timeline-label="bilancia, incudine: il prezzo tocca il piatto"></audio>
+  <audio id="bil-sfx-3" class="clip" src="assets/sfx/colpo-sordo.wav" data-start="1.76" data-duration="2" data-track-index="23" data-volume="0.688" data-timeline-label="bilancia, colpo-sordo: peso"></audio>
+  <audio id="bil-sfx-4" class="clip" src="assets/sfx/metallo.wav" data-start="1.79" data-duration="2.2" data-track-index="24" data-volume="0.275" data-timeline-label="bilancia, metallo: il giogo vibra"></audio>
+  <audio id="bil-sfx-5" class="clip" src="assets/sfx/cigolio.wav" data-start="2.08" data-duration="1.6" data-track-index="25" data-volume="0.688" data-timeline-label="bilancia, cigolio: perno del giogo"></audio>
+  <audio id="bil-sfx-6" class="clip" src="assets/sfx/whoosh-b.wav" data-start="3.58" data-duration="0.929" data-track-index="22" data-volume="0.475" data-timeline-label="bilancia, whoosh-b: camera verso il piatto destro"></audio>
+  <audio id="bil-sfx-7" class="clip" src="assets/sfx/tintinnio.wav" data-start="4.32" data-duration="1.4" data-track-index="21" data-volume="0.525" data-timeline-label="bilancia, tintinnio: la prima rata si appoggia"></audio>
+  <audio id="bil-sfx-8" class="clip" src="assets/sfx/salita.wav" data-start="4.68" data-duration="2.92" data-track-index="22" data-volume="0.625" data-timeline-label="bilancia, salita: le rate si accumulano"></audio>
+  <audio id="bil-sfx-9" class="clip" src="assets/sfx/tocco-1.wav" data-start="4.875" data-duration="0.18" data-track-index="23" data-volume="0.4" data-timeline-label="bilancia, tocco-1: rata 2"></audio>
+  <audio id="bil-sfx-10" class="clip" src="assets/sfx/tocco-2.wav" data-start="5.074" data-duration="0.132" data-track-index="23" data-volume="0.41" data-timeline-label="bilancia, tocco-2: rata 3"></audio>
+  <audio id="bil-sfx-11" class="clip" src="assets/sfx/whoosh-c.wav" data-start="5.18" data-duration="0.816" data-track-index="24" data-volume="0.375" data-timeline-label="bilancia, whoosh-c: la camera sale"></audio>
+  <audio id="bil-sfx-12" class="clip" src="assets/sfx/tocco-3.wav" data-start="5.257" data-duration="0.137" data-track-index="23" data-volume="0.42" data-timeline-label="bilancia, tocco-3: rata 4"></audio>
+  <audio id="bil-sfx-13" class="clip" src="assets/sfx/tocco-1.wav" data-start="5.43" data-duration="0.18" data-track-index="23" data-volume="0.431" data-timeline-label="bilancia, tocco-1: rata 5"></audio>
+  <audio id="bil-sfx-14" class="clip" src="assets/sfx/tocco-2.wav" data-start="5.594" data-duration="0.132" data-track-index="25" data-volume="0.441" data-timeline-label="bilancia, tocco-2: rata 6"></audio>
+  <audio id="bil-sfx-15" class="clip" src="assets/sfx/tocco-3.wav" data-start="5.752" data-duration="0.137" data-track-index="21" data-volume="0.451" data-timeline-label="bilancia, tocco-3: rata 7"></audio>
+  <audio id="bil-sfx-16" class="clip" src="assets/sfx/tocco-1.wav" data-start="5.902" data-duration="0.18" data-track-index="21" data-volume="0.461" data-timeline-label="bilancia, tocco-1: rata 8"></audio>
+  <audio id="bil-sfx-17" class="clip" src="assets/sfx/tocco-2.wav" data-start="6.045" data-duration="0.132" data-track-index="23" data-volume="0.471" data-timeline-label="bilancia, tocco-2: rata 9"></audio>
+  <audio id="bil-sfx-18" class="clip" src="assets/sfx/tocco-3.wav" data-start="6.183" data-duration="0.137" data-track-index="21" data-volume="0.481" data-timeline-label="bilancia, tocco-3: rata 10"></audio>
+  <audio id="bil-sfx-19" class="clip" src="assets/sfx/tocco-1.wav" data-start="6.314" data-duration="0.18" data-track-index="23" data-volume="0.493" data-timeline-label="bilancia, tocco-1: rata 11"></audio>
+  <audio id="bil-sfx-20" class="clip" src="assets/sfx/tocco-2.wav" data-start="6.439" data-duration="0.132" data-track-index="21" data-volume="0.503" data-timeline-label="bilancia, tocco-2: rata 12"></audio>
+  <audio id="bil-sfx-21" class="clip" src="assets/sfx/tocco-3.wav" data-start="6.559" data-duration="0.137" data-track-index="23" data-volume="0.512" data-timeline-label="bilancia, tocco-3: rata 13"></audio>
+  <audio id="bil-sfx-22" class="clip" src="assets/sfx/tocco-1.wav" data-start="6.674" data-duration="0.18" data-track-index="21" data-volume="0.522" data-timeline-label="bilancia, tocco-1: rata 14"></audio>
+  <audio id="bil-sfx-23" class="clip" src="assets/sfx/tocco-2.wav" data-start="6.783" data-duration="0.132" data-track-index="23" data-volume="0.532" data-timeline-label="bilancia, tocco-2: rata 15"></audio>
+  <audio id="bil-sfx-24" class="clip" src="assets/sfx/tocco-3.wav" data-start="6.887" data-duration="0.137" data-track-index="21" data-volume="0.544" data-timeline-label="bilancia, tocco-3: rata 16"></audio>
+  <audio id="bil-sfx-25" class="clip" src="assets/sfx/tocco-1.wav" data-start="6.986" data-duration="0.18" data-track-index="23" data-volume="0.554" data-timeline-label="bilancia, tocco-1: rata 17"></audio>
+  <audio id="bil-sfx-26" class="clip" src="assets/sfx/tocco-2.wav" data-start="7.08" data-duration="0.132" data-track-index="21" data-volume="0.564" data-timeline-label="bilancia, tocco-2: rata 18"></audio>
+  <audio id="bil-sfx-27" class="clip" src="assets/sfx/tocco-3.wav" data-start="7.169" data-duration="0.137" data-track-index="23" data-volume="0.574" data-timeline-label="bilancia, tocco-3: rata 19"></audio>
+  <audio id="bil-sfx-28" class="clip" src="assets/sfx/tocco-1.wav" data-start="7.253" data-duration="0.18" data-track-index="21" data-volume="0.584" data-timeline-label="bilancia, tocco-1: rata 20"></audio>
+  <audio id="bil-sfx-29" class="clip" src="assets/sfx/tocco-2.wav" data-start="7.333" data-duration="0.132" data-track-index="23" data-volume="0.594" data-timeline-label="bilancia, tocco-2: rata 21"></audio>
+  <audio id="bil-sfx-30" class="clip" src="assets/sfx/tocco-3.wav" data-start="7.408" data-duration="0.137" data-track-index="24" data-volume="0.605" data-timeline-label="bilancia, tocco-3: rata 22"></audio>
+  <audio id="bil-sfx-31" class="clip" src="assets/sfx/tocco-1.wav" data-start="7.479" data-duration="0.18" data-track-index="21" data-volume="0.615" data-timeline-label="bilancia, tocco-1: rata 23"></audio>
+  <audio id="bil-sfx-32" class="clip" src="assets/sfx/tintinnio.wav" data-start="7.54" data-duration="1.2" data-track-index="23" data-volume="0.375" data-timeline-label="bilancia, tintinnio: ultima rata"></audio>
+  <audio id="bil-sfx-33" class="clip" src="assets/sfx/tocco-2.wav" data-start="7.545" data-duration="0.132" data-track-index="24" data-volume="0.625" data-timeline-label="bilancia, tocco-2: rata 24"></audio>
+  <audio id="bil-sfx-34" class="clip" src="assets/sfx/campana.wav" data-start="7.87" data-duration="2.643" data-track-index="21" data-volume="0.688" data-timeline-label="bilancia, campana: la bilancia è in pari"></audio>
+  <audio id="bil-sfx-35" class="clip" src="assets/sfx/whoosh-b.wav" data-start="8.11" data-duration="0.929" data-track-index="22" data-volume="0.375" data-timeline-label="bilancia, whoosh-b: la camera si allarga: lo studio"></audio>
+  <audio id="bil-sfx-36" class="clip" src="assets/sfx/colpo-sordo.wav" data-start="11.49" data-duration="1.2" data-track-index="21" data-volume="0.525" data-timeline-label="bilancia, colpo-sordo: busta 1"></audio>
+  <audio id="bil-sfx-37" class="clip" src="assets/sfx/tocco-1.wav" data-start="11.5" data-duration="0.18" data-track-index="22" data-volume="0.625" data-timeline-label="bilancia, tocco-1: carta della busta 1"></audio>
+  <audio id="bil-sfx-38" class="clip" src="assets/sfx/colpo-sordo.wav" data-start="12" data-duration="1.2" data-track-index="22" data-volume="0.525" data-timeline-label="bilancia, colpo-sordo: busta 2"></audio>
+  <audio id="bil-sfx-39" class="clip" src="assets/sfx/tocco-2.wav" data-start="12.01" data-duration="0.132" data-track-index="23" data-volume="0.625" data-timeline-label="bilancia, tocco-2: carta della busta 2"></audio>
+  <audio id="bil-sfx-40" class="clip" src="assets/sfx/colpo-sordo.wav" data-start="13.09" data-duration="1.2" data-track-index="21" data-volume="0.525" data-timeline-label="bilancia, colpo-sordo: busta 3"></audio>
+  <audio id="bil-sfx-41" class="clip" src="assets/sfx/tocco-3.wav" data-start="13.1" data-duration="0.137" data-track-index="23" data-volume="0.625" data-timeline-label="bilancia, tocco-3: carta della busta 3"></audio>
+  <audio id="bil-sfx-42" class="clip" src="assets/sfx/cigolio.wav" data-start="13.3" data-duration="1.4" data-track-index="22" data-volume="0.5" data-timeline-label="bilancia, cigolio: la bilancia passa dalla parte delle rate"></audio>
+  <audio id="bil-sfx-43" class="clip" src="assets/sfx/whoosh-a.wav" data-start="13.84" data-duration="0.764" data-track-index="23" data-volume="0.45" data-timeline-label="bilancia, whoosh-a: la camera scende sulla moneta"></audio>
+  <audio id="bil-sfx-44" class="clip" src="assets/sfx/sub.wav" data-start="18.64" data-duration="1.6" data-track-index="21" data-volume="0.563" data-timeline-label="bilancia, sub: sì"></audio>
+  <audio id="bil-sfx-45" class="clip" src="assets/sfx/tintinnio.wav" data-start="18.66" data-duration="1.4" data-track-index="22" data-volume="0.625" data-timeline-label="bilancia, tintinnio: sì"></audio>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js","three/addons/":"./lib/three/addons/"}}</script>
+<script type="module">
+  import kit from './lib/kit3d.mjs';
+  import costruisci from './scena.mjs';
+  const D = 21.41;
+  const tl = gsap.timeline({paused: true});
+  tl.fromTo('#bil-t1 .bil-r', {yPercent: 110, opacity: 0}, {yPercent: 0, opacity: 1, duration: 0.5, ease: 'power4.out'}, 1.88);
+  tl.to('#bil-t1 .bil-r', {yPercent: -110, opacity: 0, duration: 0.32, ease: 'power3.in'}, 3.25);
+  tl.fromTo('#bil-t2 .bil-r', {yPercent: 110, opacity: 0}, {yPercent: 0, opacity: 1, duration: 0.5, ease: 'power4.out'}, 4.48);
+  tl.to('#bil-t2 .bil-r', {yPercent: -110, opacity: 0, duration: 0.32, ease: 'power3.in'}, 5.33);
+  tl.fromTo('#bil-cont', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.4, ease: 'power3.out'}, 5.68);
+  tl.set('#bil-n1', {opacity: 1}, 4.33);
+  tl.fromTo('#bil-n1', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 4.33);
+  tl.set('#bil-n1', {opacity: 0}, 4.88);
+  tl.set('#bil-n2', {opacity: 1}, 4.88);
+  tl.fromTo('#bil-n2', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 4.88);
+  tl.set('#bil-n2', {opacity: 0}, 5.079);
+  tl.set('#bil-n3', {opacity: 1}, 5.079);
+  tl.fromTo('#bil-n3', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.079);
+  tl.set('#bil-n3', {opacity: 0}, 5.262);
+  tl.set('#bil-n4', {opacity: 1}, 5.262);
+  tl.fromTo('#bil-n4', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.262);
+  tl.set('#bil-n4', {opacity: 0}, 5.435);
+  tl.set('#bil-n5', {opacity: 1}, 5.435);
+  tl.fromTo('#bil-n5', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.435);
+  tl.set('#bil-n5', {opacity: 0}, 5.599);
+  tl.set('#bil-n6', {opacity: 1}, 5.599);
+  tl.fromTo('#bil-n6', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.599);
+  tl.set('#bil-n6', {opacity: 0}, 5.757);
+  tl.set('#bil-n7', {opacity: 1}, 5.757);
+  tl.fromTo('#bil-n7', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.757);
+  tl.set('#bil-n7', {opacity: 0}, 5.907);
+  tl.set('#bil-n8', {opacity: 1}, 5.907);
+  tl.fromTo('#bil-n8', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 5.907);
+  tl.set('#bil-n8', {opacity: 0}, 6.05);
+  tl.set('#bil-n9', {opacity: 1}, 6.05);
+  tl.fromTo('#bil-n9', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.05);
+  tl.set('#bil-n9', {opacity: 0}, 6.188);
+  tl.set('#bil-n10', {opacity: 1}, 6.188);
+  tl.fromTo('#bil-n10', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.188);
+  tl.set('#bil-n10', {opacity: 0}, 6.319);
+  tl.set('#bil-n11', {opacity: 1}, 6.319);
+  tl.fromTo('#bil-n11', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.319);
+  tl.set('#bil-n11', {opacity: 0}, 6.444);
+  tl.set('#bil-n12', {opacity: 1}, 6.444);
+  tl.fromTo('#bil-n12', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.444);
+  tl.set('#bil-n12', {opacity: 0}, 6.564);
+  tl.set('#bil-n13', {opacity: 1}, 6.564);
+  tl.fromTo('#bil-n13', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.564);
+  tl.set('#bil-n13', {opacity: 0}, 6.679);
+  tl.set('#bil-n14', {opacity: 1}, 6.679);
+  tl.fromTo('#bil-n14', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.679);
+  tl.set('#bil-n14', {opacity: 0}, 6.788);
+  tl.set('#bil-n15', {opacity: 1}, 6.788);
+  tl.fromTo('#bil-n15', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.788);
+  tl.set('#bil-n15', {opacity: 0}, 6.892);
+  tl.set('#bil-n16', {opacity: 1}, 6.892);
+  tl.fromTo('#bil-n16', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.892);
+  tl.set('#bil-n16', {opacity: 0}, 6.991);
+  tl.set('#bil-n17', {opacity: 1}, 6.991);
+  tl.fromTo('#bil-n17', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 6.991);
+  tl.set('#bil-n17', {opacity: 0}, 7.085);
+  tl.set('#bil-n18', {opacity: 1}, 7.085);
+  tl.fromTo('#bil-n18', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.085);
+  tl.set('#bil-n18', {opacity: 0}, 7.174);
+  tl.set('#bil-n19', {opacity: 1}, 7.174);
+  tl.fromTo('#bil-n19', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.174);
+  tl.set('#bil-n19', {opacity: 0}, 7.258);
+  tl.set('#bil-n20', {opacity: 1}, 7.258);
+  tl.fromTo('#bil-n20', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.258);
+  tl.set('#bil-n20', {opacity: 0}, 7.338);
+  tl.set('#bil-n21', {opacity: 1}, 7.338);
+  tl.fromTo('#bil-n21', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.338);
+  tl.set('#bil-n21', {opacity: 0}, 7.413);
+  tl.set('#bil-n22', {opacity: 1}, 7.413);
+  tl.fromTo('#bil-n22', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.413);
+  tl.set('#bil-n22', {opacity: 0}, 7.484);
+  tl.set('#bil-n23', {opacity: 1}, 7.484);
+  tl.fromTo('#bil-n23', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.484);
+  tl.set('#bil-n23', {opacity: 0}, 7.55);
+  tl.set('#bil-n24', {opacity: 1}, 7.55);
+  tl.fromTo('#bil-n24', {scale: 1.35}, {scale: 1, duration: 0.18, ease: 'power2.out', immediateRender: false}, 7.55);
+  tl.to('#bil-cont', {opacity: 0, y: -20, duration: 0.3, ease: 'power2.in'}, 8.1);
+  tl.set('#bil-t3 .bil-linea', {scaleX: 0}, 0);
+  tl.fromTo('#bil-t3 .bil-r', {yPercent: 110, opacity: 0}, {yPercent: 0, opacity: 1, duration: 0.5, ease: 'power4.out', stagger: 0.12}, 8.3);
+  tl.fromTo('#bil-t3 .bil-linea', {scaleX: 0}, {scaleX: 1, duration: 0.6, ease: 'expo.out'}, 8.5);
+  tl.to('#bil-t3 .bil-r', {yPercent: -110, opacity: 0, duration: 0.32, ease: 'power3.in'}, 9.25);
+  tl.to('#bil-t3 .bil-linea', {scaleX: 0, duration: 0.3, ease: 'power2.in', immediateRender: false}, 9.25);
+  tl.fromTo('#bil-t4 .bil-r', {yPercent: 110, opacity: 0}, {yPercent: 0, opacity: 1, duration: 0.5, ease: 'power4.out', stagger: 0.1}, 9.65);
+  tl.to('#bil-t4 .bil-r', {yPercent: -110, opacity: 0, duration: 0.32, ease: 'power3.in'}, 14.04);
+  tl.fromTo('#bil-si', {opacity: 0, scale: 0.4, rotation: -8}, {opacity: 1, scale: 1, rotation: 0, duration: 0.42, ease: 'back.out(2.4)'}, 18.65);
+  tl.set({}, {}, D);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  kit.monta({chiave: 'bilancia', durata: D, costruisci: () => costruisci({D, w: 1080, h: 1920, canvas: document.getElementById('c3d'), kit, THREE: kit.THREE, lib: './lib'})});
+</script>
+</body>
+</html>

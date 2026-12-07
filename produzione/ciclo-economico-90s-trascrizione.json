@@ -1,0 +1,1141 @@
+{
+  "source": "girato/test produzione.m4a",
+  "method": "faster-whisper-small locale; trascrizione automatica non verificata con ascolto",
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.69,
+      "end": 6.11,
+      "text": "Perché in certi periodi le aziende assumono e in altre iniziano a tagliare il personale?",
+      "words": [
+        {
+          "start": 0.69,
+          "end": 1.17,
+          "word": " Perché"
+        },
+        {
+          "start": 1.17,
+          "end": 1.35,
+          "word": " in"
+        },
+        {
+          "start": 1.35,
+          "end": 1.65,
+          "word": " certi"
+        },
+        {
+          "start": 1.65,
+          "end": 2.17,
+          "word": " periodi"
+        },
+        {
+          "start": 2.17,
+          "end": 2.31,
+          "word": " le"
+        },
+        {
+          "start": 2.31,
+          "end": 2.57,
+          "word": " aziende"
+        },
+        {
+          "start": 2.57,
+          "end": 3.23,
+          "word": " assumono"
+        },
+        {
+          "start": 3.23,
+          "end": 3.55,
+          "word": " e"
+        },
+        {
+          "start": 3.55,
+          "end": 3.71,
+          "word": " in"
+        },
+        {
+          "start": 3.71,
+          "end": 3.99,
+          "word": " altre"
+        },
+        {
+          "start": 3.99,
+          "end": 4.61,
+          "word": " iniziano"
+        },
+        {
+          "start": 4.61,
+          "end": 4.95,
+          "word": " a"
+        },
+        {
+          "start": 4.95,
+          "end": 5.35,
+          "word": " tagliare"
+        },
+        {
+          "start": 5.35,
+          "end": 5.49,
+          "word": " il"
+        },
+        {
+          "start": 5.49,
+          "end": 6.11,
+          "word": " personale?"
+        }
+      ]
+    },
+    {
+      "start": 6.77,
+      "end": 12.29,
+      "text": "Una parte della risposta è nel ciclo economico, ovvero l'alternarsi di fasi di crescita e",
+      "words": [
+        {
+          "start": 6.77,
+          "end": 7.07,
+          "word": " Una"
+        },
+        {
+          "start": 7.07,
+          "end": 7.31,
+          "word": " parte"
+        },
+        {
+          "start": 7.31,
+          "end": 7.55,
+          "word": " della"
+        },
+        {
+          "start": 7.55,
+          "end": 8.17,
+          "word": " risposta"
+        },
+        {
+          "start": 8.17,
+          "end": 8.51,
+          "word": " è"
+        },
+        {
+          "start": 8.51,
+          "end": 8.65,
+          "word": " nel"
+        },
+        {
+          "start": 8.65,
+          "end": 8.89,
+          "word": " ciclo"
+        },
+        {
+          "start": 8.89,
+          "end": 9.93,
+          "word": " economico,"
+        },
+        {
+          "start": 9.93,
+          "end": 10.43,
+          "word": " ovvero"
+        },
+        {
+          "start": 10.43,
+          "end": 10.61,
+          "word": " l"
+        },
+        {
+          "start": 10.61,
+          "end": 11.17,
+          "word": "'alternarsi"
+        },
+        {
+          "start": 11.17,
+          "end": 11.39,
+          "word": " di"
+        },
+        {
+          "start": 11.39,
+          "end": 11.59,
+          "word": " fasi"
+        },
+        {
+          "start": 11.59,
+          "end": 11.79,
+          "word": " di"
+        },
+        {
+          "start": 11.79,
+          "end": 12.19,
+          "word": " crescita"
+        },
+        {
+          "start": 12.19,
+          "end": 12.29,
+          "word": " e"
+        }
+      ]
+    },
+    {
+      "start": 12.29,
+      "end": 17.73,
+      "text": "di rallentamento dell'attività economica. Partiamo dall'espansione. Le imprese producono",
+      "words": [
+        {
+          "start": 12.29,
+          "end": 12.35,
+          "word": " di"
+        },
+        {
+          "start": 12.35,
+          "end": 12.91,
+          "word": " rallentamento"
+        },
+        {
+          "start": 12.91,
+          "end": 13.17,
+          "word": " dell"
+        },
+        {
+          "start": 13.17,
+          "end": 13.57,
+          "word": "'attività"
+        },
+        {
+          "start": 13.57,
+          "end": 14.13,
+          "word": " economica."
+        },
+        {
+          "start": 14.57,
+          "end": 14.99,
+          "word": " Partiamo"
+        },
+        {
+          "start": 14.99,
+          "end": 15.17,
+          "word": " dall"
+        },
+        {
+          "start": 15.17,
+          "end": 15.81,
+          "word": "'espansione."
+        },
+        {
+          "start": 16.47,
+          "end": 16.55,
+          "word": " Le"
+        },
+        {
+          "start": 16.55,
+          "end": 16.95,
+          "word": " imprese"
+        },
+        {
+          "start": 16.95,
+          "end": 17.73,
+          "word": " producono"
+        }
+      ]
+    },
+    {
+      "start": 17.73,
+      "end": 22.89,
+      "text": "di più, gli investimenti possono aumentare e spesso cresce anche l'occupazione. Poi",
+      "words": [
+        {
+          "start": 17.73,
+          "end": 17.95,
+          "word": " di"
+        },
+        {
+          "start": 17.95,
+          "end": 18.17,
+          "word": " più,"
+        },
+        {
+          "start": 18.39,
+          "end": 18.49,
+          "word": " gli"
+        },
+        {
+          "start": 18.49,
+          "end": 19.07,
+          "word": " investimenti"
+        },
+        {
+          "start": 19.07,
+          "end": 19.37,
+          "word": " possono"
+        },
+        {
+          "start": 19.37,
+          "end": 20.03,
+          "word": " aumentare"
+        },
+        {
+          "start": 20.03,
+          "end": 20.23,
+          "word": " e"
+        },
+        {
+          "start": 20.23,
+          "end": 20.59,
+          "word": " spesso"
+        },
+        {
+          "start": 20.59,
+          "end": 20.99,
+          "word": " cresce"
+        },
+        {
+          "start": 20.99,
+          "end": 21.17,
+          "word": " anche"
+        },
+        {
+          "start": 21.17,
+          "end": 21.31,
+          "word": " l"
+        },
+        {
+          "start": 21.31,
+          "end": 21.87,
+          "word": "'occupazione."
+        },
+        {
+          "start": 22.37,
+          "end": 22.89,
+          "word": " Poi"
+        }
+      ]
+    },
+    {
+      "start": 22.89,
+      "end": 27.41,
+      "text": "arriamo al picco, questo è il punto in cui la fase di crescita si interrompe prima",
+      "words": [
+        {
+          "start": 22.89,
+          "end": 23.35,
+          "word": " arriamo"
+        },
+        {
+          "start": 23.35,
+          "end": 23.55,
+          "word": " al"
+        },
+        {
+          "start": 23.55,
+          "end": 23.91,
+          "word": " picco,"
+        },
+        {
+          "start": 24.35,
+          "end": 24.67,
+          "word": " questo"
+        },
+        {
+          "start": 24.67,
+          "end": 24.95,
+          "word": " è"
+        },
+        {
+          "start": 24.95,
+          "end": 25.05,
+          "word": " il"
+        },
+        {
+          "start": 25.05,
+          "end": 25.27,
+          "word": " punto"
+        },
+        {
+          "start": 25.27,
+          "end": 25.47,
+          "word": " in"
+        },
+        {
+          "start": 25.47,
+          "end": 25.57,
+          "word": " cui"
+        },
+        {
+          "start": 25.57,
+          "end": 25.73,
+          "word": " la"
+        },
+        {
+          "start": 25.73,
+          "end": 25.93,
+          "word": " fase"
+        },
+        {
+          "start": 25.93,
+          "end": 26.05,
+          "word": " di"
+        },
+        {
+          "start": 26.05,
+          "end": 26.39,
+          "word": " crescita"
+        },
+        {
+          "start": 26.39,
+          "end": 26.53,
+          "word": " si"
+        },
+        {
+          "start": 26.53,
+          "end": 27.15,
+          "word": " interrompe"
+        },
+        {
+          "start": 27.15,
+          "end": 27.41,
+          "word": " prima"
+        }
+      ]
+    },
+    {
+      "start": 27.41,
+      "end": 32.95,
+      "text": "di una contrazione. Lo si riconosce infatti osservando i dati nel tempo, non con un",
+      "words": [
+        {
+          "start": 27.41,
+          "end": 27.57,
+          "word": " di"
+        },
+        {
+          "start": 27.57,
+          "end": 27.67,
+          "word": " una"
+        },
+        {
+          "start": 27.67,
+          "end": 28.37,
+          "word": " contrazione."
+        },
+        {
+          "start": 28.89,
+          "end": 29.05,
+          "word": " Lo"
+        },
+        {
+          "start": 29.05,
+          "end": 29.17,
+          "word": " si"
+        },
+        {
+          "start": 29.17,
+          "end": 29.67,
+          "word": " riconosce"
+        },
+        {
+          "start": 29.67,
+          "end": 30.15,
+          "word": " infatti"
+        },
+        {
+          "start": 30.15,
+          "end": 30.85,
+          "word": " osservando"
+        },
+        {
+          "start": 30.85,
+          "end": 30.99,
+          "word": " i"
+        },
+        {
+          "start": 30.99,
+          "end": 31.21,
+          "word": " dati"
+        },
+        {
+          "start": 31.21,
+          "end": 31.41,
+          "word": " nel"
+        },
+        {
+          "start": 31.41,
+          "end": 31.79,
+          "word": " tempo,"
+        },
+        {
+          "start": 32.13,
+          "end": 32.29,
+          "word": " non"
+        },
+        {
+          "start": 32.29,
+          "end": 32.81,
+          "word": " con"
+        },
+        {
+          "start": 32.81,
+          "end": 32.95,
+          "word": " un"
+        }
+      ]
+    },
+    {
+      "start": 32.95,
+      "end": 37.63,
+      "text": "segnale preciso in anticipo. Durante questa contrazione l'attività economica",
+      "words": [
+        {
+          "start": 32.95,
+          "end": 33.29,
+          "word": " segnale"
+        },
+        {
+          "start": 33.29,
+          "end": 33.57,
+          "word": " preciso"
+        },
+        {
+          "start": 33.57,
+          "end": 33.77,
+          "word": " in"
+        },
+        {
+          "start": 33.77,
+          "end": 34.35,
+          "word": " anticipo."
+        },
+        {
+          "start": 35.11,
+          "end": 35.53,
+          "word": " Durante"
+        },
+        {
+          "start": 35.53,
+          "end": 35.77,
+          "word": " questa"
+        },
+        {
+          "start": 35.77,
+          "end": 36.51,
+          "word": " contrazione"
+        },
+        {
+          "start": 36.51,
+          "end": 36.83,
+          "word": " l"
+        },
+        {
+          "start": 36.83,
+          "end": 37.15,
+          "word": "'attività"
+        },
+        {
+          "start": 37.15,
+          "end": 37.63,
+          "word": " economica"
+        }
+      ]
+    },
+    {
+      "start": 37.63,
+      "end": 42.59,
+      "text": "diminuisce, le imprese possono vendere meno, rinviare investimenti e ridurre il",
+      "words": [
+        {
+          "start": 37.63,
+          "end": 38.33,
+          "word": " diminuisce,"
+        },
+        {
+          "start": 38.71,
+          "end": 38.81,
+          "word": " le"
+        },
+        {
+          "start": 38.81,
+          "end": 39.13,
+          "word": " imprese"
+        },
+        {
+          "start": 39.13,
+          "end": 39.59,
+          "word": " possono"
+        },
+        {
+          "start": 39.59,
+          "end": 40.05,
+          "word": " vendere"
+        },
+        {
+          "start": 40.05,
+          "end": 40.37,
+          "word": " meno,"
+        },
+        {
+          "start": 40.57,
+          "end": 40.97,
+          "word": " rinviare"
+        },
+        {
+          "start": 40.97,
+          "end": 41.71,
+          "word": " investimenti"
+        },
+        {
+          "start": 41.71,
+          "end": 41.95,
+          "word": " e"
+        },
+        {
+          "start": 41.95,
+          "end": 42.39,
+          "word": " ridurre"
+        },
+        {
+          "start": 42.39,
+          "end": 42.59,
+          "word": " il"
+        }
+      ]
+    },
+    {
+      "start": 42.59,
+      "end": 48.35,
+      "text": "personale. Se il calo è troppo ampio e dura abbastanza, in quel caso si parlerà",
+      "words": [
+        {
+          "start": 42.59,
+          "end": 43.23,
+          "word": " personale."
+        },
+        {
+          "start": 43.79,
+          "end": 43.93,
+          "word": " Se"
+        },
+        {
+          "start": 43.93,
+          "end": 44.17,
+          "word": " il"
+        },
+        {
+          "start": 44.17,
+          "end": 44.67,
+          "word": " calo"
+        },
+        {
+          "start": 44.67,
+          "end": 44.81,
+          "word": " è"
+        },
+        {
+          "start": 44.81,
+          "end": 45.21,
+          "word": " troppo"
+        },
+        {
+          "start": 45.21,
+          "end": 45.65,
+          "word": " ampio"
+        },
+        {
+          "start": 45.65,
+          "end": 45.81,
+          "word": " e"
+        },
+        {
+          "start": 45.81,
+          "end": 45.95,
+          "word": " dura"
+        },
+        {
+          "start": 45.95,
+          "end": 46.67,
+          "word": " abbastanza,"
+        },
+        {
+          "start": 47.23,
+          "end": 47.31,
+          "word": " in"
+        },
+        {
+          "start": 47.31,
+          "end": 47.45,
+          "word": " quel"
+        },
+        {
+          "start": 47.45,
+          "end": 47.77,
+          "word": " caso"
+        },
+        {
+          "start": 47.77,
+          "end": 47.93,
+          "word": " si"
+        },
+        {
+          "start": 47.93,
+          "end": 48.35,
+          "word": " parlerà"
+        }
+      ]
+    },
+    {
+      "start": 48.35,
+      "end": 53.67,
+      "text": "di una recessione. Il minimo è il punto in cui la discesa termina, non",
+      "words": [
+        {
+          "start": 48.35,
+          "end": 48.49,
+          "word": " di"
+        },
+        {
+          "start": 48.49,
+          "end": 48.63,
+          "word": " una"
+        },
+        {
+          "start": 48.63,
+          "end": 49.41,
+          "word": " recessione."
+        },
+        {
+          "start": 50.31,
+          "end": 50.55,
+          "word": " Il"
+        },
+        {
+          "start": 50.55,
+          "end": 51.03,
+          "word": " minimo"
+        },
+        {
+          "start": 51.03,
+          "end": 51.23,
+          "word": " è"
+        },
+        {
+          "start": 51.23,
+          "end": 51.39,
+          "word": " il"
+        },
+        {
+          "start": 51.39,
+          "end": 51.71,
+          "word": " punto"
+        },
+        {
+          "start": 51.71,
+          "end": 52.05,
+          "word": " in"
+        },
+        {
+          "start": 52.05,
+          "end": 52.17,
+          "word": " cui"
+        },
+        {
+          "start": 52.17,
+          "end": 52.33,
+          "word": " la"
+        },
+        {
+          "start": 52.33,
+          "end": 52.73,
+          "word": " discesa"
+        },
+        {
+          "start": 52.73,
+          "end": 53.19,
+          "word": " termina,"
+        },
+        {
+          "start": 53.49,
+          "end": 53.67,
+          "word": " non"
+        }
+      ]
+    },
+    {
+      "start": 53.67,
+      "end": 58.15,
+      "text": "significa però che le difficoltà siano sparite, molte persone imprese infatti",
+      "words": [
+        {
+          "start": 53.67,
+          "end": 54.17,
+          "word": " significa"
+        },
+        {
+          "start": 54.17,
+          "end": 54.45,
+          "word": " però"
+        },
+        {
+          "start": 54.45,
+          "end": 54.59,
+          "word": " che"
+        },
+        {
+          "start": 54.59,
+          "end": 54.69,
+          "word": " le"
+        },
+        {
+          "start": 54.69,
+          "end": 55.27,
+          "word": " difficoltà"
+        },
+        {
+          "start": 55.27,
+          "end": 55.55,
+          "word": " siano"
+        },
+        {
+          "start": 55.55,
+          "end": 56.03,
+          "word": " sparite,"
+        },
+        {
+          "start": 56.55,
+          "end": 56.79,
+          "word": " molte"
+        },
+        {
+          "start": 56.79,
+          "end": 57.13,
+          "word": " persone"
+        },
+        {
+          "start": 57.13,
+          "end": 57.57,
+          "word": " imprese"
+        },
+        {
+          "start": 57.57,
+          "end": 58.15,
+          "word": " infatti"
+        }
+      ]
+    },
+    {
+      "start": 59.77,
+      "end": 65.29,
+      "text": "possono ancora sentire gli effetti. Da lì può iniziare la ripresa,",
+      "words": [
+        {
+          "start": 59.77,
+          "end": 60.45,
+          "word": " possono"
+        },
+        {
+          "start": 60.45,
+          "end": 60.83,
+          "word": " ancora"
+        },
+        {
+          "start": 60.83,
+          "end": 61.27,
+          "word": " sentire"
+        },
+        {
+          "start": 61.27,
+          "end": 61.45,
+          "word": " gli"
+        },
+        {
+          "start": 61.45,
+          "end": 61.99,
+          "word": " effetti."
+        },
+        {
+          "start": 62.93,
+          "end": 63.61,
+          "word": " Da"
+        },
+        {
+          "start": 63.61,
+          "end": 63.83,
+          "word": " lì"
+        },
+        {
+          "start": 63.83,
+          "end": 64.11,
+          "word": " può"
+        },
+        {
+          "start": 64.11,
+          "end": 64.57,
+          "word": " iniziare"
+        },
+        {
+          "start": 64.57,
+          "end": 64.75,
+          "word": " la"
+        },
+        {
+          "start": 64.75,
+          "end": 65.29,
+          "word": " ripresa,"
+        }
+      ]
+    },
+    {
+      "start": 65.69,
+      "end": 69.21,
+      "text": "produzione e domanda tornano a crescere, anche se non necessariamente alla",
+      "words": [
+        {
+          "start": 65.69,
+          "end": 66.07,
+          "word": " produzione"
+        },
+        {
+          "start": 66.07,
+          "end": 66.21,
+          "word": " e"
+        },
+        {
+          "start": 66.21,
+          "end": 66.51,
+          "word": " domanda"
+        },
+        {
+          "start": 66.51,
+          "end": 66.97,
+          "word": " tornano"
+        },
+        {
+          "start": 66.97,
+          "end": 67.13,
+          "word": " a"
+        },
+        {
+          "start": 67.13,
+          "end": 67.53,
+          "word": " crescere,"
+        },
+        {
+          "start": 67.87,
+          "end": 68.11,
+          "word": " anche"
+        },
+        {
+          "start": 68.11,
+          "end": 68.27,
+          "word": " se"
+        },
+        {
+          "start": 68.27,
+          "end": 68.37,
+          "word": " non"
+        },
+        {
+          "start": 68.37,
+          "end": 68.87,
+          "word": " necessariamente"
+        },
+        {
+          "start": 68.87,
+          "end": 69.21,
+          "word": " alla"
+        }
+      ]
+    },
+    {
+      "start": 69.21,
+      "end": 73.55,
+      "text": "stessa velocità in tutti i settori. Queste fasi aiutano a leggere quello",
+      "words": [
+        {
+          "start": 69.21,
+          "end": 69.47,
+          "word": " stessa"
+        },
+        {
+          "start": 69.47,
+          "end": 69.95,
+          "word": " velocità"
+        },
+        {
+          "start": 69.95,
+          "end": 70.11,
+          "word": " in"
+        },
+        {
+          "start": 70.11,
+          "end": 70.25,
+          "word": " tutti"
+        },
+        {
+          "start": 70.25,
+          "end": 70.41,
+          "word": " i"
+        },
+        {
+          "start": 70.41,
+          "end": 70.85,
+          "word": " settori."
+        },
+        {
+          "start": 71.47,
+          "end": 71.83,
+          "word": " Queste"
+        },
+        {
+          "start": 71.83,
+          "end": 72.23,
+          "word": " fasi"
+        },
+        {
+          "start": 72.23,
+          "end": 72.77,
+          "word": " aiutano"
+        },
+        {
+          "start": 72.77,
+          "end": 72.93,
+          "word": " a"
+        },
+        {
+          "start": 72.93,
+          "end": 73.25,
+          "word": " leggere"
+        },
+        {
+          "start": 73.25,
+          "end": 73.55,
+          "word": " quello"
+        }
+      ]
+    },
+    {
+      "start": 73.55,
+      "end": 77.33,
+      "text": "che accade nell'economia, ma i cicli non seguono un calendario fisso,",
+      "words": [
+        {
+          "start": 73.55,
+          "end": 73.73,
+          "word": " che"
+        },
+        {
+          "start": 73.73,
+          "end": 73.95,
+          "word": " accade"
+        },
+        {
+          "start": 73.95,
+          "end": 74.13,
+          "word": " nell"
+        },
+        {
+          "start": 74.13,
+          "end": 74.71,
+          "word": "'economia,"
+        },
+        {
+          "start": 74.95,
+          "end": 75.21,
+          "word": " ma"
+        },
+        {
+          "start": 75.21,
+          "end": 75.31,
+          "word": " i"
+        },
+        {
+          "start": 75.31,
+          "end": 75.61,
+          "word": " cicli"
+        },
+        {
+          "start": 75.61,
+          "end": 75.89,
+          "word": " non"
+        },
+        {
+          "start": 75.89,
+          "end": 76.29,
+          "word": " seguono"
+        },
+        {
+          "start": 76.29,
+          "end": 76.45,
+          "word": " un"
+        },
+        {
+          "start": 76.45,
+          "end": 76.83,
+          "word": " calendario"
+        },
+        {
+          "start": 76.83,
+          "end": 77.33,
+          "word": " fisso,"
+        }
+      ]
+    },
+    {
+      "start": 77.61,
+      "end": 81.53,
+      "text": "durate intensità cambiano e riconoscerli non basta prevedere il",
+      "words": [
+        {
+          "start": 77.61,
+          "end": 78.01,
+          "word": " durate"
+        },
+        {
+          "start": 78.01,
+          "end": 78.59,
+          "word": " intensità"
+        },
+        {
+          "start": 78.59,
+          "end": 79.15,
+          "word": " cambiano"
+        },
+        {
+          "start": 79.15,
+          "end": 79.41,
+          "word": " e"
+        },
+        {
+          "start": 79.41,
+          "end": 80.17,
+          "word": " riconoscerli"
+        },
+        {
+          "start": 80.17,
+          "end": 80.45,
+          "word": " non"
+        },
+        {
+          "start": 80.45,
+          "end": 80.93,
+          "word": " basta"
+        },
+        {
+          "start": 80.93,
+          "end": 81.37,
+          "word": " prevedere"
+        },
+        {
+          "start": 81.37,
+          "end": 81.53,
+          "word": " il"
+        }
+      ]
+    },
+    {
+      "start": 81.53,
+      "end": 81.85,
+      "text": "futuro.",
+      "words": [
+        {
+          "start": 81.53,
+          "end": 81.85,
+          "word": " futuro."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "variants": {
+  "V1_ffmpeg": {
+   "denoise": "afftdn",
+   "eq": {
+    "mud": -3.0,
+    "presence": 4.5,
+    "air": 2.0
+   },
+   "lev": {
+    "strength": 0.85,
+    "up": 12,
+    "down": 8
+   },
+   "gate": 24.0
+  },
+  "V2_dfn": {
+   "denoise": "dfn",
+   "eq": {
+    "mud": -3.0,
+    "presence": 4.5,
+    "air": 2.0
+   },
+   "lev": {
+    "strength": 0.85,
+    "up": 12,
+    "down": 8
+   },
+   "gate": 24.0
+  },
+  "V3_dfn_leggero": {
+   "denoise": "dfn_light",
+   "eq": {
+    "mud": -3.0,
+    "presence": 4.5,
+    "air": 2.0
+   },
+   "lev": {
+    "strength": 0.85,
+    "up": 12,
+    "down": 8
+   },
+   "gate": 18.0
+  },
+  "V4_dfn_deciso": {
+   "denoise": "dfn",
+   "eq": {
+    "mud": -4.5,
+    "presence": 7.0,
+    "air": 3.0
+   },
+   "lev": {
+    "strength": 0.95,
+    "up": 14,
+    "down": 10
+   },
+   "gate": 32.0
+  }
+ },
+ "auphonic_rate_fix": null,
+ "auphonic_allineamento": null,
+ "misure": {
+  "Originale": {
+   "durata_s": 231.76,
+   "lufs": -15.8,
+   "lra": 6.3,
+   "true_peak_dbfs": -0.5,
+   "parlato_dbfs": -20.6,
+   "rumore_pause_dbfs": -52.6,
+   "snr_db": 32.0,
+   "presenza_su_corpo_db": -9.0,
+   "aria_su_corpo_db": -10.6,
+   "variazione_3s_lu": 1.98
+  },
+  "V4_dfn_deciso": {
+   "durata_s": 231.76,
+   "lufs": -15.2,
+   "lra": 2.8,
+   "true_peak_dbfs": -0.9,
+   "parlato_dbfs": -17.2,
+   "rumore_pause_dbfs": -65.5,
+   "snr_db": 48.3,
+   "presenza_su_corpo_db": -2.4,
+   "aria_su_corpo_db": -10.6,
+   "variazione_3s_lu": 0.69
+  }
+ }
+}

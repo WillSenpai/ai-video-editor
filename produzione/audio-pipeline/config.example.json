@@ -1,0 +1,9 @@
+{
+  "video": "input/film-voce-musica.mp4",
+  "cues": "input/cues.json",
+  "libraries": ["sounds"],
+  "queries": [],
+  "licenses": "cc0,by",
+  "output": "runs",
+  "threads": 2
+}

@@ -1,0 +1,54 @@
+{
+ "titolo": {
+  "x": 27,
+  "y": 96,
+  "w": 376,
+  "h": 72,
+  "t": "Paga a rate mensili con il finanziamento flessibile."
+ },
+ "smartline": {
+  "x": 27,
+  "y": 182,
+  "w": 376,
+  "h": 126,
+  "t": "Il finanziamento flessibile prevede Smart Line Nota ①, la linea di credito offerta da Find"
+ },
+ "esplora": {
+  "x": 77,
+  "y": 336,
+  "w": 276,
+  "h": 20,
+  "t": "Esplora le opzioni di finanziamento"
+ },
+ "_altezza": 18319,
+ "_clip": {
+  "y0": 0,
+  "h": 932
+ },
+ "parole": {
+  "esplora": [
+   {
+    "x": 77,
+    "y": 336,
+    "w": 265,
+    "h": 20
+   }
+  ],
+  "smartline": [
+   {
+    "x": 208,
+    "y": 10842,
+    "w": 69,
+    "h": 16
+   }
+  ],
+  "findomestic": [
+   {
+    "x": 16,
+    "y": 13239,
+    "w": 125,
+    "h": 14
+   }
+  ]
+ }
+}

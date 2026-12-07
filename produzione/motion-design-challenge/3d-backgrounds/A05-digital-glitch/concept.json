@@ -1,0 +1,61 @@
+{
+  "id": "A05",
+  "titolo": "Digital Glitch Dimension",
+  "motore": "HyperFrames + Three.js r187 (InstancedMesh + shader di post su render target)",
+  "durata_s": 7,
+  "palette": {
+    "rosso": "#ff2a3d",
+    "verde": "#b6ff2e",
+    "blu": "#2440ff",
+    "viola": "#8a2bff",
+    "fondo": "#06050a"
+  },
+  "composizione": "Un monolite di voxel metallici con tessere luminose in palette, su griglia prospettica viola; camera in orbita lenta dal basso. Fondale di 22 lame di luce verticali in palette e alone viola morbido (profondità), che pulsano con i glitch.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "il monolite si presenta; primo glitch breve a 0,5 s"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.4,
+      "cosa": "glitch sempre più forti su una griglia ritmica (1,22 · 1,62 · 2,3 · 2,72 · 3,18 s): righe di voxel che slittano, bande, separazione RGB"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.8,
+      "cosa": "frammentazione totale: i voxel esplodono ruotando, pixel sort e macroblocchi"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.8,
+      "a": 7,
+      "cosa": "ricostruzione (power3.inOut sfalsato per voxel), immagine pulita, ultimo guizzo a 6,55 s"
+    }
+  ],
+  "tecniche": [
+    "InstancedMesh di voxel con ritardo per elemento",
+    "shader di post: spostamento a bande, macroblocchi, separazione RGB, pixel sort per colonne, blocchi tinti, scanline",
+    "glitch temporizzati su griglia ritmica (gaussiane)",
+    "scossa di camera proporzionale al glitch"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.65,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 7,
+      "originalita": 7,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 7
+    },
+    "nota": "v1.1: fondale di lame di luce e alone danno profondità; il monolite resta semplice."
+  }
+}

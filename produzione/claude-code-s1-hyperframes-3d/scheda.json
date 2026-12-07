@@ -1,0 +1,361 @@
+{
+  "revision": "claude-code-s1-hyperframes",
+  "width": 540,
+  "height": 960,
+  "scenes": [
+    {
+      "id": "S1",
+      "start_ms": 0,
+      "end_ms": 9230,
+      "family": "tipografia",
+      "objective": "Aprire con la domanda, dissolvere il logo sul «dipende» e passare alla domanda successiva.",
+      "composition": "Titolo in alto, logo 3D al centro, domanda a blocchi sotto il logo, caption in basso; sfondo a campi, fluidi, forme e filtro.",
+      "acceptance": "Ogni parola entra sul proprio cue, i testi restano nell'area sicura e leggibili sul fondo del momento.",
+      "cues": [
+        {
+          "id": "S1-C01",
+          "text": "Claude",
+          "start_ms": 120,
+          "end_ms": 310,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C02",
+          "text": "Code",
+          "start_ms": 310,
+          "end_ms": 650,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C03",
+          "text": "È",
+          "start_ms": 650,
+          "end_ms": 830,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C04",
+          "text": "davvero",
+          "start_ms": 830,
+          "end_ms": 1130,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C05",
+          "text": "la",
+          "start_ms": 1130,
+          "end_ms": 1290,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C06",
+          "text": "migliore",
+          "start_ms": 1290,
+          "end_ms": 1570,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C07",
+          "text": "IA?",
+          "start_ms": 1570,
+          "end_ms": 2730,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C08",
+          "text": "Dipende",
+          "start_ms": 3590,
+          "end_ms": 3970,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C09",
+          "text": "da cosa",
+          "start_ms": 3970,
+          "end_ms": 4170,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C10",
+          "text": "devi",
+          "start_ms": 4170,
+          "end_ms": 4390,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C11",
+          "text": "farci.",
+          "start_ms": 4390,
+          "end_ms": 4930,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C12",
+          "text": "Perché interessa",
+          "start_ms": 5550,
+          "end_ms": 5830,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C13",
+          "text": "a tante",
+          "start_ms": 6290,
+          "end_ms": 6630,
+          "source": "estimated"
+        },
+        {
+          "id": "S1-C14",
+          "text": "persone?",
+          "start_ms": 6630,
+          "end_ms": 6990,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "S1-E01",
+          "cue": "S1-C01",
+          "technique": "rivelazione",
+          "target": "Claude",
+          "start_ms": 120,
+          "end_ms": 420
+        },
+        {
+          "id": "S1-E02",
+          "cue": "S1-C02",
+          "technique": "rivelazione",
+          "target": "Code",
+          "start_ms": 310,
+          "end_ms": 610
+        },
+        {
+          "id": "S1-E03",
+          "cue": "S1-C03",
+          "technique": "rivelazione",
+          "target": "È",
+          "start_ms": 650,
+          "end_ms": 950
+        },
+        {
+          "id": "S1-E04",
+          "cue": "S1-C04",
+          "technique": "rivelazione",
+          "target": "davvero",
+          "start_ms": 830,
+          "end_ms": 1130
+        },
+        {
+          "id": "S1-E05",
+          "cue": "S1-C05",
+          "technique": "rivelazione",
+          "target": "la",
+          "start_ms": 1130,
+          "end_ms": 1430
+        },
+        {
+          "id": "S1-E06",
+          "cue": "S1-C06",
+          "technique": "rivelazione",
+          "target": "migliore",
+          "start_ms": 1290,
+          "end_ms": 1590
+        },
+        {
+          "id": "S1-E06s",
+          "cue": "S1-C06",
+          "technique": "enfasi",
+          "target": "migliore",
+          "start_ms": 280,
+          "end_ms": 560,
+          "sync_reason": "Cambio di font, colore e dimensione sul passaggio di significato, dopo l'ingresso della parola."
+        },
+        {
+          "id": "S1-E07",
+          "cue": "S1-C07",
+          "technique": "rivelazione",
+          "target": "IA?",
+          "start_ms": 1570,
+          "end_ms": 1870
+        },
+        {
+          "id": "S1-E07s",
+          "cue": "S1-C07",
+          "technique": "enfasi",
+          "target": "IA?",
+          "start_ms": 520,
+          "end_ms": 800,
+          "sync_reason": "Cambio di font, colore e dimensione sul passaggio di significato, dopo l'ingresso della parola."
+        },
+        {
+          "id": "S1-E08",
+          "cue": "S1-C08",
+          "technique": "rivelazione",
+          "target": "Dipende",
+          "start_ms": 3590,
+          "end_ms": 3890
+        },
+        {
+          "id": "S1-E08s",
+          "cue": "S1-C08",
+          "technique": "enfasi",
+          "target": "Dipende",
+          "start_ms": 380,
+          "end_ms": 660,
+          "sync_reason": "Cambio di font, colore e dimensione sul passaggio di significato, dopo l'ingresso della parola."
+        },
+        {
+          "id": "S1-E09",
+          "cue": "S1-C09",
+          "technique": "rivelazione",
+          "target": "da cosa",
+          "start_ms": 3970,
+          "end_ms": 4270
+        },
+        {
+          "id": "S1-E10",
+          "cue": "S1-C10",
+          "technique": "rivelazione",
+          "target": "devi",
+          "start_ms": 4170,
+          "end_ms": 4470
+        },
+        {
+          "id": "S1-E11",
+          "cue": "S1-C11",
+          "technique": "rivelazione",
+          "target": "farci.",
+          "start_ms": 4390,
+          "end_ms": 4690
+        },
+        {
+          "id": "S1-E11s",
+          "cue": "S1-C11",
+          "technique": "enfasi",
+          "target": "farci.",
+          "start_ms": 310,
+          "end_ms": 590,
+          "sync_reason": "Cambio di font, colore e dimensione sul passaggio di significato, dopo l'ingresso della parola."
+        },
+        {
+          "id": "S1-E12",
+          "cue": "S1-C12",
+          "technique": "rivelazione",
+          "target": "Perché interessa",
+          "start_ms": 5550,
+          "end_ms": 5850
+        },
+        {
+          "id": "S1-E13",
+          "cue": "S1-C13",
+          "technique": "rivelazione",
+          "target": "a tante",
+          "start_ms": 6290,
+          "end_ms": 6590
+        },
+        {
+          "id": "S1-E14",
+          "cue": "S1-C14",
+          "technique": "rivelazione",
+          "target": "persone?",
+          "start_ms": 6630,
+          "end_ms": 6930
+        },
+        {
+          "id": "S1-E14s",
+          "cue": "S1-C14",
+          "technique": "enfasi",
+          "target": "persone?",
+          "start_ms": 360,
+          "end_ms": 640,
+          "sync_reason": "Cambio di font, colore e dimensione sul passaggio di significato, dopo l'ingresso della parola."
+        }
+      ],
+      "text": [
+        {
+          "id": "S1-T01",
+          "text": "Claude",
+          "start_ms": 120,
+          "end_ms": 3315
+        },
+        {
+          "id": "S1-T02",
+          "text": "Code",
+          "start_ms": 310,
+          "end_ms": 3355
+        },
+        {
+          "id": "S1-T03",
+          "text": "È",
+          "start_ms": 650,
+          "end_ms": 3315
+        },
+        {
+          "id": "S1-T04",
+          "text": "davvero",
+          "start_ms": 830,
+          "end_ms": 3355
+        },
+        {
+          "id": "S1-T05",
+          "text": "la",
+          "start_ms": 1130,
+          "end_ms": 3395
+        },
+        {
+          "id": "S1-T06",
+          "text": "migliore",
+          "start_ms": 1290,
+          "end_ms": 3435
+        },
+        {
+          "id": "S1-T07",
+          "text": "IA?",
+          "start_ms": 1570,
+          "end_ms": 3475
+        },
+        {
+          "id": "S1-T08",
+          "text": "Dipende",
+          "start_ms": 3590,
+          "end_ms": 5250
+        },
+        {
+          "id": "S1-T09",
+          "text": "da cosa",
+          "start_ms": 3970,
+          "end_ms": 5250
+        },
+        {
+          "id": "S1-T10",
+          "text": "devi",
+          "start_ms": 4170,
+          "end_ms": 5290
+        },
+        {
+          "id": "S1-T11",
+          "text": "farci.",
+          "start_ms": 4390,
+          "end_ms": 5330
+        },
+        {
+          "id": "S1-T12",
+          "text": "Perché interessa",
+          "start_ms": 5550,
+          "end_ms": 8155
+        },
+        {
+          "id": "S1-T13",
+          "text": "a tante",
+          "start_ms": 6290,
+          "end_ms": 8195
+        },
+        {
+          "id": "S1-T14",
+          "text": "persone?",
+          "start_ms": 6630,
+          "end_ms": 8235
+        }
+      ]
+    }
+  ]
+}

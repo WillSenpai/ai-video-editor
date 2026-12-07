@@ -1,0 +1,71 @@
+{
+  "id": "C07",
+  "titolo": "Plastilina Milano",
+  "combinazione": "Memphis × 3D Clay",
+  "motore": "Blender 4.4 Cycles (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "rosa": "#ff7eb3",
+    "giallo": "#ffd23f",
+    "blu": "#3a6bff",
+    "verde": "#32c48d",
+    "arancio": "#ff8a3d",
+    "viola": "#8a5cff",
+    "azzurro": "#7fd6ff",
+    "nero": "#1d1630",
+    "fondo": "#ffe9d6"
+  },
+  "composizione": "Studio pesca a pois viola (fondale curvo); al centro lo squiggle rosa sospeso, attorno a terra le forme Memphis in plastilina; vista tre quarti dall'alto con profondità di campo leggera.",
+  "elementi": {
+    "principale": "squiggle di plastilina rosa che si contorce",
+    "secondari": [
+      "sfera blu",
+      "prisma triangolare verde",
+      "anello arancio",
+      "pillola viola",
+      "cilindro a righe azzurro e nero",
+      "zigzag giallo",
+      "sette puntini neri in orbita",
+      "studio a pois"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.2,
+      "cosa": "lo squiggle si srotola, le forme cadono una dopo l'altra (0,12 s) con rimbalzo e squash"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.5,
+      "cosa": "lo squiggle ondeggia (onda che corre lungo il tubo), lo zigzag scorre, le forme ruotano piano, i puntini orbitano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 4.6,
+      "cosa": "le forme saltano ad arco e si scambiano di posto in sequenza, con squash a molla all'atterraggio; lo squiggle si inarca"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7.0,
+      "cosa": "assestamento smorzato, la camera si stabilizza"
+    }
+  ],
+  "tecniche": [
+    "plastilina: Principled ruvido + sottosuperficie + sheen + bump a impronta (wave distorta + rumore)",
+    "tubo procedurale su percorso animato (coordinate aggiornate in place)",
+    "salto parabolico + molla smorzata",
+    "studio a pois con Voronoi",
+    "righe procedurali sul cilindro"
+  ],
+  "animazione_possibile": "ogni forma è un oggetto separato con posizione, scala e rotazione proprie; squiggle e zigzag sono tubi a percorso parametrico",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "plastilina con impronte credibile in Cycles; meno elementi secondari rispetto agli altri"
+  }
+}

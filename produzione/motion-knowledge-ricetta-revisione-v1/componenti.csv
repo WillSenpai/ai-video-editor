@@ -1,0 +1,8 @@
+id,scena,tipo,file_o_fonte,inizio,fine,fotogrammi,livello,azione,parola_collegata
+C0,S1,sfondo,"recipe.background #0b0909",00:00.000,00:02.667,0-79,0,"campo pieno fermo per tutta la durata","—"
+C1,S1,testo a schermo,"masked-text-reveal v1.0.1 · Arial Black 170 px #f4efe6 · centro y −110 px",00:00.000,00:00.800,0-23,1,"entrata: sale dal basso dietro una maschera ferma, 110%→0, expo.out, opacità 0→1 in 15 f","nessuna voce (test tecnico)"
+C1,S1,testo a schermo,"idem",00:00.800,00:02.133,24-63,1,"permanenza ferma (1,33 s)","—"
+C1,S1,testo a schermo,"idem",00:02.133,00:02.600,64-77,1,"uscita: verso l alto dietro la maschera, 0→−110%, power3.in, 14 f; invisibile da f77","—"
+C2,S1,testo a schermo,"character-stagger v1.0.0 · Arial Black 170 px #d97757 · centro y +110 px",00:00.333,00:01.067,10-31,2,"entrata lettera per lettera (6 lettere, stagger 2 f), 60%→0, power4.out","—"
+C2,S1,testo a schermo,"idem",00:01.067,00:02.067,32-61,2,"permanenza ferma (1,0 s)","—"
+C2,S1,testo a schermo,"idem",00:02.067,00:02.533,62-75,2,"uscita lettera per lettera verso l alto, stagger 1 f, power3.in; invisibile da f75","—"

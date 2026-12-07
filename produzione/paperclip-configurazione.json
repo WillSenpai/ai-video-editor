@@ -1,0 +1,44 @@
+{
+  "company_id": "25ba55d9-1e63-4b9e-a0c2-586f16581337",
+  "project_id": "8cafb010-4567-4b8b-8f72-76d7e3e47897",
+  "agents": [
+    {
+      "name": "Revisione qualità",
+      "instructions_updated": true,
+      "automatic_runs": false
+    },
+    {
+      "name": "Regista video",
+      "instructions_updated": true,
+      "automatic_runs": false
+    },
+    {
+      "name": "Ricerca e copy",
+      "instructions_updated": true,
+      "automatic_runs": false
+    },
+    {
+      "name": "Animazione",
+      "instructions_updated": true,
+      "automatic_runs": false
+    },
+    {
+      "name": "Montaggio",
+      "instructions_updated": true,
+      "automatic_runs": false
+    },
+    {
+      "name": "Audio e voce",
+      "instructions_updated": true,
+      "automatic_runs": false
+    }
+  ],
+  "backup": "/mnt/c/Users/William Casotto/AI Video Editor/produzione/paperclip-backup-20261113-205509",
+  "runs_dispatched": 0,
+  "url": "http://127.0.0.1:3101/",
+  "launcher": "C:/Users/William Casotto/Desktop/Paperclip.lnk",
+  "manual_start_verified": true,
+  "start_from_stopped_service_verified": true,
+  "video_export_authorized": false,
+  "project_export_authorized": false
+}

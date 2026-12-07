@@ -1,0 +1,2208 @@
+[
+ {
+  "id": "c0",
+  "testo": "IMMAGINA UNA COSA: È LA FINE DEL 2028.",
+  "words": [
+   {
+    "t": "IMMAGINA",
+    "k": false,
+    "start": 0.06,
+    "end": 0.45
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 0.45,
+    "end": 0.62
+   },
+   {
+    "t": "COSA:",
+    "k": false,
+    "start": 0.62,
+    "end": 0.96
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 0.96,
+    "end": 1.01
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 1.01,
+    "end": 1.12
+   },
+   {
+    "t": "FINE",
+    "k": false,
+    "start": 1.12,
+    "end": 1.37
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 1.37,
+    "end": 1.52
+   },
+   {
+    "t": "2028.",
+    "k": true,
+    "start": 1.52,
+    "end": 2.4
+   }
+  ],
+  "start": 0,
+  "end": 2.28
+ },
+ {
+  "id": "c1",
+  "testo": "STAI PAGANDO LA VENTIQUATTRESIMA",
+  "words": [
+   {
+    "t": "STAI",
+    "k": false,
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "t": "PAGANDO",
+    "k": false,
+    "start": 2.66,
+    "end": 3.11
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 3.11,
+    "end": 3.24
+   },
+   {
+    "t": "VENTIQUATTRESIMA",
+    "k": false,
+    "start": 3.24,
+    "end": 3.95
+   }
+  ],
+  "start": 2.28,
+  "end": 3.83
+ },
+ {
+  "id": "c2",
+  "testo": "E ULTIMA RATA DEL TUO IPHONE 18 PRO MAX.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 3.95,
+    "end": 4.01
+   },
+   {
+    "t": "ULTIMA",
+    "k": true,
+    "start": 4.01,
+    "end": 4.42
+   },
+   {
+    "t": "RATA",
+    "k": false,
+    "start": 4.42,
+    "end": 4.64
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 4.64,
+    "end": 4.83
+   },
+   {
+    "t": "TUO",
+    "k": false,
+    "start": 4.83,
+    "end": 5.08
+   },
+   {
+    "t": "IPHONE",
+    "k": false,
+    "start": 5.08,
+    "end": 5.28
+   },
+   {
+    "t": "18",
+    "k": false,
+    "start": 5.28,
+    "end": 5.77
+   },
+   {
+    "t": "PRO",
+    "k": false,
+    "start": 5.77,
+    "end": 5.96
+   },
+   {
+    "t": "MAX.",
+    "k": false,
+    "start": 5.96,
+    "end": 6.2
+   }
+  ],
+  "start": 3.83,
+  "end": 6.08
+ },
+ {
+  "id": "c3",
+  "testo": "E NEL FRATTEMPO, SE APPLE TIENE IL RITMO",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 6.2,
+    "end": 6.26
+   },
+   {
+    "t": "NEL",
+    "k": false,
+    "start": 6.26,
+    "end": 6.46
+   },
+   {
+    "t": "FRATTEMPO,",
+    "k": false,
+    "start": 6.46,
+    "end": 7.18
+   },
+   {
+    "t": "SE",
+    "k": false,
+    "start": 7.18,
+    "end": 7.32
+   },
+   {
+    "t": "APPLE",
+    "k": false,
+    "start": 7.32,
+    "end": 7.65
+   },
+   {
+    "t": "TIENE",
+    "k": false,
+    "start": 7.65,
+    "end": 7.99
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 7.99,
+    "end": 8.12
+   },
+   {
+    "t": "RITMO",
+    "k": false,
+    "start": 8.12,
+    "end": 8.45
+   }
+  ],
+  "start": 6.08,
+  "end": 8.33
+ },
+ {
+  "id": "c4",
+  "testo": "DI UN MODELLO ALL'ANNO, SONO GIÀ USCITI",
+  "words": [
+   {
+    "t": "DI",
+    "k": false,
+    "start": 8.45,
+    "end": 8.6
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 8.6,
+    "end": 8.71
+   },
+   {
+    "t": "MODELLO",
+    "k": false,
+    "start": 8.71,
+    "end": 9.18
+   },
+   {
+    "t": "ALL'ANNO,",
+    "k": false,
+    "start": 9.18,
+    "end": 9.88
+   },
+   {
+    "t": "SONO",
+    "k": false,
+    "start": 9.88,
+    "end": 10.11
+   },
+   {
+    "t": "GIÀ",
+    "k": false,
+    "start": 10.11,
+    "end": 10.31
+   },
+   {
+    "t": "USCITI",
+    "k": false,
+    "start": 10.31,
+    "end": 10.7
+   }
+  ],
+  "start": 8.33,
+  "end": 10.58
+ },
+ {
+  "id": "c5",
+  "testo": "L'IPHONE 19 E IL 20.",
+  "words": [
+   {
+    "t": "L'IPHONE",
+    "k": false,
+    "start": 10.7,
+    "end": 11.22
+   },
+   {
+    "t": "19",
+    "k": true,
+    "start": 11.22,
+    "end": 11.66
+   },
+   {
+    "t": "E",
+    "k": false,
+    "start": 11.66,
+    "end": 11.69
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 11.69,
+    "end": 11.84
+   },
+   {
+    "t": "20.",
+    "k": true,
+    "start": 11.84,
+    "end": 12.44
+   }
+  ],
+  "start": 10.58,
+  "end": 12.52
+ },
+ {
+  "id": "c6",
+  "testo": "COME CI SEI ARRIVATO A QUESTO PUNTO?",
+  "words": [
+   {
+    "t": "COME",
+    "k": false,
+    "start": 12.7,
+    "end": 12.74
+   },
+   {
+    "t": "CI",
+    "k": false,
+    "start": 12.74,
+    "end": 12.75
+   },
+   {
+    "t": "SEI",
+    "k": false,
+    "start": 12.75,
+    "end": 12.89
+   },
+   {
+    "t": "ARRIVATO",
+    "k": true,
+    "start": 12.89,
+    "end": 13.29
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 13.29,
+    "end": 13.34
+   },
+   {
+    "t": "QUESTO",
+    "k": false,
+    "start": 13.34,
+    "end": 13.64
+   },
+   {
+    "t": "PUNTO?",
+    "k": false,
+    "start": 13.64,
+    "end": 14.06
+   }
+  ],
+  "start": 12.52,
+  "end": 14.12
+ },
+ {
+  "id": "c7",
+  "testo": "CON UNA RIGA SCRITTA IN GRANDE SUL SITO APPLE",
+  "words": [
+   {
+    "t": "CON",
+    "k": false,
+    "start": 14.24,
+    "end": 14.3
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 14.3,
+    "end": 14.42
+   },
+   {
+    "t": "RIGA",
+    "k": false,
+    "start": 14.42,
+    "end": 14.66
+   },
+   {
+    "t": "SCRITTA",
+    "k": false,
+    "start": 14.66,
+    "end": 15.08
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 15.08,
+    "end": 15.21
+   },
+   {
+    "t": "GRANDE",
+    "k": true,
+    "start": 15.21,
+    "end": 15.61
+   },
+   {
+    "t": "SUL",
+    "k": false,
+    "start": 15.61,
+    "end": 15.76
+   },
+   {
+    "t": "SITO",
+    "k": false,
+    "start": 15.76,
+    "end": 16
+   },
+   {
+    "t": "APPLE",
+    "k": false,
+    "start": 16,
+    "end": 16.31
+   }
+  ],
+  "start": 14.12,
+  "end": 16.19
+ },
+ {
+  "id": "c8",
+  "testo": "E DUE RIGHE SCRITTE IN PICCOLO.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 16.31,
+    "end": 16.37
+   },
+   {
+    "t": "DUE",
+    "k": false,
+    "start": 16.37,
+    "end": 16.55
+   },
+   {
+    "t": "RIGHE",
+    "k": false,
+    "start": 16.55,
+    "end": 16.85
+   },
+   {
+    "t": "SCRITTE",
+    "k": false,
+    "start": 16.85,
+    "end": 17.27
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 17.27,
+    "end": 17.4
+   },
+   {
+    "t": "PICCOLO.",
+    "k": true,
+    "start": 17.4,
+    "end": 17.96
+   }
+  ],
+  "start": 16.19,
+  "end": 18.04
+ },
+ {
+  "id": "c9",
+  "testo": "IO QUESTE RIGHE LE HO LETTE TUTTE,",
+  "words": [
+   {
+    "t": "IO",
+    "k": false,
+    "start": 18.22,
+    "end": 18.28
+   },
+   {
+    "t": "QUESTE",
+    "k": false,
+    "start": 18.28,
+    "end": 18.39
+   },
+   {
+    "t": "RIGHE",
+    "k": false,
+    "start": 18.39,
+    "end": 18.65
+   },
+   {
+    "t": "LE",
+    "k": false,
+    "start": 18.65,
+    "end": 18.76
+   },
+   {
+    "t": "HO",
+    "k": false,
+    "start": 18.76,
+    "end": 18.88
+   },
+   {
+    "t": "LETTE",
+    "k": false,
+    "start": 18.88,
+    "end": 19.13
+   },
+   {
+    "t": "TUTTE,",
+    "k": false,
+    "start": 19.13,
+    "end": 19.4
+   }
+  ],
+  "start": 18.04,
+  "end": 19.28
+ },
+ {
+  "id": "c10",
+  "testo": "METTENDOCI DAVVERO UN IPHONE NEL CARRELLO.",
+  "words": [
+   {
+    "t": "METTENDOCI",
+    "k": false,
+    "start": 19.4,
+    "end": 19.92
+   },
+   {
+    "t": "DAVVERO",
+    "k": false,
+    "start": 19.92,
+    "end": 20.29
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 20.29,
+    "end": 20.4
+   },
+   {
+    "t": "IPHONE",
+    "k": false,
+    "start": 20.4,
+    "end": 20.72
+   },
+   {
+    "t": "NEL",
+    "k": false,
+    "start": 20.72,
+    "end": 20.88
+   },
+   {
+    "t": "CARRELLO.",
+    "k": true,
+    "start": 20.88,
+    "end": 21.58
+   }
+  ],
+  "start": 19.28,
+  "end": 21.66
+ },
+ {
+  "id": "c11",
+  "testo": "LA RIGA GRANDE DICE: TASSO ZERO.",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 21.78,
+    "end": 21.84
+   },
+   {
+    "t": "RIGA",
+    "k": false,
+    "start": 21.84,
+    "end": 22
+   },
+   {
+    "t": "GRANDE",
+    "k": false,
+    "start": 22,
+    "end": 22.44
+   },
+   {
+    "t": "DICE:",
+    "k": false,
+    "start": 22.44,
+    "end": 22.71
+   },
+   {
+    "t": "TASSO",
+    "k": true,
+    "start": 22.71,
+    "end": 23.06
+   },
+   {
+    "t": "ZERO.",
+    "k": true,
+    "start": 23.06,
+    "end": 23.6
+   }
+  ],
+  "start": 21.66,
+  "end": 23.68
+ },
+ {
+  "id": "c12",
+  "testo": "FACCI CASO: APRI LA PAGINA DEL PRO MAX.",
+  "words": [
+   {
+    "t": "FACCI",
+    "k": false,
+    "start": 23.8,
+    "end": 23.91
+   },
+   {
+    "t": "CASO:",
+    "k": false,
+    "start": 23.91,
+    "end": 24.29
+   },
+   {
+    "t": "APRI",
+    "k": false,
+    "start": 24.29,
+    "end": 24.54
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 24.54,
+    "end": 24.66
+   },
+   {
+    "t": "PAGINA",
+    "k": false,
+    "start": 24.66,
+    "end": 25.05
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 25.05,
+    "end": 25.24
+   },
+   {
+    "t": "PRO",
+    "k": false,
+    "start": 25.24,
+    "end": 25.45
+   },
+   {
+    "t": "MAX.",
+    "k": false,
+    "start": 25.45,
+    "end": 25.88
+   }
+  ],
+  "start": 23.68,
+  "end": 25.81
+ },
+ {
+  "id": "c13",
+  "testo": "SONO 1.639 EURO.",
+  "words": [
+   {
+    "t": "SONO",
+    "k": false,
+    "start": 25.93,
+    "end": 26.27
+   },
+   {
+    "t": "1.639",
+    "k": true,
+    "start": 26.27,
+    "end": 27.43
+   },
+   {
+    "t": "EURO.",
+    "k": false,
+    "start": 27.43,
+    "end": 28.01
+   }
+  ],
+  "start": 25.81,
+  "end": 27.89
+ },
+ {
+  "id": "c14",
+  "testo": "UN ANNO FA PARTIVA DA 1.489.",
+  "words": [
+   {
+    "t": "UN",
+    "k": false,
+    "start": 28.01,
+    "end": 28.28
+   },
+   {
+    "t": "ANNO",
+    "k": false,
+    "start": 28.28,
+    "end": 28.62
+   },
+   {
+    "t": "FA",
+    "k": false,
+    "start": 28.62,
+    "end": 28.78
+   },
+   {
+    "t": "PARTIVA",
+    "k": false,
+    "start": 28.78,
+    "end": 29.56
+   },
+   {
+    "t": "DA",
+    "k": false,
+    "start": 29.56,
+    "end": 29.65
+   },
+   {
+    "t": "1.489.",
+    "k": true,
+    "start": 29.65,
+    "end": 31
+   }
+  ],
+  "start": 27.89,
+  "end": 30.88
+ },
+ {
+  "id": "c15",
+  "testo": "SONO 150 EURO IN PIÙ.",
+  "words": [
+   {
+    "t": "SONO",
+    "k": false,
+    "start": 31,
+    "end": 31.39
+   },
+   {
+    "t": "150",
+    "k": true,
+    "start": 31.39,
+    "end": 32.65
+   },
+   {
+    "t": "EURO",
+    "k": false,
+    "start": 32.65,
+    "end": 32.66
+   },
+   {
+    "t": "IN",
+    "k": false,
+    "start": 32.66,
+    "end": 32.84
+   },
+   {
+    "t": "PIÙ.",
+    "k": false,
+    "start": 32.84,
+    "end": 33.2
+   }
+  ],
+  "start": 30.88,
+  "end": 33.28
+ },
+ {
+  "id": "c16",
+  "testo": "MA SUBITO ACCANTO C'È L'ALTRO NUMERO,",
+  "words": [
+   {
+    "t": "MA",
+    "k": false,
+    "start": 33.62,
+    "end": 33.62
+   },
+   {
+    "t": "SUBITO",
+    "k": false,
+    "start": 33.62,
+    "end": 33.86
+   },
+   {
+    "t": "ACCANTO",
+    "k": false,
+    "start": 33.86,
+    "end": 34.44
+   },
+   {
+    "t": "C'È",
+    "k": false,
+    "start": 34.44,
+    "end": 34.74
+   },
+   {
+    "t": "L'ALTRO",
+    "k": false,
+    "start": 34.74,
+    "end": 35.27
+   },
+   {
+    "t": "NUMERO,",
+    "k": false,
+    "start": 35.27,
+    "end": 36.02
+   }
+  ],
+  "start": 33.28,
+  "end": 35.9
+ },
+ {
+  "id": "c17",
+  "testo": "OVVERO 68,29 EURO AL MESE PER 24 MESI.",
+  "words": [
+   {
+    "t": "OVVERO",
+    "k": false,
+    "start": 36.02,
+    "end": 36.4
+   },
+   {
+    "t": "68,29",
+    "k": true,
+    "start": 36.4,
+    "end": 37.56
+   },
+   {
+    "t": "EURO",
+    "k": false,
+    "start": 37.56,
+    "end": 37.89
+   },
+   {
+    "t": "AL",
+    "k": false,
+    "start": 37.89,
+    "end": 38.05
+   },
+   {
+    "t": "MESE",
+    "k": false,
+    "start": 38.05,
+    "end": 38.38
+   },
+   {
+    "t": "PER",
+    "k": false,
+    "start": 38.38,
+    "end": 38.64
+   },
+   {
+    "t": "24",
+    "k": false,
+    "start": 38.64,
+    "end": 39.13
+   },
+   {
+    "t": "MESI.",
+    "k": false,
+    "start": 39.13,
+    "end": 39.82
+   }
+  ],
+  "start": 35.9,
+  "end": 39.9
+ },
+ {
+  "id": "c18",
+  "testo": "CIOÈ, IL PREZZO È SALITO, MA TU COMUNQUE",
+  "words": [
+   {
+    "t": "CIOÈ,",
+    "k": false,
+    "start": 40.28,
+    "end": 40.33
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 40.33,
+    "end": 40.34
+   },
+   {
+    "t": "PREZZO",
+    "k": false,
+    "start": 40.34,
+    "end": 40.74
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 40.74,
+    "end": 40.8
+   },
+   {
+    "t": "SALITO,",
+    "k": false,
+    "start": 40.8,
+    "end": 41.2
+   },
+   {
+    "t": "MA",
+    "k": false,
+    "start": 41.2,
+    "end": 41.4
+   },
+   {
+    "t": "TU",
+    "k": false,
+    "start": 41.4,
+    "end": 41.46
+   },
+   {
+    "t": "COMUNQUE",
+    "k": false,
+    "start": 41.46,
+    "end": 42
+   }
+  ],
+  "start": 39.9,
+  "end": 41.88
+ },
+ {
+  "id": "c19",
+  "testo": "GUARDI SOLTANTO IL NUMERO PICCOLO.",
+  "words": [
+   {
+    "t": "GUARDI",
+    "k": false,
+    "start": 42,
+    "end": 42.4
+   },
+   {
+    "t": "SOLTANTO",
+    "k": false,
+    "start": 42.4,
+    "end": 42.93
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 42.93,
+    "end": 43.06
+   },
+   {
+    "t": "NUMERO",
+    "k": true,
+    "start": 43.06,
+    "end": 43.46
+   },
+   {
+    "t": "PICCOLO.",
+    "k": true,
+    "start": 43.46,
+    "end": 44.24
+   }
+  ],
+  "start": 41.88,
+  "end": 44.32
+ },
+ {
+  "id": "c20",
+  "testo": "ALLORA, LO METTO NEL CARRELLO.",
+  "words": [
+   {
+    "t": "ALLORA,",
+    "k": false,
+    "start": 44.8,
+    "end": 44.86
+   },
+   {
+    "t": "LO",
+    "k": false,
+    "start": 44.86,
+    "end": 44.94
+   },
+   {
+    "t": "METTO",
+    "k": false,
+    "start": 44.94,
+    "end": 45.29
+   },
+   {
+    "t": "NEL",
+    "k": false,
+    "start": 45.29,
+    "end": 45.5
+   },
+   {
+    "t": "CARRELLO.",
+    "k": true,
+    "start": 45.5,
+    "end": 46.2
+   }
+  ],
+  "start": 44.32,
+  "end": 46.08
+ },
+ {
+  "id": "c21",
+  "testo": "IL SITO MI PROPONE SUBITO",
+  "words": [
+   {
+    "t": "IL",
+    "k": false,
+    "start": 46.2,
+    "end": 46.34
+   },
+   {
+    "t": "SITO",
+    "k": false,
+    "start": 46.34,
+    "end": 46.62
+   },
+   {
+    "t": "MI",
+    "k": false,
+    "start": 46.62,
+    "end": 46.76
+   },
+   {
+    "t": "PROPONE",
+    "k": false,
+    "start": 46.76,
+    "end": 47.25
+   },
+   {
+    "t": "SUBITO",
+    "k": false,
+    "start": 47.25,
+    "end": 47.67
+   }
+  ],
+  "start": 46.08,
+  "end": 47.55
+ },
+ {
+  "id": "c22",
+  "testo": "UNA CUSTODIA DA 59 EURO.",
+  "words": [
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 47.67,
+    "end": 47.87
+   },
+   {
+    "t": "CUSTODIA",
+    "k": false,
+    "start": 47.87,
+    "end": 48.48
+   },
+   {
+    "t": "DA",
+    "k": false,
+    "start": 48.48,
+    "end": 48.58
+   },
+   {
+    "t": "59",
+    "k": true,
+    "start": 48.58,
+    "end": 49
+   },
+   {
+    "t": "EURO.",
+    "k": false,
+    "start": 49,
+    "end": 49.44
+   }
+  ],
+  "start": 47.55,
+  "end": 49.32
+ },
+ {
+  "id": "c23",
+  "testo": "AGGIUNGO ANCHE QUELLA AL CARRELLO.",
+  "words": [
+   {
+    "t": "AGGIUNGO",
+    "k": false,
+    "start": 49.44,
+    "end": 49.86
+   },
+   {
+    "t": "ANCHE",
+    "k": false,
+    "start": 49.86,
+    "end": 50.13
+   },
+   {
+    "t": "QUELLA",
+    "k": false,
+    "start": 50.13,
+    "end": 50.44
+   },
+   {
+    "t": "AL",
+    "k": false,
+    "start": 50.44,
+    "end": 50.57
+   },
+   {
+    "t": "CARRELLO.",
+    "k": false,
+    "start": 50.57,
+    "end": 51.02
+   }
+  ],
+  "start": 49.32,
+  "end": 50.95
+ },
+ {
+  "id": "c24",
+  "testo": "E LA RATA DIVENTA 73,50 EURO,",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 51.07,
+    "end": 51.1
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 51.1,
+    "end": 51.26
+   },
+   {
+    "t": "RATA",
+    "k": false,
+    "start": 51.26,
+    "end": 51.58
+   },
+   {
+    "t": "DIVENTA",
+    "k": false,
+    "start": 51.58,
+    "end": 52.17
+   },
+   {
+    "t": "73,50",
+    "k": true,
+    "start": 52.17,
+    "end": 53.42
+   },
+   {
+    "t": "EURO,",
+    "k": false,
+    "start": 53.42,
+    "end": 53.66
+   }
+  ],
+  "start": 50.95,
+  "end": 53.54
+ },
+ {
+  "id": "c25",
+  "testo": "CON SCRITTO ACCANTO: INTERESSI INCLUSI.",
+  "words": [
+   {
+    "t": "CON",
+    "k": false,
+    "start": 53.66,
+    "end": 53.91
+   },
+   {
+    "t": "SCRITTO",
+    "k": false,
+    "start": 53.91,
+    "end": 54.52
+   },
+   {
+    "t": "ACCANTO:",
+    "k": false,
+    "start": 54.52,
+    "end": 55.26
+   },
+   {
+    "t": "INTERESSI",
+    "k": true,
+    "start": 55.26,
+    "end": 55.92
+   },
+   {
+    "t": "INCLUSI.",
+    "k": true,
+    "start": 55.92,
+    "end": 56.68
+   }
+  ],
+  "start": 53.54,
+  "end": 56.76
+ },
+ {
+  "id": "c26",
+  "testo": "IL TELEFONO È A TASSO ZERO.",
+  "words": [
+   {
+    "t": "IL",
+    "k": false,
+    "start": 56.88,
+    "end": 56.93
+   },
+   {
+    "t": "TELEFONO",
+    "k": false,
+    "start": 56.93,
+    "end": 57.24
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 57.24,
+    "end": 57.29
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 57.29,
+    "end": 57.34
+   },
+   {
+    "t": "TASSO",
+    "k": false,
+    "start": 57.34,
+    "end": 57.62
+   },
+   {
+    "t": "ZERO.",
+    "k": false,
+    "start": 57.62,
+    "end": 58
+   }
+  ],
+  "start": 56.76,
+  "end": 57.88
+ },
+ {
+  "id": "c27",
+  "testo": "LA CUSTODIA PERÒ NO: TAN DEL 10,83%.",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 58,
+    "end": 58.07
+   },
+   {
+    "t": "CUSTODIA",
+    "k": false,
+    "start": 58.07,
+    "end": 58.53
+   },
+   {
+    "t": "PERÒ",
+    "k": false,
+    "start": 58.53,
+    "end": 58.75
+   },
+   {
+    "t": "NO:",
+    "k": false,
+    "start": 58.75,
+    "end": 59.1
+   },
+   {
+    "t": "TAN",
+    "k": false,
+    "start": 59.24,
+    "end": 59.46
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 59.46,
+    "end": 59.67
+   },
+   {
+    "t": "10,83%.",
+    "k": true,
+    "start": 59.67,
+    "end": 60.89
+   }
+  ],
+  "start": 57.88,
+  "end": 60.77
+ },
+ {
+  "id": "c28",
+  "testo": "CIOÈ, IL TASSO ZERO VALE PER IL TELEFONO.",
+  "words": [
+   {
+    "t": "CIOÈ,",
+    "k": false,
+    "start": 60.89,
+    "end": 61.17
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 61.17,
+    "end": 61.31
+   },
+   {
+    "t": "TASSO",
+    "k": false,
+    "start": 61.31,
+    "end": 61.66
+   },
+   {
+    "t": "ZERO",
+    "k": false,
+    "start": 61.66,
+    "end": 61.98
+   },
+   {
+    "t": "VALE",
+    "k": false,
+    "start": 61.98,
+    "end": 62.24
+   },
+   {
+    "t": "PER",
+    "k": false,
+    "start": 62.24,
+    "end": 62.45
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 62.45,
+    "end": 62.59
+   },
+   {
+    "t": "TELEFONO.",
+    "k": false,
+    "start": 62.59,
+    "end": 63.48
+   }
+  ],
+  "start": 60.77,
+  "end": 63.5
+ },
+ {
+  "id": "c29",
+  "testo": "QUELLO CHE CI METTI INTORNO",
+  "words": [
+   {
+    "t": "QUELLO",
+    "k": false,
+    "start": 63.62,
+    "end": 63.82
+   },
+   {
+    "t": "CHE",
+    "k": false,
+    "start": 63.82,
+    "end": 63.99
+   },
+   {
+    "t": "CI",
+    "k": false,
+    "start": 63.99,
+    "end": 64.1
+   },
+   {
+    "t": "METTI",
+    "k": false,
+    "start": 64.1,
+    "end": 64.38
+   },
+   {
+    "t": "INTORNO",
+    "k": false,
+    "start": 64.38,
+    "end": 64.77
+   }
+  ],
+  "start": 63.5,
+  "end": 64.65
+ },
+ {
+  "id": "c30",
+  "testo": "LO PAGHI CON TANTO DI INTERESSI.",
+  "words": [
+   {
+    "t": "LO",
+    "k": false,
+    "start": 64.77,
+    "end": 64.88
+   },
+   {
+    "t": "PAGHI",
+    "k": false,
+    "start": 64.88,
+    "end": 65.16
+   },
+   {
+    "t": "CON",
+    "k": false,
+    "start": 65.16,
+    "end": 65.33
+   },
+   {
+    "t": "TANTO",
+    "k": false,
+    "start": 65.33,
+    "end": 65.61
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 65.61,
+    "end": 65.72
+   },
+   {
+    "t": "INTERESSI.",
+    "k": true,
+    "start": 65.72,
+    "end": 66.44
+   }
+  ],
+  "start": 64.65,
+  "end": 66.52
+ },
+ {
+  "id": "c31",
+  "testo": "ORA LE DUE RIGHE PICCOLE,",
+  "words": [
+   {
+    "t": "ORA",
+    "k": false,
+    "start": 66.64,
+    "end": 66.7
+   },
+   {
+    "t": "LE",
+    "k": false,
+    "start": 66.7,
+    "end": 66.74
+   },
+   {
+    "t": "DUE",
+    "k": false,
+    "start": 66.74,
+    "end": 66.92
+   },
+   {
+    "t": "RIGHE",
+    "k": false,
+    "start": 66.92,
+    "end": 67.22
+   },
+   {
+    "t": "PICCOLE,",
+    "k": true,
+    "start": 67.22,
+    "end": 67.77
+   }
+  ],
+  "start": 66.52,
+  "end": 67.65
+ },
+ {
+  "id": "c32",
+  "testo": "IN FONDO AL CARRELLO.",
+  "words": [
+   {
+    "t": "IN",
+    "k": false,
+    "start": 67.77,
+    "end": 67.89
+   },
+   {
+    "t": "FONDO",
+    "k": false,
+    "start": 67.89,
+    "end": 68.2
+   },
+   {
+    "t": "AL",
+    "k": false,
+    "start": 68.2,
+    "end": 68.32
+   },
+   {
+    "t": "CARRELLO.",
+    "k": false,
+    "start": 68.32,
+    "end": 69.08
+   }
+  ],
+  "start": 67.65,
+  "end": 69.16
+ },
+ {
+  "id": "c33",
+  "testo": "LA PRIMA: QUESTE OFFERTE SONO",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 69.4,
+    "end": 69.46
+   },
+   {
+    "t": "PRIMA:",
+    "k": false,
+    "start": 69.46,
+    "end": 69.67
+   },
+   {
+    "t": "QUESTE",
+    "k": false,
+    "start": 69.67,
+    "end": 70.09
+   },
+   {
+    "t": "OFFERTE",
+    "k": false,
+    "start": 70.09,
+    "end": 70.56
+   },
+   {
+    "t": "SONO",
+    "k": false,
+    "start": 70.56,
+    "end": 70.83
+   }
+  ],
+  "start": 69.16,
+  "end": 70.71
+ },
+ {
+  "id": "c34",
+  "testo": "PER I TUOI ACQUISTI CON SMART LINE.",
+  "words": [
+   {
+    "t": "PER",
+    "k": false,
+    "start": 70.83,
+    "end": 71.05
+   },
+   {
+    "t": "I",
+    "k": false,
+    "start": 71.05,
+    "end": 71.09
+   },
+   {
+    "t": "TUOI",
+    "k": false,
+    "start": 71.09,
+    "end": 71.34
+   },
+   {
+    "t": "ACQUISTI",
+    "k": false,
+    "start": 71.34,
+    "end": 71.89
+   },
+   {
+    "t": "CON",
+    "k": false,
+    "start": 71.89,
+    "end": 72.09
+   },
+   {
+    "t": "SMART",
+    "k": true,
+    "start": 72.09,
+    "end": 72.535
+   },
+   {
+    "t": "LINE.",
+    "k": true,
+    "start": 72.535,
+    "end": 72.98
+   }
+  ],
+  "start": 70.71,
+  "end": 72.91
+ },
+ {
+  "id": "c35",
+  "testo": "È UNA LINEA DI CREDITO",
+  "words": [
+   {
+    "t": "È",
+    "k": false,
+    "start": 73.03,
+    "end": 73.04
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 73.04,
+    "end": 73.22
+   },
+   {
+    "t": "LINEA",
+    "k": false,
+    "start": 73.22,
+    "end": 73.52
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 73.52,
+    "end": 73.64
+   },
+   {
+    "t": "CREDITO",
+    "k": false,
+    "start": 73.64,
+    "end": 74.1
+   }
+  ],
+  "start": 72.91,
+  "end": 73.98
+ },
+ {
+  "id": "c36",
+  "testo": "DI FINDOMESTIC A TEMPO INDETERMINATO,",
+  "words": [
+   {
+    "t": "DI",
+    "k": false,
+    "start": 74.1,
+    "end": 74.18
+   },
+   {
+    "t": "FINDOMESTIC",
+    "k": false,
+    "start": 74.18,
+    "end": 74.9
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 74.9,
+    "end": 74.96
+   },
+   {
+    "t": "TEMPO",
+    "k": false,
+    "start": 74.96,
+    "end": 75.26
+   },
+   {
+    "t": "INDETERMINATO,",
+    "k": true,
+    "start": 75.26,
+    "end": 76.04
+   }
+  ],
+  "start": 73.98,
+  "end": 75.92
+ },
+ {
+  "id": "c37",
+  "testo": "FINO A 5.000 EURO.",
+  "words": [
+   {
+    "t": "FINO",
+    "k": false,
+    "start": 76.04,
+    "end": 76.28
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 76.28,
+    "end": 76.34
+   },
+   {
+    "t": "5.000",
+    "k": true,
+    "start": 76.34,
+    "end": 77.25
+   },
+   {
+    "t": "EURO.",
+    "k": false,
+    "start": 77.25,
+    "end": 77.8
+   }
+  ],
+  "start": 75.92,
+  "end": 77.88
+ },
+ {
+  "id": "c38",
+  "testo": "OGNI RATA CHE PAGHI LIBERA DI NUOVO IL CREDITO,",
+  "words": [
+   {
+    "t": "OGNI",
+    "k": false,
+    "start": 78.04,
+    "end": 78.09
+   },
+   {
+    "t": "RATA",
+    "k": false,
+    "start": 78.09,
+    "end": 78.28
+   },
+   {
+    "t": "CHE",
+    "k": false,
+    "start": 78.28,
+    "end": 78.46
+   },
+   {
+    "t": "PAGHI",
+    "k": false,
+    "start": 78.46,
+    "end": 78.76
+   },
+   {
+    "t": "LIBERA",
+    "k": false,
+    "start": 78.76,
+    "end": 79.16
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 79.16,
+    "end": 79.25
+   },
+   {
+    "t": "NUOVO",
+    "k": false,
+    "start": 79.25,
+    "end": 79.56
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 79.56,
+    "end": 79.69
+   },
+   {
+    "t": "CREDITO,",
+    "k": false,
+    "start": 79.69,
+    "end": 80.11
+   }
+  ],
+  "start": 77.88,
+  "end": 79.99
+ },
+ {
+  "id": "c39",
+  "testo": "CHE È PRONTO PER IL PROSSIMO ACQUISTO.",
+  "words": [
+   {
+    "t": "CHE",
+    "k": false,
+    "start": 80.11,
+    "end": 80.29
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 80.29,
+    "end": 80.44
+   },
+   {
+    "t": "PRONTO",
+    "k": false,
+    "start": 80.44,
+    "end": 80.72
+   },
+   {
+    "t": "PER",
+    "k": false,
+    "start": 80.72,
+    "end": 80.9
+   },
+   {
+    "t": "IL",
+    "k": false,
+    "start": 80.9,
+    "end": 81.02
+   },
+   {
+    "t": "PROSSIMO",
+    "k": false,
+    "start": 81.02,
+    "end": 81.54
+   },
+   {
+    "t": "ACQUISTO.",
+    "k": false,
+    "start": 81.54,
+    "end": 82.34
+   }
+  ],
+  "start": 79.99,
+  "end": 82.42
+ },
+ {
+  "id": "c40",
+  "testo": "LA SECONDA INVECE DICE:",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 82.64,
+    "end": 82.69
+   },
+   {
+    "t": "SECONDA",
+    "k": false,
+    "start": 82.69,
+    "end": 82.97
+   },
+   {
+    "t": "INVECE",
+    "k": false,
+    "start": 82.97,
+    "end": 83.43
+   },
+   {
+    "t": "DICE:",
+    "k": false,
+    "start": 83.43,
+    "end": 83.76
+   }
+  ],
+  "start": 82.42,
+  "end": 83.64
+ },
+ {
+  "id": "c41",
+  "testo": "IL TASSO ZERO È UNA PROMOZIONE",
+  "words": [
+   {
+    "t": "IL",
+    "k": false,
+    "start": 83.76,
+    "end": 83.9
+   },
+   {
+    "t": "TASSO",
+    "k": false,
+    "start": 83.9,
+    "end": 84.25
+   },
+   {
+    "t": "ZERO",
+    "k": false,
+    "start": 84.25,
+    "end": 84.53
+   },
+   {
+    "t": "È",
+    "k": false,
+    "start": 84.53,
+    "end": 84.6
+   },
+   {
+    "t": "UNA",
+    "k": false,
+    "start": 84.6,
+    "end": 84.81
+   },
+   {
+    "t": "PROMOZIONE",
+    "k": true,
+    "start": 84.81,
+    "end": 85.51
+   }
+  ],
+  "start": 83.64,
+  "end": 85.39
+ },
+ {
+  "id": "c42",
+  "testo": "E VALE FINO A 12 GENNAIO.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 85.51,
+    "end": 85.58
+   },
+   {
+    "t": "VALE",
+    "k": false,
+    "start": 85.58,
+    "end": 85.86
+   },
+   {
+    "t": "FINO",
+    "k": false,
+    "start": 85.86,
+    "end": 86.14
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 86.14,
+    "end": 86.32
+   },
+   {
+    "t": "12",
+    "k": true,
+    "start": 86.32,
+    "end": 86.63
+   },
+   {
+    "t": "GENNAIO.",
+    "k": true,
+    "start": 86.63,
+    "end": 87.36
+   }
+  ],
+  "start": 85.39,
+  "end": 87.44
+ },
+ {
+  "id": "c43",
+  "testo": "FUORI DALLE PROMOZIONI,",
+  "words": [
+   {
+    "t": "FUORI",
+    "k": false,
+    "start": 87.62,
+    "end": 87.84
+   },
+   {
+    "t": "DALLE",
+    "k": false,
+    "start": 87.84,
+    "end": 88.31
+   },
+   {
+    "t": "PROMOZIONI,",
+    "k": false,
+    "start": 88.31,
+    "end": 89.27
+   }
+  ],
+  "start": 87.44,
+  "end": 89.15
+ },
+ {
+  "id": "c44",
+  "testo": "LA LINEA ARRIVA A UN TAEG DEL 15,93%.",
+  "words": [
+   {
+    "t": "LA",
+    "k": false,
+    "start": 89.27,
+    "end": 89.45
+   },
+   {
+    "t": "LINEA",
+    "k": false,
+    "start": 89.45,
+    "end": 90.02
+   },
+   {
+    "t": "ARRIVA",
+    "k": false,
+    "start": 90.02,
+    "end": 90.49
+   },
+   {
+    "t": "A",
+    "k": false,
+    "start": 90.49,
+    "end": 90.58
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 90.58,
+    "end": 90.77
+   },
+   {
+    "t": "TAEG",
+    "k": false,
+    "start": 90.77,
+    "end": 91.06
+   },
+   {
+    "t": "DEL",
+    "k": false,
+    "start": 91.06,
+    "end": 91.35
+   },
+   {
+    "t": "15,93%.",
+    "k": true,
+    "start": 91.35,
+    "end": 93.08
+   }
+  ],
+  "start": 89.15,
+  "end": 92.96
+ },
+ {
+  "id": "c45",
+  "testo": "CIOÈ, LA PROMOZIONE SCADE,",
+  "words": [
+   {
+    "t": "CIOÈ,",
+    "k": false,
+    "start": 93.08,
+    "end": 93.39
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 93.39,
+    "end": 93.48
+   },
+   {
+    "t": "PROMOZIONE",
+    "k": false,
+    "start": 93.48,
+    "end": 94.15
+   },
+   {
+    "t": "SCADE,",
+    "k": true,
+    "start": 94.15,
+    "end": 94.52
+   }
+  ],
+  "start": 92.96,
+  "end": 94.4
+ },
+ {
+  "id": "c46",
+  "testo": "MENTRE INVECE LA LINEA DI CREDITO NO.",
+  "words": [
+   {
+    "t": "MENTRE",
+    "k": false,
+    "start": 94.52,
+    "end": 94.88
+   },
+   {
+    "t": "INVECE",
+    "k": false,
+    "start": 94.88,
+    "end": 95.17
+   },
+   {
+    "t": "LA",
+    "k": false,
+    "start": 95.17,
+    "end": 95.26
+   },
+   {
+    "t": "LINEA",
+    "k": false,
+    "start": 95.26,
+    "end": 95.49
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 95.49,
+    "end": 95.68
+   },
+   {
+    "t": "CREDITO",
+    "k": false,
+    "start": 95.68,
+    "end": 95.91
+   },
+   {
+    "t": "NO.",
+    "k": true,
+    "start": 95.91,
+    "end": 96.22
+   }
+  ],
+  "start": 94.4,
+  "end": 96.26
+ },
+ {
+  "id": "c47",
+  "testo": "ECCO COME SI ARRIVA AL 2028",
+  "words": [
+   {
+    "t": "ECCO",
+    "k": false,
+    "start": 135.82,
+    "end": 135.98
+   },
+   {
+    "t": "COME",
+    "k": false,
+    "start": 135.98,
+    "end": 136.22
+   },
+   {
+    "t": "SI",
+    "k": false,
+    "start": 136.22,
+    "end": 136.34
+   },
+   {
+    "t": "ARRIVA",
+    "k": false,
+    "start": 136.34,
+    "end": 136.7
+   },
+   {
+    "t": "AL",
+    "k": false,
+    "start": 136.7,
+    "end": 136.82
+   },
+   {
+    "t": "2028",
+    "k": true,
+    "start": 136.82,
+    "end": 137.56
+   }
+  ],
+  "start": 135.78,
+  "end": 137.44
+ },
+ {
+  "id": "c48",
+  "testo": "CON UN TELEFONO DI DUE ANNI FA,",
+  "words": [
+   {
+    "t": "CON",
+    "k": false,
+    "start": 137.56,
+    "end": 137.74
+   },
+   {
+    "t": "UN",
+    "k": false,
+    "start": 137.74,
+    "end": 137.86
+   },
+   {
+    "t": "TELEFONO",
+    "k": false,
+    "start": 137.86,
+    "end": 138.34
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 138.34,
+    "end": 138.46
+   },
+   {
+    "t": "DUE",
+    "k": false,
+    "start": 138.46,
+    "end": 138.64
+   },
+   {
+    "t": "ANNI",
+    "k": false,
+    "start": 138.64,
+    "end": 138.88
+   },
+   {
+    "t": "FA,",
+    "k": false,
+    "start": 138.88,
+    "end": 139.12
+   }
+  ],
+  "start": 137.44,
+  "end": 139
+ },
+ {
+  "id": "c49",
+  "testo": "ANCORA DA FINIRE DI PAGARE.",
+  "words": [
+   {
+    "t": "ANCORA",
+    "k": false,
+    "start": 139.12,
+    "end": 139.5
+   },
+   {
+    "t": "DA",
+    "k": false,
+    "start": 139.5,
+    "end": 139.61
+   },
+   {
+    "t": "FINIRE",
+    "k": false,
+    "start": 139.61,
+    "end": 139.97
+   },
+   {
+    "t": "DI",
+    "k": false,
+    "start": 139.97,
+    "end": 140.09
+   },
+   {
+    "t": "PAGARE.",
+    "k": true,
+    "start": 140.09,
+    "end": 140.76
+   }
+  ],
+  "start": 139,
+  "end": 141.86
+ }
+]

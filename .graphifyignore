@@ -1,0 +1,35 @@
+# Telegram: indicizzare sorgenti e documentazione, mai credenziali o dati generati.
+telegram-emoji-dl/.env
+telegram-emoji-dl/.env.*
+telegram-emoji-dl/output/
+telegram-emoji-dl/public/
+telegram-emoji-dl/.venv/
+telegram-emoji-dl/node_modules/
+telegram-emoji-dl/.cache/
+telegram-emoji-dl/.agents/
+telegram-emoji-dl/compat-report*.json
+telegram-emoji-dl/verification-report.json
+telegram-emoji-dl/errors.log
+telegram-emoji-dl/__pycache__/
+telegram-emoji-dl/tests/__pycache__/
+telegram-emoji-dl/examples/hyperframes/assets/
+telegram-emoji-dl/examples/hyperframes/vendor/
+telegram-emoji-dl/examples/hyperframes/main.js
+telegram-emoji-dl/examples/hyperframes/.hyperframes/
+
+# Vault Obsidian generato dal grafo: non indicizzarlo di nuovo
+graphify-obsidian/
+graphify-out/graph-obsidian.json
+
+# Motion Design Challenge: ogni concept e ogni showcase hanno una copia di lib/ (Three.js, GSAP, kit) per il render.
+# Si indicizza solo l'originale in produzione/motion-design-challenge/lib/, più scena.mjs e concept.json dei concept.
+produzione/motion-design-challenge/*-backgrounds/*/lib/
+produzione/motion-design-challenge/showcase*/lib/
+
+# Elmer: librerie Python installate in locale (Pillow, NumPy, OpenCV) e copie di GSAP/font per il render
+produzione/elmer/.pylib/
+produzione/elmer/*/lib/
+produzione/elmer/sorgenti/
+
+# Strumento colore: librerie Python installate in locale (NumPy, OpenCV)
+strumenti/colore/.pylib/

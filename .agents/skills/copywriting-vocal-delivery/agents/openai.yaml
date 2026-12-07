@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting e voce"
+  short_description: "Scrivi copioni e guida la voce"
+  default_prompt: "Usa $copywriting-vocal-delivery per scrivere e interpretare un copione video originale."

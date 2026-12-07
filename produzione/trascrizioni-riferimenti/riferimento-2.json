@@ -1,0 +1,785 @@
+{
+  "file": "Did you know Claude can create animated Reels using code 🎬🧡 Every frame of this Reel was created b.mp4",
+  "language": "en",
+  "language_probability": 0.9978018403053284,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.04,
+      "text": " Did you know one Claude skill can make unlimited animated reels?",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.42,
+          "word": " Did"
+        },
+        {
+          "start": 0.42,
+          "end": 0.56,
+          "word": " you"
+        },
+        {
+          "start": 0.56,
+          "end": 0.74,
+          "word": " know"
+        },
+        {
+          "start": 0.74,
+          "end": 1.12,
+          "word": " one"
+        },
+        {
+          "start": 1.12,
+          "end": 1.52,
+          "word": " Claude"
+        },
+        {
+          "start": 1.52,
+          "end": 1.76,
+          "word": " skill"
+        },
+        {
+          "start": 1.76,
+          "end": 2.04,
+          "word": " can"
+        },
+        {
+          "start": 2.04,
+          "end": 2.18,
+          "word": " make"
+        },
+        {
+          "start": 2.18,
+          "end": 2.92,
+          "word": " unlimited"
+        },
+        {
+          "start": 2.92,
+          "end": 3.5,
+          "word": " animated"
+        },
+        {
+          "start": 3.5,
+          "end": 4.04,
+          "word": " reels?"
+        }
+      ]
+    },
+    {
+      "start": 4.5,
+      "end": 5.52,
+      "text": " Let me show you how it works.",
+      "words": [
+        {
+          "start": 4.5,
+          "end": 4.72,
+          "word": " Let"
+        },
+        {
+          "start": 4.72,
+          "end": 4.8,
+          "word": " me"
+        },
+        {
+          "start": 4.8,
+          "end": 4.94,
+          "word": " show"
+        },
+        {
+          "start": 4.94,
+          "end": 5.06,
+          "word": " you"
+        },
+        {
+          "start": 5.06,
+          "end": 5.18,
+          "word": " how"
+        },
+        {
+          "start": 5.18,
+          "end": 5.32,
+          "word": " it"
+        },
+        {
+          "start": 5.32,
+          "end": 5.52,
+          "word": " works."
+        }
+      ]
+    },
+    {
+      "start": 6.08,
+      "end": 9.86,
+      "text": " You give Claude one idea, and it writes the whole reel in code.",
+      "words": [
+        {
+          "start": 6.08,
+          "end": 6.36,
+          "word": " You"
+        },
+        {
+          "start": 6.36,
+          "end": 6.54,
+          "word": " give"
+        },
+        {
+          "start": 6.54,
+          "end": 6.9,
+          "word": " Claude"
+        },
+        {
+          "start": 6.9,
+          "end": 7.16,
+          "word": " one"
+        },
+        {
+          "start": 7.16,
+          "end": 7.48,
+          "word": " idea,"
+        },
+        {
+          "start": 7.8,
+          "end": 8.0,
+          "word": " and"
+        },
+        {
+          "start": 8.0,
+          "end": 8.1,
+          "word": " it"
+        },
+        {
+          "start": 8.1,
+          "end": 8.32,
+          "word": " writes"
+        },
+        {
+          "start": 8.32,
+          "end": 8.52,
+          "word": " the"
+        },
+        {
+          "start": 8.52,
+          "end": 8.86,
+          "word": " whole"
+        },
+        {
+          "start": 8.86,
+          "end": 9.2,
+          "word": " reel"
+        },
+        {
+          "start": 9.2,
+          "end": 9.46,
+          "word": " in"
+        },
+        {
+          "start": 9.46,
+          "end": 9.86,
+          "word": " code."
+        }
+      ]
+    },
+    {
+      "start": 10.42,
+      "end": 12.16,
+      "text": " Not a video AI, code.",
+      "words": [
+        {
+          "start": 10.42,
+          "end": 10.58,
+          "word": " Not"
+        },
+        {
+          "start": 10.58,
+          "end": 10.7,
+          "word": " a"
+        },
+        {
+          "start": 10.7,
+          "end": 10.92,
+          "word": " video"
+        },
+        {
+          "start": 10.92,
+          "end": 11.2,
+          "word": " AI,"
+        },
+        {
+          "start": 11.76,
+          "end": 12.16,
+          "word": " code."
+        }
+      ]
+    },
+    {
+      "start": 12.7,
+      "end": 14.58,
+      "text": " So there are no video credits to burn.",
+      "words": [
+        {
+          "start": 12.7,
+          "end": 12.94,
+          "word": " So"
+        },
+        {
+          "start": 12.94,
+          "end": 13.26,
+          "word": " there"
+        },
+        {
+          "start": 13.26,
+          "end": 13.36,
+          "word": " are"
+        },
+        {
+          "start": 13.36,
+          "end": 13.56,
+          "word": " no"
+        },
+        {
+          "start": 13.56,
+          "end": 13.82,
+          "word": " video"
+        },
+        {
+          "start": 13.82,
+          "end": 14.14,
+          "word": " credits"
+        },
+        {
+          "start": 14.14,
+          "end": 14.36,
+          "word": " to"
+        },
+        {
+          "start": 14.36,
+          "end": 14.58,
+          "word": " burn."
+        }
+      ]
+    },
+    {
+      "start": 15.12,
+      "end": 16.16,
+      "text": " Any style you want.",
+      "words": [
+        {
+          "start": 15.12,
+          "end": 15.3,
+          "word": " Any"
+        },
+        {
+          "start": 15.3,
+          "end": 15.62,
+          "word": " style"
+        },
+        {
+          "start": 15.62,
+          "end": 15.86,
+          "word": " you"
+        },
+        {
+          "start": 15.86,
+          "end": 16.16,
+          "word": " want."
+        }
+      ]
+    },
+    {
+      "start": 16.66,
+      "end": 17.76,
+      "text": " Bedtime stories for kids.",
+      "words": [
+        {
+          "start": 16.66,
+          "end": 17.0,
+          "word": " Bedtime"
+        },
+        {
+          "start": 17.0,
+          "end": 17.3,
+          "word": " stories"
+        },
+        {
+          "start": 17.3,
+          "end": 17.52,
+          "word": " for"
+        },
+        {
+          "start": 17.52,
+          "end": 17.76,
+          "word": " kids."
+        }
+      ]
+    },
+    {
+      "start": 18.28,
+      "end": 18.96,
+      "text": " Kids animations.",
+      "words": [
+        {
+          "start": 18.28,
+          "end": 18.56,
+          "word": " Kids"
+        },
+        {
+          "start": 18.56,
+          "end": 18.96,
+          "word": " animations."
+        }
+      ]
+    },
+    {
+      "start": 19.84,
+      "end": 22.16,
+      "text": " A koi pond where the water really moves.",
+      "words": [
+        {
+          "start": 19.84,
+          "end": 20.0,
+          "word": " A"
+        },
+        {
+          "start": 20.0,
+          "end": 20.22,
+          "word": " koi"
+        },
+        {
+          "start": 20.22,
+          "end": 20.64,
+          "word": " pond"
+        },
+        {
+          "start": 20.64,
+          "end": 20.82,
+          "word": " where"
+        },
+        {
+          "start": 20.82,
+          "end": 20.94,
+          "word": " the"
+        },
+        {
+          "start": 20.94,
+          "end": 21.22,
+          "word": " water"
+        },
+        {
+          "start": 21.22,
+          "end": 21.72,
+          "word": " really"
+        },
+        {
+          "start": 21.72,
+          "end": 22.16,
+          "word": " moves."
+        }
+      ]
+    },
+    {
+      "start": 22.62,
+      "end": 24.68,
+      "text": " Even a short film that tells a real story.",
+      "words": [
+        {
+          "start": 22.62,
+          "end": 22.96,
+          "word": " Even"
+        },
+        {
+          "start": 22.96,
+          "end": 23.1,
+          "word": " a"
+        },
+        {
+          "start": 23.1,
+          "end": 23.32,
+          "word": " short"
+        },
+        {
+          "start": 23.32,
+          "end": 23.58,
+          "word": " film"
+        },
+        {
+          "start": 23.58,
+          "end": 23.74,
+          "word": " that"
+        },
+        {
+          "start": 23.74,
+          "end": 23.94,
+          "word": " tells"
+        },
+        {
+          "start": 23.94,
+          "end": 24.1,
+          "word": " a"
+        },
+        {
+          "start": 24.1,
+          "end": 24.26,
+          "word": " real"
+        },
+        {
+          "start": 24.26,
+          "end": 24.68,
+          "word": " story."
+        }
+      ]
+    },
+    {
+      "start": 25.14,
+      "end": 26.86,
+      "text": " Same skill every time.",
+      "words": [
+        {
+          "start": 25.14,
+          "end": 25.48,
+          "word": " Same"
+        },
+        {
+          "start": 25.48,
+          "end": 25.84,
+          "word": " skill"
+        },
+        {
+          "start": 25.84,
+          "end": 26.5,
+          "word": " every"
+        },
+        {
+          "start": 26.5,
+          "end": 26.86,
+          "word": " time."
+        }
+      ]
+    },
+    {
+      "start": 27.38,
+      "end": 28.76,
+      "text": " And this reel you're watching right now?",
+      "words": [
+        {
+          "start": 27.38,
+          "end": 27.54,
+          "word": " And"
+        },
+        {
+          "start": 27.54,
+          "end": 27.7,
+          "word": " this"
+        },
+        {
+          "start": 27.7,
+          "end": 27.92,
+          "word": " reel"
+        },
+        {
+          "start": 27.92,
+          "end": 28.08,
+          "word": " you're"
+        },
+        {
+          "start": 28.08,
+          "end": 28.32,
+          "word": " watching"
+        },
+        {
+          "start": 28.32,
+          "end": 28.56,
+          "word": " right"
+        },
+        {
+          "start": 28.56,
+          "end": 28.76,
+          "word": " now?"
+        }
+      ]
+    },
+    {
+      "start": 28.76,
+      "end": 29.94,
+      "text": " Claude made it.",
+      "words": [
+        {
+          "start": 28.76,
+          "end": 29.6,
+          "word": " Claude"
+        },
+        {
+          "start": 29.6,
+          "end": 29.76,
+          "word": " made"
+        },
+        {
+          "start": 29.76,
+          "end": 29.94,
+          "word": " it."
+        }
+      ]
+    },
+    {
+      "start": 30.4,
+      "end": 33.36,
+      "text": " Every word, every animation, every sound effect.",
+      "words": [
+        {
+          "start": 30.4,
+          "end": 30.58,
+          "word": " Every"
+        },
+        {
+          "start": 30.58,
+          "end": 30.92,
+          "word": " word,"
+        },
+        {
+          "start": 31.36,
+          "end": 31.52,
+          "word": " every"
+        },
+        {
+          "start": 31.52,
+          "end": 32.04,
+          "word": " animation,"
+        },
+        {
+          "start": 32.5,
+          "end": 32.78,
+          "word": " every"
+        },
+        {
+          "start": 32.78,
+          "end": 33.06,
+          "word": " sound"
+        },
+        {
+          "start": 33.06,
+          "end": 33.36,
+          "word": " effect."
+        }
+      ]
+    },
+    {
+      "start": 33.78,
+      "end": 36.14,
+      "text": " In two weeks I posted 60 of these.",
+      "words": [
+        {
+          "start": 33.78,
+          "end": 34.08,
+          "word": " In"
+        },
+        {
+          "start": 34.08,
+          "end": 34.34,
+          "word": " two"
+        },
+        {
+          "start": 34.34,
+          "end": 34.58,
+          "word": " weeks"
+        },
+        {
+          "start": 34.58,
+          "end": 34.82,
+          "word": " I"
+        },
+        {
+          "start": 34.82,
+          "end": 35.12,
+          "word": " posted"
+        },
+        {
+          "start": 35.12,
+          "end": 35.74,
+          "word": " 60"
+        },
+        {
+          "start": 35.74,
+          "end": 35.96,
+          "word": " of"
+        },
+        {
+          "start": 35.96,
+          "end": 36.14,
+          "word": " these."
+        }
+      ]
+    },
+    {
+      "start": 36.62,
+      "end": 39.86,
+      "text": " Over 1 million views and over 11,000 followers.",
+      "words": [
+        {
+          "start": 36.62,
+          "end": 36.76,
+          "word": " Over"
+        },
+        {
+          "start": 36.76,
+          "end": 37.12,
+          "word": " 1"
+        },
+        {
+          "start": 37.12,
+          "end": 37.36,
+          "word": " million"
+        },
+        {
+          "start": 37.36,
+          "end": 37.72,
+          "word": " views"
+        },
+        {
+          "start": 37.72,
+          "end": 38.14,
+          "word": " and"
+        },
+        {
+          "start": 38.14,
+          "end": 38.38,
+          "word": " over"
+        },
+        {
+          "start": 38.38,
+          "end": 38.82,
+          "word": " 11"
+        },
+        {
+          "start": 38.82,
+          "end": 39.38,
+          "word": ",000"
+        },
+        {
+          "start": 39.38,
+          "end": 39.86,
+          "word": " followers."
+        }
+      ]
+    },
+    {
+      "start": 40.36,
+      "end": 42.12,
+      "text": " All with just a Claude subscription.",
+      "words": [
+        {
+          "start": 40.36,
+          "end": 40.76,
+          "word": " All"
+        },
+        {
+          "start": 40.76,
+          "end": 41.02,
+          "word": " with"
+        },
+        {
+          "start": 41.02,
+          "end": 41.24,
+          "word": " just"
+        },
+        {
+          "start": 41.24,
+          "end": 41.4,
+          "word": " a"
+        },
+        {
+          "start": 41.4,
+          "end": 41.68,
+          "word": " Claude"
+        },
+        {
+          "start": 41.68,
+          "end": 42.12,
+          "word": " subscription."
+        }
+      ]
+    },
+    {
+      "start": 42.6,
+      "end": 46.44,
+      "text": " Comment unlimited and the first 150 people get these skills free.",
+      "words": [
+        {
+          "start": 42.6,
+          "end": 43.0,
+          "word": " Comment"
+        },
+        {
+          "start": 43.0,
+          "end": 43.42,
+          "word": " unlimited"
+        },
+        {
+          "start": 43.42,
+          "end": 43.88,
+          "word": " and"
+        },
+        {
+          "start": 43.88,
+          "end": 44.02,
+          "word": " the"
+        },
+        {
+          "start": 44.02,
+          "end": 44.22,
+          "word": " first"
+        },
+        {
+          "start": 44.22,
+          "end": 44.88,
+          "word": " 150"
+        },
+        {
+          "start": 44.88,
+          "end": 45.28,
+          "word": " people"
+        },
+        {
+          "start": 45.28,
+          "end": 45.5,
+          "word": " get"
+        },
+        {
+          "start": 45.5,
+          "end": 45.68,
+          "word": " these"
+        },
+        {
+          "start": 45.68,
+          "end": 45.98,
+          "word": " skills"
+        },
+        {
+          "start": 45.98,
+          "end": 46.44,
+          "word": " free."
+        }
+      ]
+    },
+    {
+      "start": 46.74,
+      "end": 47.5,
+      "text": " Step by step.",
+      "words": [
+        {
+          "start": 46.74,
+          "end": 47.02,
+          "word": " Step"
+        },
+        {
+          "start": 47.02,
+          "end": 47.22,
+          "word": " by"
+        },
+        {
+          "start": 47.22,
+          "end": 47.5,
+          "word": " step."
+        }
+      ]
+    }
+  ]
+}

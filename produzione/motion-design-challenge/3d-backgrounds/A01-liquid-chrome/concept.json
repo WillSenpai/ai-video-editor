@@ -1,0 +1,75 @@
+{
+  "id": "A01",
+  "titolo": "Liquid Chrome / Iridescent World",
+  "motore": "Blender 4.4 Cycles (script scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "viola": "#7326ff",
+    "ciano": "#19d9ff",
+    "magenta": "#ff1a99",
+    "arancio": "#ff7314",
+    "fondo": "#07050d"
+  },
+  "composizione": "Soggetto unico al centro in un vuoto viola con alone e gocce lontane sfocate (parallax); nessuna luce visibile in camera: il colore arriva dai riflessi di un anello di pannelli emissivi che ruota fuori campo e da un pannello a gradiente dietro la camera. Profondità di campo stretta sul metallo.",
+  "livelli": [
+    "alone viola di fondo (solo in camera)",
+    "gocce lontane sfocate",
+    "corpo di metallo liquido (16 metaball)",
+    "anello di pannelli emissivi e pannello dietro la camera (solo nei riflessi)"
+  ],
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.5,
+      "cosa": "16 gocce sparse convergono e si fondono in una sfera; la camera parte lontana e bassa"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.5,
+      "a": 3.3,
+      "cosa": "onde: sei gocce viaggiano sotto la superficie lungo orbite inclinate e la gonfiano; la sfera respira e i riflessi scorrono"
+    },
+    {
+      "nome": "morph",
+      "da": 3.3,
+      "a": 4.3,
+      "cosa": "la sfera si apre in un toro che si inclina verso la camera"
+    },
+    {
+      "nome": "hero",
+      "da": 4.3,
+      "a": 5.4,
+      "cosa": "il toro esplode in una corona di gocce allungate dalla velocità, mentre la camera spinge dentro"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.4,
+      "a": 7.0,
+      "cosa": "le gocce ricadono al centro e si riuniscono in una sfera con un rimbalzo smorzato (back.out); i riflessi rallentano"
+    }
+  ],
+  "tecniche": [
+    "metaball a unione morbida",
+    "metallo a film sottile (iridescenza fisica)",
+    "riflessi d'ambiente da pannelli invisibili in camera",
+    "rumore 4D animato in bump",
+    "gocce ellissoidali orientate sulla velocità",
+    "dolly con easing e DOF"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.8,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 7,
+      "composizione": 7,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 9
+    },
+    "nota": "Cromo iridescente pulito; il fondo resta povero e nell'hero l'anello svuota il centro."
+  }
+}

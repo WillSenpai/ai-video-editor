@@ -1,0 +1,737 @@
+[
+ {
+  "parola": "Ciao",
+  "inizio": 0.1,
+  "fine": 0.31
+ },
+ {
+  "parola": "bambini,",
+  "inizio": 0.31,
+  "fine": 1.14
+ },
+ {
+  "parola": "sono",
+  "inizio": 1.14,
+  "fine": 1.3
+ },
+ {
+  "parola": "io,",
+  "inizio": 1.3,
+  "fine": 1.6
+ },
+ {
+  "parola": "Elmer.",
+  "inizio": 1.6,
+  "fine": 2.29
+ },
+ {
+  "parola": "Avete",
+  "inizio": 2.29,
+  "fine": 2.75
+ },
+ {
+  "parola": "visto?",
+  "inizio": 2.75,
+  "fine": 3.34
+ },
+ {
+  "parola": "Io",
+  "inizio": 3.34,
+  "fine": 3.7
+ },
+ {
+  "parola": "sono",
+  "inizio": 3.7,
+  "fine": 3.82
+ },
+ {
+  "parola": "a",
+  "inizio": 3.82,
+  "fine": 3.9
+ },
+ {
+  "parola": "quadretti",
+  "inizio": 3.9,
+  "fine": 4.67
+ },
+ {
+  "parola": "di",
+  "inizio": 4.67,
+  "fine": 4.78
+ },
+ {
+  "parola": "tanti",
+  "inizio": 4.78,
+  "fine": 5.18
+ },
+ {
+  "parola": "colori.",
+  "inizio": 5.18,
+  "fine": 6.1
+ },
+ {
+  "parola": "I",
+  "inizio": 6.1,
+  "fine": 6.4
+ },
+ {
+  "parola": "miei",
+  "inizio": 6.4,
+  "fine": 6.7
+ },
+ {
+  "parola": "amici",
+  "inizio": 6.7,
+  "fine": 7.1
+ },
+ {
+  "parola": "sono",
+  "inizio": 7.1,
+  "fine": 7.42
+ },
+ {
+  "parola": "grigi.",
+  "inizio": 7.42,
+  "fine": 8.06
+ },
+ {
+  "parola": "Siamo",
+  "inizio": 8.06,
+  "fine": 8.58
+ },
+ {
+  "parola": "diversi",
+  "inizio": 8.58,
+  "fine": 9.02
+ },
+ {
+  "parola": "e",
+  "inizio": 9.02,
+  "fine": 9.43
+ },
+ {
+  "parola": "siamo",
+  "inizio": 9.43,
+  "fine": 9.5
+ },
+ {
+  "parola": "amici",
+  "inizio": 9.5,
+  "fine": 9.9
+ },
+ {
+  "parola": "lo",
+  "inizio": 9.9,
+  "fine": 10.06
+ },
+ {
+  "parola": "stesso.",
+  "inizio": 10.06,
+  "fine": 10.78
+ },
+ {
+  "parola": "Anche",
+  "inizio": 10.78,
+  "fine": 11.18
+ },
+ {
+  "parola": "voi",
+  "inizio": 11.18,
+  "fine": 11.42
+ },
+ {
+  "parola": "siete",
+  "inizio": 11.42,
+  "fine": 11.83
+ },
+ {
+  "parola": "tutti",
+  "inizio": 11.83,
+  "fine": 12.22
+ },
+ {
+  "parola": "diversi.",
+  "inizio": 12.22,
+  "fine": 13.12
+ },
+ {
+  "parola": "C'è",
+  "inizio": 13.12,
+  "fine": 13.66
+ },
+ {
+  "parola": "chi",
+  "inizio": 13.66,
+  "fine": 13.85
+ },
+ {
+  "parola": "corre",
+  "inizio": 13.85,
+  "fine": 14.18
+ },
+ {
+  "parola": "veloce",
+  "inizio": 14.18,
+  "fine": 14.63
+ },
+ {
+  "parola": "e",
+  "inizio": 14.63,
+  "fine": 14.79
+ },
+ {
+  "parola": "chi",
+  "inizio": 14.79,
+  "fine": 14.82
+ },
+ {
+  "parola": "va",
+  "inizio": 14.82,
+  "fine": 14.95
+ },
+ {
+  "parola": "in",
+  "inizio": 14.95,
+  "fine": 15.08
+ },
+ {
+  "parola": "carrozzina.",
+  "inizio": 15.08,
+  "fine": 15.93
+ },
+ {
+  "parola": "C'è",
+  "inizio": 15.93,
+  "fine": 16.28
+ },
+ {
+  "parola": "chi",
+  "inizio": 16.28,
+  "fine": 16.41
+ },
+ {
+  "parola": "porta",
+  "inizio": 16.41,
+  "fine": 16.62
+ },
+ {
+  "parola": "gli",
+  "inizio": 16.62,
+  "fine": 16.8
+ },
+ {
+  "parola": "occhiali",
+  "inizio": 16.8,
+  "fine": 17.36
+ },
+ {
+  "parola": "e",
+  "inizio": 17.36,
+  "fine": 17.38
+ },
+ {
+  "parola": "chi",
+  "inizio": 17.38,
+  "fine": 17.57
+ },
+ {
+  "parola": "ha",
+  "inizio": 17.57,
+  "fine": 17.7
+ },
+ {
+  "parola": "un",
+  "inizio": 17.7,
+  "fine": 17.87
+ },
+ {
+  "parola": "apparecchio",
+  "inizio": 17.87,
+  "fine": 18.68
+ },
+ {
+  "parola": "piccolo",
+  "inizio": 18.68,
+  "fine": 19.15
+ },
+ {
+  "parola": "piccolo",
+  "inizio": 19.15,
+  "fine": 19.81
+ },
+ {
+  "parola": "nell'orecchio.",
+  "inizio": 19.81,
+  "fine": 20.68
+ },
+ {
+  "parola": "C'è",
+  "inizio": 20.68,
+  "fine": 20.86
+ },
+ {
+  "parola": "chi",
+  "inizio": 20.86,
+  "fine": 21.26
+ },
+ {
+  "parola": "parla",
+  "inizio": 21.26,
+  "fine": 21.43
+ },
+ {
+  "parola": "con",
+  "inizio": 21.43,
+  "fine": 21.59
+ },
+ {
+  "parola": "la",
+  "inizio": 21.59,
+  "fine": 21.72
+ },
+ {
+  "parola": "voce",
+  "inizio": 21.72,
+  "fine": 21.98
+ },
+ {
+  "parola": "e",
+  "inizio": 21.98,
+  "fine": 22.04
+ },
+ {
+  "parola": "chi",
+  "inizio": 22.04,
+  "fine": 22.38
+ },
+ {
+  "parola": "parla",
+  "inizio": 22.38,
+  "fine": 22.57
+ },
+ {
+  "parola": "con",
+  "inizio": 22.57,
+  "fine": 22.77
+ },
+ {
+  "parola": "le",
+  "inizio": 22.77,
+  "fine": 22.91
+ },
+ {
+  "parola": "immagini,",
+  "inizio": 22.91,
+  "fine": 23.6
+ },
+ {
+  "parola": "come",
+  "inizio": 23.6,
+  "fine": 23.94
+ },
+ {
+  "parola": "quelle",
+  "inizio": 23.94,
+  "fine": 24.44
+ },
+ {
+  "parola": "qui",
+  "inizio": 24.44,
+  "fine": 24.75
+ },
+ {
+  "parola": "sotto.",
+  "inizio": 24.75,
+  "fine": 25.46
+ },
+ {
+  "parola": "Ognuno",
+  "inizio": 25.46,
+  "fine": 25.87
+ },
+ {
+  "parola": "ha",
+  "inizio": 25.87,
+  "fine": 26.09
+ },
+ {
+  "parola": "i",
+  "inizio": 26.09,
+  "fine": 26.3
+ },
+ {
+  "parola": "suoi",
+  "inizio": 26.3,
+  "fine": 26.47
+ },
+ {
+  "parola": "colori.",
+  "inizio": 26.47,
+  "fine": 27.3
+ },
+ {
+  "parola": "E",
+  "inizio": 27.3,
+  "fine": 27.31
+ },
+ {
+  "parola": "tu",
+  "inizio": 27.31,
+  "fine": 27.48
+ },
+ {
+  "parola": "di",
+  "inizio": 27.48,
+  "fine": 27.65
+ },
+ {
+  "parola": "che",
+  "inizio": 27.65,
+  "fine": 27.9
+ },
+ {
+  "parola": "colore",
+  "inizio": 27.9,
+  "fine": 28.49
+ },
+ {
+  "parola": "sei?",
+  "inizio": 28.49,
+  "fine": 29.04
+ },
+ {
+  "parola": "Io",
+  "inizio": 31.04,
+  "fine": 31.09
+ },
+ {
+  "parola": "una",
+  "inizio": 31.09,
+  "fine": 31.32
+ },
+ {
+  "parola": "volta",
+  "inizio": 31.32,
+  "fine": 31.71
+ },
+ {
+  "parola": "ho",
+  "inizio": 31.71,
+  "fine": 32.07
+ },
+ {
+  "parola": "provato",
+  "inizio": 32.07,
+  "fine": 32.4
+ },
+ {
+  "parola": "a",
+  "inizio": 32.4,
+  "fine": 32.47
+ },
+ {
+  "parola": "nascondere",
+  "inizio": 32.47,
+  "fine": 33.24
+ },
+ {
+  "parola": "i",
+  "inizio": 33.24,
+  "fine": 33.54
+ },
+ {
+  "parola": "miei",
+  "inizio": 33.54,
+  "fine": 33.69
+ },
+ {
+  "parola": "colori.",
+  "inizio": 33.69,
+  "fine": 34.3
+ },
+ {
+  "parola": "Ma",
+  "inizio": 34.3,
+  "fine": 34.64
+ },
+ {
+  "parola": "senza",
+  "inizio": 34.64,
+  "fine": 34.84
+ },
+ {
+  "parola": "colori",
+  "inizio": 34.84,
+  "fine": 35.31
+ },
+ {
+  "parola": "ero",
+  "inizio": 35.31,
+  "fine": 35.61
+ },
+ {
+  "parola": "triste.",
+  "inizio": 35.61,
+  "fine": 36.38
+ },
+ {
+  "parola": "E",
+  "inizio": 36.38,
+  "fine": 36.51
+ },
+ {
+  "parola": "anche",
+  "inizio": 36.51,
+  "fine": 37.18
+ },
+ {
+  "parola": "i",
+  "inizio": 37.18,
+  "fine": 37.28
+ },
+ {
+  "parola": "miei",
+  "inizio": 37.28,
+  "fine": 37.63
+ },
+ {
+  "parola": "amici.",
+  "inizio": 37.63,
+  "fine": 38.35
+ },
+ {
+  "parola": "Allora",
+  "inizio": 38.35,
+  "fine": 39.06
+ },
+ {
+  "parola": "facciamo",
+  "inizio": 39.06,
+  "fine": 39.79
+ },
+ {
+  "parola": "un",
+  "inizio": 39.79,
+  "fine": 39.93
+ },
+ {
+  "parola": "patto?",
+  "inizio": 39.93,
+  "fine": 42.51
+ },
+ {
+  "parola": "Se",
+  "inizio": 42.51,
+  "fine": 42.87
+ },
+ {
+  "parola": "un",
+  "inizio": 42.87,
+  "fine": 42.88
+ },
+ {
+  "parola": "compagno",
+  "inizio": 42.88,
+  "fine": 43.59
+ },
+ {
+  "parola": "è",
+  "inizio": 43.59,
+  "fine": 43.68
+ },
+ {
+  "parola": "diverso",
+  "inizio": 43.68,
+  "fine": 44.31
+ },
+ {
+  "parola": "da",
+  "inizio": 44.31,
+  "fine": 44.49
+ },
+ {
+  "parola": "te,",
+  "inizio": 44.49,
+  "fine": 44.85
+ },
+ {
+  "parola": "non",
+  "inizio": 44.85,
+  "fine": 45.39
+ },
+ {
+  "parola": "ridere",
+  "inizio": 45.39,
+  "fine": 45.68
+ },
+ {
+  "parola": "di",
+  "inizio": 45.68,
+  "fine": 45.82
+ },
+ {
+  "parola": "lui.",
+  "inizio": 45.82,
+  "fine": 46.32
+ },
+ {
+  "parola": "Ridete",
+  "inizio": 46.32,
+  "fine": 46.96
+ },
+ {
+  "parola": "insieme",
+  "inizio": 46.96,
+  "fine": 47.41
+ },
+ {
+  "parola": "e",
+  "inizio": 47.41,
+  "fine": 47.48
+ },
+ {
+  "parola": "chiedigli",
+  "inizio": 47.48,
+  "fine": 48.42
+ },
+ {
+  "parola": "vuoi",
+  "inizio": 48.42,
+  "fine": 48.59
+ },
+ {
+  "parola": "giocare",
+  "inizio": 48.59,
+  "fine": 49.18
+ },
+ {
+  "parola": "con",
+  "inizio": 49.18,
+  "fine": 49.52
+ },
+ {
+  "parola": "me?",
+  "inizio": 49.52,
+  "fine": 49.85
+ },
+ {
+  "parola": "Perché",
+  "inizio": 49.85,
+  "fine": 50.36
+ },
+ {
+  "parola": "un",
+  "inizio": 50.36,
+  "fine": 50.53
+ },
+ {
+  "parola": "branco",
+  "inizio": 50.53,
+  "fine": 51.04
+ },
+ {
+  "parola": "tutto",
+  "inizio": 51.04,
+  "fine": 51.46
+ },
+ {
+  "parola": "grigio",
+  "inizio": 51.46,
+  "fine": 52.14
+ },
+ {
+  "parola": "è",
+  "inizio": 52.14,
+  "fine": 52.22
+ },
+ {
+  "parola": "un",
+  "inizio": 52.22,
+  "fine": 52.34
+ },
+ {
+  "parola": "po'",
+  "inizio": 52.34,
+  "fine": 52.58
+ },
+ {
+  "parola": "triste.",
+  "inizio": 52.58,
+  "fine": 53.47
+ },
+ {
+  "parola": "Un",
+  "inizio": 53.47,
+  "fine": 53.49
+ },
+ {
+  "parola": "branco",
+  "inizio": 53.49,
+  "fine": 53.98
+ },
+ {
+  "parola": "con",
+  "inizio": 53.98,
+  "fine": 54.23
+ },
+ {
+  "parola": "tutti",
+  "inizio": 54.23,
+  "fine": 54.64
+ },
+ {
+  "parola": "i",
+  "inizio": 54.64,
+  "fine": 55.07
+ },
+ {
+  "parola": "colori",
+  "inizio": 55.07,
+  "fine": 55.23
+ },
+ {
+  "parola": "è",
+  "inizio": 55.23,
+  "fine": 55.31
+ },
+ {
+  "parola": "una",
+  "inizio": 55.31,
+  "fine": 55.56
+ },
+ {
+  "parola": "festa.",
+  "inizio": 55.56,
+  "fine": 56.23
+ },
+ {
+  "parola": "Ciao",
+  "inizio": 56.23,
+  "fine": 56.57
+ },
+ {
+  "parola": "bambini,",
+  "inizio": 56.57,
+  "fine": 57.3
+ },
+ {
+  "parola": "ci",
+  "inizio": 57.3,
+  "fine": 57.47
+ },
+ {
+  "parola": "vediamo",
+  "inizio": 57.47,
+  "fine": 58.04
+ },
+ {
+  "parola": "alla",
+  "inizio": 58.04,
+  "fine": 58.63
+ },
+ {
+  "parola": "parata.",
+  "inizio": 58.63,
+  "fine": 58.96
+ }
+]

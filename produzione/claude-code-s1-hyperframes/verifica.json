@@ -1,0 +1,17 @@
+{
+  "revision": "claude-code-s1-hyperframes",
+  "scene_count": 1,
+  "event_count": 19,
+  "text_blocks": 14,
+  "text_blocks_with_box": 0,
+  "cue_sources": {
+    "estimated": 14
+  },
+  "errors": [],
+  "warnings": [],
+  "manual": [
+    "Riprodurre con audio per verificare sincronismo, ritmo e fluidit\u00e0.",
+    "Controllare fotogrammi effettivi su schermo piccolo, contrasto e collisioni.",
+    "Valutare se il movimento chiarisce il contenuto e migliora la variante di riferimento."
+  ]
+}

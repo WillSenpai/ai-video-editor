@@ -1,0 +1,32 @@
+{
+ "tenuti": [
+  [
+   0.0,
+   231.76,
+   0.0
+  ]
+ ],
+ "report": {
+  "durataOriginale": 231.76,
+  "durataMontata": 231.76,
+  "risparmiati": 0.0,
+  "pauseAccorciate": 0,
+  "ripetizioniTolte": [],
+  "ripetizioniVoluteTenute": [
+   "elefanti. Elefanti",
+   "Elmer. Elmer",
+   "bacche. Bacche",
+   "fermi, fermi."
+  ],
+  "sogliaSilenzioDb": -50.7,
+  "pausaMax": 1.2,
+  "sogliaRelativaDb": 28.0,
+  "pausaTenuta": 1.0,
+  "controllo": {
+   "pauseResidue": [],
+   "ripetizioniResidue": [],
+   "ok": true
+  },
+  "trascrizioneMontata": "lavoro\\r1-montata.json"
+ }
+}

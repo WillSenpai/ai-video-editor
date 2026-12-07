@@ -1,0 +1,99 @@
+{
+ "tenuti": [
+  [
+   0.57,
+   13.33,
+   0.0
+  ],
+  [
+   13.59,
+   15.28,
+   12.76
+  ],
+  [
+   15.44,
+   25.49,
+   14.442
+  ],
+  [
+   25.6,
+   36.5,
+   24.484
+  ],
+  [
+   36.58,
+   52.44,
+   35.376
+  ],
+  [
+   52.52,
+   52.92,
+   51.228
+  ],
+  [
+   53.19,
+   65.57,
+   51.62
+  ],
+  [
+   65.67,
+   66.72,
+   63.992
+  ],
+  [
+   66.81,
+   66.92,
+   65.034
+  ],
+  [
+   67.17,
+   74.85,
+   65.136
+  ],
+  [
+   75.03,
+   76.56,
+   72.808
+  ],
+  [
+   76.68,
+   78.1,
+   74.33
+  ],
+  [
+   78.25,
+   78.9,
+   75.742
+  ],
+  [
+   79.1,
+   92.79,
+   76.384
+  ],
+  [
+   93.0,
+   112.91,
+   90.066
+  ]
+ ],
+ "report": {
+  "durataOriginale": 114.184,
+  "durataMontata": 109.968,
+  "risparmiati": 4.216,
+  "pauseAccorciate": 14,
+  "ripetizioniTolte": [],
+  "ripetizioniVoluteTenute": [
+   "SmartLine SmartLine"
+  ],
+  "sogliaSilenzioDb": -40.2,
+  "pausaMax": 0.18,
+  "sogliaRelativaDb": 28.0,
+  "pausaTenuta": 0.1,
+  "controllo": {
+   "pauseResidue": [],
+   "ripetizioniResidue": [],
+   "ok": true
+  },
+  "trascrizioneMontata": "voce-montata.json"
+ }
+}

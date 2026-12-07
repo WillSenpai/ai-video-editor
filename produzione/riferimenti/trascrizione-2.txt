@@ -1,0 +1,14 @@
+[0.00-3.28] Se usi Claude non usi questa skill, stai usando Claude nel modo sbagliato.
+[3.28-7.92] Cos'è? Si chiama Find Skills e quello che fa è trovare e installare le skill al posto tuo.
+[7.92-13.04] Molti di voi si chiedono per che serva, perché in giro ci sono circa 1,4 milioni di skill per Claude
+[13.04-17.88] e se nel 2026 stai ancora a furgare tra Gita, Besiti, a copiare link e installare uno alla volta,
+[17.88-20.96] vivi nell'età della pietra. È ora di lavorare da Furbo, non da sciocco.
+[20.96-22.08] Come funziona?
+[22.08-26.72] Installi solo questa skill e le dice cosa stai lavorando, contenuti, design o codice.
+[26.80-30.28] Lei cerca in tutto l'elenco delle skill e trova quelle più adatte al tuo progetto.
+[30.28-33.52] Poi controlla quante persone hanno installato ognuna e chi l'ha fatta.
+[33.52-36.68] E quando approvi quella che vuoi, la installa direttamente nel tuo setup.
+[36.68-40.36] Ha già quasi 4 milioni di installazioni e della numero uno di tutto l'elenco.
+[40.36-42.08] Quindi smettila di installare le skill a mano.
+[42.08-45.36] Nessuno ti regala crediti di Claude in più perché fai la strada difficile.
+[45.36-47.88] Se vuoi questa skill, commenta Skills e te la mando.

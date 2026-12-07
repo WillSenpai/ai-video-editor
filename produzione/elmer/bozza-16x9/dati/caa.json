@@ -1,0 +1,2334 @@
+[
+ {
+  "pagina": 1,
+  "frasi": [
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p01-00.png"
+    },
+    {
+     "etichetta": "l'",
+     "img": "assets/schede/p01-01.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p01-02.png"
+    },
+    {
+     "etichetta": "variopinto",
+     "img": "assets/schede/p01-03.png"
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 2,
+  "frasi": [
+   [
+    {
+     "etichetta": "C'era",
+     "img": "assets/schede/p02-00.png"
+    },
+    {
+     "etichetta": "una volta",
+     "img": "assets/schede/p02-01.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p02-02.png"
+    },
+    {
+     "etichetta": "branco",
+     "img": "assets/schede/p02-03.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p02-04.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p02-05.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p02-06.png"
+    },
+    {
+     "etichetta": "giovani",
+     "img": "assets/schede/p02-07.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "vecchi",
+     "img": "assets/schede/p02-08.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "alti",
+     "img": "assets/schede/p02-09.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "bassi",
+     "img": "assets/schede/p02-10.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "magri",
+     "img": "assets/schede/p02-11.png"
+    },
+    {
+     "etichetta": "o",
+     "img": "assets/schede/p02-12.png"
+    },
+    {
+     "etichetta": "grassi",
+     "img": "assets/schede/p02-13.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elefanti",
+     "img": "assets/schede/p02-14.png"
+    },
+    {
+     "etichetta": "differenti",
+     "img": "assets/schede/p02-15.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "felici",
+     "img": "assets/schede/p02-16.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p02-17.png"
+    },
+    {
+     "etichetta": "dello",
+     "img": "assets/schede/p02-18.png"
+    },
+    {
+     "etichetta": "stesso",
+     "img": "assets/schede/p02-19.png"
+    },
+    {
+     "etichetta": "colore",
+     "img": "assets/schede/p02-20.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Tutti",
+     "img": "assets/schede/p02-21.png"
+    },
+    {
+     "etichetta": "tranne",
+     "img": "assets/schede/p02-22.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p02-23.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 3,
+  "frasi": [
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p03-00.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p03-01.png"
+    },
+    {
+     "etichetta": "diverso",
+     "img": "assets/schede/p03-02.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p03-03.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p03-04.png"
+    },
+    {
+     "etichetta": "multicolore",
+     "img": "assets/schede/p03-05.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p03-06.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p03-07.png"
+    },
+    {
+     "etichetta": "giallo",
+     "img": "assets/schede/p03-08.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "arancione",
+     "img": "assets/schede/p03-09.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "rosso",
+     "img": "assets/schede/p03-10.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "rosa",
+     "img": "assets/schede/p03-11.png"
+    },
+    {
+     "etichetta": "blu",
+     "img": "assets/schede/p03-12.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "viola",
+     "img": "assets/schede/p03-13.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "verde",
+     "img": "assets/schede/p03-14.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "bianco",
+     "img": "assets/schede/p03-15.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p03-16.png"
+    },
+    {
+     "etichetta": "nero",
+     "img": "assets/schede/p03-17.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p03-18.png"
+    },
+    {
+     "etichetta": "non",
+     "img": "assets/schede/p03-19.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p03-20.png"
+    },
+    {
+     "etichetta": "color",
+     "img": "assets/schede/p03-21.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p03-22.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 4,
+  "frasi": [
+   [
+    {
+     "etichetta": "Era",
+     "img": "assets/schede/p04-00.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p04-01.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p04-02.png"
+    },
+    {
+     "etichetta": "intratteneva",
+     "img": "assets/schede/p04-03.png"
+    },
+    {
+     "etichetta": "il",
+     "img": "assets/schede/p04-04.png"
+    },
+    {
+     "etichetta": "branco",
+     "img": "assets/schede/p04-05.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Talvolta",
+     "img": "assets/schede/p04-06.png"
+    },
+    {
+     "etichetta": "scherzava",
+     "img": "assets/schede/p04-07.png"
+    },
+    {
+     "etichetta": "con",
+     "img": "assets/schede/p04-08.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p04-09.png"
+    },
+    {
+     "etichetta": "altri",
+     "img": "assets/schede/p04-10.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p04-11.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p04-12.png"
+    },
+    {
+     "etichetta": "qualche",
+     "img": "assets/schede/p04-13.png"
+    },
+    {
+     "etichetta": "volta",
+     "img": "assets/schede/p04-14.png"
+    },
+    {
+     "etichetta": "erano",
+     "img": "assets/schede/p04-15.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p04-16.png"
+    },
+    {
+     "etichetta": "altri",
+     "img": "assets/schede/p04-17.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p04-18.png"
+    },
+    {
+     "etichetta": "scherzare",
+     "img": "assets/schede/p04-19.png"
+    },
+    {
+     "etichetta": "con",
+     "img": "assets/schede/p04-20.png"
+    },
+    {
+     "etichetta": "lui",
+     "img": "assets/schede/p04-21.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Ma",
+     "img": "assets/schede/p04-22.png"
+    },
+    {
+     "etichetta": "dovunque",
+     "img": "assets/schede/p04-23.png"
+    },
+    {
+     "etichetta": "ci fosse",
+     "img": "assets/schede/p04-24.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p04-25.png"
+    },
+    {
+     "etichetta": "sorriso",
+     "img": "assets/schede/p04-26.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p04-27.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p04-28.png"
+    },
+    {
+     "etichetta": "ad",
+     "img": "assets/schede/p04-29.png"
+    },
+    {
+     "etichetta": "averlo",
+     "img": "assets/schede/p04-30.png"
+    },
+    {
+     "etichetta": "provocato",
+     "img": "assets/schede/p04-31.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 5,
+  "frasi": [
+   [
+    {
+     "etichetta": "Una",
+     "img": "assets/schede/p05-00.png"
+    },
+    {
+     "etichetta": "notte",
+     "img": "assets/schede/p05-01.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p05-02.png"
+    },
+    {
+     "etichetta": "non",
+     "img": "assets/schede/p05-03.png"
+    },
+    {
+     "etichetta": "riuscì",
+     "img": "assets/schede/p05-04.png"
+    },
+    {
+     "etichetta": "ad",
+     "img": "assets/schede/p05-05.png"
+    },
+    {
+     "etichetta": "addormentarsi",
+     "img": "assets/schede/p05-06.png"
+    },
+    {
+     "etichetta": "perchè",
+     "img": "assets/schede/p05-07.png"
+    },
+    {
+     "etichetta": "aveva",
+     "img": "assets/schede/p05-08.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p05-09.png"
+    },
+    {
+     "etichetta": "pensiero",
+     "img": "assets/schede/p05-10.png"
+    },
+    {
+     "etichetta": "sciocco",
+     "img": "assets/schede/p05-11.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Era",
+     "img": "assets/schede/p05-12.png"
+    },
+    {
+     "etichetta": "stanco",
+     "img": "assets/schede/p05-13.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p05-14.png"
+    },
+    {
+     "etichetta": "essere",
+     "img": "assets/schede/p05-15.png"
+    },
+    {
+     "etichetta": "diverso",
+     "img": "assets/schede/p05-16.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Non",
+     "img": "assets/schede/p05-17.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p05-18.png"
+    },
+    {
+     "etichetta": "era",
+     "img": "assets/schede/p05-19.png"
+    },
+    {
+     "etichetta": "mai",
+     "img": "assets/schede/p05-20.png"
+    },
+    {
+     "etichetta": "sentito",
+     "img": "assets/schede/p05-21.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p05-22.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p05-23.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p05-24.png"
+    },
+    {
+     "etichetta": "multicolore",
+     "img": "assets/schede/p05-25.png",
+     "dopo": "!"
+    }
+   ],
+   [
+    {
+     "etichetta": "Pensava",
+     "img": "assets/schede/p05-26.png"
+    },
+    {
+     "etichetta": "Ecco",
+     "img": "assets/schede/p05-27.png"
+    },
+    {
+     "etichetta": "perchè",
+     "img": "assets/schede/p05-28.png"
+    },
+    {
+     "etichetta": "tutti",
+     "img": "assets/schede/p05-29.png"
+    },
+    {
+     "etichetta": "ridono",
+     "img": "assets/schede/p05-30.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p05-31.png"
+    },
+    {
+     "etichetta": "me",
+     "img": "assets/schede/p05-32.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "All'",
+     "img": "assets/schede/p05-33.png"
+    },
+    {
+     "etichetta": "alba",
+     "img": "assets/schede/p05-34.png"
+    },
+    {
+     "etichetta": "prima",
+     "img": "assets/schede/p05-35.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p05-36.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p05-37.png"
+    },
+    {
+     "etichetta": "altri",
+     "img": "assets/schede/p05-38.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p05-39.png"
+    },
+    {
+     "etichetta": "svegliassero",
+     "img": "assets/schede/p05-40.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p05-41.png"
+    },
+    {
+     "etichetta": "andò",
+     "img": "assets/schede/p05-42.png"
+    },
+    {
+     "etichetta": "via",
+     "img": "assets/schede/p05-43.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 6,
+  "frasi": [
+   [
+    {
+     "etichetta": "Gironzolando",
+     "img": "assets/schede/p06-00.png"
+    },
+    {
+     "etichetta": "nella",
+     "img": "assets/schede/p06-01.png"
+    },
+    {
+     "etichetta": "giungla",
+     "img": "assets/schede/p06-02.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p06-03.png"
+    },
+    {
+     "etichetta": "incontrò",
+     "img": "assets/schede/p06-04.png"
+    },
+    {
+     "etichetta": "molti",
+     "img": "assets/schede/p06-05.png"
+    },
+    {
+     "etichetta": "animali",
+     "img": "assets/schede/p06-06.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Tutti",
+     "img": "assets/schede/p06-07.png"
+    },
+    {
+     "etichetta": "dicevano",
+     "img": "assets/schede/p06-08.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Buon",
+     "img": "assets/schede/p06-09.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p06-10.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p06-11.png"
+    },
+    {
+     "etichetta": "E",
+     "img": "assets/schede/p06-12.png"
+    },
+    {
+     "etichetta": "ogni",
+     "img": "assets/schede/p06-13.png"
+    },
+    {
+     "etichetta": "volta",
+     "img": "assets/schede/p06-14.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p06-15.png"
+    },
+    {
+     "etichetta": "faceva",
+     "img": "assets/schede/p06-16.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p06-17.png"
+    },
+    {
+     "etichetta": "sorriso",
+     "img": "assets/schede/p06-18.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p06-19.png"
+    },
+    {
+     "etichetta": "rispondeva",
+     "img": "assets/schede/p06-20.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Buon",
+     "img": "assets/schede/p06-21.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p06-22.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 7,
+  "frasi": [
+   [
+    {
+     "etichetta": "Dopo",
+     "img": "assets/schede/p07-00.png"
+    },
+    {
+     "etichetta": "una",
+     "img": "assets/schede/p07-01.png"
+    },
+    {
+     "etichetta": "lunga",
+     "img": "assets/schede/p07-02.png"
+    },
+    {
+     "etichetta": "passeggiata",
+     "img": "assets/schede/p07-03.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p07-04.png"
+    },
+    {
+     "etichetta": "trovò",
+     "img": "assets/schede/p07-05.png"
+    },
+    {
+     "etichetta": "quello",
+     "img": "assets/schede/p07-06.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p07-07.png"
+    },
+    {
+     "etichetta": "stava",
+     "img": "assets/schede/p07-08.png"
+    },
+    {
+     "etichetta": "cercando",
+     "img": "assets/schede/p07-09.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p07-10.png"
+    },
+    {
+     "etichetta": "grande",
+     "img": "assets/schede/p07-11.png"
+    },
+    {
+     "etichetta": "arbusto",
+     "img": "assets/schede/p07-12.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p07-13.png"
+    },
+    {
+     "etichetta": "grande",
+     "img": "assets/schede/p07-14.png"
+    },
+    {
+     "etichetta": "arbusto",
+     "img": "assets/schede/p07-15.png"
+    },
+    {
+     "etichetta": "pieno",
+     "img": "assets/schede/p07-16.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p07-17.png"
+    },
+    {
+     "etichetta": "bacche",
+     "img": "assets/schede/p07-18.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "una",
+     "img": "assets/schede/p07-19.png"
+    },
+    {
+     "etichetta": "grande",
+     "img": "assets/schede/p07-20.png"
+    },
+    {
+     "etichetta": "arbusto",
+     "img": "assets/schede/p07-21.png"
+    },
+    {
+     "etichetta": "pieno",
+     "img": "assets/schede/p07-22.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p07-23.png"
+    },
+    {
+     "etichetta": "bacche",
+     "img": "assets/schede/p07-24.png"
+    },
+    {
+     "etichetta": "color",
+     "img": "assets/schede/p07-25.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p07-26.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 8,
+  "frasi": [
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p08-00.png"
+    },
+    {
+     "etichetta": "afferrò",
+     "img": "assets/schede/p08-01.png"
+    },
+    {
+     "etichetta": "l'",
+     "img": "assets/schede/p08-02.png"
+    },
+    {
+     "etichetta": "arbusto",
+     "img": "assets/schede/p08-03.png"
+    },
+    {
+     "etichetta": "con",
+     "img": "assets/schede/p08-04.png"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p08-05.png"
+    },
+    {
+     "etichetta": "proboscide",
+     "img": "assets/schede/p08-06.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p08-07.png"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p08-08.png"
+    },
+    {
+     "etichetta": "scosse",
+     "img": "assets/schede/p08-09.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "fino",
+     "img": "assets/schede/p08-10.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p08-11.png"
+    },
+    {
+     "etichetta": "far",
+     "img": "assets/schede/p08-12.png"
+    },
+    {
+     "etichetta": "cadere",
+     "img": "assets/schede/p08-13.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p08-14.png"
+    },
+    {
+     "etichetta": "terra",
+     "img": "assets/schede/p08-15.png"
+    },
+    {
+     "etichetta": "tutte",
+     "img": "assets/schede/p08-16.png"
+    },
+    {
+     "etichetta": "le",
+     "img": "assets/schede/p08-17.png"
+    },
+    {
+     "etichetta": "bacche",
+     "img": "assets/schede/p08-18.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 9,
+  "frasi": [
+   [
+    {
+     "etichetta": "Quando",
+     "img": "assets/schede/p09-00.png"
+    },
+    {
+     "etichetta": "il",
+     "img": "assets/schede/p09-01.png"
+    },
+    {
+     "etichetta": "terreno",
+     "img": "assets/schede/p09-02.png"
+    },
+    {
+     "etichetta": "fu",
+     "img": "assets/schede/p09-03.png"
+    },
+    {
+     "etichetta": "coperto",
+     "img": "assets/schede/p09-04.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p09-05.png"
+    },
+    {
+     "etichetta": "bacche",
+     "img": "assets/schede/p09-06.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p09-07.png"
+    },
+    {
+     "etichetta": "ci si rotolò",
+     "img": "assets/schede/p09-08.png"
+    },
+    {
+     "etichetta": "in",
+     "img": "assets/schede/p09-09.png"
+    },
+    {
+     "etichetta": "mezzo",
+     "img": "assets/schede/p09-10.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Poi",
+     "img": "assets/schede/p09-11.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "con",
+     "img": "assets/schede/p09-12.png"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p09-13.png"
+    },
+    {
+     "etichetta": "proboscide",
+     "img": "assets/schede/p09-14.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "afferrò",
+     "img": "assets/schede/p09-15.png"
+    },
+    {
+     "etichetta": "i",
+     "img": "assets/schede/p09-16.png"
+    },
+    {
+     "etichetta": "grappoli",
+     "img": "assets/schede/p09-17.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p09-18.png"
+    },
+    {
+     "etichetta": "se",
+     "img": "assets/schede/p09-19.png"
+    },
+    {
+     "etichetta": "li",
+     "img": "assets/schede/p09-20.png"
+    },
+    {
+     "etichetta": "strofinò",
+     "img": "assets/schede/p09-21.png"
+    },
+    {
+     "etichetta": "addosso",
+     "img": "assets/schede/p09-22.png"
+    },
+    {
+     "etichetta": "fino",
+     "img": "assets/schede/p09-23.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p09-24.png"
+    },
+    {
+     "etichetta": "far",
+     "img": "assets/schede/p09-25.png"
+    },
+    {
+     "etichetta": "sparire",
+     "img": "assets/schede/p09-26.png"
+    },
+    {
+     "etichetta": "ogni",
+     "img": "assets/schede/p09-27.png"
+    },
+    {
+     "etichetta": "traccia",
+     "img": "assets/schede/p09-28.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p09-29.png"
+    },
+    {
+     "etichetta": "colore",
+     "img": "assets/schede/p09-30.png"
+    },
+    {
+     "etichetta": "dalla",
+     "img": "assets/schede/p09-31.png"
+    },
+    {
+     "etichetta": "sua",
+     "img": "assets/schede/p09-32.png"
+    },
+    {
+     "etichetta": "pelle",
+     "img": "assets/schede/p09-33.png"
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 10,
+  "frasi": [
+   [
+    {
+     "etichetta": "E",
+     "img": "assets/schede/p10-00.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "alla",
+     "img": "assets/schede/p10-01.png"
+    },
+    {
+     "etichetta": "fine",
+     "img": "assets/schede/p10-02.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p10-03.png"
+    },
+    {
+     "etichetta": "sembrava",
+     "img": "assets/schede/p10-04.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p10-05.png"
+    },
+    {
+     "etichetta": "qualsiasi",
+     "img": "assets/schede/p10-06.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p10-07.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p10-08.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p10-09.png"
+    },
+    {
+     "etichetta": "incamminò",
+     "img": "assets/schede/p10-10.png"
+    },
+    {
+     "etichetta": "per",
+     "img": "assets/schede/p10-11.png"
+    },
+    {
+     "etichetta": "tornare",
+     "img": "assets/schede/p10-12.png"
+    },
+    {
+     "etichetta": "al",
+     "img": "assets/schede/p10-13.png"
+    },
+    {
+     "etichetta": "suo",
+     "img": "assets/schede/p10-14.png"
+    },
+    {
+     "etichetta": "branco",
+     "img": "assets/schede/p10-15.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Sulla",
+     "img": "assets/schede/p10-16.png"
+    },
+    {
+     "etichetta": "strada",
+     "img": "assets/schede/p10-17.png"
+    },
+    {
+     "etichetta": "incontrò",
+     "img": "assets/schede/p10-18.png"
+    },
+    {
+     "etichetta": "molti",
+     "img": "assets/schede/p10-19.png"
+    },
+    {
+     "etichetta": "animali",
+     "img": "assets/schede/p10-20.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p10-21.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p10-22.png"
+    },
+    {
+     "etichetta": "dissero",
+     "img": "assets/schede/p10-23.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Buon",
+     "img": "assets/schede/p10-24.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p10-25.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p10-26.png"
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 11,
+  "frasi": [
+   [
+    {
+     "etichetta": "E",
+     "img": "assets/schede/p11-00.png"
+    },
+    {
+     "etichetta": "ogni",
+     "img": "assets/schede/p11-01.png"
+    },
+    {
+     "etichetta": "volta",
+     "img": "assets/schede/p11-02.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p11-03.png"
+    },
+    {
+     "etichetta": "sorrise",
+     "img": "assets/schede/p11-04.png"
+    },
+    {
+     "etichetta": "dicendo",
+     "img": "assets/schede/p11-05.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Buon",
+     "img": "assets/schede/p11-06.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p11-07.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Era",
+     "img": "assets/schede/p11-08.png"
+    },
+    {
+     "etichetta": "felice",
+     "img": "assets/schede/p11-09.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p11-10.png"
+    },
+    {
+     "etichetta": "non",
+     "img": "assets/schede/p11-11.png"
+    },
+    {
+     "etichetta": "essere",
+     "img": "assets/schede/p11-12.png"
+    },
+    {
+     "etichetta": "stato",
+     "img": "assets/schede/p11-13.png"
+    },
+    {
+     "etichetta": "riconosciuto",
+     "img": "assets/schede/p11-14.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "frasi": [
+   [
+    {
+     "etichetta": "Quando",
+     "img": "assets/schede/p12-00.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p12-01.png"
+    },
+    {
+     "etichetta": "raggiunse",
+     "img": "assets/schede/p12-02.png"
+    },
+    {
+     "etichetta": "il",
+     "img": "assets/schede/p12-03.png"
+    },
+    {
+     "etichetta": "branco",
+     "img": "assets/schede/p12-04.png"
+    },
+    {
+     "etichetta": "tutti",
+     "img": "assets/schede/p12-05.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p12-06.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p12-07.png"
+    },
+    {
+     "etichetta": "dormivano",
+     "img": "assets/schede/p12-08.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p12-09.png"
+    },
+    {
+     "etichetta": "nessuno",
+     "img": "assets/schede/p12-10.png"
+    },
+    {
+     "etichetta": "fece caso",
+     "img": "assets/schede/p12-11.png"
+    },
+    {
+     "etichetta": "a lui",
+     "img": "assets/schede/p12-12.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Dopo",
+     "img": "assets/schede/p12-13.png"
+    },
+    {
+     "etichetta": "un po'",
+     "img": "assets/schede/p12-14.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p12-15.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p12-16.png"
+    },
+    {
+     "etichetta": "accorse",
+     "img": "assets/schede/p12-17.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p12-18.png"
+    },
+    {
+     "etichetta": "c'era",
+     "img": "assets/schede/p12-19.png"
+    },
+    {
+     "etichetta": "qualcosa",
+     "img": "assets/schede/p12-20.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p12-21.png"
+    },
+    {
+     "etichetta": "non",
+     "img": "assets/schede/p12-22.png"
+    },
+    {
+     "etichetta": "andava",
+     "img": "assets/schede/p12-23.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "frasi": [
+   [
+    {
+     "etichetta": "Ma",
+     "img": "assets/schede/p13-00.png"
+    },
+    {
+     "etichetta": "cosa",
+     "img": "assets/schede/p13-01.png",
+     "dopo": "?"
+    }
+   ],
+   [
+    {
+     "etichetta": "Si",
+     "img": "assets/schede/p13-02.png"
+    },
+    {
+     "etichetta": "guardò",
+     "img": "assets/schede/p13-03.png"
+    },
+    {
+     "etichetta": "in",
+     "img": "assets/schede/p13-04.png"
+    },
+    {
+     "etichetta": "giro",
+     "img": "assets/schede/p13-05.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p13-06.png"
+    },
+    {
+     "etichetta": "solita",
+     "img": "assets/schede/p13-07.png"
+    },
+    {
+     "etichetta": "giungla",
+     "img": "assets/schede/p13-08.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "il",
+     "img": "assets/schede/p13-09.png"
+    },
+    {
+     "etichetta": "solito",
+     "img": "assets/schede/p13-10.png"
+    },
+    {
+     "etichetta": "cielo",
+     "img": "assets/schede/p13-11.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "le",
+     "img": "assets/schede/p13-12.png"
+    },
+    {
+     "etichetta": "solite",
+     "img": "assets/schede/p13-13.png"
+    },
+    {
+     "etichetta": "nuvole",
+     "img": "assets/schede/p13-14.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p13-15.png"
+    },
+    {
+     "etichetta": "si rincorrevano",
+     "img": "assets/schede/p13-16.png"
+    },
+    {
+     "etichetta": "tranquille",
+     "img": "assets/schede/p13-17.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p13-18.png"
+    },
+    {
+     "etichetta": "infine",
+     "img": "assets/schede/p13-19.png"
+    },
+    {
+     "etichetta": "i",
+     "img": "assets/schede/p13-20.png"
+    },
+    {
+     "etichetta": "soliti",
+     "img": "assets/schede/p13-21.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p13-22.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "frasi": [
+   [
+    {
+     "etichetta": "Gli",
+     "img": "assets/schede/p14-00.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p14-01.png"
+    },
+    {
+     "etichetta": "se ne",
+     "img": "assets/schede/p14-02.png"
+    },
+    {
+     "etichetta": "stavano",
+     "img": "assets/schede/p14-03.png"
+    },
+    {
+     "etichetta": "fermi",
+     "img": "assets/schede/p14-04.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "fermi",
+     "img": "assets/schede/p14-05.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p14-06.png"
+    },
+    {
+     "etichetta": "non",
+     "img": "assets/schede/p14-07.png"
+    },
+    {
+     "etichetta": "li",
+     "img": "assets/schede/p14-08.png"
+    },
+    {
+     "etichetta": "aveva",
+     "img": "assets/schede/p14-09.png"
+    },
+    {
+     "etichetta": "visti",
+     "img": "assets/schede/p14-10.png"
+    },
+    {
+     "etichetta": "mai",
+     "img": "assets/schede/p14-11.png"
+    },
+    {
+     "etichetta": "tanto",
+     "img": "assets/schede/p14-12.png"
+    },
+    {
+     "etichetta": "seri",
+     "img": "assets/schede/p14-13.png"
+    },
+    {
+     "etichetta": "prima",
+     "img": "assets/schede/p14-14.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p14-15.png"
+    },
+    {
+     "etichetta": "quel giorno",
+     "img": "assets/schede/p14-16.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 15,
+  "frasi": [
+   [
+    {
+     "etichetta": "E",
+     "img": "assets/schede/p15-00.png"
+    },
+    {
+     "etichetta": "più",
+     "img": "assets/schede/p15-01.png"
+    },
+    {
+     "etichetta": "guardava",
+     "img": "assets/schede/p15-02.png"
+    },
+    {
+     "etichetta": "quei",
+     "img": "assets/schede/p15-03.png"
+    },
+    {
+     "etichetta": "seri",
+     "img": "assets/schede/p15-04.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "silenziosi",
+     "img": "assets/schede/p15-05.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "immobili",
+     "img": "assets/schede/p15-06.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p15-07.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "più",
+     "img": "assets/schede/p15-08.png"
+    },
+    {
+     "etichetta": "aveva",
+     "img": "assets/schede/p15-09.png"
+    },
+    {
+     "etichetta": "voglia",
+     "img": "assets/schede/p15-10.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p15-11.png"
+    },
+    {
+     "etichetta": "ridere",
+     "img": "assets/schede/p15-12.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Alla",
+     "img": "assets/schede/p15-13.png"
+    },
+    {
+     "etichetta": "fine",
+     "img": "assets/schede/p15-14.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "alzò",
+     "img": "assets/schede/p15-15.png"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p15-16.png"
+    },
+    {
+     "etichetta": "proboscide",
+     "img": "assets/schede/p15-17.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p15-18.png"
+    },
+    {
+     "etichetta": "urlò",
+     "img": "assets/schede/p15-19.png"
+    },
+    {
+     "etichetta": "forte",
+     "img": "assets/schede/p15-20.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "BUM",
+     "img": null,
+     "dopo": "!!"
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 16,
+  "frasi": [
+   [
+    {
+     "etichetta": "Colti di sorpresa",
+     "img": "assets/schede/p16-00.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p16-01.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p16-02.png"
+    },
+    {
+     "etichetta": "saltarono",
+     "img": "assets/schede/p16-03.png"
+    },
+    {
+     "etichetta": "in su",
+     "img": "assets/schede/p16-04.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p16-05.png"
+    },
+    {
+     "etichetta": "in giù",
+     "img": "assets/schede/p16-06.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p16-07.png"
+    },
+    {
+     "etichetta": "caddero",
+     "img": "assets/schede/p16-08.png"
+    },
+    {
+     "etichetta": "da",
+     "img": "assets/schede/p16-09.png"
+    },
+    {
+     "etichetta": "tutte",
+     "img": "assets/schede/p16-10.png"
+    },
+    {
+     "etichetta": "le",
+     "img": "assets/schede/p16-11.png"
+    },
+    {
+     "etichetta": "parti",
+     "img": "assets/schede/p16-12.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Videro",
+     "img": "assets/schede/p16-13.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p16-14.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p16-15.png"
+    },
+    {
+     "etichetta": "scoppiava",
+     "img": "assets/schede/p16-16.png"
+    },
+    {
+     "etichetta": "dalle",
+     "img": "assets/schede/p16-17.png"
+    },
+    {
+     "etichetta": "risate",
+     "img": "assets/schede/p16-18.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "frasi": [
+   [
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p17-00.png"
+    },
+    {
+     "etichetta": "dissero",
+     "img": "assets/schede/p17-01.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p17-02.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p17-03.png"
+    },
+    {
+     "etichetta": "Questo",
+     "img": "assets/schede/p17-04.png"
+    },
+    {
+     "etichetta": "deve",
+     "img": "assets/schede/p17-05.png"
+    },
+    {
+     "etichetta": "essere",
+     "img": "assets/schede/p17-06.png"
+    },
+    {
+     "etichetta": "uno",
+     "img": "assets/schede/p17-07.png"
+    },
+    {
+     "etichetta": "scherzo",
+     "img": "assets/schede/p17-08.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p17-09.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p17-10.png"
+    },
+    {
+     "etichetta": "Tutti",
+     "img": "assets/schede/p17-11.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p17-12.png"
+    },
+    {
+     "etichetta": "misero",
+     "img": "assets/schede/p17-13.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p17-14.png"
+    },
+    {
+     "etichetta": "ridere",
+     "img": "assets/schede/p17-15.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p17-16.png"
+    },
+    {
+     "etichetta": "risero",
+     "img": "assets/schede/p17-17.png"
+    },
+    {
+     "etichetta": "come",
+     "img": "assets/schede/p17-18.png"
+    },
+    {
+     "etichetta": "non avevano",
+     "img": "assets/schede/p17-19.png"
+    },
+    {
+     "etichetta": "mai",
+     "img": "assets/schede/p17-20.png"
+    },
+    {
+     "etichetta": "riso",
+     "img": "assets/schede/p17-21.png"
+    },
+    {
+     "etichetta": "prima",
+     "img": "assets/schede/p17-22.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 18,
+  "frasi": [
+   [
+    {
+     "etichetta": "Cominciò",
+     "img": "assets/schede/p18-00.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p18-01.png"
+    },
+    {
+     "etichetta": "piovere",
+     "img": "assets/schede/p18-02.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p18-03.png"
+    },
+    {
+     "etichetta": "la",
+     "img": "assets/schede/p18-04.png"
+    },
+    {
+     "etichetta": "pioggia",
+     "img": "assets/schede/p18-05.png"
+    },
+    {
+     "etichetta": "lavò",
+     "img": "assets/schede/p18-06.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p18-07.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p18-08.png"
+    },
+    {
+     "etichetta": "ritrovò",
+     "img": "assets/schede/p18-09.png"
+    },
+    {
+     "etichetta": "tutti",
+     "img": "assets/schede/p18-10.png"
+    },
+    {
+     "etichetta": "i",
+     "img": "assets/schede/p18-11.png"
+    },
+    {
+     "etichetta": "suoi",
+     "img": "assets/schede/p18-12.png"
+    },
+    {
+     "etichetta": "colori",
+     "img": "assets/schede/p18-13.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "E",
+     "img": "assets/schede/p18-14.png"
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p18-15.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p18-16.png"
+    },
+    {
+     "etichetta": "risero",
+     "img": "assets/schede/p18-17.png"
+    },
+    {
+     "etichetta": "ancora",
+     "img": "assets/schede/p18-18.png"
+    },
+    {
+     "etichetta": "più",
+     "img": "assets/schede/p18-19.png"
+    },
+    {
+     "etichetta": "forte",
+     "img": "assets/schede/p18-20.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 19,
+  "frasi": [
+   [
+    {
+     "etichetta": "OH",
+     "img": null,
+     "dopo": ","
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p19-01.png"
+    },
+    {
+     "etichetta": "disse",
+     "img": "assets/schede/p19-02.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p19-03.png"
+    },
+    {
+     "etichetta": "vecchio",
+     "img": "assets/schede/p19-04.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p19-05.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Ci",
+     "img": "assets/schede/p19-06.png"
+    },
+    {
+     "etichetta": "hai",
+     "img": "assets/schede/p19-07.png"
+    },
+    {
+     "etichetta": "fatto",
+     "img": "assets/schede/p19-08.png"
+    },
+    {
+     "etichetta": "sempre",
+     "img": "assets/schede/p19-09.png"
+    },
+    {
+     "etichetta": "divertire",
+     "img": "assets/schede/p19-10.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "ma",
+     "img": "assets/schede/p19-11.png"
+    },
+    {
+     "etichetta": "questa",
+     "img": "assets/schede/p19-12.png"
+    },
+    {
+     "etichetta": "risata",
+     "img": "assets/schede/p19-13.png"
+    },
+    {
+     "etichetta": "è",
+     "img": "assets/schede/p19-14.png"
+    },
+    {
+     "etichetta": "la più",
+     "img": "assets/schede/p19-15.png"
+    },
+    {
+     "etichetta": "bella",
+     "img": "assets/schede/p19-16.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p19-17.png"
+    },
+    {
+     "etichetta": "tutte",
+     "img": "assets/schede/p19-18.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Non",
+     "img": "assets/schede/p19-19.png"
+    },
+    {
+     "etichetta": "ci",
+     "img": "assets/schede/p19-20.png"
+    },
+    {
+     "etichetta": "hai",
+     "img": "assets/schede/p19-21.png"
+    },
+    {
+     "etichetta": "messo",
+     "img": "assets/schede/p19-22.png"
+    },
+    {
+     "etichetta": "molto",
+     "img": "assets/schede/p19-23.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p19-24.png"
+    },
+    {
+     "etichetta": "tornare",
+     "img": "assets/schede/p19-25.png"
+    },
+    {
+     "etichetta": "variopinto",
+     "img": "assets/schede/p19-26.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 20,
+  "frasi": [
+   [
+    {
+     "etichetta": "Dobbiamo",
+     "img": "assets/schede/p20-00.png"
+    },
+    {
+     "etichetta": "festeggiare",
+     "img": "assets/schede/p20-01.png"
+    },
+    {
+     "etichetta": "questo",
+     "img": "assets/schede/p20-02.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p20-03.png"
+    },
+    {
+     "etichetta": "ogni",
+     "img": "assets/schede/p20-04.png"
+    },
+    {
+     "etichetta": "anno",
+     "img": "assets/schede/p20-05.png"
+    },
+    {
+     "etichetta": "disse",
+     "img": "assets/schede/p20-06.png"
+    },
+    {
+     "etichetta": "un altro",
+     "img": "assets/schede/p20-07.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p20-08.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Questo",
+     "img": "assets/schede/p20-09.png"
+    },
+    {
+     "etichetta": "sarà",
+     "img": "assets/schede/p20-10.png"
+    },
+    {
+     "etichetta": "il",
+     "img": "assets/schede/p20-11.png"
+    },
+    {
+     "etichetta": "giorno",
+     "img": "assets/schede/p20-12.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p20-13.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p20-14.png",
+     "dopo": "."
+    }
+   ],
+   [
+    {
+     "etichetta": "Tutti",
+     "img": "assets/schede/p20-15.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p20-16.png"
+    },
+    {
+     "etichetta": "tingeranno",
+     "img": "assets/schede/p20-17.png"
+    },
+    {
+     "etichetta": "con",
+     "img": "assets/schede/p20-18.png"
+    },
+    {
+     "etichetta": "i",
+     "img": "assets/schede/p20-19.png"
+    },
+    {
+     "etichetta": "colori",
+     "img": "assets/schede/p20-20.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p20-21.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p20-22.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "mentre",
+     "img": "assets/schede/p20-23.png"
+    },
+    {
+     "etichetta": "lui",
+     "img": "assets/schede/p20-24.png"
+    },
+    {
+     "etichetta": "diventerà",
+     "img": "assets/schede/p20-25.png"
+    },
+    {
+     "etichetta": "color",
+     "img": "assets/schede/p20-26.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p20-27.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 21,
+  "frasi": [
+   [
+    {
+     "etichetta": "Da",
+     "img": "assets/schede/p21-00.png"
+    },
+    {
+     "etichetta": "quel giorno",
+     "img": "assets/schede/p21-01.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "una",
+     "img": "assets/schede/p21-02.png"
+    },
+    {
+     "etichetta": "volta",
+     "img": "assets/schede/p21-03.png"
+    },
+    {
+     "etichetta": "all'",
+     "img": "assets/schede/p21-04.png"
+    },
+    {
+     "etichetta": "anno",
+     "img": "assets/schede/p21-05.png",
+     "dopo": ","
+    },
+    {
+     "etichetta": "gli",
+     "img": "assets/schede/p21-06.png"
+    },
+    {
+     "etichetta": "elefanti",
+     "img": "assets/schede/p21-07.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p21-08.png"
+    },
+    {
+     "etichetta": "tingono",
+     "img": "assets/schede/p21-09.png"
+    },
+    {
+     "etichetta": "da",
+     "img": "assets/schede/p21-10.png"
+    },
+    {
+     "etichetta": "capo",
+     "img": "assets/schede/p21-11.png"
+    },
+    {
+     "etichetta": "a",
+     "img": "assets/schede/p21-12.png"
+    },
+    {
+     "etichetta": "piedi",
+     "img": "assets/schede/p21-13.png"
+    },
+    {
+     "etichetta": "e",
+     "img": "assets/schede/p21-14.png"
+    },
+    {
+     "etichetta": "stanno",
+     "img": "assets/schede/p21-15.png"
+    },
+    {
+     "etichetta": "in",
+     "img": "assets/schede/p21-16.png"
+    },
+    {
+     "etichetta": "parata",
+     "img": "assets/schede/p21-17.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ },
+ {
+  "pagina": 22,
+  "frasi": [
+   [
+    {
+     "etichetta": "Ricorda",
+     "img": "assets/schede/p22-00.png"
+    },
+    {
+     "etichetta": "bene",
+     "img": "assets/schede/p22-01.png",
+     "dopo": ":"
+    },
+    {
+     "etichetta": "Se ti",
+     "img": "assets/schede/p22-02.png"
+    },
+    {
+     "etichetta": "capita",
+     "img": "assets/schede/p22-03.png"
+    },
+    {
+     "etichetta": "di",
+     "img": "assets/schede/p22-04.png"
+    },
+    {
+     "etichetta": "vedere",
+     "img": "assets/schede/p22-05.png"
+    },
+    {
+     "etichetta": "un",
+     "img": "assets/schede/p22-06.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p22-07.png"
+    },
+    {
+     "etichetta": "color",
+     "img": "assets/schede/p22-08.png"
+    },
+    {
+     "etichetta": "elefante",
+     "img": "assets/schede/p22-09.png"
+    },
+    {
+     "etichetta": "sai",
+     "img": "assets/schede/p22-10.png"
+    },
+    {
+     "etichetta": "che",
+     "img": "assets/schede/p22-11.png"
+    },
+    {
+     "etichetta": "si",
+     "img": "assets/schede/p22-12.png"
+    },
+    {
+     "etichetta": "chiama",
+     "img": "assets/schede/p22-13.png"
+    },
+    {
+     "etichetta": "Elmer",
+     "img": "assets/schede/p22-14.png",
+     "dopo": "."
+    }
+   ]
+  ]
+ }
+]

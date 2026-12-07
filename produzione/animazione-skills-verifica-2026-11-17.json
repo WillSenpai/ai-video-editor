@@ -1,0 +1,107 @@
+{
+    "agentId":  "2714c771-6d25-4db5-8fe6-d022dbff1196",
+    "backup":  "produzione\\animazione-skills-backup-2026-11-17T23-13-32-285Z",
+    "skillAccess":  [
+                        {
+                            "name":  "motion-design",
+                            "path":  "/home/william/.agents/skills/motion-design/SKILL.md",
+                            "readable":  true,
+                            "sha256":  "8729ecbc7e5736c1295baaa8ba0384bb4b1aac9cf91b83fcdc64d9548a57bb19"
+                        },
+                        {
+                            "name":  "remotion-best-practices",
+                            "path":  "/home/william/.agents/skills/remotion-best-practices/SKILL.md",
+                            "readable":  true,
+                            "sha256":  "84b35db9692d574ce3af7a9ce3f90b6cfc8d3cc4e755dcbd5ae3ec6481a08274"
+                        },
+                        {
+                            "name":  "gsap-timeline",
+                            "path":  "/home/william/.agents/skills/gsap-timeline/SKILL.md",
+                            "readable":  true,
+                            "sha256":  "fbe7a2b9e66e66d2c956f650583d48385498b677ba1292f1dce9d1ffb1a77ea0"
+                        }
+                    ],
+    "skillHashes":  {
+                        "motion-design":  "8729ecbc7e5736c1295baaa8ba0384bb4b1aac9cf91b83fcdc64d9548a57bb19",
+                        "remotion-best-practices":  "84b35db9692d574ce3af7a9ce3f90b6cfc8d3cc4e755dcbd5ae3ec6481a08274",
+                        "gsap-timeline":  "fbe7a2b9e66e66d2c956f650583d48385498b677ba1292f1dce9d1ffb1a77ea0"
+                    },
+    "paperclipHash":  "b175ba689f4fbb8d0576e33be2ebfad14e5f066d51a3d2aafcc39cd12b2a52b2",
+    "configurationVerified":  true,
+    "runsDispatched":  1,
+    "smokeIssueId":  "149dce29-b42f-47b8-957e-c62df63e4dbf",
+    "smokeIdentifier":  "STU-7",
+    "smokeStatus":  "done",
+    "finalChecks":  {
+                        "toml_valid":  true,
+                        "skills":  [
+                                       {
+                                           "skill":  "motion-design",
+                                           "project_and_global_match":  true
+                                       },
+                                       {
+                                           "skill":  "remotion-best-practices",
+                                           "project_and_global_match":  true
+                                       },
+                                       {
+                                           "skill":  "gsap-timeline",
+                                           "project_and_global_match":  true
+                                       }
+                                   ],
+                        "pipeline_paths_valid":  true
+                    },
+    "smokeComments":  [
+                          {
+                              "id":  "4aa55f73-2d25-485f-9292-2d57c80f70df",
+                              "companyId":  "25ba55d9-1e63-4b9e-a0c2-586f16581337",
+                              "issueId":  "149dce29-b42f-47b8-957e-c62df63e4dbf",
+                              "authorAgentId":  "2714c771-6d25-4db5-8fe6-d022dbff1196",
+                              "authorUserId":  null,
+                              "onBehalfOfUserId":  "local-board",
+                              "authorType":  "agent",
+                              "createdByRunId":  "2b7f0334-4a79-4bce-b833-d8bc0ddceeac",
+                              "derivedAuthorAgentId":  null,
+                              "derivedCreatedByRunId":  null,
+                              "derivedAuthorSource":  null,
+                              "clientRequestId":  null,
+                              "conversationSessionGeneration":  null,
+                              "origin":  "comment",
+                              "fastResponseRequestId":  null,
+                              "body":  "Collaudo di lettura completato. Bundle letto: `/home/william/.paperclip/instances/default/companies/25ba55d9-1e63-4b9e-a0c2-586f16581337/agents/2714c771-6d25-4db5-8fe6-d022dbff1196/file-sync/runs/2b7f0334-4a79-4bce-b833-d8bc0ddceeac/live/AGENTS.md`.\n\n- `/mnt/c/Users/William Casotto/AI Video Editor/.agents/skills/motion-design/SKILL.md` — guida l’occhio con ingressi sfalsati e decelerazione all’arrivo.\n- `/mnt/c/Users/William Casotto/AI Video Editor/.agents/skills/remotion-best-practices/SKILL.md` — ricava lo stato dal fotogramma corrente e dagli fps.\n- `/mnt/c/Users/William Casotto/AI Video Editor/.agents/skills/gsap-timeline/SKILL.md` — usa le label come posizioni esplicite dei tween.\n\n**Coreografia proposta**\n\n- C1 · 00:00.120–00:00.280. CLAUDE entra come blocco intero con un breve scorrimento verticale decelerato. Il peso tipografico dà l’enfasi iniziale.\n- C2 · 00:00.310–00:00.470. CODE entra con lo stesso movimento in uno spazio già riservato accanto a CLAUDE. Il colore d’accento sposta il fuoco su CODE fino a 00:00.650.\n- Domanda · 00:00.650–00:00.790. La domanda compare sotto il titolo e prende il primo piano con dimensione maggiore. Entrambi i blocchi restano fermi e leggibili. Permanenza proposta fino a 00:03.000, da calibrare sulla lunghezza della domanda.\n\n```js\nframe = useCurrentFrame() // dentro la Sequence della scena\n{fps} = useVideoConfig()\nalMount:\n  tl = gsap.timeline({paused: true})\n  tl.addLabel(\"C1\", .120).addLabel(\"C2\", .310).addLabel(\"Q\", .650)\n  configuraStatiInizialiETween(tl) // posiziona ogni ingresso sulla label\nprimaDelPaint:\n  tl.seek(clamp(frame / fps, 0, tl.duration()), true)\nalloSmontaggio:\n  ctx.revert() // contesto GSAP che possiede la timeline\n```\n\n**Prove da eseguire** — Campionare il frame immediatamente precedente a ogni cue, il primo frame utile e la fine dell’ingresso. Tornare a quei frame con seek all’indietro e confrontare posizione, colore e visibilità. Su telefono in 9:16 verificare al primo passaggio contrasto, lettura della domanda e margini rispetto ai controlli della piattaforma.",
+                              "presentation":  null,
+                              "metadata":  {
+                                               "version":  1,
+                                               "authorizationReason":  "allow_self",
+                                               "sections":  [
+                                                                {
+                                                                    "title":  "Authorization",
+                                                                    "rows":  [
+                                                                                 {
+                                                                                     "type":  "key_value",
+                                                                                     "label":  "Reason",
+                                                                                     "value":  "allow_self"
+                                                                                 }
+                                                                             ]
+                                                                }
+                                                            ]
+                                           },
+                              "deletedAt":  null,
+                              "deletedByType":  null,
+                              "deletedByAgentId":  null,
+                              "deletedByUserId":  null,
+                              "deletedByRunId":  null,
+                              "sourceTrust":  null,
+                              "createdAt":  "2026-11-17T23:16:41.606Z",
+                              "updatedAt":  "2026-11-17T23:16:41.606Z"
+                          }
+                      ],
+    "smokeUsage":  {
+                       "runId":  "2b7f0334-4a79-4bce-b833-d8bc0ddceeac",
+                       "status":  "succeeded",
+                       "inputTokens":  34740,
+                       "outputTokens":  1950,
+                       "costUsd":  null,
+                       "billingType":  "subscription_included",
+                       "elapsedSeconds":  63.699
+                   }
+}

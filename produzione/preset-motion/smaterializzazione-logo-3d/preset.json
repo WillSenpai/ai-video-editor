@@ -1,0 +1,224 @@
+{
+  "id": "smaterializzazione-logo-3d",
+  "nome": "Smaterializzazione logo 3D",
+  "versione": "1.0.0",
+  "data": "2026-11-19",
+  "motore": "HyperFrames",
+  "origine": "produzione/claude-code-s1-hyperframes (scena 1 di Claude Code)",
+  "descrizione": "Logo estruso 3D con dissolvenza d'ingresso, spinta in avanti e smaterializzazione in particelle fluide: il solido si consuma per frammenti con fronte irregolare e granuloso e da ogni frammento che sparisce si stacca una particella.",
+  "file": {
+    "modulo": "logo3d.js",
+    "esempio": "esempio/index.html",
+    "anteprima": "anteprima/"
+  },
+  "impronta_logo3d_sha256": "8696a658996e35d168acb73f53bcc59759568fed1f4bbaa26a09e984dafde896",
+  "dipendenze": {
+    "nel_progetto": [
+      "lib/three/three.module.js",
+      "lib/three/three.core.js",
+      "lib/three/addons/loaders/SVGLoader.js",
+      "lib/gsap.min.js"
+    ],
+    "origine_delle_dipendenze": "produzione/claude-code-s1-hyperframes/lib/",
+    "versioni": {
+      "three": "r187",
+      "gsap": "3.15.0"
+    }
+  },
+  "clip": {
+    "logo": {
+      "tag": "canvas",
+      "id": "logo",
+      "larghezza": 540,
+      "altezza": 674,
+      "data-start": 0,
+      "data-duration": 5.1
+    },
+    "cue_richiesti": [
+      {
+        "id": "w-e",
+        "ruolo": "inizio della spinta in avanti"
+      },
+      {
+        "id": "w-dipende",
+        "ruolo": "inizio della smaterializzazione"
+      }
+    ]
+  },
+  "tempi": {
+    "ingresso": "opacità 0→100% in dLogoIn secondi dall'inizio del clip",
+    "fine_particelle": "inizio smaterializzazione + pDiss/1,08 + pVita",
+    "esempio_con_valori_predefiniti": "3,59 + 0,85/1,08 + 0,7 = 5,08 s"
+  },
+  "parametri": [
+    {
+      "id": "cRame",
+      "type": "color",
+      "label": "01 Palette · rame (logo e accenti)",
+      "default": "#D97757"
+    },
+    {
+      "id": "dLogoIn",
+      "type": "number",
+      "label": "11 Logo · dissolvenza d ingresso, durata (s)",
+      "default": 0.15,
+      "min": 0,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "id": "eLogoIn",
+      "type": "enum",
+      "label": "11 Logo · dissolvenza d ingresso, easing",
+      "default": "none",
+      "options": [
+        {
+          "value": "power3.out",
+          "label": "Decelera (power3 out)"
+        },
+        {
+          "value": "expo.out",
+          "label": "Decelera forte (expo out)"
+        },
+        {
+          "value": "back.out(1.4)",
+          "label": "Rimbalzo (back out)"
+        },
+        {
+          "value": "circ.out",
+          "label": "Circolare (circ out)"
+        },
+        {
+          "value": "sine.inOut",
+          "label": "Dolce (sine in-out)"
+        },
+        {
+          "value": "power2.inOut",
+          "label": "Bilanciata (power2 in-out)"
+        },
+        {
+          "value": "power4.inOut",
+          "label": "Decisa (power4 in-out)"
+        },
+        {
+          "value": "power2.in",
+          "label": "Accelera (power2 in)"
+        },
+        {
+          "value": "power3.in",
+          "label": "Accelera forte (power3 in)"
+        },
+        {
+          "value": "expo.in",
+          "label": "Accelera molto (expo in)"
+        },
+        {
+          "value": "back.in(1.4)",
+          "label": "Rincula (back in)"
+        },
+        {
+          "value": "none",
+          "label": "Lineare"
+        }
+      ]
+    },
+    {
+      "id": "pDiss",
+      "type": "number",
+      "label": "11 Logo · smaterializzazione del solido, durata (s)",
+      "default": 0.85,
+      "min": 0.3,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "id": "pVita",
+      "type": "number",
+      "label": "11 Particelle · vita dopo il distacco (s)",
+      "default": 0.7,
+      "min": 0.2,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "id": "pIntens",
+      "type": "number",
+      "label": "11 Particelle · luminosita",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "id": "pScie",
+      "type": "number",
+      "label": "11 Particelle · lunghezza delle scie",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "id": "pVento",
+      "type": "number",
+      "label": "11 Particelle · vento e turbolenza",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "id": "pQualita",
+      "type": "enum",
+      "label": "11 Particelle · quantita (Bassa 47k, Media 140k, Alta 280k)",
+      "default": "Media",
+      "options": [
+        {
+          "value": "Bassa",
+          "label": "Bassa"
+        },
+        {
+          "value": "Media",
+          "label": "Media"
+        },
+        {
+          "value": "Alta",
+          "label": "Alta"
+        }
+      ]
+    }
+  ],
+  "riferimento_visivo": {
+    "video": "Particle Transition in After Effects (7 Minute AE Tutorials)",
+    "url": "https://www.youtube.com/watch?v=Mc9PMn-TyPY",
+    "principi": [
+      "erosione a grani con fronte irregolare",
+      "pennacchio denso di particelle fini allungate dal moto",
+      "nucleo luminoso che si dirada"
+    ],
+    "nota": "Presi i principi visivi, nessuna risorsa del video."
+  },
+  "verifiche": {
+    "eseguite": [
+      "hyperframes check sulla scena d'origine: ok true, 0 errori, contrasto 15/15",
+      "fotogrammi controllati a vista in più giri (anteprima/)",
+      "esempio/ assemblato in un progetto nuovo con i soli file del preset e le librerie condivise: hyperframes check ok true, 0 errori di lint, 0 avvisi di layout (resta first_frame_empty, voluto); snapshot a 0,075 s (logo a metà opacità), 3,95 s e 4,2 s (smaterializzazione) e 5,1 s (fotogramma pulito)"
+    ],
+    "non_eseguite": [
+      "fluidità e ritmo in riproduzione",
+      "render MP4 completo e suo tempo",
+      "altre sagome e altri rapporti d'aspetto",
+      "uso del pannello Variabili nell'app con questo preset"
+    ]
+  },
+  "limiti": [
+    "viewBox 24×24 e centro cablato a (12; 12,5)",
+    "fronte da destra verso sinistra e vento verso l'alto a destra",
+    "opacità 0 al fotogramma 0: miniatura vuota (avviso first_frame_empty)",
+    "particelle additive: rosso-arancio senza alone sui fondi chiari"
+  ],
+  "crediti": [
+    "Rumore simplex 3D: Ian McEwan, Ashima Arts (MIT), variante di Stefan Gustavson",
+    "Three.js (MIT)"
+  ]
+}

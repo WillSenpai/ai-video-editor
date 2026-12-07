@@ -1,0 +1,65 @@
+{
+  "id": "B07",
+  "titolo": "Neo Brutalism",
+  "motore": "HyperFrames, SVG + Archivo Black (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#f3efe4",
+    "nero": "#0a0a0a",
+    "giallo": "#f2ff3d",
+    "rosa": "#ff4fd8",
+    "blu": "#2b5bff",
+    "arancio": "#ff6a00",
+    "verde": "#29e38c"
+  },
+  "composizione": "Blocchi sovradimensionati (scala 1,22 oltre i bordi) con bordo nero 6 px e ombra piena, texture a quadratini; parola-peso a tutta larghezza nell'hero.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.3,
+      "cosa": "cinque blocchi piombano da direzioni diverse con back(2,4).out e blur direzionale; ogni impatto scuote il quadro"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.3,
+      "a": 3.5,
+      "cosa": "collisione: il blocco rosa spinge, verde e arancio rinculano con overshoot"
+    },
+    {
+      "nome": "hero",
+      "da": 3.6,
+      "a": 4.8,
+      "cosa": "«PESO» precipita (power4.in) e schiaccia la pila; lampo d'inversione di 3 fotogrammi e scossa forte; l'asterisco compare a scatti"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "PESO esce con anticipazione (back.in), i blocchi si rialzano storti con rimbalzo; asterisco che gira a scatti di 15°"
+    }
+  ],
+  "tecniche": [
+    "posizione e scala con overshoot (back.out forte)",
+    "motion blur direzionale ∝ velocità (feGaussianBlur anisotropo)",
+    "camera shake a decadimento esponenziale",
+    "tempo quantizzato a 12 fps per elementi a scatti",
+    "squash da schiacciamento",
+    "lampo d'inversione (difference)"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.95,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 7,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 9,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Brutale e leggibile: blur di velocità, scossa, lampo; composizione un po' affollata in basso."
+  }
+}

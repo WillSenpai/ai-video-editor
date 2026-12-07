@@ -1,0 +1,75 @@
+{
+  "usage": "review_preview",
+  "assets": [
+    {
+      "role": "voice",
+      "assetId": "voice-voce-william-estratto-25s-fixture-51454654",
+      "title": "voce William estratto 25s (fixture)",
+      "license": "original",
+      "licenseStatus": "verified",
+      "source": "original",
+      "sha256": "514546541286da1ac9646de75bf07b0755fc690916a271c0d63fda149dadded5",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "role": "music",
+      "assetId": "music-letto-generato-100-bpm-test-183ab84d",
+      "title": "letto generato 100 BPM (test)",
+      "license": "generated-test",
+      "licenseStatus": "verified",
+      "source": "generated",
+      "sha256": "183ab84d9e7a768afaa645d76c832016a27f037d460f2a48929c08166aec2cd5",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "role": "sfx",
+      "assetId": "sfx-whoosh-c2efd9d9",
+      "title": "whoosh",
+      "license": "Pixabay-Content-License",
+      "licenseStatus": "pending_review",
+      "source": "https://pixabay.com/sound-effects/",
+      "sha256": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "role": "sfx",
+      "assetId": "sfx-pop-19ab7193",
+      "title": "pop",
+      "license": "Pixabay-Content-License",
+      "licenseStatus": "pending_review",
+      "source": "https://pixabay.com/sound-effects/",
+      "sha256": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "role": "sfx",
+      "assetId": "sfx-impactsoft-medium-001-7642a4fd",
+      "title": "impactSoft medium 001",
+      "license": "CC0-1.0",
+      "licenseStatus": "verified",
+      "source": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_medium_001.ogg",
+      "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "role": "sfx",
+      "assetId": "sfx-whoosh-cinematic-0a0f3505",
+      "title": "whoosh-cinematic",
+      "license": "Pixabay-Content-License",
+      "licenseStatus": "pending_review",
+      "source": "https://pixabay.com/sound-effects/",
+      "sha256": "0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e",
+      "ok": true,
+      "reasons": []
+    }
+  ],
+  "attributions": [],
+  "blocked": [],
+  "exportAllowed": true,
+  "createdAt": "2026-11-23T13:43:09+00:00"
+}

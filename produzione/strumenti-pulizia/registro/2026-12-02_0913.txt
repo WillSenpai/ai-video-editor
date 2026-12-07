@@ -1,0 +1,11 @@
+Pulizia di produzione · 02/12/2026 09:13 · ESEGUITA (prima pulizia, scelta di William)
+120 elementi · 5.85 GB  (riepilogo ricostruito: l'elenco dettagliato è stato sovrascritto dalla prova dell'attività pianificata)
+
+- Fotogrammi Blender (MP4 già fatti): A01, A06, A09, C07, C11 · 4,49 GB
+- Copie per gli showcase: motion-design-challenge/showcase/assets e showcase-stili/assets (clip e fotogrammi hero) · circa 1,2 GB
+- Siti di revisione: motion-design-challenge/previews/sito-revisione, sito-stili · 77 MB
+- Cache HyperFrames (artifacts, cache, preview) di ore-libere-hf, showreel-hf, bmw-m3-video/hf, claude-code-s1-hyperframes(-3d), claude-code-cinema-apertura-crt, claude-code-crt-integrale, motion-system/pilot · circa 207 MB
+- Cache Python (__pycache__) e 4 cartelle vuote
+- Tenuti: fotogrammi di A10 (avanzi del render interrotto il 29/11, più recenti dell'MP4)
+
+Eliminati a parte (una tantum, scelta di William): claude-code-crt-remotion, claude-code-crt-remotion-motion-design (progetti Remotion, 32 KB, non citati da nessun file).

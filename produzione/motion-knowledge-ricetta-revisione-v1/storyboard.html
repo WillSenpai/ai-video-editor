@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisione v1 · Titolo maschera stagger uscita</title>
+<style>
+  :root { --bg: #f6f3ee; --fg: #1d1a17; --muted: #6b645c; --line: #ddd5ca; --card: #fff; --acc: #c2603f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141210; --fg: #eee8df; --muted: #a39a8f; --line: #332e29; --card: #1d1a17; --acc: #e08a68; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; } h2 { font-size: 18px; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .meta { color: var(--muted); } .stato { display: inline-block; padding: 2px 8px; border-radius: 4px; background: var(--acc); color: #fff; font-weight: 600; font-size: 13px; }
+  .riga { display: grid; grid-template-columns: 150px repeat(8, minmax(0, 1fr)); gap: 6px; align-items: start; margin-bottom: 10px; }
+  .riga > .lbl { font-size: 13px; color: var(--muted); padding-top: 4px; }
+  .riga > .lbl b { color: var(--fg); display: block; font-size: 14px; }
+  figure { margin: 0; } figure img { width: 100%; display: block; border-radius: 3px; border: 1px solid var(--line); background: #0b0909; }
+  figcaption { font-size: 11px; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+  .sw { width: 100%; aspect-ratio: 9/16; background: #0b0909; border-radius: 3px; border: 1px solid var(--line); }
+  .scroll { overflow-x: auto; } .scroll > .riga { min-width: 900px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; background: var(--card); }
+  th, td { border: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; } th { background: var(--bg); }
+  td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tl { position: relative; height: 112px; background: var(--card); border: 1px solid var(--line); border-radius: 4px; margin: 8px 0; }
+  .bar { position: absolute; height: 22px; border-radius: 3px; font-size: 11px; color: #fff; padding: 3px 6px; box-sizing: border-box; white-space: nowrap; overflow: hidden; }
+  .tick { position: absolute; bottom: 2px; font-size: 10px; color: var(--muted); transform: translateX(-50%); }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Titolo con maschera, stagger e uscita · revisione v1</h1>
+<p class="meta">recipe-001 · 19/11/2026 · durata 00:02.667 (80 fotogrammi, 0-79) · 1080×1920 · 9:16 · 30 fps · motori: Remotion 4.0.542 e HyperFrames 0.9.34 · stato <span class="stato">DA REVISIONARE</span></p>
+<p>Sorgenti: <code>motion-knowledge/recipes/titolo-maschera-stagger-uscita.recipe.json</code>, tecniche <code>masked-text-reveal</code> v1.0.1 e <code>character-stagger</code> v1.0.0. Nessuna immagine o ripresa esterna, nessun audio. È un test tecnico della libreria, non una produzione con la tua voce.</p>
+
+<h2>Timeline (una scena, S1)</h2>
+<div class="tl" id="tl"></div>
+
+<h2>Scena S1: vista composita e componenti separati</h2>
+<p class="meta">Fotogrammi da Remotion (HyperFrames coincide: SSIM ≥ 0,9968 sugli stessi istanti). Ogni colonna è lo stesso istante per tutte le righe.</p>
+<div class="scroll" id="griglia"></div>
+
+<h2>Componenti</h2>
+<table id="comp"><tr><th>ID</th><th>Tipo</th><th>Fonte e aspetto</th><th>Inizio</th><th>Fine</th><th>Fotogrammi</th><th>Livello</th><th>Azione</th></tr></table>
+
+<h2>Testi parola per parola</h2>
+<table>
+<tr><th>ID</th><th>Componente</th><th>Tipo</th><th>Parola</th><th>Visibile da</th><th>Visibile fino a</th><th>Stato</th></tr>
+<tr><td>P1</td><td>C1</td><td>testo a schermo</td><td><b>MOTION</b></td><td class="n">00:00.033</td><td class="n">00:02.567</td><td>calcolato dalla ricetta; verificato su fotogrammi fissi</td></tr>
+<tr><td>P2</td><td>C2</td><td>testo a schermo</td><td><b>DESIGN</b></td><td class="n">00:00.367</td><td class="n">00:02.500</td><td>calcolato dalla ricetta; verificato su fotogrammi fissi</td></tr>
+</table>
+<p class="meta">Nessuna parola pronunciata, nessun sottotitolo. Ogni parola è un blocco: non c'è un effetto parola per parola; DESIGN entra lettera per lettera, per scelta della tecnica.</p>
+
+<h2>Controlli e limiti</h2>
+<ul>
+<li><b>Svolti:</b> validazione della spec e della ricetta; 12/12 test; <code>hyperframes check</code> senza errori (lint, runtime, layout, motion, contrasto); 8 fotogrammi per motore confrontati (SSIM ≥ 0,9968); livelli isolati guardati.</li>
+<li><b>Avvisi HyperFrames non risolti:</b> «first_frame_empty» (il fotogramma 0 è vuoto, perché il titolo entra) e «line_unread» (tenuta di 1 s, sotto i 2 s consigliati per una riga finale). Vanno bene per un'apertura dentro un video, meno come film a sé.</li>
+<li><b>Audio:</b> assente per scelta (test tecnico). Il controllo del mix e la mappa dei cue sulla voce non si applicano. In una produzione vera i tempi andrebbero agganciati alla tua registrazione.</li>
+<li><b>Non svolti:</b> visione in riproduzione (solo fotogrammi fissi); controllo dell'MP4 (durata, fps, fotogrammi mancanti), che si fa dopo il render; nessuna revisione indipendente di un altro agente.</li>
+</ul>
+
+<h2>Output proposti, da approvare</h2>
+<ul>
+<li>MP4 H.264 1080×1920, 30 fps, 80 fotogrammi, senza audio, da <b>Remotion</b>: <code>motion-knowledge/build/render/recipe-titolo-v1-remotion.mp4</code></li>
+<li>MP4 equivalente da <b>HyperFrames</b>: <code>motion-knowledge/build/render/recipe-titolo-v1-hyperframes.mp4</code> (serve al confronto tra motori in movimento)</li>
+<li>Nessuna esportazione o pacchetto del progetto, nessuna pubblicazione.</li>
+</ul>
+</main>
+<script>
+const t = f => { const s = f / 30; return '00:' + s.toFixed(3).padStart(6, '0'); };
+const F = [0, 8, 16, 23, 40, 66, 72, 79];
+const righe = [
+  ['Scena composita', 'C0 + C1 + C2', 'scena'],
+  ['C0 · Sfondo', '#0b0909, fermo', null],
+  ['C1 · MOTION', 'masked-text-reveal', 'riga1'],
+  ['C2 · DESIGN', 'character-stagger', 'riga2'],
+];
+const g = document.getElementById('griglia');
+for (const [nome, sub, pref] of righe) {
+  const r = document.createElement('div'); r.className = 'riga';
+  r.innerHTML = `<div class="lbl"><b>${nome}</b>${sub}</div>` + F.map(f => pref
+    ? `<figure><img loading="lazy" src="img/${pref}-f${String(f).padStart(3, '0')}.jpg" alt="${nome} al fotogramma ${f}"><figcaption>f${f} · ${t(f)}</figcaption></figure>`
+    : `<figure><div class="sw"></div><figcaption>f${f} · ${t(f)}</figcaption></figure>`).join('');
+  g.appendChild(r);
+}
+const comp = [
+  ['C0', 'sfondo', '#0b0909 pieno', 0, 80, 0, 'fermo per tutta la durata'],
+  ['C1', 'testo a schermo', 'Arial Black 170 px #f4efe6, centro −110 px', 0, 24, 1, 'entrata: sale dal basso dietro una maschera ferma (expo.out; opacità 0→1 nei primi 15 f)'],
+  ['C1', '', '', 24, 64, 1, 'permanenza ferma (1,33 s)'],
+  ['C1', '', '', 64, 78, 1, 'uscita verso l\'alto dietro la maschera (power3.in, 14 f)'],
+  ['C2', 'testo a schermo', 'Arial Black 170 px #d97757, centro +110 px', 10, 32, 2, 'entrata lettera per lettera, stagger 2 f (power4.out); parte quando C1 è al ~40%'],
+  ['C2', '', '', 32, 62, 2, 'permanenza ferma (1,0 s)'],
+  ['C2', '', '', 62, 76, 2, 'uscita lettera per lettera verso l\'alto, stagger 1 f (power3.in); anticipa C1 di 2 f'],
+];
+const tb = document.getElementById('comp');
+for (const c of comp) tb.insertAdjacentHTML('beforeend', `<tr><td>${c[0]}</td><td>${c[1]}</td><td>${c[2]}</td><td class="n">${t(c[3])}</td><td class="n">${t(c[4])}</td><td class="n">${c[3]}-${c[4] - 1}</td><td>${c[5]}</td><td>${c[6]}</td></tr>`);
+const tl = document.getElementById('tl'); const W = 80;
+const barre = [[0, 0, 80, '#555', 'C0 sfondo'], [1, 0, 24, '#b9532f', 'C1 entrata'], [1, 24, 64, '#8a7d70', 'C1 ferma'], [1, 64, 78, '#7d3a24', 'C1 uscita'],
+  [2, 10, 32, '#b9532f', 'C2 entrata'], [2, 32, 62, '#8a7d70', 'C2 ferma'], [2, 62, 76, '#7d3a24', 'C2 uscita']];
+for (const [r, a, b, col, lab] of barre) tl.insertAdjacentHTML('beforeend', `<div class="bar" style="top:${6 + r * 28}px;left:${a / W * 100}%;width:${(b - a) / W * 100}%;background:${col}" title="${lab} ${t(a)}–${t(b)}">${lab}</div>`);
+for (const f of [0, 10, 24, 32, 62, 78]) tl.insertAdjacentHTML('beforeend', `<div class="tick" style="left:${f / W * 100}%">${t(f).slice(3)}</div>`);
+</script>
+</body>
+</html>

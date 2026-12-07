@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Motion Design Challenge · Showcase</title>
+<style>
+  @font-face { font-family: 'Inter'; font-weight: 400; src: url('lib/fonts/Inter-400.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; src: url('lib/fonts/Inter-700.woff2') format('woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; src: url('lib/fonts/JetBrainsMono-400.woff2') format('woff2'); }
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #07070a; font-family: Inter; color: #f2efe8; }
+  .seg { position: absolute; inset: 0; will-change: clip-path, transform; }
+  .seg video { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; }
+  .barra { position: absolute; top: 0; bottom: 0; width: 70px; z-index: 60; opacity: 0; }
+  .lab { position: absolute; left: 72px; bottom: 64px; z-index: 70; overflow: hidden; padding: 4px 0; }
+  .lab-in { display: flex; flex-direction: column; gap: 6px; background: rgba(7,7,10,0.55); padding: 14px 20px 16px; backdrop-filter: blur(6px); border-left: 3px solid #f2efe8; }
+  .id { font-family: 'JetBrains Mono'; font-size: 17px; letter-spacing: 1px; opacity: 0.8; }
+  .tit { font-weight: 700; font-size: 44px; letter-spacing: -0.5px; line-height: 1; }
+  .tag { font-family: 'JetBrains Mono'; font-size: 17px; opacity: 0.85; }
+  #intro { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; }
+  #linea { position: absolute; left: 50%; top: 50%; height: 2px; width: 0; background: #f2efe8; transform: translate(-50%, -50%); }
+  #tit { position: absolute; left: 0; right: 0; top: 380px; text-align: center; overflow: hidden; height: 140px; }
+  #tit span { display: inline-block; font-weight: 700; font-size: 118px; letter-spacing: -3px; }
+  #sub { position: absolute; left: 0; right: 0; top: 590px; text-align: center; font-family: 'JetBrains Mono'; font-size: 24px; letter-spacing: 3px; opacity: 0; }
+  #cont { position: absolute; right: 72px; top: 56px; font-family: 'JetBrains Mono'; font-size: 20px; z-index: 80; letter-spacing: 2px; }
+  #cornice { position: absolute; z-index: 9; border: 2px solid #f2efe8; left: 50%; top: 50%; width: 0; height: 0; transform: translate(-50%, -50%); opacity: 0; }
+  #outro { position: absolute; inset: 0; z-index: 90; background: #07070a; opacity: 0; }
+  #mosaico { position: absolute; left: 72px; right: 72px; top: 150px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .tess { aspect-ratio: 16 / 9; background-size: cover; background-position: center; opacity: 0; }
+  #fine { position: absolute; left: 72px; bottom: 70px; font-weight: 700; font-size: 64px; letter-spacing: -1.5px; opacity: 0; }
+  #fine small { display: block; font-family: 'JetBrains Mono'; font-weight: 400; font-size: 20px; letter-spacing: 2px; margin-top: 10px; opacity: 0.8; }
+  #nero { position: absolute; inset: 0; background: #000; z-index: 100; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="85.1" data-width="1920" data-height="1080" data-fps="60">
+  <div id="intro"><div id="linea"></div><div id="tit"><span>Motion Design Challenge</span></div><div id="sub">22 BACKGROUND · 10 IN 3D · 12 IN 2D · 1920 × 1080 · 30 FPS</div></div>
+  <div id="cornice"></div>
+    <div class="seg" id="s0" style="z-index:10"><video id="v0" class="clip media" src="assets/A01.mp4" muted playsinline data-start="3.1" data-duration="4" data-media-start="2.95" data-track-index="10" data-timeline-label="A01 · Liquid Chrome / Iridescent World (cornice)"></video></div>
+    <div class="seg" id="s1" style="z-index:11"><video id="v1" class="clip media" src="assets/A02.mp4" muted playsinline data-start="6.6" data-duration="4" data-media-start="2.05" data-track-index="11" data-timeline-label="A02 · Fluid Gradient Mesh (wipe)"></video></div>
+    <div class="seg" id="s2" style="z-index:12"><video id="v2" class="clip media" src="assets/A03.mp4" muted playsinline data-start="10.1" data-duration="4" data-media-start="2.6" data-track-index="12" data-timeline-label="A03 · Glass Refraction Universe (iris)"></video></div>
+    <div class="seg" id="s3" style="z-index:13"><video id="v3" class="clip media" src="assets/A04.mp4" muted playsinline data-start="13.6" data-duration="4" data-media-start="2.4" data-track-index="13" data-timeline-label="A04 · Fractal Tunnel (zoom)"></video></div>
+    <div class="seg" id="s4" style="z-index:14"><video id="v4" class="clip media" src="assets/A05.mp4" muted playsinline data-start="17.1" data-duration="4" data-media-start="2.2" data-track-index="14" data-timeline-label="A05 · Digital Glitch Dimension (fette)"></video></div>
+    <div class="seg" id="s5" style="z-index:15"><video id="v5" class="clip media" src="assets/A06.mp4" muted playsinline data-start="20.6" data-duration="4" data-media-start="2.25" data-track-index="15" data-timeline-label="A06 · Kinetic Silk Ribbons (fette)"></video></div>
+    <div class="seg" id="s6" style="z-index:16"><video id="v6" class="clip media" src="assets/A07.mp4" muted playsinline data-start="24.1" data-duration="4" data-media-start="1.9" data-track-index="16" data-timeline-label="A07 · Particle Explosion (zoom)"></video></div>
+    <div class="seg" id="s7" style="z-index:17"><video id="v7" class="clip media" src="assets/A08.mp4" muted playsinline data-start="27.6" data-duration="4" data-media-start="2.6" data-track-index="17" data-timeline-label="A08 · Topographic Wavefield (diagonale)"></video></div>
+    <div class="seg" id="s8" style="z-index:18"><video id="v8" class="clip media" src="assets/A09.mp4" muted playsinline data-start="31.1" data-duration="4" data-media-start="2.175" data-track-index="18" data-timeline-label="A09 · Inflatable 3D Geometry (wipe)"></video></div>
+    <div class="seg" id="s9" style="z-index:19"><video id="v9" class="clip media" src="assets/A10.mp4" muted playsinline data-start="34.6" data-duration="4" data-media-start="2.3" data-track-index="19" data-timeline-label="A10 · Volumetric Light Dimension (push)"></video></div>
+    <div class="seg" id="s10" style="z-index:20"><video id="v10" class="clip media" src="assets/B01.mp4" muted playsinline data-start="38.1" data-duration="4" data-media-start="1.875" data-track-index="20" data-timeline-label="B01 · Memphis Geometry (split)"></video></div>
+    <div class="seg" id="s11" style="z-index:21"><video id="v11" class="clip media" src="assets/B02.mp4" muted playsinline data-start="41.6" data-duration="4" data-media-start="2.35" data-track-index="21" data-timeline-label="B02 · Optical Illusion (iris)"></video></div>
+    <div class="seg" id="s12" style="z-index:22"><video id="v12" class="clip media" src="assets/B03.mp4" muted playsinline data-start="45.1" data-duration="4" data-media-start="2.4" data-track-index="22" data-timeline-label="B03 · Paper Cutout (fette)"></video></div>
+    <div class="seg" id="s13" style="z-index:23"><video id="v13" class="clip media" src="assets/B04.mp4" muted playsinline data-start="48.6" data-duration="4" data-media-start="2.1" data-track-index="23" data-timeline-label="B04 · Pop Art Halftone (diagonale)"></video></div>
+    <div class="seg" id="s14" style="z-index:24"><video id="v14" class="clip media" src="assets/B05.mp4" muted playsinline data-start="52.1" data-duration="4" data-media-start="2.3" data-track-index="24" data-timeline-label="B05 · Swiss Experimental Grid (wipe)"></video></div>
+    <div class="seg" id="s15" style="z-index:25"><video id="v15" class="clip media" src="assets/B06.mp4" muted playsinline data-start="55.6" data-duration="4" data-media-start="2.45" data-track-index="25" data-timeline-label="B06 · Organic Fluid Shapes (wipe)"></video></div>
+    <div class="seg" id="s16" style="z-index:26"><video id="v16" class="clip media" src="assets/B07.mp4" muted playsinline data-start="59.1" data-duration="4" data-media-start="2.3" data-track-index="26" data-timeline-label="B07 · Neo Brutalism (push)"></video></div>
+    <div class="seg" id="s17" style="z-index:27"><video id="v17" class="clip media" src="assets/B08.mp4" muted playsinline data-start="62.6" data-duration="4" data-media-start="2.35" data-track-index="27" data-timeline-label="B08 · Gradient Waves (split)"></video></div>
+    <div class="seg" id="s18" style="z-index:28"><video id="v18" class="clip media" src="assets/B09.mp4" muted playsinline data-start="66.1" data-duration="4" data-media-start="2.05" data-track-index="28" data-timeline-label="B09 · Neo Bauhaus (split)"></video></div>
+    <div class="seg" id="s19" style="z-index:29"><video id="v19" class="clip media" src="assets/B10.mp4" muted playsinline data-start="69.6" data-duration="4" data-media-start="2.35" data-track-index="29" data-timeline-label="B10 · Glitch Poster (fette)"></video></div>
+    <div class="seg" id="s20" style="z-index:30"><video id="v20" class="clip media" src="assets/B11.mp4" muted playsinline data-start="73.1" data-duration="4" data-media-start="1.9" data-track-index="30" data-timeline-label="B11 · Generative Line Art (diagonale)"></video></div>
+    <div class="seg" id="s21" style="z-index:31"><video id="v21" class="clip media" src="assets/B12.mp4" muted playsinline data-start="76.6" data-duration="4" data-media-start="2.45" data-track-index="31" data-timeline-label="B12 · Retro Futurism (iris)"></video></div>
+  <div class="barra" id="barra"></div>
+    <div class="lab" id="l0"><div class="lab-in"><span class="id">A01 · 01/22 · 3D</span><span class="tit">Liquid Chrome / Iridescent World</span><span class="tag">metaball a unione morbida  ·  metallo a film sottile</span></div></div>
+    <div class="lab" id="l1"><div class="lab-in"><span class="id">A02 · 02/22 · 3D</span><span class="tit">Fluid Gradient Mesh</span><span class="tag">displacement nel vertex shader  ·  normali per differenze finite</span></div></div>
+    <div class="lab" id="l2"><div class="lab-in"><span class="id">A03 · 03/22 · 3D</span><span class="tit">Glass Refraction Universe</span><span class="tag">dispersione con tre BSDF vetro  ·  caustiche MNEE dal fascio sui prismi</span></div></div>
+    <div class="lab" id="l3"><div class="lab-in"><span class="id">A04 · 04/22 · 3D</span><span class="tit">Fractal Tunnel</span><span class="tag">spugna di Menger infinita  ·  rotazione per livello</span></div></div>
+    <div class="lab" id="l4"><div class="lab-in"><span class="id">A05 · 05/22 · 3D</span><span class="tit">Digital Glitch Dimension</span><span class="tag">InstancedMesh di voxel con ritardo per elemento  ·  shader di post: spostamento a bande, macroblocchi, separazione RGB, pixel sort per colonne, blocchi tinti, scanline</span></div></div>
+    <div class="lab" id="l5"><div class="lab-in"><span class="id">A06 · 06/22 · 3D</span><span class="tit">Kinetic Silk Ribbons</span><span class="tag">linee centrali parametriche con morph treccia → nodo torico  ·  riferimento mobile con torsione</span></div></div>
+    <div class="lab" id="l6"><div class="lab-in"><span class="id">A07 · 07/22 · 3D</span><span class="tit">Particle Explosion</span><span class="tag">particelle in forma chiusa nel vertex shader  ·  attrazione con ritardo per particella</span></div></div>
+    <div class="lab" id="l7"><div class="lab-in"><span class="id">A08 · 08/22 · 3D</span><span class="tit">Topographic Wavefield</span><span class="tag">isolinee con fract + fwidth  ·  curve maestre ogni cinque</span></div></div>
+    <div class="lab" id="l8"><div class="lab-in"><span class="id">A09 · 09/22 · 3D</span><span class="tit">Inflatable 3D Geometry</span><span class="tag">superellissoidi parametrici  ·  caduta libera con stretch proporzionale alla velocità</span></div></div>
+    <div class="lab" id="l9"><div class="lab-in"><span class="id">A10 · 10/22 · 3D</span><span class="tit">Volumetric Light Dimension</span><span class="tag">volume limitato con densità modulata da rumore  ·  spot colorati animati</span></div></div>
+    <div class="lab" id="l10"><div class="lab-in"><span class="id">B01 · 11/22 · 2D</span><span class="tit">Memphis Geometry</span><span class="tag">shape layer SVG con ombra piena  ·  trim path</span></div></div>
+    <div class="lab" id="l11"><div class="lab-in"><span class="id">B02 · 12/22 · 2D</span><span class="tit">Optical Illusion</span><span class="tag">strisce con antialias fwidth  ·  onda radiale</span></div></div>
+    <div class="lab" id="l12"><div class="lab-in"><span class="id">B03 · 13/22 · 2D</span><span class="tit">Paper Cutout</span><span class="tag">bordi strappati con feTurbulence + feDisplacementMap  ·  grana di carta con feDiffuseLighting moltiplicata</span></div></div>
+    <div class="lab" id="l13"><div class="lab-in"><span class="id">B04 · 14/22 · 2D</span><span class="tit">Pop Art Halftone</span><span class="tag">retino Ben-Day a tre griglie ruotate  ·  punti con raggio = √valore e antialias fwidth</span></div></div>
+    <div class="lab" id="l14"><div class="lab-in"><span class="id">B05 · 15/22 · 2D</span><span class="tit">Swiss Experimental Grid</span><span class="tag">griglia modulare con coordinate reali  ·  un solo controller di layout interpolato</span></div></div>
+    <div class="lab" id="l15"><div class="lab-in"><span class="id">B06 · 16/22 · 2D</span><span class="tit">Organic Fluid Shapes</span><span class="tag">contorno radiale ad armoniche animate  ·  gooey: feGaussianBlur + soglia alfa in feColorMatrix</span></div></div>
+    <div class="lab" id="l16"><div class="lab-in"><span class="id">B07 · 17/22 · 2D</span><span class="tit">Neo Brutalism</span><span class="tag">posizione e scala con overshoot  ·  motion blur direzionale ∝ velocità</span></div></div>
+    <div class="lab" id="l17"><div class="lab-in"><span class="id">B08 · 18/22 · 2D</span><span class="tit">Gradient Waves</span><span class="tag">onde come somma di seni a ritmi diversi  ·  cresta viaggiante con ritardo per fascia</span></div></div>
+    <div class="lab" id="l18"><div class="lab-in"><span class="id">B09 · 19/22 · 2D</span><span class="tit">Neo Bauhaus</span><span class="tag">griglia modulare con figure primarie  ·  clipPath per tessera</span></div></div>
+    <div class="lab" id="l19"><div class="lab-in"><span class="id">B10 · 20/22 · 2D</span><span class="tit">Glitch Poster</span><span class="tag">strati d'inchiostro separati in multiply  ·  fuori registro come separazione cromatica</span></div></div>
+    <div class="lab" id="l20"><div class="lab-in"><span class="id">B11 · 21/22 · 2D</span><span class="tit">Generative Line Art</span><span class="tag">campo di flusso da rumore di valore 3D seminato  ·  integrazione delle linee</span></div></div>
+    <div class="lab" id="l21"><div class="lab-in"><span class="id">B12 · 22/22 · 2D</span><span class="tit">Retro Futurism</span><span class="tag">ray-cast analitico su piano/half-pipe  ·  griglia con antialias fwidth</span></div></div>
+  <div id="cont">00 / 22</div>
+  <div id="outro">
+    <div id="mosaico">
+      <div class="tess" id="t0" style="background-image:url(assets/A01-hero.png)"></div>
+      <div class="tess" id="t1" style="background-image:url(assets/A02-hero.png)"></div>
+      <div class="tess" id="t2" style="background-image:url(assets/A03-hero.png)"></div>
+      <div class="tess" id="t3" style="background-image:url(assets/A04-hero.png)"></div>
+      <div class="tess" id="t4" style="background-image:url(assets/A05-hero.png)"></div>
+      <div class="tess" id="t5" style="background-image:url(assets/A06-hero.png)"></div>
+      <div class="tess" id="t6" style="background-image:url(assets/A07-hero.png)"></div>
+      <div class="tess" id="t7" style="background-image:url(assets/A08-hero.png)"></div>
+      <div class="tess" id="t8" style="background-image:url(assets/A09-hero.png)"></div>
+      <div class="tess" id="t9" style="background-image:url(assets/A10-hero.png)"></div>
+      <div class="tess" id="t10" style="background-image:url(assets/B01-hero.png)"></div>
+      <div class="tess" id="t11" style="background-image:url(assets/B02-hero.png)"></div>
+      <div class="tess" id="t12" style="background-image:url(assets/B03-hero.png)"></div>
+      <div class="tess" id="t13" style="background-image:url(assets/B04-hero.png)"></div>
+      <div class="tess" id="t14" style="background-image:url(assets/B05-hero.png)"></div>
+      <div class="tess" id="t15" style="background-image:url(assets/B06-hero.png)"></div>
+      <div class="tess" id="t16" style="background-image:url(assets/B07-hero.png)"></div>
+      <div class="tess" id="t17" style="background-image:url(assets/B08-hero.png)"></div>
+      <div class="tess" id="t18" style="background-image:url(assets/B09-hero.png)"></div>
+      <div class="tess" id="t19" style="background-image:url(assets/B10-hero.png)"></div>
+      <div class="tess" id="t20" style="background-image:url(assets/B11-hero.png)"></div>
+      <div class="tess" id="t21" style="background-image:url(assets/B12-hero.png)"></div>
+    </div>
+    <div id="fine">22 / 22<small>BLENDER CYCLES · THREE.JS · GLSL · SVG · CANVAS — HYPERFRAMES</small></div>
+  </div>
+  <div id="nero"></div>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script>
+  const C = [{"id":"A01","start":3.1,"dur":4,"trans":"cornice","col":"#7326ff","n":1},{"id":"A02","start":6.6,"dur":4,"trans":"wipe","col":"#ff4fa3","n":2},{"id":"A03","start":10.1,"dur":4,"trans":"iris","col":"#19d3c5","n":3},{"id":"A04","start":13.6,"dur":4,"trans":"zoom","col":"#7a2cff","n":4},{"id":"A05","start":17.1,"dur":4,"trans":"fette","col":"#ff2a3d","n":5},{"id":"A06","start":20.6,"dur":4,"trans":"fette","col":"#ff7aa8","n":6},{"id":"A07","start":24.1,"dur":4,"trans":"zoom","col":"#ffc24a","n":7},{"id":"A08","start":27.6,"dur":4,"trans":"diagonale","col":"#ff7a2f","n":8},{"id":"A09","start":31.1,"dur":4,"trans":"wipe","col":"#ffd84a","n":9},{"id":"A10","start":34.6,"dur":4,"trans":"push","col":"#19e0ff","n":10},{"id":"B01","start":38.1,"dur":4,"trans":"split","col":"#ff5fa2","n":11},{"id":"B02","start":41.6,"dur":4,"trans":"iris","col":"#f4f1ea","n":12},{"id":"B03","start":45.1,"dur":4,"trans":"fette","col":"#bfe0e6","n":13},{"id":"B04","start":48.6,"dur":4,"trans":"diagonale","col":"#fff4d6","n":14},{"id":"B05","start":52.1,"dur":4,"trans":"wipe","col":"#f1efe9","n":15},{"id":"B06","start":55.6,"dur":4,"trans":"wipe","col":"#ff6b5b","n":16},{"id":"B07","start":59.1,"dur":4,"trans":"push","col":"#f3efe4","n":17},{"id":"B08","start":62.6,"dur":4,"trans":"split","col":"#2a1b5c","n":18},{"id":"B09","start":66.1,"dur":4,"trans":"split","col":"#e63223","n":19},{"id":"B10","start":69.6,"dur":4,"trans":"fette","col":"#efe9dc","n":20},{"id":"B11","start":73.1,"dur":4,"trans":"diagonale","col":"#0c1020","n":21},{"id":"B12","start":76.6,"dur":4,"trans":"iris","col":"#2a0b4f","n":22}];
+  const tl = gsap.timeline({ paused: true });
+  const q = (s) => document.querySelector(s);
+  // introduzione: linea, titolo a maschera, sottotitolo, poi la linea diventa la cornice del primo clip
+  tl.to('#linea', { width: 1240, duration: 0.8, ease: 'expo.inOut' }, 0.15);
+  tl.from('#tit span', { yPercent: 105, duration: 0.9, ease: 'expo.out' }, 0.6);
+  tl.to('#sub', { opacity: 1, duration: 0.6, ease: 'power2.out' }, 1.2);
+  tl.to('#sub', { letterSpacing: '6px', duration: 1.6, ease: 'sine.inOut' }, 1.2);
+  tl.to(['#tit span'], { yPercent: -105, duration: 0.45, ease: 'power3.in' }, 2.4);
+  tl.to('#sub', { opacity: 0, duration: 0.35, ease: 'sine.inOut' }, 2.4);
+  tl.to('#linea', { opacity: 0, duration: 0.25, ease: 'sine.inOut' }, 3.0);
+  tl.set('#cornice', { width: 1240, height: 2 }, 3.0);
+  tl.to('#cornice', { opacity: 1, duration: 0.2, ease: 'sine.out' }, 3.0);
+  tl.to('#cornice', { height: 698, width: 1240, duration: 0.35, ease: 'expo.out' }, 3.05);
+  tl.fromTo('#s0', { clipPath: 'inset(35.4% 17.7% 35.4% 17.7%)', opacity: 0 }, { clipPath: 'inset(17.7% 17.7% 17.7% 17.7%)', opacity: 1, duration: 0.4, ease: 'power3.out', immediateRender: true }, 3.1);
+  tl.to('#s0', { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.55, ease: 'expo.inOut' }, 3.6);
+  tl.to('#cornice', { width: 1920, height: 1080, opacity: 0, duration: 0.55, ease: 'expo.inOut' }, 3.6);
+  // transizioni in entrata (il clip i entra sopra il clip i-1)
+  C.forEach((c, i) => {
+    const s = '#s' + i, t = c.start, d = 0.5;
+    if (i === 0) return;
+    const prev = '#s' + (i - 1);
+    switch (c.trans) {
+      case 'iris': tl.fromTo(s, { clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(75% at 50% 50%)', duration: d, ease: 'power3.inOut', immediateRender: false }, t); break;
+      case 'wipe':
+        tl.fromTo(s, { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: d, ease: 'expo.inOut', immediateRender: false }, t);
+        tl.fromTo('#barra', { left: -70, opacity: 1, backgroundColor: c.col }, { left: 1920, duration: d, ease: 'expo.inOut', immediateRender: false }, t);
+        tl.set('#barra', { opacity: 0 }, t + d); break;
+      case 'push':
+        tl.fromTo(s, { xPercent: 100 }, { xPercent: 0, duration: d, ease: 'expo.inOut', immediateRender: false }, t);
+        tl.fromTo(prev, { xPercent: 0 }, { xPercent: -35, duration: d, ease: 'expo.inOut', immediateRender: false }, t);
+        tl.set(prev, { xPercent: 0 }, t + d + 0.01); break;
+      case 'split': tl.fromTo(s, { clipPath: 'inset(0% 50% 0% 50%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: d, ease: 'expo.out', immediateRender: false }, t); break;
+      case 'zoom': tl.fromTo(s, { scale: 1.35, opacity: 0, filter: 'blur(24px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: d, ease: 'power3.out', immediateRender: false }, t); break;
+      case 'fette':   // apertura orizzontale dal centro con scorrimento: continua, nessuno scatto
+        tl.fromTo(s, { clipPath: 'inset(50% 0% 50% 0%)', x: 60 }, { clipPath: 'inset(0% 0% 0% 0%)', x: 0, duration: d, ease: 'expo.inOut', immediateRender: false }, t);
+        break;
+      case 'diagonale': tl.fromTo(s, { clipPath: 'polygon(0% 0%, 0% 0%, 0% 0%, 0% 0%)' }, { clipPath: 'polygon(0% 0%, 200% 0%, 100% 100%, -100% 100%)', duration: d, ease: 'power3.inOut', immediateRender: false }, t); break;
+    }
+  });
+  // etichette e contatore
+  C.forEach((c, i) => {
+    const l = '#l' + i + ' .lab-in', t0 = c.start + (i ? 0.45 : 1.1), t1 = c.start + c.dur - 0.35;
+    tl.set(l, { yPercent: 110 }, 0);
+    tl.fromTo(l, { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: 'expo.out', immediateRender: false }, t0);
+    tl.fromTo(l, { yPercent: 0 }, { yPercent: 110, duration: 0.3, ease: 'expo.in', immediateRender: false }, t1);
+    tl.set('#cont', { textContent: String(c.n).padStart(2, '0') + ' / 22' }, c.start + (i ? 0.25 : 0.9));
+  });
+  // chiusura: mosaico dei 22 fotogrammi hero, poi «22 / 22» e nero
+  const tOut = 80.1;
+  tl.to('#outro', { opacity: 1, duration: 0.4, ease: 'power2.inOut' }, tOut);
+  tl.to('#cont', { opacity: 0, duration: 0.3 }, tOut);
+  C.forEach((c, i) => tl.fromTo('#t' + i, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(1.6)', immediateRender: true }, tOut + 0.25 + (i % 6) * 0.05 + Math.floor(i / 6) * 0.12));
+  tl.fromTo('#fine', { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: 'expo.out', immediateRender: true }, tOut + 1.6);
+  tl.to('#nero', { opacity: 1, duration: 0.7, ease: 'power2.in' }, 84.35);
+  tl.set({}, {}, 85.1);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "file": "produzione/sistema-audio/prove/e2e-fixture/master.wav",
+  "profile": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -1.0,
+    "lra": 11,
+    "tolleranzaLu": 1.0
+  },
+  "ebur128": {
+    "integratedLufs": -16.1,
+    "lra": 5.2,
+    "truePeakDbtp": -2.0
+  },
+  "pyloudnormLufs": -16.16,
+  "durationSeconds": 25.0027,
+  "ducking": {
+    "musicInsideSpeechDb": -36.98894496906422,
+    "musicDryInsideSpeechDb": -26.988766183645026,
+    "reductionMeasuredDb": 10.0,
+    "voiceToMusicDb": 13.18,
+    "speechCoverage": 0.938
+  },
+  "checks": [
+    {
+      "check": "loudness integrata (ebur128)",
+      "ok": true,
+      "value": -16.1,
+      "target": "-16 ±1.0 LU"
+    },
+    {
+      "check": "loudness integrata (pyloudnorm, controllo incrociato)",
+      "ok": true,
+      "value": -16.16,
+      "target": "scarto ≤ 0,5 LU da ebur128"
+    },
+    {
+      "check": "true peak",
+      "ok": true,
+      "value": -2.0,
+      "target": "≤ -1.0 dBTP"
+    },
+    {
+      "check": "campioni in clipping",
+      "ok": true,
+      "value": 0,
+      "target": "0"
+    },
+    {
+      "check": "ducking misurato (stem musica vs copia asciutta, nel parlato)",
+      "ok": true,
+      "value": 10.0,
+      "target": "≥ 4 dB"
+    },
+    {
+      "check": "voce sopra la musica nel parlato (euristica)",
+      "ok": true,
+      "value": 13.18,
+      "target": "≥ 10 dB"
+    }
+  ],
+  "automaticPass": true,
+  "humanListening": "pendente",
+  "status": "prova tecnica, non approvata",
+  "loudnorm": {
+    "method": "gain+limiter (sovracampionato 4x)",
+    "input": {
+      "integratedLufs": -25.1,
+      "lra": 5.4,
+      "truePeakDbtp": -6.9
+    },
+    "steps": [
+      {
+        "gainDb": 9.1,
+        "integratedLufs": -16.1,
+        "lra": 5.2,
+        "truePeakDbtp": -2.0
+      }
+    ],
+    "normalizationType": "linear gain + limiter"
+  },
+  "files": {
+    "stem_voice": "produzione/sistema-audio/prove/e2e-fixture/stem_voice.wav",
+    "stem_music": "produzione/sistema-audio/prove/e2e-fixture/stem_music.wav",
+    "stem_sfx": "produzione/sistema-audio/prove/e2e-fixture/stem_sfx.wav",
+    "premaster": "produzione/sistema-audio/prove/e2e-fixture/premaster.wav",
+    "stem_music_dry": "produzione/sistema-audio/prove/e2e-fixture/stem_music_dry.wav",
+    "master": "produzione/sistema-audio/prove/e2e-fixture/master.wav"
+  },
+  "mixVersion": 1,
+  "voiceOriginalUnchanged": true,
+  "sfxSummary": {
+    "visualEvents": 11,
+    "sfx": 7,
+    "silences": 4,
+    "distinctAssets": 4
+  }
+}

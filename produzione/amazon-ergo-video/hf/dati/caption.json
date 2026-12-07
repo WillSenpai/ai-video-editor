@@ -1,0 +1,2352 @@
+[
+ {
+  "id": "c0",
+  "testo": "Amazon ha appena creato",
+  "words": [
+   {
+    "t": "Amazon",
+    "k": false,
+    "start": 0.08,
+    "end": 0.46
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 0.46,
+    "end": 0.61
+   },
+   {
+    "t": "appena",
+    "k": false,
+    "start": 0.61,
+    "end": 1.07
+   },
+   {
+    "t": "creato",
+    "k": false,
+    "start": 1.07,
+    "end": 1.52
+   }
+  ],
+  "start": 0,
+  "end": 1.4
+ },
+ {
+  "id": "c1",
+  "testo": "la AI aperta più forte d'America",
+  "words": [
+   {
+    "t": "la",
+    "k": false,
+    "start": 1.52,
+    "end": 1.67
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 1.67,
+    "end": 1.82
+   },
+   {
+    "t": "aperta",
+    "k": false,
+    "start": 1.82,
+    "end": 2.31
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 2.31,
+    "end": 2.53
+   },
+   {
+    "t": "forte",
+    "k": true,
+    "start": 2.53,
+    "end": 2.89
+   },
+   {
+    "t": "d'America",
+    "k": false,
+    "start": 2.89,
+    "end": 3.71
+   }
+  ],
+  "start": 1.4,
+  "end": 3.59
+ },
+ {
+  "id": "c2",
+  "testo": "e invece di vendertela, te la regala.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 3.71,
+    "end": 3.75
+   },
+   {
+    "t": "invece",
+    "k": false,
+    "start": 3.75,
+    "end": 4.02
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 4.02,
+    "end": 4.12
+   },
+   {
+    "t": "vendertela,",
+    "k": false,
+    "start": 4.12,
+    "end": 4.76
+   },
+   {
+    "t": "te",
+    "k": false,
+    "start": 4.76,
+    "end": 5.02
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 5.02,
+    "end": 5.14
+   },
+   {
+    "t": "regala.",
+    "k": true,
+    "start": 5.14,
+    "end": 5.54
+   }
+  ],
+  "start": 3.59,
+  "end": 5.58
+ },
+ {
+  "id": "c3",
+  "testo": "La puoi scaricare gratis,",
+  "words": [
+   {
+    "t": "La",
+    "k": false,
+    "start": 5.7,
+    "end": 5.78
+   },
+   {
+    "t": "puoi",
+    "k": false,
+    "start": 5.78,
+    "end": 5.93
+   },
+   {
+    "t": "scaricare",
+    "k": false,
+    "start": 5.93,
+    "end": 6.58
+   },
+   {
+    "t": "gratis,",
+    "k": true,
+    "start": 6.58,
+    "end": 7.06
+   }
+  ],
+  "start": 5.58,
+  "end": 6.94
+ },
+ {
+  "id": "c4",
+  "testo": "adesso, da internet.",
+  "words": [
+   {
+    "t": "adesso,",
+    "k": false,
+    "start": 7.06,
+    "end": 7.59
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 7.59,
+    "end": 7.75
+   },
+   {
+    "t": "internet.",
+    "k": false,
+    "start": 7.75,
+    "end": 8.53
+   }
+  ],
+  "start": 6.94,
+  "end": 8.41
+ },
+ {
+  "id": "c5",
+  "testo": "Si chiama Ergo, scrive codice da sola",
+  "words": [
+   {
+    "t": "Si",
+    "k": false,
+    "start": 8.53,
+    "end": 8.65
+   },
+   {
+    "t": "chiama",
+    "k": false,
+    "start": 8.65,
+    "end": 9.05
+   },
+   {
+    "t": "Ergo,",
+    "k": true,
+    "start": 9.05,
+    "end": 9.56
+   },
+   {
+    "t": "scrive",
+    "k": false,
+    "start": 9.56,
+    "end": 9.99
+   },
+   {
+    "t": "codice",
+    "k": false,
+    "start": 9.99,
+    "end": 10.43
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 10.43,
+    "end": 10.62
+   },
+   {
+    "t": "sola",
+    "k": false,
+    "start": 10.62,
+    "end": 10.86
+   }
+  ],
+  "start": 8.41,
+  "end": 10.74
+ },
+ {
+  "id": "c6",
+  "testo": "e dentro ha 1.100 miliardi di numeri.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 10.86,
+    "end": 10.93
+   },
+   {
+    "t": "dentro",
+    "k": false,
+    "start": 10.93,
+    "end": 11.4
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 11.4,
+    "end": 11.53
+   },
+   {
+    "t": "1.100",
+    "k": true,
+    "start": 11.53,
+    "end": 12.54
+   },
+   {
+    "t": "miliardi",
+    "k": false,
+    "start": 12.54,
+    "end": 13.05
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 13.05,
+    "end": 13.18
+   },
+   {
+    "t": "numeri.",
+    "k": false,
+    "start": 13.18,
+    "end": 13.77
+   }
+  ],
+  "start": 10.74,
+  "end": 13.65
+ },
+ {
+  "id": "c7",
+  "testo": "Ma allora perché Amazon regala",
+  "words": [
+   {
+    "t": "Ma",
+    "k": false,
+    "start": 13.77,
+    "end": 13.93
+   },
+   {
+    "t": "allora",
+    "k": false,
+    "start": 13.93,
+    "end": 14.3
+   },
+   {
+    "t": "perché",
+    "k": false,
+    "start": 14.3,
+    "end": 14.7
+   },
+   {
+    "t": "Amazon",
+    "k": false,
+    "start": 14.7,
+    "end": 15.15
+   },
+   {
+    "t": "regala",
+    "k": false,
+    "start": 15.15,
+    "end": 15.5
+   }
+  ],
+  "start": 13.65,
+  "end": 15.38
+ },
+ {
+  "id": "c8",
+  "testo": "la sua AI più nuova",
+  "words": [
+   {
+    "t": "la",
+    "k": false,
+    "start": 15.5,
+    "end": 15.63
+   },
+   {
+    "t": "sua",
+    "k": false,
+    "start": 15.63,
+    "end": 15.83
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 15.83,
+    "end": 15.96
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 15.96,
+    "end": 16.32
+   },
+   {
+    "t": "nuova",
+    "k": false,
+    "start": 16.32,
+    "end": 16.65
+   }
+  ],
+  "start": 15.38,
+  "end": 16.53
+ },
+ {
+  "id": "c9",
+  "testo": "invece di fartela pagare?",
+  "words": [
+   {
+    "t": "invece",
+    "k": false,
+    "start": 16.65,
+    "end": 17.16
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 17.16,
+    "end": 17.28
+   },
+   {
+    "t": "fartela",
+    "k": false,
+    "start": 17.28,
+    "end": 17.74
+   },
+   {
+    "t": "pagare?",
+    "k": true,
+    "start": 17.74,
+    "end": 18.24
+   }
+  ],
+  "start": 16.53,
+  "end": 18.12
+ },
+ {
+  "id": "c10",
+  "testo": "Il motivo sta in due parole",
+  "words": [
+   {
+    "t": "Il",
+    "k": false,
+    "start": 18.24,
+    "end": 18.36
+   },
+   {
+    "t": "motivo",
+    "k": false,
+    "start": 18.36,
+    "end": 18.72
+   },
+   {
+    "t": "sta",
+    "k": false,
+    "start": 18.72,
+    "end": 18.9
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 18.9,
+    "end": 19.02
+   },
+   {
+    "t": "due",
+    "k": false,
+    "start": 19.02,
+    "end": 19.21
+   },
+   {
+    "t": "parole",
+    "k": false,
+    "start": 19.21,
+    "end": 19.69
+   }
+  ],
+  "start": 18.12,
+  "end": 19.57
+ },
+ {
+  "id": "c11",
+  "testo": "che quasi nessuno ha capito:",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 19.69,
+    "end": 19.74
+   },
+   {
+    "t": "quasi",
+    "k": false,
+    "start": 19.74,
+    "end": 20.04
+   },
+   {
+    "t": "nessuno",
+    "k": false,
+    "start": 20.04,
+    "end": 20.46
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 20.46,
+    "end": 20.57
+   },
+   {
+    "t": "capito:",
+    "k": false,
+    "start": 20.57,
+    "end": 21.18
+   }
+  ],
+  "start": 19.57,
+  "end": 21.06
+ },
+ {
+  "id": "c12",
+  "testo": "open weight.",
+  "words": [
+   {
+    "t": "open",
+    "k": true,
+    "start": 21.18,
+    "end": 21.47
+   },
+   {
+    "t": "weight.",
+    "k": true,
+    "start": 21.47,
+    "end": 22.08
+   }
+  ],
+  "start": 21.06,
+  "end": 21.96
+ },
+ {
+  "id": "c13",
+  "testo": "Facci caso: una AI, dentro,",
+  "words": [
+   {
+    "t": "Facci",
+    "k": false,
+    "start": 22.08,
+    "end": 22.52
+   },
+   {
+    "t": "caso:",
+    "k": false,
+    "start": 22.52,
+    "end": 22.96
+   },
+   {
+    "t": "una",
+    "k": false,
+    "start": 22.96,
+    "end": 23.15
+   },
+   {
+    "t": "AI,",
+    "k": false,
+    "start": 23.15,
+    "end": 23.4
+   },
+   {
+    "t": "dentro,",
+    "k": false,
+    "start": 23.4,
+    "end": 23.95
+   }
+  ],
+  "start": 21.96,
+  "end": 23.83
+ },
+ {
+  "id": "c14",
+  "testo": "è fatta solo di numeri,",
+  "words": [
+   {
+    "t": "è",
+    "k": false,
+    "start": 23.95,
+    "end": 23.95
+   },
+   {
+    "t": "fatta",
+    "k": false,
+    "start": 23.95,
+    "end": 24.26
+   },
+   {
+    "t": "solo",
+    "k": false,
+    "start": 24.26,
+    "end": 24.51
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 24.51,
+    "end": 24.63
+   },
+   {
+    "t": "numeri,",
+    "k": true,
+    "start": 24.63,
+    "end": 25.12
+   }
+  ],
+  "start": 23.83,
+  "end": 25
+ },
+ {
+  "id": "c15",
+  "testo": "imparati durante l'addestramento,",
+  "words": [
+   {
+    "t": "imparati",
+    "k": false,
+    "start": 25.12,
+    "end": 25.62
+   },
+   {
+    "t": "durante",
+    "k": false,
+    "start": 25.62,
+    "end": 26.06
+   },
+   {
+    "t": "l'addestramento,",
+    "k": false,
+    "start": 26.06,
+    "end": 27.18
+   }
+  ],
+  "start": 25,
+  "end": 27.06
+ },
+ {
+  "id": "c16",
+  "testo": "e questi numeri si chiamano pesi.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 27.18,
+    "end": 27.24
+   },
+   {
+    "t": "questi",
+    "k": false,
+    "start": 27.24,
+    "end": 27.76
+   },
+   {
+    "t": "numeri",
+    "k": false,
+    "start": 27.84,
+    "end": 28.1
+   },
+   {
+    "t": "si",
+    "k": false,
+    "start": 28.1,
+    "end": 28.21
+   },
+   {
+    "t": "chiamano",
+    "k": false,
+    "start": 28.21,
+    "end": 28.66
+   },
+   {
+    "t": "pesi.",
+    "k": true,
+    "start": 28.66,
+    "end": 29.05
+   }
+  ],
+  "start": 27.06,
+  "end": 28.93
+ },
+ {
+  "id": "c17",
+  "testo": "Di solito un'azienda se li tiene",
+  "words": [
+   {
+    "t": "Di",
+    "k": false,
+    "start": 29.05,
+    "end": 29.19
+   },
+   {
+    "t": "solito",
+    "k": false,
+    "start": 29.19,
+    "end": 29.5
+   },
+   {
+    "t": "un'azienda",
+    "k": false,
+    "start": 29.5,
+    "end": 30.07
+   },
+   {
+    "t": "se",
+    "k": false,
+    "start": 30.07,
+    "end": 30.28
+   },
+   {
+    "t": "li",
+    "k": false,
+    "start": 30.28,
+    "end": 30.29
+   },
+   {
+    "t": "tiene",
+    "k": false,
+    "start": 30.29,
+    "end": 30.59
+   }
+  ],
+  "start": 28.93,
+  "end": 30.47
+ },
+ {
+  "id": "c18",
+  "testo": "chiusi nei suoi server",
+  "words": [
+   {
+    "t": "chiusi",
+    "k": false,
+    "start": 30.59,
+    "end": 30.9
+   },
+   {
+    "t": "nei",
+    "k": false,
+    "start": 30.9,
+    "end": 31.07
+   },
+   {
+    "t": "suoi",
+    "k": false,
+    "start": 31.07,
+    "end": 31.29
+   },
+   {
+    "t": "server",
+    "k": false,
+    "start": 31.29,
+    "end": 31.64
+   }
+  ],
+  "start": 30.47,
+  "end": 31.52
+ },
+ {
+  "id": "c19",
+  "testo": "e tu ci parli da fuori, come a uno sportello.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 31.64,
+    "end": 31.69
+   },
+   {
+    "t": "tu",
+    "k": false,
+    "start": 31.69,
+    "end": 31.8
+   },
+   {
+    "t": "ci",
+    "k": false,
+    "start": 31.8,
+    "end": 32.12
+   },
+   {
+    "t": "parli",
+    "k": false,
+    "start": 32.12,
+    "end": 32.4
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 32.4,
+    "end": 32.51
+   },
+   {
+    "t": "fuori,",
+    "k": false,
+    "start": 32.51,
+    "end": 33
+   },
+   {
+    "t": "come",
+    "k": false,
+    "start": 33,
+    "end": 33.11
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 33.11,
+    "end": 33.16
+   },
+   {
+    "t": "uno",
+    "k": false,
+    "start": 33.16,
+    "end": 33.33
+   },
+   {
+    "t": "sportello.",
+    "k": true,
+    "start": 33.33,
+    "end": 33.99
+   }
+  ],
+  "start": 31.52,
+  "end": 33.87
+ },
+ {
+  "id": "c20",
+  "testo": "Qui invece te li danno:",
+  "words": [
+   {
+    "t": "Qui",
+    "k": false,
+    "start": 33.99,
+    "end": 34.17
+   },
+   {
+    "t": "invece",
+    "k": false,
+    "start": 34.17,
+    "end": 34.5
+   },
+   {
+    "t": "te",
+    "k": false,
+    "start": 34.5,
+    "end": 34.65
+   },
+   {
+    "t": "li",
+    "k": false,
+    "start": 34.65,
+    "end": 34.72
+   },
+   {
+    "t": "danno:",
+    "k": true,
+    "start": 34.72,
+    "end": 35.19
+   }
+  ],
+  "start": 33.87,
+  "end": 35.07
+ },
+ {
+  "id": "c21",
+  "testo": "li scarichi, li modifichi,",
+  "words": [
+   {
+    "t": "li",
+    "k": false,
+    "start": 35.19,
+    "end": 35.26
+   },
+   {
+    "t": "scarichi,",
+    "k": false,
+    "start": 35.26,
+    "end": 35.87
+   },
+   {
+    "t": "li",
+    "k": false,
+    "start": 35.87,
+    "end": 35.92
+   },
+   {
+    "t": "modifichi,",
+    "k": false,
+    "start": 35.92,
+    "end": 36.65
+   }
+  ],
+  "start": 35.07,
+  "end": 36.53
+ },
+ {
+  "id": "c22",
+  "testo": "ci costruisci un prodotto",
+  "words": [
+   {
+    "t": "ci",
+    "k": false,
+    "start": 36.65,
+    "end": 37.04
+   },
+   {
+    "t": "costruisci",
+    "k": false,
+    "start": 37.04,
+    "end": 37.44
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 37.44,
+    "end": 37.55
+   },
+   {
+    "t": "prodotto",
+    "k": false,
+    "start": 37.55,
+    "end": 38.02
+   }
+  ],
+  "start": 36.53,
+  "end": 37.9
+ },
+ {
+  "id": "c23",
+  "testo": "e lo puoi pure vendere.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 38.02,
+    "end": 38.06
+   },
+   {
+    "t": "lo",
+    "k": false,
+    "start": 38.06,
+    "end": 38.17
+   },
+   {
+    "t": "puoi",
+    "k": false,
+    "start": 38.17,
+    "end": 38.39
+   },
+   {
+    "t": "pure",
+    "k": false,
+    "start": 38.39,
+    "end": 38.62
+   },
+   {
+    "t": "vendere.",
+    "k": true,
+    "start": 38.62,
+    "end": 39.19
+   }
+  ],
+  "start": 37.9,
+  "end": 39.07
+ },
+ {
+  "id": "c24",
+  "testo": "Cioè, con le altre AI",
+  "words": [
+   {
+    "t": "Cioè,",
+    "k": false,
+    "start": 39.19,
+    "end": 39.52
+   },
+   {
+    "t": "con",
+    "k": false,
+    "start": 39.52,
+    "end": 39.75
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 39.75,
+    "end": 39.8
+   },
+   {
+    "t": "altre",
+    "k": false,
+    "start": 39.8,
+    "end": 40.09
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 40.09,
+    "end": 40.27
+   }
+  ],
+  "start": 39.07,
+  "end": 40.15
+ },
+ {
+  "id": "c25",
+  "testo": "ti prestano la macchina.",
+  "words": [
+   {
+    "t": "ti",
+    "k": false,
+    "start": 40.27,
+    "end": 40.31
+   },
+   {
+    "t": "prestano",
+    "k": false,
+    "start": 40.31,
+    "end": 40.77
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 40.77,
+    "end": 40.88
+   },
+   {
+    "t": "macchina.",
+    "k": true,
+    "start": 40.88,
+    "end": 41.5
+   }
+  ],
+  "start": 40.15,
+  "end": 41.38
+ },
+ {
+  "id": "c26",
+  "testo": "Qui ti regalano il motore.",
+  "words": [
+   {
+    "t": "Qui",
+    "k": false,
+    "start": 41.5,
+    "end": 41.9
+   },
+   {
+    "t": "ti",
+    "k": false,
+    "start": 41.9,
+    "end": 42.2
+   },
+   {
+    "t": "regalano",
+    "k": false,
+    "start": 42.2,
+    "end": 42.78
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 42.78,
+    "end": 42.86
+   },
+   {
+    "t": "motore.",
+    "k": true,
+    "start": 42.86,
+    "end": 43.46
+   }
+  ],
+  "start": 41.38,
+  "end": 43.34
+ },
+ {
+  "id": "c27",
+  "testo": "E perché proprio d'America?",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 43.46,
+    "end": 43.52
+   },
+   {
+    "t": "perché",
+    "k": false,
+    "start": 43.52,
+    "end": 43.92
+   },
+   {
+    "t": "proprio",
+    "k": false,
+    "start": 43.92,
+    "end": 44.39
+   },
+   {
+    "t": "d'America?",
+    "k": false,
+    "start": 44.39,
+    "end": 45.17
+   }
+  ],
+  "start": 43.34,
+  "end": 45.05
+ },
+ {
+  "id": "c28",
+  "testo": "Perché la gara vera è con la Cina:",
+  "words": [
+   {
+    "t": "Perché",
+    "k": false,
+    "start": 45.17,
+    "end": 45.56
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 45.56,
+    "end": 45.72
+   },
+   {
+    "t": "gara",
+    "k": false,
+    "start": 45.72,
+    "end": 45.96
+   },
+   {
+    "t": "vera",
+    "k": false,
+    "start": 45.96,
+    "end": 46.22
+   },
+   {
+    "t": "è",
+    "k": false,
+    "start": 46.22,
+    "end": 46.28
+   },
+   {
+    "t": "con",
+    "k": false,
+    "start": 46.28,
+    "end": 46.48
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 46.48,
+    "end": 46.61
+   },
+   {
+    "t": "Cina:",
+    "k": true,
+    "start": 46.61,
+    "end": 47.12
+   }
+  ],
+  "start": 45.05,
+  "end": 47
+ },
+ {
+  "id": "c29",
+  "testo": "le AI aperte più forti oggi sono cinesi,",
+  "words": [
+   {
+    "t": "le",
+    "k": false,
+    "start": 47.12,
+    "end": 47.2
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 47.2,
+    "end": 47.46
+   },
+   {
+    "t": "aperte",
+    "k": false,
+    "start": 47.46,
+    "end": 47.83
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 47.83,
+    "end": 48.04
+   },
+   {
+    "t": "forti",
+    "k": false,
+    "start": 48.04,
+    "end": 48.34
+   },
+   {
+    "t": "oggi",
+    "k": false,
+    "start": 48.34,
+    "end": 48.6
+   },
+   {
+    "t": "sono",
+    "k": false,
+    "start": 48.6,
+    "end": 48.89
+   },
+   {
+    "t": "cinesi,",
+    "k": false,
+    "start": 48.89,
+    "end": 49.38
+   }
+  ],
+  "start": 47,
+  "end": 49.26
+ },
+ {
+  "id": "c30",
+  "testo": "tanto che nei grafici di Amazon stessa",
+  "words": [
+   {
+    "t": "tanto",
+    "k": false,
+    "start": 49.38,
+    "end": 49.68
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 49.68,
+    "end": 49.99
+   },
+   {
+    "t": "nei",
+    "k": false,
+    "start": 49.99,
+    "end": 50.07
+   },
+   {
+    "t": "grafici",
+    "k": false,
+    "start": 50.07,
+    "end": 50.53
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 50.53,
+    "end": 50.61
+   },
+   {
+    "t": "Amazon",
+    "k": false,
+    "start": 50.61,
+    "end": 50.98
+   },
+   {
+    "t": "stessa",
+    "k": false,
+    "start": 50.98,
+    "end": 51.48
+   }
+  ],
+  "start": 49.26,
+  "end": 51.36
+ },
+ {
+  "id": "c31",
+  "testo": "una AI cinese, Kimi,",
+  "words": [
+   {
+    "t": "una",
+    "k": false,
+    "start": 51.48,
+    "end": 51.67
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 51.67,
+    "end": 51.79
+   },
+   {
+    "t": "cinese,",
+    "k": false,
+    "start": 51.79,
+    "end": 52.4
+   },
+   {
+    "t": "Kimi,",
+    "k": true,
+    "start": 52.4,
+    "end": 52.85
+   }
+  ],
+  "start": 51.36,
+  "end": 52.73
+ },
+ {
+  "id": "c32",
+  "testo": "su alcuni test batte ancora Ergo.",
+  "words": [
+   {
+    "t": "su",
+    "k": false,
+    "start": 52.85,
+    "end": 53
+   },
+   {
+    "t": "alcuni",
+    "k": false,
+    "start": 53,
+    "end": 53.46
+   },
+   {
+    "t": "test",
+    "k": false,
+    "start": 53.46,
+    "end": 53.83
+   },
+   {
+    "t": "batte",
+    "k": false,
+    "start": 53.83,
+    "end": 54.15
+   },
+   {
+    "t": "ancora",
+    "k": false,
+    "start": 54.15,
+    "end": 54.61
+   },
+   {
+    "t": "Ergo.",
+    "k": false,
+    "start": 54.61,
+    "end": 55.23
+   }
+  ],
+  "start": 52.73,
+  "end": 55.11
+ },
+ {
+  "id": "c33",
+  "testo": "E ora arriviamo alla parte più furba.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 55.23,
+    "end": 55.27
+   },
+   {
+    "t": "ora",
+    "k": false,
+    "start": 55.27,
+    "end": 55.48
+   },
+   {
+    "t": "arriviamo",
+    "k": false,
+    "start": 55.48,
+    "end": 56.15
+   },
+   {
+    "t": "alla",
+    "k": false,
+    "start": 56.15,
+    "end": 56.42
+   },
+   {
+    "t": "parte",
+    "k": false,
+    "start": 56.42,
+    "end": 56.78
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 56.78,
+    "end": 57.01
+   },
+   {
+    "t": "furba.",
+    "k": true,
+    "start": 57.01,
+    "end": 57.6
+   }
+  ],
+  "start": 55.11,
+  "end": 57.68
+ },
+ {
+  "id": "c34",
+  "testo": "Quel motore pesa 626 gigabyte.",
+  "words": [
+   {
+    "t": "Quel",
+    "k": false,
+    "start": 57.84,
+    "end": 58.1
+   },
+   {
+    "t": "motore",
+    "k": false,
+    "start": 58.1,
+    "end": 58.64
+   },
+   {
+    "t": "pesa",
+    "k": false,
+    "start": 58.64,
+    "end": 58.93
+   },
+   {
+    "t": "626",
+    "k": true,
+    "start": 58.93,
+    "end": 59.69
+   },
+   {
+    "t": "gigabyte.",
+    "k": false,
+    "start": 59.896,
+    "end": 60.11
+   }
+  ],
+  "start": 57.68,
+  "end": 59.99
+ },
+ {
+  "id": "c35",
+  "testo": "Solo i file.",
+  "words": [
+   {
+    "t": "Solo",
+    "k": false,
+    "start": 60.11,
+    "end": 60.53
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 60.53,
+    "end": 60.59
+   },
+   {
+    "t": "file.",
+    "k": false,
+    "start": 60.59,
+    "end": 61.12
+   }
+  ],
+  "start": 59.99,
+  "end": 61
+ },
+ {
+  "id": "c36",
+  "testo": "Il tuo computer non riesce",
+  "words": [
+   {
+    "t": "Il",
+    "k": false,
+    "start": 61.12,
+    "end": 61.29
+   },
+   {
+    "t": "tuo",
+    "k": false,
+    "start": 61.29,
+    "end": 61.54
+   },
+   {
+    "t": "computer",
+    "k": false,
+    "start": 61.54,
+    "end": 62.22
+   },
+   {
+    "t": "non",
+    "k": false,
+    "start": 62.22,
+    "end": 62.47
+   },
+   {
+    "t": "riesce",
+    "k": false,
+    "start": 62.47,
+    "end": 63.1
+   }
+  ],
+  "start": 61,
+  "end": 62.98
+ },
+ {
+  "id": "c37",
+  "testo": "neanche ad accenderlo:",
+  "words": [
+   {
+    "t": "neanche",
+    "k": false,
+    "start": 63.1,
+    "end": 63.42
+   },
+   {
+    "t": "ad",
+    "k": false,
+    "start": 63.42,
+    "end": 63.48
+   },
+   {
+    "t": "accenderlo:",
+    "k": true,
+    "start": 63.48,
+    "end": 64.06
+   }
+  ],
+  "start": 62.98,
+  "end": 64.14
+ },
+ {
+  "id": "c38",
+  "testo": "servono server enormi.",
+  "words": [
+   {
+    "t": "servono",
+    "k": false,
+    "start": 64.28,
+    "end": 64.49
+   },
+   {
+    "t": "server",
+    "k": false,
+    "start": 64.49,
+    "end": 64.86
+   },
+   {
+    "t": "enormi.",
+    "k": true,
+    "start": 64.86,
+    "end": 65.42
+   }
+  ],
+  "start": 64.14,
+  "end": 65.3
+ },
+ {
+  "id": "c39",
+  "testo": "E chi affitta server di mestiere?",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 65.42,
+    "end": 65.47
+   },
+   {
+    "t": "chi",
+    "k": false,
+    "start": 65.47,
+    "end": 65.71
+   },
+   {
+    "t": "affitta",
+    "k": false,
+    "start": 65.71,
+    "end": 66.08
+   },
+   {
+    "t": "server",
+    "k": false,
+    "start": 66.08,
+    "end": 66.45
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 66.45,
+    "end": 66.59
+   },
+   {
+    "t": "mestiere?",
+    "k": false,
+    "start": 66.59,
+    "end": 67.25
+   }
+  ],
+  "start": 65.3,
+  "end": 67.13
+ },
+ {
+  "id": "c40",
+  "testo": "Amazon.",
+  "words": [
+   {
+    "t": "Amazon.",
+    "k": true,
+    "start": 67.25,
+    "end": 68.03
+   }
+  ],
+  "start": 67.13,
+  "end": 67.91
+ },
+ {
+  "id": "c41",
+  "testo": "Infatti la stessa AI te la vende",
+  "words": [
+   {
+    "t": "Infatti",
+    "k": false,
+    "start": 68.03,
+    "end": 68.6
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 68.6,
+    "end": 68.8
+   },
+   {
+    "t": "stessa",
+    "k": false,
+    "start": 68.8,
+    "end": 69.39
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 69.39,
+    "end": 69.6
+   },
+   {
+    "t": "te",
+    "k": false,
+    "start": 69.6,
+    "end": 69.82
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 69.82,
+    "end": 69.93
+   },
+   {
+    "t": "vende",
+    "k": false,
+    "start": 69.93,
+    "end": 70.22
+   }
+  ],
+  "start": 67.91,
+  "end": 70.1
+ },
+ {
+  "id": "c42",
+  "testo": "già accesa sul suo cloud:",
+  "words": [
+   {
+    "t": "già",
+    "k": false,
+    "start": 70.22,
+    "end": 70.4
+   },
+   {
+    "t": "accesa",
+    "k": true,
+    "start": 70.4,
+    "end": 70.73
+   },
+   {
+    "t": "sul",
+    "k": false,
+    "start": 70.73,
+    "end": 70.9
+   },
+   {
+    "t": "suo",
+    "k": false,
+    "start": 70.9,
+    "end": 71.07
+   },
+   {
+    "t": "cloud:",
+    "k": false,
+    "start": 71.07,
+    "end": 71.53
+   }
+  ],
+  "start": 70.1,
+  "end": 71.41
+ },
+ {
+  "id": "c43",
+  "testo": "un dollaro ogni milione di token che le mandi,",
+  "words": [
+   {
+    "t": "un",
+    "k": false,
+    "start": 71.53,
+    "end": 71.64
+   },
+   {
+    "t": "dollaro",
+    "k": true,
+    "start": 71.64,
+    "end": 72.04
+   },
+   {
+    "t": "ogni",
+    "k": false,
+    "start": 72.04,
+    "end": 72.35
+   },
+   {
+    "t": "milione",
+    "k": false,
+    "start": 72.35,
+    "end": 72.67
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 72.67,
+    "end": 72.78
+   },
+   {
+    "t": "token",
+    "k": false,
+    "start": 72.78,
+    "end": 73.07
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 73.07,
+    "end": 73.23
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 73.23,
+    "end": 73.35
+   },
+   {
+    "t": "mandi,",
+    "k": false,
+    "start": 73.35,
+    "end": 74
+   }
+  ],
+  "start": 71.41,
+  "end": 73.88
+ },
+ {
+  "id": "c44",
+  "testo": "tre per ogni milione che ti risponde.",
+  "words": [
+   {
+    "t": "tre",
+    "k": true,
+    "start": 74,
+    "end": 74.2
+   },
+   {
+    "t": "per",
+    "k": false,
+    "start": 74.2,
+    "end": 74.4
+   },
+   {
+    "t": "ogni",
+    "k": false,
+    "start": 74.4,
+    "end": 74.6
+   },
+   {
+    "t": "milione",
+    "k": false,
+    "start": 74.6,
+    "end": 74.98
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 74.98,
+    "end": 75.1
+   },
+   {
+    "t": "ti",
+    "k": false,
+    "start": 75.1,
+    "end": 75.28
+   },
+   {
+    "t": "risponde.",
+    "k": false,
+    "start": 75.28,
+    "end": 75.83
+   }
+  ],
+  "start": 73.88,
+  "end": 75.71
+ },
+ {
+  "id": "c45",
+  "testo": "Lo stesso giorno ha presentato",
+  "words": [
+   {
+    "t": "Lo",
+    "k": false,
+    "start": 75.83,
+    "end": 75.88
+   },
+   {
+    "t": "stesso",
+    "k": false,
+    "start": 75.88,
+    "end": 76.19
+   },
+   {
+    "t": "giorno",
+    "k": false,
+    "start": 76.19,
+    "end": 76.5
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 76.5,
+    "end": 76.6
+   },
+   {
+    "t": "presentato",
+    "k": false,
+    "start": 76.6,
+    "end": 77.23
+   }
+  ],
+  "start": 75.71,
+  "end": 77.11
+ },
+ {
+  "id": "c46",
+  "testo": "anche un chip nuovo, il Trainium 3SR,",
+  "words": [
+   {
+    "t": "anche",
+    "k": false,
+    "start": 77.23,
+    "end": 77.37
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 77.37,
+    "end": 77.52
+   },
+   {
+    "t": "chip",
+    "k": false,
+    "start": 77.52,
+    "end": 77.71
+   },
+   {
+    "t": "nuovo,",
+    "k": false,
+    "start": 77.71,
+    "end": 78.15
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 78.15,
+    "end": 78.4
+   },
+   {
+    "t": "Trainium",
+    "k": true,
+    "start": 78.4,
+    "end": 78.78
+   },
+   {
+    "t": "3SR,",
+    "k": true,
+    "start": 78.78,
+    "end": 79.36
+   }
+  ],
+  "start": 77.11,
+  "end": 79.24
+ },
+ {
+  "id": "c47",
+  "testo": "fatto apposta per far rispondere",
+  "words": [
+   {
+    "t": "fatto",
+    "k": false,
+    "start": 79.36,
+    "end": 79.66
+   },
+   {
+    "t": "apposta",
+    "k": false,
+    "start": 79.66,
+    "end": 80.02
+   },
+   {
+    "t": "per",
+    "k": false,
+    "start": 80.02,
+    "end": 80.21
+   },
+   {
+    "t": "far",
+    "k": false,
+    "start": 80.21,
+    "end": 80.4
+   },
+   {
+    "t": "rispondere",
+    "k": false,
+    "start": 80.4,
+    "end": 81.09
+   }
+  ],
+  "start": 79.24,
+  "end": 80.97
+ },
+ {
+  "id": "c48",
+  "testo": "le AI più in fretta.",
+  "words": [
+   {
+    "t": "le",
+    "k": false,
+    "start": 81.09,
+    "end": 81.14
+   },
+   {
+    "t": "AI",
+    "k": false,
+    "start": 81.14,
+    "end": 81.31
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 81.31,
+    "end": 81.45
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 81.45,
+    "end": 81.61
+   },
+   {
+    "t": "fretta.",
+    "k": true,
+    "start": 81.61,
+    "end": 82.12
+   }
+  ],
+  "start": 80.97,
+  "end": 82
+ },
+ {
+  "id": "c49",
+  "testo": "E se la rivendi come servizio",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 82.12,
+    "end": 82.18
+   },
+   {
+    "t": "se",
+    "k": false,
+    "start": 82.18,
+    "end": 82.3
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 82.3,
+    "end": 82.53
+   },
+   {
+    "t": "rivendi",
+    "k": false,
+    "start": 82.53,
+    "end": 82.86
+   },
+   {
+    "t": "come",
+    "k": false,
+    "start": 82.86,
+    "end": 83.11
+   },
+   {
+    "t": "servizio",
+    "k": false,
+    "start": 83.11,
+    "end": 83.72
+   }
+  ],
+  "start": 82,
+  "end": 83.65
+ },
+ {
+  "id": "c50",
+  "testo": "e fatturi più di 20 milioni di dollari,",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 83.77,
+    "end": 83.8
+   },
+   {
+    "t": "fatturi",
+    "k": false,
+    "start": 83.8,
+    "end": 84.14
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 84.14,
+    "end": 84.3
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 84.3,
+    "end": 84.41
+   },
+   {
+    "t": "20",
+    "k": true,
+    "start": 84.41,
+    "end": 84.74
+   },
+   {
+    "t": "milioni",
+    "k": false,
+    "start": 84.74,
+    "end": 85.15
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 85.15,
+    "end": 85.23
+   },
+   {
+    "t": "dollari,",
+    "k": false,
+    "start": 85.23,
+    "end": 85.72
+   }
+  ],
+  "start": 83.65,
+  "end": 85.6
+ },
+ {
+  "id": "c51",
+  "testo": "devi firmare un accordo con Amazon.",
+  "words": [
+   {
+    "t": "devi",
+    "k": false,
+    "start": 85.72,
+    "end": 85.94
+   },
+   {
+    "t": "firmare",
+    "k": false,
+    "start": 85.94,
+    "end": 86.32
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 86.32,
+    "end": 86.56
+   },
+   {
+    "t": "accordo",
+    "k": false,
+    "start": 86.56,
+    "end": 86.81
+   },
+   {
+    "t": "con",
+    "k": false,
+    "start": 86.81,
+    "end": 86.97
+   },
+   {
+    "t": "Amazon.",
+    "k": false,
+    "start": 86.97,
+    "end": 87.56
+   }
+  ],
+  "start": 85.6,
+  "end": 87.44
+ },
+ {
+  "id": "c52",
+  "testo": "Cioè: il motore è gratis,",
+  "words": [
+   {
+    "t": "Cioè:",
+    "k": false,
+    "start": 87.56,
+    "end": 88.24
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 88.24,
+    "end": 88.4
+   },
+   {
+    "t": "motore",
+    "k": false,
+    "start": 88.4,
+    "end": 88.78
+   },
+   {
+    "t": "è",
+    "k": false,
+    "start": 88.78,
+    "end": 88.86
+   },
+   {
+    "t": "gratis,",
+    "k": true,
+    "start": 88.86,
+    "end": 89.48
+   }
+  ],
+  "start": 87.44,
+  "end": 89.36
+ },
+ {
+  "id": "c53",
+  "testo": "la benzina la vendono loro.",
+  "words": [
+   {
+    "t": "la",
+    "k": false,
+    "start": 89.48,
+    "end": 89.66
+   },
+   {
+    "t": "benzina",
+    "k": false,
+    "start": 89.66,
+    "end": 90.11
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 90.11,
+    "end": 90.25
+   },
+   {
+    "t": "vendono",
+    "k": false,
+    "start": 90.25,
+    "end": 90.74
+   },
+   {
+    "t": "loro.",
+    "k": true,
+    "start": 90.74,
+    "end": 91.31
+   }
+  ],
+  "start": 89.36,
+  "end": 91.19
+ },
+ {
+  "id": "c54",
+  "testo": "Quindi la prossima volta",
+  "words": [
+   {
+    "t": "Quindi",
+    "k": false,
+    "start": 91.31,
+    "end": 91.85
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 91.85,
+    "end": 91.93
+   },
+   {
+    "t": "prossima",
+    "k": false,
+    "start": 91.93,
+    "end": 92.53
+   },
+   {
+    "t": "volta",
+    "k": false,
+    "start": 92.53,
+    "end": 92.84
+   }
+  ],
+  "start": 91.19,
+  "end": 92.72
+ },
+ {
+  "id": "c55",
+  "testo": "che una big tech ti regala qualcosa,",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 92.84,
+    "end": 93.05
+   },
+   {
+    "t": "una",
+    "k": false,
+    "start": 93.05,
+    "end": 93.26
+   },
+   {
+    "t": "big",
+    "k": false,
+    "start": 93.26,
+    "end": 93.47
+   },
+   {
+    "t": "tech",
+    "k": false,
+    "start": 93.47,
+    "end": 93.75
+   },
+   {
+    "t": "ti",
+    "k": false,
+    "start": 93.75,
+    "end": 94
+   },
+   {
+    "t": "regala",
+    "k": false,
+    "start": 94,
+    "end": 94.3
+   },
+   {
+    "t": "qualcosa,",
+    "k": false,
+    "start": 94.3,
+    "end": 94.8
+   }
+  ],
+  "start": 92.72,
+  "end": 94.88
+ },
+ {
+  "id": "c56",
+  "testo": "chiediti chi ti vende la benzina.",
+  "words": [
+   {
+    "t": "chiediti",
+    "k": false,
+    "start": 95.04,
+    "end": 95.36
+   },
+   {
+    "t": "chi",
+    "k": false,
+    "start": 95.36,
+    "end": 95.62
+   },
+   {
+    "t": "ti",
+    "k": false,
+    "start": 95.62,
+    "end": 95.71
+   },
+   {
+    "t": "vende",
+    "k": false,
+    "start": 95.71,
+    "end": 96.06
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 96.06,
+    "end": 96.21
+   },
+   {
+    "t": "benzina.",
+    "k": true,
+    "start": 96.21,
+    "end": 96.9
+   }
+  ],
+  "start": 94.88,
+  "end": 96.78
+ },
+ {
+  "id": "c57",
+  "testo": "Scrivi ERGO nei commenti",
+  "words": [
+   {
+    "t": "Scrivi",
+    "k": false,
+    "start": 96.9,
+    "end": 97.35
+   },
+   {
+    "t": "ERGO",
+    "k": true,
+    "start": 97.35,
+    "end": 97.6
+   },
+   {
+    "t": "nei",
+    "k": false,
+    "start": 97.6,
+    "end": 97.87
+   },
+   {
+    "t": "commenti",
+    "k": false,
+    "start": 97.87,
+    "end": 98.37
+   }
+  ],
+  "start": 96.78,
+  "end": 98.25
+ },
+ {
+  "id": "c58",
+  "testo": "e ti mando tutte le fonti.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 98.37,
+    "end": 98.44
+   },
+   {
+    "t": "ti",
+    "k": false,
+    "start": 98.44,
+    "end": 98.59
+   },
+   {
+    "t": "mando",
+    "k": false,
+    "start": 98.59,
+    "end": 98.93
+   },
+   {
+    "t": "tutte",
+    "k": false,
+    "start": 98.93,
+    "end": 99.28
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 99.28,
+    "end": 99.42
+   },
+   {
+    "t": "fonti.",
+    "k": false,
+    "start": 99.42,
+    "end": 100.02
+   }
+  ],
+  "start": 98.25,
+  "end": 101.32
+ }
+]

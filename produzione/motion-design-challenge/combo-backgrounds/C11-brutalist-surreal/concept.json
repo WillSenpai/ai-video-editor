@@ -1,0 +1,66 @@
+{
+  "id": "C11",
+  "titolo": "Monoliti in Levitazione",
+  "combinazione": "Brutalist Architecture × Surrealismo",
+  "motore": "Blender 4.4 Cycles (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "pesca": "#ffc8a2",
+    "lilla": "#c9b4f0",
+    "cielo": "#8fb3e8",
+    "cemento": "#b8b2a8",
+    "sole": "#ffd2a0"
+  },
+  "composizione": "Orizzonte basso su acqua a specchio, cielo pastello; la torre di cemento al centro-destra, l'arco monumentale a sinistra che incornicia il sole, blocchi a sbalzo a destra, la scala verso la porta luminosa all'estrema sinistra, cubi sospesi sopra.",
+  "elementi": {
+    "principale": "torre di otto piani a finestre ritmate",
+    "secondari": [
+      "arco monumentale",
+      "tre blocchi a sbalzo",
+      "cinque cubi sospesi",
+      "sfera di cemento che si solleva",
+      "scala di 14 gradini verso una porta luminosa",
+      "sole",
+      "acqua a specchio increspata"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.2,
+      "cosa": "la torre si costruisce piano per piano dall'alto (back.out sfalsato)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.4,
+      "cosa": "la sfera si solleva, i cubi galleggiano e ruotano, l'acqua si increspa, la camera scivola"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.3,
+      "cosa": "i piani della torre levitano separandosi e ruotando ognuno per conto suo, i cubi salgono, la camera si alza"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.3,
+      "a": 7.0,
+      "cosa": "i piani si riappoggiano uno sull'altro, la scena torna immobile"
+    }
+  ],
+  "tecniche": [
+    "cemento: rumore moltiplicato sul colore + bump fine",
+    "acqua a specchio con onde distorte animate (fase)",
+    "cielo a gradiente sul mondo",
+    "piani come oggetti separati con levitazione sfalsata",
+    "luce solare radente"
+  ],
+  "animazione_possibile": "ogni piano della torre, ogni cubo, la sfera, l'arco, la scala e la porta sono oggetti separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "atmosfera surreale riuscita; a 7 s il render Blender è il più lento"
+  }
+}

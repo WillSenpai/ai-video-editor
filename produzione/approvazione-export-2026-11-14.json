@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-14",
+  "user_request": "Prima di procedere con questo passaggio voglio che esporti un attimo il video perché mi serve.",
+  "scope": "Solo MP4 della versione corrente, prima del nuovo passaggio caption. Nessuna esportazione progetto.",
+  "output": "export/claude-code-versione-attuale-2026-11-14.mp4",
+  "sources": {
+    "videos/claude-code-hyperframes/index.html": "2895530b11f2766504d903119d5d2ed9c643aea22386d133c2c7e5b85d7efc51",
+    "videos/claude-code-hyperframes/generate.py": "4d73273a69761a621e03800ab9d368ce15917886d2a52dbf81d4a6b85fc1bc79",
+    "videos/claude-code-hyperframes/voce.m4a": "9cf14d740226c5966a56b091eb0c3b30f8bbb0448dceb38366c188fb7f9dec45"
+  }
+}

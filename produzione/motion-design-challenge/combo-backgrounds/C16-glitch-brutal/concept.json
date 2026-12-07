@@ -1,0 +1,71 @@
+{
+  "id": "C16",
+  "titolo": "RAW//DATA",
+  "combinazione": "Glitch Art × Digital Brutalism",
+  "motore": "HyperFrames, canvas 2D (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#ffffff",
+    "nero": "#000000",
+    "link": "#0000ee",
+    "visitato": "#551a8b",
+    "rosso": "#ff0000",
+    "verde": "#00ff00",
+    "grigio": "#c0c0c0",
+    "giallo": "#ffff00"
+  },
+  "composizione": "Una pagina web grezza a tutto quadro, senza stile: titolo serif enorme, link blu, tabella HTML, pulsanti e campi di sistema, riquadro ASCII, colonna di dati, immagine rotta, scritta che scorre, piè di pagina, barra di scorrimento.",
+  "elementi": {
+    "principale": "«RAW//DATA» in serif di sistema a 250 px",
+    "secondari": [
+      "link blu sottolineati",
+      "tabella HTML con stati in errore",
+      "pulsanti e campo di testo che si compila",
+      "barra di avanzamento a blocchi",
+      "riquadro ASCII",
+      "colonna esadecimale che scorre",
+      "immagine rotta",
+      "scritta in scorrimento",
+      "cursore"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.8,
+      "cosa": "la pagina è già lì, grezza; il cursore entra"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.8,
+      "a": 3.4,
+      "cosa": "il campo si compila, la barra avanza; glitch su cinque battiti: strisce trascinate e separazione RGB per differenza"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.6,
+      "cosa": "la pagina crolla: le colonne colano verso il basso stirando la prima riga, poi si rilascia e riparte in negativo"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7,
+      "cosa": "«riavvio del sistema... ok» in negativo, poi la pagina torna bianca e stabile"
+    }
+  ],
+  "tecniche": [
+    "pagina disegnata su canvas separato e ricomposta",
+    "colonne che colano con stiramento (smear)",
+    "datamosh a strisce trascinate",
+    "separazione RGB con blend difference",
+    "negativo per differenza"
+  ],
+  "animazione_possibile": "ogni elemento della pagina è disegnato separatamente (titolo, tabella, pulsanti, campo, barra, ASCII, immagine rotta, marquee, cursore); crollo, glitch e negativo sono livelli di composizione",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "il crollo a colature è il momento forte; il glitch è volutamente aggressivo (picco di diff 43 nei battiti)"
+  }
+}

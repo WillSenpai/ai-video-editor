@@ -1,0 +1,7436 @@
+{
+  "version": "claude-code-revisione-v1",
+  "fingerprint": "6a6c962d0a0dce90",
+  "status": "DA_REVISIONARE",
+  "export_approved": false,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0,
+      "end": 10400,
+      "title": "È davvero il migliore?",
+      "image": "S1.jpg",
+      "image_time": 8320,
+      "frames": [
+        {
+          "image": "S1-inizio.jpg",
+          "time": 100,
+          "label": "Inizio"
+        },
+        {
+          "image": "S1-sviluppo.jpg",
+          "time": 5200,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S1-fine.jpg",
+          "time": 10300,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "start": 10400,
+      "end": 23300,
+      "title": "Un'idea diventa lavoro.",
+      "image": "S2.jpg",
+      "image_time": 20720,
+      "frames": [
+        {
+          "image": "S2-inizio.jpg",
+          "time": 10500,
+          "label": "Inizio"
+        },
+        {
+          "image": "S2-sviluppo.jpg",
+          "time": 16850,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S2-fine.jpg",
+          "time": 23200,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "start": 23300,
+      "end": 37100,
+      "title": "Una pagina prende forma.",
+      "image": "S3.jpg",
+      "image_time": 34340,
+      "frames": [
+        {
+          "image": "S3-inizio.jpg",
+          "time": 23400,
+          "label": "Inizio"
+        },
+        {
+          "image": "S3-sviluppo.jpg",
+          "time": 30200,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S3-fine.jpg",
+          "time": 37000,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "start": 37100,
+      "end": 54700,
+      "title": "Gli strumenti si collegano.",
+      "image": "S4.jpg",
+      "image_time": 51180,
+      "frames": [
+        {
+          "image": "S4-inizio.jpg",
+          "time": 37200,
+          "label": "Inizio"
+        },
+        {
+          "image": "S4-sviluppo.jpg",
+          "time": 45900,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S4-fine.jpg",
+          "time": 54600,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "start": 54700,
+      "end": 67500,
+      "title": "Le idee si dividono.",
+      "image": "S5.jpg",
+      "image_time": 64940,
+      "frames": [
+        {
+          "image": "S5-inizio.jpg",
+          "time": 54800,
+          "label": "Inizio"
+        },
+        {
+          "image": "S5-sviluppo.jpg",
+          "time": 61100,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S5-fine.jpg",
+          "time": 67400,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "start": 67500,
+      "end": 80800,
+      "title": "Non tutto è automatico.",
+      "image": "S6.jpg",
+      "image_time": 78140,
+      "frames": [
+        {
+          "image": "S6-inizio.jpg",
+          "time": 67600,
+          "label": "Inizio"
+        },
+        {
+          "image": "S6-sviluppo.jpg",
+          "time": 74150,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S6-fine.jpg",
+          "time": 80700,
+          "label": "Finale"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "start": 80800,
+      "end": 95380,
+      "title": "Il migliore? Provalo.",
+      "image": "S7.jpg",
+      "image_time": 92464,
+      "frames": [
+        {
+          "image": "S7-inizio.jpg",
+          "time": 80900,
+          "label": "Inizio"
+        },
+        {
+          "image": "S7-sviluppo.jpg",
+          "time": 88090,
+          "label": "Sviluppo"
+        },
+        {
+          "image": "S7-fine.jpg",
+          "time": 95280,
+          "label": "Finale"
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "S1-BG",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s1"
+    },
+    {
+      "id": "S1-E01",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "LA DOMANDA",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 100,
+      "events": []
+    },
+    {
+      "id": "S1-E02",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "È davvero il migliore?",
+      "label": "Titolo di apertura",
+      "motion": "00:00.100–00:00.750: ingresso (opacità, movimento verticale)",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 850,
+      "events": [
+        {
+          "start": 100,
+          "end": 750,
+          "mode": "from",
+          "props": "y:25,opacity:0,duration:.65,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S1-E03",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "migliore?",
+      "label": "Enfasi tipografica",
+      "motion": "00:00.100–00:00.750: ingresso (opacità, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 850,
+      "events": []
+    },
+    {
+      "id": "S1-E04",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "DIPENDE DAL COMPITO",
+      "label": "Risposta",
+      "motion": "00:05.400–00:05.950: ingresso (opacità, scala)",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 6050,
+      "events": [
+        {
+          "start": 5400,
+          "end": 5950,
+          "mode": "from",
+          "props": "scale:.7,opacity:0,duration:.55,ease:'back.out(1.4)'"
+        }
+      ]
+    },
+    {
+      "id": "S1-E05",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "DAL COMPITO",
+      "label": "Testo interno",
+      "motion": "00:05.400–00:05.950: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+      "preview_time": 6050,
+      "events": []
+    },
+    {
+      "id": "S1-E06",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "Claude Code",
+      "label": "Orbita",
+      "motion": "00:07.800–00:08.450: ingresso (opacità, scala)",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 8550,
+      "events": [
+        {
+          "start": 7800,
+          "end": 8450,
+          "mode": "from",
+          "props": "scale:.65,opacity:0,duration:.65,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S1-E07",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "",
+      "label": "Punto",
+      "motion": "00:07.800–00:08.450: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)",
+      "preview_time": 8550,
+      "events": []
+    },
+    {
+      "id": "S1-E08",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "",
+      "label": "Punto",
+      "motion": "00:07.800–00:08.450: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)",
+      "preview_time": 8550,
+      "events": []
+    },
+    {
+      "id": "S1-E09",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "",
+      "label": "Punto",
+      "motion": "00:07.800–00:08.450: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3)",
+      "preview_time": 8550,
+      "events": []
+    },
+    {
+      "id": "S1-E10",
+      "scene": "S1",
+      "start": 0,
+      "end": 10400,
+      "text": "Claude Code",
+      "label": "Nome prodotto",
+      "motion": "00:07.800–00:08.450: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(4)",
+      "preview_time": 8550,
+      "events": []
+    },
+    {
+      "id": "S2-BG",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s2"
+    },
+    {
+      "id": "S2-E01",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "DALLA RISPOSTA ALL'AZIONE",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 10500,
+      "events": []
+    },
+    {
+      "id": "S2-E02",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "Un'idea diventa lavoro.",
+      "label": "Titolo",
+      "motion": "00:10.400–00:10.900: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 11000,
+      "events": [
+        {
+          "start": 10400,
+          "end": 10900,
+          "mode": "from",
+          "props": "x:-90,opacity:0,duration:.5,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S2-E03",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "lavoro.",
+      "label": "Enfasi tipografica",
+      "motion": "00:10.400–00:10.900: ingresso (opacità, movimento orizzontale) · ereditata dal gruppo",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 11000,
+      "events": []
+    },
+    {
+      "id": "S2-E04",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "«Puoi aiutarmi?» ▮",
+      "label": "Fumetto",
+      "motion": "00:11.200–00:11.750: ingresso (opacità, scala)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 11850,
+      "events": [
+        {
+          "start": 11200,
+          "end": 11750,
+          "mode": "from",
+          "props": "scale:.7,opacity:0,duration:.55,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S2-E05",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "▮",
+      "label": "Cursore",
+      "motion": "00:11.200–00:11.750: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+      "preview_time": 11850,
+      "events": []
+    },
+    {
+      "id": "S2-E06",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "",
+      "label": "Linea percorso",
+      "motion": "00:16.300–00:17.100: ingresso (scala)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 17200,
+      "events": [
+        {
+          "start": 16300,
+          "end": 17100,
+          "mode": "from",
+          "props": "scaleY:0,transformOrigin:'top',duration:.8,ease:'power2.inOut'"
+        }
+      ]
+    },
+    {
+      "id": "S2-E07",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "FILE",
+      "label": "Cartella",
+      "motion": "00:17.400–00:17.950: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(5)",
+      "preview_time": 18050,
+      "events": [
+        {
+          "start": 17400,
+          "end": 17950,
+          "mode": "from",
+          "props": "x:-130,opacity:0,duration:.55,stagger:1.2,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S2-E08",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "PROGETTO",
+      "label": "Cartella",
+      "motion": "00:18.600–00:19.150: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(6)",
+      "preview_time": 19250,
+      "events": [
+        {
+          "start": 18600,
+          "end": 19150,
+          "mode": "from",
+          "props": "x:-130,opacity:0,duration:.55,stagger:1.2,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S2-E09",
+      "scene": "S2",
+      "start": 10400,
+      "end": 23300,
+      "text": "RISULTATO",
+      "label": "Cartella",
+      "motion": "00:19.800–00:20.350: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(7)",
+      "preview_time": 20450,
+      "events": [
+        {
+          "start": 19800,
+          "end": 20350,
+          "mode": "from",
+          "props": "x:-130,opacity:0,duration:.55,stagger:1.2,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S3-BG",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s3"
+    },
+    {
+      "id": "S3-E01",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "UN ESEMPIO CONCRETO",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 23400,
+      "events": []
+    },
+    {
+      "id": "S3-E02",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "Una pagina prende forma.",
+      "label": "Titolo",
+      "motion": "00:23.300–00:23.850: ingresso (opacità, movimento verticale)",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 23950,
+      "events": [
+        {
+          "start": 23300,
+          "end": 23850,
+          "mode": "from",
+          "props": "opacity:0,y:35,duration:.55"
+        }
+      ]
+    },
+    {
+      "id": "S3-E03",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "prende forma.",
+      "label": "Enfasi tipografica",
+      "motion": "00:23.300–00:23.850: ingresso (opacità, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 23950,
+      "events": []
+    },
+    {
+      "id": "S3-E04",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Pagina illustrata",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione)",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 25200,
+      "events": [
+        {
+          "start": 24400,
+          "end": 25100,
+          "mode": "from",
+          "props": "scale:.65,rotation:-4,opacity:0,duration:.7,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S3-E05",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Barra finestra",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E06",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Punto finestra",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > i:nth-of-type(1)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E07",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Punto finestra",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > i:nth-of-type(2)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E08",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Punto finestra",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > i:nth-of-type(3)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E09",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riquadro principale",
+      "motion": "00:27.000–00:27.800: ingresso (scala); 00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+      "preview_time": 27900,
+      "events": [
+        {
+          "start": 27000,
+          "end": 27800,
+          "mode": "from",
+          "props": "scaleX:0,transformOrigin:'left',duration:.8"
+        }
+      ]
+    },
+    {
+      "id": "S3-E10",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riga titolo illustrata",
+      "motion": "00:29.000–00:29.500: ingresso (scala); 00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3)",
+      "preview_time": 29600,
+      "events": [
+        {
+          "start": 29000,
+          "end": 29500,
+          "mode": "from",
+          "props": "scaleX:0,transformOrigin:'left',duration:.5"
+        }
+      ]
+    },
+    {
+      "id": "S3-E11",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riga navigazione",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E12",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Corpo pagina",
+      "motion": "00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5)",
+      "preview_time": 25200,
+      "events": []
+    },
+    {
+      "id": "S3-E13",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riquadro pagina",
+      "motion": "00:31.000–00:31.350: ingresso (opacità, movimento verticale); 00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > b:nth-of-type(1)",
+      "preview_time": 31450,
+      "events": [
+        {
+          "start": 31000,
+          "end": 31350,
+          "mode": "from",
+          "props": "y:50,opacity:0,duration:.35,stagger:.22"
+        }
+      ]
+    },
+    {
+      "id": "S3-E14",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riquadro pagina",
+      "motion": "00:31.220–00:31.570: ingresso (opacità, movimento verticale); 00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > b:nth-of-type(2)",
+      "preview_time": 31670,
+      "events": [
+        {
+          "start": 31220,
+          "end": 31570,
+          "mode": "from",
+          "props": "y:50,opacity:0,duration:.35,stagger:.22"
+        }
+      ]
+    },
+    {
+      "id": "S3-E15",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "",
+      "label": "Riquadro pagina",
+      "motion": "00:31.440–00:31.790: ingresso (opacità, movimento verticale); 00:24.400–00:25.100: ingresso (opacità, scala, rotazione) · ereditata dal gruppo",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(5) > b:nth-of-type(3)",
+      "preview_time": 31890,
+      "events": [
+        {
+          "start": 31440,
+          "end": 31790,
+          "mode": "from",
+          "props": "y:50,opacity:0,duration:.35,stagger:.22"
+        }
+      ]
+    },
+    {
+      "id": "S3-E16",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "ESPLORA",
+      "label": "Azione laterale",
+      "motion": "00:27.000–00:27.350: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 27450,
+      "events": [
+        {
+          "start": 27000,
+          "end": 27350,
+          "mode": "from",
+          "props": "x:45,opacity:0,duration:.35,stagger:1"
+        }
+      ]
+    },
+    {
+      "id": "S3-E17",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "MODIFICA",
+      "label": "Azione laterale",
+      "motion": "00:28.000–00:28.350: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(5)",
+      "preview_time": 28450,
+      "events": [
+        {
+          "start": 28000,
+          "end": 28350,
+          "mode": "from",
+          "props": "x:45,opacity:0,duration:.35,stagger:1"
+        }
+      ]
+    },
+    {
+      "id": "S3-E18",
+      "scene": "S3",
+      "start": 23300,
+      "end": 37100,
+      "text": "CONTROLLA",
+      "label": "Azione laterale",
+      "motion": "00:29.000–00:29.350: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(6)",
+      "preview_time": 29450,
+      "events": [
+        {
+          "start": 29000,
+          "end": 29350,
+          "mode": "from",
+          "props": "x:45,opacity:0,duration:.35,stagger:1"
+        }
+      ]
+    },
+    {
+      "id": "S4-BG",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s4"
+    },
+    {
+      "id": "S4-E01",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "OLTRE IL CODICE",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 37200,
+      "events": []
+    },
+    {
+      "id": "S4-E02",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "Gli strumenti si collegano.",
+      "label": "Titolo",
+      "motion": "00:37.100–00:37.550: ingresso (opacità, scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 37650,
+      "events": [
+        {
+          "start": 37100,
+          "end": 37550,
+          "mode": "from",
+          "props": "opacity:0,scale:.95,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S4-E03",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "collegano.",
+      "label": "Enfasi tipografica",
+      "motion": "00:37.100–00:37.550: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 37650,
+      "events": []
+    },
+    {
+      "id": "S4-E04",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "IDEA",
+      "label": "Nodo",
+      "motion": "00:39.000–00:39.650: ingresso (opacità, scala, rotazione)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 39750,
+      "events": [
+        {
+          "start": 39000,
+          "end": 39650,
+          "mode": "from",
+          "props": "scale:.15,rotation:45,opacity:0,duration:.65,ease:'back.out(1.5)'"
+        }
+      ]
+    },
+    {
+      "id": "S4-E05",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "",
+      "label": "Collegamento",
+      "motion": "00:40.000–00:40.600: ingresso (scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 40700,
+      "events": [
+        {
+          "start": 40000,
+          "end": 40600,
+          "mode": "from",
+          "props": "scaleX:0,duration:.6,stagger:1.1"
+        }
+      ]
+    },
+    {
+      "id": "S4-E06",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "",
+      "label": "Collegamento",
+      "motion": "00:41.100–00:41.700: ingresso (scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(5)",
+      "preview_time": 41800,
+      "events": [
+        {
+          "start": 41100,
+          "end": 41700,
+          "mode": "from",
+          "props": "scaleX:0,duration:.6,stagger:1.1"
+        }
+      ]
+    },
+    {
+      "id": "S4-E07",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "",
+      "label": "Collegamento",
+      "motion": "00:42.200–00:42.800: ingresso (scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(6)",
+      "preview_time": 42900,
+      "events": [
+        {
+          "start": 42200,
+          "end": 42800,
+          "mode": "from",
+          "props": "scaleX:0,duration:.6,stagger:1.1"
+        }
+      ]
+    },
+    {
+      "id": "S4-E08",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "MATERIALI",
+      "label": "Nodo",
+      "motion": "00:40.500–00:41.050: ingresso (opacità, scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(7)",
+      "preview_time": 41150,
+      "events": [
+        {
+          "start": 40500,
+          "end": 41050,
+          "mode": "from",
+          "props": "scale:0,opacity:0,duration:.55,stagger:1.1,ease:'back.out(1.4)'"
+        }
+      ]
+    },
+    {
+      "id": "S4-E09",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "ANIMAZIONE",
+      "label": "Nodo",
+      "motion": "00:41.600–00:42.150: ingresso (opacità, scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(8)",
+      "preview_time": 42250,
+      "events": [
+        {
+          "start": 41600,
+          "end": 42150,
+          "mode": "from",
+          "props": "scale:0,opacity:0,duration:.55,stagger:1.1,ease:'back.out(1.4)'"
+        }
+      ]
+    },
+    {
+      "id": "S4-E10",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "VIDEO",
+      "label": "Nodo",
+      "motion": "00:42.700–00:43.250: ingresso (opacità, scala)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(9)",
+      "preview_time": 43350,
+      "events": [
+        {
+          "start": 42700,
+          "end": 43250,
+          "mode": "from",
+          "props": "scale:0,opacity:0,duration:.55,stagger:1.1,ease:'back.out(1.4)'"
+        }
+      ]
+    },
+    {
+      "id": "S4-E11",
+      "scene": "S4",
+      "start": 37100,
+      "end": 54700,
+      "text": "CAPACITÀ E PERMESSI DIPENDONO DAGLI STRUMENTI",
+      "label": "Avvertenza",
+      "motion": "00:49.000–00:49.450: ingresso (opacità)",
+      "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(10)",
+      "preview_time": 49550,
+      "events": [
+        {
+          "start": 49000,
+          "end": 49450,
+          "mode": "from",
+          "props": "opacity:0,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S5-BG",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s5"
+    },
+    {
+      "id": "S5-E01",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "UN PROGETTO, PIÙ RUOLI",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 54800,
+      "events": []
+    },
+    {
+      "id": "S5-E02",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "Le idee si dividono.",
+      "label": "Titolo",
+      "motion": "00:54.700–00:55.200: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 55300,
+      "events": [
+        {
+          "start": 54700,
+          "end": 55200,
+          "mode": "from",
+          "props": "x:80,opacity:0,duration:.5"
+        }
+      ]
+    },
+    {
+      "id": "S5-E03",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "dividono.",
+      "label": "Enfasi tipografica",
+      "motion": "00:54.700–00:55.200: ingresso (opacità, movimento orizzontale) · ereditata dal gruppo",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 55300,
+      "events": []
+    },
+    {
+      "id": "S5-E04",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "RICERCA",
+      "label": "Scheda ruolo",
+      "motion": "00:57.000–00:57.550: ingresso (opacità, rotazione, movimento verticale); 01:01.000–01:01.450: trasformazione (rotazione, movimento orizzontale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 61550,
+      "events": [
+        {
+          "start": 57000,
+          "end": 57550,
+          "mode": "from",
+          "props": "y:140,rotation:4,opacity:0,duration:.55,stagger:.45,ease:'power3.out'"
+        },
+        {
+          "start": 61000,
+          "end": 61450,
+          "mode": "to",
+          "props": "x:80,rotation:-4,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S5-E05",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "SCRITTURA",
+      "label": "Scheda ruolo",
+      "motion": "00:57.450–00:58.000: ingresso (opacità, rotazione, movimento verticale); 01:02.000–01:02.450: trasformazione (rotazione, movimento orizzontale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 62550,
+      "events": [
+        {
+          "start": 57450,
+          "end": 58000,
+          "mode": "from",
+          "props": "y:140,rotation:4,opacity:0,duration:.55,stagger:.45,ease:'power3.out'"
+        },
+        {
+          "start": 62000,
+          "end": 62450,
+          "mode": "to",
+          "props": "x:-35,rotation:2,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S5-E06",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "GRAFICA",
+      "label": "Scheda ruolo",
+      "motion": "00:57.900–00:58.450: ingresso (opacità, rotazione, movimento verticale); 01:03.000–01:03.450: trasformazione (rotazione, movimento orizzontale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(5)",
+      "preview_time": 63550,
+      "events": [
+        {
+          "start": 57900,
+          "end": 58450,
+          "mode": "from",
+          "props": "y:140,rotation:4,opacity:0,duration:.55,stagger:.45,ease:'power3.out'"
+        },
+        {
+          "start": 63000,
+          "end": 63450,
+          "mode": "to",
+          "props": "x:75,rotation:-2,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S5-E07",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "REVISIONE",
+      "label": "Scheda ruolo",
+      "motion": "00:58.350–00:58.900: ingresso (opacità, rotazione, movimento verticale); 01:04.000–01:04.450: trasformazione (rotazione, movimento orizzontale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(6)",
+      "preview_time": 64550,
+      "events": [
+        {
+          "start": 58350,
+          "end": 58900,
+          "mode": "from",
+          "props": "y:140,rotation:4,opacity:0,duration:.55,stagger:.45,ease:'power3.out'"
+        },
+        {
+          "start": 64000,
+          "end": 64450,
+          "mode": "to",
+          "props": "x:-40,rotation:3,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S5-E08",
+      "scene": "S5",
+      "start": 54700,
+      "end": 67500,
+      "text": "UN SOLO PROGETTO",
+      "label": "Ricomposizione",
+      "motion": "01:05.000–01:05.450: ingresso (opacità, movimento verticale)",
+      "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(7)",
+      "preview_time": 65550,
+      "events": [
+        {
+          "start": 65000,
+          "end": 65450,
+          "mode": "from",
+          "props": "opacity:0,y:20,duration:.45"
+        }
+      ]
+    },
+    {
+      "id": "S6-BG",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s6"
+    },
+    {
+      "id": "S6-E01",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "IL PUNTO IMPORTANTE",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 67600,
+      "events": []
+    },
+    {
+      "id": "S6-E02",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "Non tutto è automatico.",
+      "label": "Titolo",
+      "motion": "01:07.500–01:08.000: ingresso (opacità, movimento verticale)",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 68100,
+      "events": [
+        {
+          "start": 67500,
+          "end": 68000,
+          "mode": "from",
+          "props": "opacity:0,y:-40,duration:.5"
+        }
+      ]
+    },
+    {
+      "id": "S6-E03",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "automatico.",
+      "label": "Enfasi tipografica",
+      "motion": "01:07.500–01:08.000: ingresso (opacità, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 68100,
+      "events": []
+    },
+    {
+      "id": "S6-E04",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "RISULTATO DA VERIFICARE",
+      "label": "Foglio",
+      "motion": "01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale)",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 68700,
+      "events": [
+        {
+          "start": 68000,
+          "end": 68600,
+          "mode": "from",
+          "props": "y:250,rotation:8,opacity:0,duration:.6,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S6-E05",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "RISULTATO",
+      "label": "Risultato da correggere",
+      "motion": "01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+      "preview_time": 68700,
+      "events": []
+    },
+    {
+      "id": "S6-E06",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Barratura",
+      "motion": "01:11.000–01:11.400: ingresso (scala); 01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+      "preview_time": 71500,
+      "events": [
+        {
+          "start": 71000,
+          "end": 71400,
+          "mode": "from",
+          "props": "scaleX:0,transformOrigin:'left',duration:.4"
+        }
+      ]
+    },
+    {
+      "id": "S6-E07",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "DA VERIFICARE",
+      "label": "Correzione",
+      "motion": "01:12.000–01:12.350: ingresso (opacità, scala); 01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+      "preview_time": 72450,
+      "events": [
+        {
+          "start": 72000,
+          "end": 72350,
+          "mode": "from",
+          "props": "opacity:0,scale:.6,duration:.35,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S6-E08",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Riga illustrata",
+      "motion": "01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3)",
+      "preview_time": 68700,
+      "events": []
+    },
+    {
+      "id": "S6-E09",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Riga illustrata",
+      "motion": "01:08.000–01:08.600: ingresso (opacità, rotazione, movimento verticale) · ereditata dal gruppo",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(4)",
+      "preview_time": 68700,
+      "events": []
+    },
+    {
+      "id": "S6-E10",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "LIMITI DI UTILIZZO",
+      "label": "Etichetta risorse",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 67600,
+      "events": []
+    },
+    {
+      "id": "S6-E11",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Indicatore risorse",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(5)",
+      "preview_time": 67600,
+      "events": []
+    },
+    {
+      "id": "S6-E12",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "",
+      "label": "Riempimento",
+      "motion": "01:13.000–01:15.000: trasformazione (scala)",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1)",
+      "preview_time": 75100,
+      "events": [
+        {
+          "start": 73000,
+          "end": 75000,
+          "mode": "to",
+          "props": "scaleX:.34,duration:2,ease:'power2.inOut'"
+        }
+      ]
+    },
+    {
+      "id": "S6-E13",
+      "scene": "S6",
+      "start": 67500,
+      "end": 80800,
+      "text": "SERVE SEMPRE REVISIONE",
+      "label": "Nota revisione",
+      "motion": "01:16.000–01:16.400: ingresso (opacità)",
+      "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(6)",
+      "preview_time": 76500,
+      "events": [
+        {
+          "start": 76000,
+          "end": 76400,
+          "mode": "from",
+          "props": "opacity:0,duration:.4"
+        }
+      ]
+    },
+    {
+      "id": "S7-BG",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "",
+      "label": "Sfondo e composizione",
+      "motion": "Presente nella scena; cambio netto al confine.",
+      "selector": "#s7"
+    },
+    {
+      "id": "S7-E01",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "LA RISPOSTA ONESTA",
+      "label": "Etichetta di sezione",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(1)",
+      "preview_time": 80900,
+      "events": []
+    },
+    {
+      "id": "S7-E02",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "Il migliore? Provalo.",
+      "label": "Titolo finale",
+      "motion": "01:20.800–01:21.300: ingresso (opacità, scala)",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(2)",
+      "preview_time": 81400,
+      "events": [
+        {
+          "start": 80800,
+          "end": 81300,
+          "mode": "from",
+          "props": "scale:.8,opacity:0,duration:.5,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S7-E03",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "Provalo.",
+      "label": "Enfasi tipografica",
+      "motion": "01:20.800–01:21.300: ingresso (opacità, scala) · ereditata dal gruppo",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(2) > em:nth-of-type(1)",
+      "preview_time": 81400,
+      "events": []
+    },
+    {
+      "id": "S7-E04",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "01 TEMPO 02 COSTI 03 QUALITÀ",
+      "label": "Confronto",
+      "motion": "Nessuna animazione propria; segue la scena.",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3)",
+      "preview_time": 80900,
+      "events": []
+    },
+    {
+      "id": "S7-E05",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "01 TEMPO",
+      "label": "Criterio di confronto",
+      "motion": "01:27.000–01:27.500: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)",
+      "preview_time": 87600,
+      "events": [
+        {
+          "start": 87000,
+          "end": 87500,
+          "mode": "from",
+          "props": "x:-160,opacity:0,duration:.5,stagger:.55,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S7-E06",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "01",
+      "label": "Testo interno",
+      "motion": "01:27.000–01:27.500: ingresso (opacità, movimento orizzontale) · ereditata dal gruppo",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+      "preview_time": 87600,
+      "events": []
+    },
+    {
+      "id": "S7-E07",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "02 COSTI",
+      "label": "Criterio di confronto",
+      "motion": "01:27.550–01:28.050: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+      "preview_time": 88150,
+      "events": [
+        {
+          "start": 87550,
+          "end": 88050,
+          "mode": "from",
+          "props": "x:-160,opacity:0,duration:.5,stagger:.55,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S7-E08",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "02",
+      "label": "Testo interno",
+      "motion": "01:27.550–01:28.050: ingresso (opacità, movimento orizzontale) · ereditata dal gruppo",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1)",
+      "preview_time": 88150,
+      "events": []
+    },
+    {
+      "id": "S7-E09",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "03 QUALITÀ",
+      "label": "Criterio di confronto",
+      "motion": "01:28.100–01:28.600: ingresso (opacità, movimento orizzontale)",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3)",
+      "preview_time": 88700,
+      "events": [
+        {
+          "start": 88100,
+          "end": 88600,
+          "mode": "from",
+          "props": "x:-160,opacity:0,duration:.5,stagger:.55,ease:'power3.out'"
+        }
+      ]
+    },
+    {
+      "id": "S7-E10",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "03",
+      "label": "Testo interno",
+      "motion": "01:28.100–01:28.600: ingresso (opacità, movimento orizzontale) · ereditata dal gruppo",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1)",
+      "preview_time": 88700,
+      "events": []
+    },
+    {
+      "id": "S7-E11",
+      "scene": "S7",
+      "start": 80800,
+      "end": 95380,
+      "text": "SUL TUO PROGETTO.",
+      "label": "Chiusura",
+      "motion": "01:31.000–01:31.500: ingresso (opacità, movimento verticale)",
+      "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(4)",
+      "preview_time": 91600,
+      "events": [
+        {
+          "start": 91000,
+          "end": 91500,
+          "mode": "from",
+          "props": "opacity:0,y:20,duration:.5"
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "C001",
+      "source_id": "cap0",
+      "start": 630,
+      "end": 2010,
+      "text": "Claude Code è davvero"
+    },
+    {
+      "id": "C002",
+      "source_id": "cap1",
+      "start": 1970,
+      "end": 3610,
+      "text": "una migliore intelligenza artificiale"
+    },
+    {
+      "id": "C003",
+      "source_id": "cap2",
+      "start": 3570,
+      "end": 4210,
+      "text": "del momento,"
+    },
+    {
+      "id": "C004",
+      "source_id": "cap3",
+      "start": 4430,
+      "end": 6250,
+      "text": "dipende cosa devi farci,"
+    },
+    {
+      "id": "C005",
+      "source_id": "cap4",
+      "start": 6270,
+      "end": 6730,
+      "text": "ma c'è un"
+    },
+    {
+      "id": "C006",
+      "source_id": "cap5",
+      "start": 6690,
+      "end": 7810,
+      "text": "motivo per cui tante"
+    },
+    {
+      "id": "C007",
+      "source_id": "cap6",
+      "start": 7770,
+      "end": 9390,
+      "text": "persone lo trovano interessante."
+    },
+    {
+      "id": "C008",
+      "source_id": "cap7",
+      "start": 10370,
+      "end": 11430,
+      "text": "Quando parli con uno"
+    },
+    {
+      "id": "C009",
+      "source_id": "cap8",
+      "start": 11390,
+      "end": 12370,
+      "text": "non normale chat,"
+    },
+    {
+      "id": "C010",
+      "source_id": "cap9",
+      "start": 12430,
+      "end": 14010,
+      "text": "spesso ottiene una risposta"
+    },
+    {
+      "id": "C011",
+      "source_id": "cap10",
+      "start": 13970,
+      "end": 14850,
+      "text": "e poi devi fare"
+    },
+    {
+      "id": "C012",
+      "source_id": "cap11",
+      "start": 14810,
+      "end": 15690,
+      "text": "tu il resto."
+    },
+    {
+      "id": "C013",
+      "source_id": "cap12",
+      "start": 16250,
+      "end": 17550,
+      "text": "Con Claude Code invece"
+    },
+    {
+      "id": "C014",
+      "source_id": "cap13",
+      "start": 17510,
+      "end": 19270,
+      "text": "puoi affidare un compito"
+    },
+    {
+      "id": "C015",
+      "source_id": "cap14",
+      "start": 19230,
+      "end": 20110,
+      "text": "a un'agenta che"
+    },
+    {
+      "id": "C016",
+      "source_id": "cap15",
+      "start": 20070,
+      "end": 21850,
+      "text": "lavora direttamente sui file"
+    },
+    {
+      "id": "C017",
+      "source_id": "cap16",
+      "start": 21810,
+      "end": 22810,
+      "text": "del progetto."
+    },
+    {
+      "id": "C018",
+      "source_id": "cap17",
+      "start": 23250,
+      "end": 23850,
+      "text": "Per esempio,"
+    },
+    {
+      "id": "C019",
+      "source_id": "cap18",
+      "start": 24390,
+      "end": 25310,
+      "text": "gli chiedi di costruire"
+    },
+    {
+      "id": "C020",
+      "source_id": "cap19",
+      "start": 25270,
+      "end": 26330,
+      "text": "una pagina web,"
+    },
+    {
+      "id": "C021",
+      "source_id": "cap20",
+      "start": 26610,
+      "end": 27870,
+      "text": "puoi esplorare il progetto,"
+    },
+    {
+      "id": "C022",
+      "source_id": "cap21",
+      "start": 27830,
+      "end": 29270,
+      "text": "modificare più file,"
+    },
+    {
+      "id": "C023",
+      "source_id": "cap22",
+      "start": 29350,
+      "end": 31510,
+      "text": "eseguire comandi e controllare"
+    },
+    {
+      "id": "C024",
+      "source_id": "cap23",
+      "start": 31470,
+      "end": 32830,
+      "text": "addirittura il risultato."
+    },
+    {
+      "id": "C025",
+      "source_id": "cap24",
+      "start": 33310,
+      "end": 34490,
+      "text": "Non devi copiare ogni"
+    },
+    {
+      "id": "C026",
+      "source_id": "cap25",
+      "start": 34450,
+      "end": 35570,
+      "text": "pezzo di codici a"
+    },
+    {
+      "id": "C027",
+      "source_id": "cap26",
+      "start": 35530,
+      "end": 36350,
+      "text": "mano quindi."
+    },
+    {
+      "id": "C028",
+      "source_id": "cap27",
+      "start": 37010,
+      "end": 37770,
+      "text": "E non si ferma"
+    },
+    {
+      "id": "C029",
+      "source_id": "cap28",
+      "start": 37730,
+      "end": 38670,
+      "text": "solo al codice."
+    },
+    {
+      "id": "C030",
+      "source_id": "cap29",
+      "start": 39010,
+      "end": 39970,
+      "text": "Con gli strumenti e"
+    },
+    {
+      "id": "C031",
+      "source_id": "cap30",
+      "start": 39930,
+      "end": 41090,
+      "text": "l'integrazione giuste,"
+    },
+    {
+      "id": "C032",
+      "source_id": "cap31",
+      "start": 41290,
+      "end": 42470,
+      "text": "puoi aiutarti a organizzare"
+    },
+    {
+      "id": "C033",
+      "source_id": "cap32",
+      "start": 42430,
+      "end": 44590,
+      "text": "materiali, preparare animazioni o"
+    },
+    {
+      "id": "C034",
+      "source_id": "cap33",
+      "start": 44550,
+      "end": 45710,
+      "text": "lavorare un video."
+    },
+    {
+      "id": "C035",
+      "source_id": "cap34",
+      "start": 46210,
+      "end": 48390,
+      "text": "La capacità, le capacità"
+    },
+    {
+      "id": "C036",
+      "source_id": "cap35",
+      "start": 48350,
+      "end": 49430,
+      "text": "dipendono da ciò che"
+    },
+    {
+      "id": "C037",
+      "source_id": "cap36",
+      "start": 49390,
+      "end": 53390,
+      "text": "gli colleghi e dalle"
+    },
+    {
+      "id": "C038",
+      "source_id": "cap37",
+      "start": 53350,
+      "end": 54670,
+      "text": "autorizzazioni che gli dai."
+    },
+    {
+      "id": "C039",
+      "source_id": "cap38",
+      "start": 54630,
+      "end": 56310,
+      "text": "Puoi anche assegnar gli"
+    },
+    {
+      "id": "C040",
+      "source_id": "cap39",
+      "start": 56270,
+      "end": 58230,
+      "text": "istruzioni e competenze specifiche"
+    },
+    {
+      "id": "C041",
+      "source_id": "cap40",
+      "start": 58190,
+      "end": 58970,
+      "text": "e se devi vedere"
+    },
+    {
+      "id": "C042",
+      "source_id": "cap41",
+      "start": 58930,
+      "end": 60090,
+      "text": "il lavoro tra agenti."
+    },
+    {
+      "id": "C043",
+      "source_id": "cap42",
+      "start": 60330,
+      "end": 61510,
+      "text": "È utile quando un"
+    },
+    {
+      "id": "C044",
+      "source_id": "cap43",
+      "start": 61470,
+      "end": 62930,
+      "text": "progetto ha fasi diverse,"
+    },
+    {
+      "id": "C045",
+      "source_id": "cap44",
+      "start": 63190,
+      "end": 65190,
+      "text": "ad esempio ricerca, scrittura,"
+    },
+    {
+      "id": "C046",
+      "source_id": "cap45",
+      "start": 65330,
+      "end": 66890,
+      "text": "grafica e revisione."
+    },
+    {
+      "id": "C047",
+      "source_id": "cap46",
+      "start": 67470,
+      "end": 68450,
+      "text": "Però attenzione,"
+    },
+    {
+      "id": "C048",
+      "source_id": "cap47",
+      "start": 68670,
+      "end": 69630,
+      "text": "può sbagliare,"
+    },
+    {
+      "id": "C049",
+      "source_id": "cap48",
+      "start": 69870,
+      "end": 71350,
+      "text": "consumare rapidamente i limiti"
+    },
+    {
+      "id": "C050",
+      "source_id": "cap49",
+      "start": 71310,
+      "end": 72250,
+      "text": "del tuo piano e"
+    },
+    {
+      "id": "C051",
+      "source_id": "cap50",
+      "start": 72210,
+      "end": 74170,
+      "text": "produrre risultati da correggere."
+    },
+    {
+      "id": "C052",
+      "source_id": "cap51",
+      "start": 74730,
+      "end": 76230,
+      "text": "I strumenti come Codex"
+    },
+    {
+      "id": "C053",
+      "source_id": "cap52",
+      "start": 76190,
+      "end": 77530,
+      "text": "o altri agenti possono"
+    },
+    {
+      "id": "C054",
+      "source_id": "cap53",
+      "start": 77490,
+      "end": 78850,
+      "text": "essere più adatti, a"
+    },
+    {
+      "id": "C055",
+      "source_id": "cap54",
+      "start": 78810,
+      "end": 80270,
+      "text": "seconda ovviamente del tipo"
+    },
+    {
+      "id": "C056",
+      "source_id": "cap55",
+      "start": 80230,
+      "end": 80770,
+      "text": "di lavoro."
+    },
+    {
+      "id": "C057",
+      "source_id": "cap56",
+      "start": 80730,
+      "end": 82610,
+      "text": "Quindi è il migliore"
+    },
+    {
+      "id": "C058",
+      "source_id": "cap57",
+      "start": 82570,
+      "end": 83870,
+      "text": "in assoluto?"
+    },
+    {
+      "id": "C059",
+      "source_id": "cap58",
+      "start": 83890,
+      "end": 84730,
+      "text": "Non esiste in realtà"
+    },
+    {
+      "id": "C060",
+      "source_id": "cap59",
+      "start": 84690,
+      "end": 86030,
+      "text": "una risposta valida per"
+    },
+    {
+      "id": "C061",
+      "source_id": "cap60",
+      "start": 85990,
+      "end": 86550,
+      "text": "tutti."
+    },
+    {
+      "id": "C062",
+      "source_id": "cap61",
+      "start": 86650,
+      "end": 87910,
+      "text": "Il punto è provarlo"
+    },
+    {
+      "id": "C063",
+      "source_id": "cap62",
+      "start": 87870,
+      "end": 89050,
+      "text": "su un progetto reale,"
+    },
+    {
+      "id": "C064",
+      "source_id": "cap63",
+      "start": 89010,
+      "end": 90070,
+      "text": "confrontare tempo,"
+    },
+    {
+      "id": "C065",
+      "source_id": "cap64",
+      "start": 90150,
+      "end": 91670,
+      "text": "costi e qualità e"
+    },
+    {
+      "id": "C066",
+      "source_id": "cap65",
+      "start": 91630,
+      "end": 92950,
+      "text": "vedere se funziona per"
+    },
+    {
+      "id": "C067",
+      "source_id": "cap66",
+      "start": 92910,
+      "end": 93270,
+      "text": "te."
+    }
+  ],
+  "words": [
+    {
+      "id": "P001",
+      "start": 690,
+      "end": 1210,
+      "text": "Cloud",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P002",
+      "start": 1210,
+      "end": 1550,
+      "text": "Code",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P003",
+      "start": 1550,
+      "end": 1730,
+      "text": "è",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P004",
+      "start": 1730,
+      "end": 2030,
+      "text": "davvero",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P005",
+      "start": 2030,
+      "end": 2190,
+      "text": "una",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P006",
+      "start": 2190,
+      "end": 2470,
+      "text": "migliore",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P007",
+      "start": 2470,
+      "end": 2990,
+      "text": "intelligenza",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P008",
+      "start": 2990,
+      "end": 3630,
+      "text": "artificiale",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P009",
+      "start": 3630,
+      "end": 3770,
+      "text": "del",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P010",
+      "start": 3770,
+      "end": 4090,
+      "text": "momento,",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P011",
+      "start": 4490,
+      "end": 5170,
+      "text": "dipende",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P012",
+      "start": 5170,
+      "end": 5370,
+      "text": "cosa",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P013",
+      "start": 5370,
+      "end": 5590,
+      "text": "devi",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P014",
+      "start": 5590,
+      "end": 6130,
+      "text": "farci,",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P015",
+      "start": 6330,
+      "end": 6470,
+      "text": "ma",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P016",
+      "start": 6470,
+      "end": 6570,
+      "text": "c",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P017",
+      "start": 6570,
+      "end": 6630,
+      "text": "'è",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P018",
+      "start": 6630,
+      "end": 6750,
+      "text": "un",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P019",
+      "start": 6750,
+      "end": 7030,
+      "text": "motivo",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P020",
+      "start": 7030,
+      "end": 7370,
+      "text": "per",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P021",
+      "start": 7370,
+      "end": 7490,
+      "text": "cui",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P022",
+      "start": 7490,
+      "end": 7830,
+      "text": "tante",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P023",
+      "start": 7830,
+      "end": 8190,
+      "text": "persone",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P024",
+      "start": 8190,
+      "end": 8450,
+      "text": "lo",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P025",
+      "start": 8450,
+      "end": 8670,
+      "text": "trovano",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P026",
+      "start": 8670,
+      "end": 9270,
+      "text": "interessante.",
+      "scene": "S1",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P027",
+      "start": 10430,
+      "end": 10750,
+      "text": "Quando",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P028",
+      "start": 10750,
+      "end": 11150,
+      "text": "parli",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P029",
+      "start": 11150,
+      "end": 11310,
+      "text": "con",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P030",
+      "start": 11310,
+      "end": 11450,
+      "text": "uno",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P031",
+      "start": 11450,
+      "end": 11530,
+      "text": "non",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P032",
+      "start": 11530,
+      "end": 11890,
+      "text": "normale",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P033",
+      "start": 11890,
+      "end": 12250,
+      "text": "chat,",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P034",
+      "start": 12490,
+      "end": 12930,
+      "text": "spesso",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P035",
+      "start": 12930,
+      "end": 13370,
+      "text": "ottiene",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P036",
+      "start": 13370,
+      "end": 13570,
+      "text": "una",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P037",
+      "start": 13570,
+      "end": 14030,
+      "text": "risposta",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P038",
+      "start": 14030,
+      "end": 14310,
+      "text": "e",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P039",
+      "start": 14310,
+      "end": 14470,
+      "text": "poi",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P040",
+      "start": 14470,
+      "end": 14610,
+      "text": "devi",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P041",
+      "start": 14610,
+      "end": 14870,
+      "text": "fare",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P042",
+      "start": 14870,
+      "end": 15090,
+      "text": "tu",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P043",
+      "start": 15090,
+      "end": 15310,
+      "text": "il",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P044",
+      "start": 15310,
+      "end": 15570,
+      "text": "resto.",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P045",
+      "start": 16310,
+      "end": 16450,
+      "text": "Con",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P046",
+      "start": 16450,
+      "end": 16710,
+      "text": "Cloud",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P047",
+      "start": 16710,
+      "end": 17230,
+      "text": "Code",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P048",
+      "start": 17230,
+      "end": 17570,
+      "text": "invece",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P049",
+      "start": 17570,
+      "end": 18330,
+      "text": "puoi",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P050",
+      "start": 18330,
+      "end": 18670,
+      "text": "affidare",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P051",
+      "start": 18670,
+      "end": 18850,
+      "text": "un",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P052",
+      "start": 18850,
+      "end": 19290,
+      "text": "compito",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P053",
+      "start": 19290,
+      "end": 19550,
+      "text": "a",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P054",
+      "start": 19550,
+      "end": 19690,
+      "text": "un",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P055",
+      "start": 19690,
+      "end": 19950,
+      "text": "'agenta",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P056",
+      "start": 19950,
+      "end": 20130,
+      "text": "che",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P057",
+      "start": 20130,
+      "end": 20450,
+      "text": "lavora",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P058",
+      "start": 20450,
+      "end": 21150,
+      "text": "direttamente",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P059",
+      "start": 21150,
+      "end": 21670,
+      "text": "sui",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P060",
+      "start": 21670,
+      "end": 21870,
+      "text": "file",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P061",
+      "start": 21870,
+      "end": 22090,
+      "text": "del",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P062",
+      "start": 22090,
+      "end": 22690,
+      "text": "progetto.",
+      "scene": "S2",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P063",
+      "start": 23310,
+      "end": 23350,
+      "text": "Per",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P064",
+      "start": 23350,
+      "end": 23730,
+      "text": "esempio,",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P065",
+      "start": 24450,
+      "end": 24470,
+      "text": "gli",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P066",
+      "start": 24470,
+      "end": 24750,
+      "text": "chiedi",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P067",
+      "start": 24750,
+      "end": 24830,
+      "text": "di",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P068",
+      "start": 24830,
+      "end": 25330,
+      "text": "costruire",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P069",
+      "start": 25330,
+      "end": 25510,
+      "text": "una",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P070",
+      "start": 25510,
+      "end": 25790,
+      "text": "pagina",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P071",
+      "start": 25790,
+      "end": 26210,
+      "text": "web,",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P072",
+      "start": 26670,
+      "end": 26770,
+      "text": "puoi",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P073",
+      "start": 26770,
+      "end": 27190,
+      "text": "esplorare",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P074",
+      "start": 27190,
+      "end": 27330,
+      "text": "il",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P075",
+      "start": 27330,
+      "end": 27890,
+      "text": "progetto,",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P076",
+      "start": 27890,
+      "end": 28510,
+      "text": "modificare",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P077",
+      "start": 28510,
+      "end": 28750,
+      "text": "più",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P078",
+      "start": 28750,
+      "end": 29150,
+      "text": "file,",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P079",
+      "start": 29410,
+      "end": 29690,
+      "text": "eseguire",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P080",
+      "start": 29690,
+      "end": 30250,
+      "text": "comandi",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P081",
+      "start": 30250,
+      "end": 30930,
+      "text": "e",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P082",
+      "start": 30930,
+      "end": 31530,
+      "text": "controllare",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P083",
+      "start": 31530,
+      "end": 31950,
+      "text": "addirittura",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P084",
+      "start": 31950,
+      "end": 32110,
+      "text": "il",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P085",
+      "start": 32110,
+      "end": 32710,
+      "text": "risultato.",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P086",
+      "start": 33370,
+      "end": 33730,
+      "text": "Non",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P087",
+      "start": 33730,
+      "end": 33950,
+      "text": "devi",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P088",
+      "start": 33950,
+      "end": 34330,
+      "text": "copiare",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P089",
+      "start": 34330,
+      "end": 34510,
+      "text": "ogni",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P090",
+      "start": 34510,
+      "end": 34970,
+      "text": "pezzo",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P091",
+      "start": 34970,
+      "end": 35110,
+      "text": "di",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P092",
+      "start": 35110,
+      "end": 35470,
+      "text": "codici",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P093",
+      "start": 35470,
+      "end": 35590,
+      "text": "a",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P094",
+      "start": 35590,
+      "end": 35870,
+      "text": "mano",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P095",
+      "start": 35870,
+      "end": 36230,
+      "text": "quindi.",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P096",
+      "start": 37070,
+      "end": 37210,
+      "text": "E",
+      "scene": "S3",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P097",
+      "start": 37210,
+      "end": 37310,
+      "text": "non",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P098",
+      "start": 37310,
+      "end": 37450,
+      "text": "si",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P099",
+      "start": 37450,
+      "end": 37790,
+      "text": "ferma",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P100",
+      "start": 37790,
+      "end": 37950,
+      "text": "solo",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P101",
+      "start": 37950,
+      "end": 38150,
+      "text": "al",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P102",
+      "start": 38150,
+      "end": 38550,
+      "text": "codice.",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P103",
+      "start": 39070,
+      "end": 39230,
+      "text": "Con",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P104",
+      "start": 39230,
+      "end": 39370,
+      "text": "gli",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P105",
+      "start": 39370,
+      "end": 39890,
+      "text": "strumenti",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P106",
+      "start": 39890,
+      "end": 39990,
+      "text": "e",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P107",
+      "start": 39990,
+      "end": 40030,
+      "text": "l",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P108",
+      "start": 40030,
+      "end": 40510,
+      "text": "'integrazione",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P109",
+      "start": 40510,
+      "end": 40970,
+      "text": "giuste,",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P110",
+      "start": 41350,
+      "end": 41350,
+      "text": "puoi",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P111",
+      "start": 41350,
+      "end": 41810,
+      "text": "aiutarti",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P112",
+      "start": 41810,
+      "end": 41910,
+      "text": "a",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P113",
+      "start": 41910,
+      "end": 42490,
+      "text": "organizzare",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P114",
+      "start": 42490,
+      "end": 43190,
+      "text": "materiali,",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P115",
+      "start": 43250,
+      "end": 43650,
+      "text": "preparare",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P116",
+      "start": 43650,
+      "end": 44210,
+      "text": "animazioni",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P117",
+      "start": 44210,
+      "end": 44610,
+      "text": "o",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P118",
+      "start": 44610,
+      "end": 45050,
+      "text": "lavorare",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P119",
+      "start": 45050,
+      "end": 45270,
+      "text": "un",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P120",
+      "start": 45270,
+      "end": 45590,
+      "text": "video.",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P121",
+      "start": 46270,
+      "end": 46350,
+      "text": "La",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P122",
+      "start": 46350,
+      "end": 46990,
+      "text": "capacità,",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P123",
+      "start": 47210,
+      "end": 47910,
+      "text": "le",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P124",
+      "start": 47910,
+      "end": 48410,
+      "text": "capacità",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P125",
+      "start": 48410,
+      "end": 48850,
+      "text": "dipendono",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P126",
+      "start": 48850,
+      "end": 49010,
+      "text": "da",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P127",
+      "start": 49010,
+      "end": 49310,
+      "text": "ciò",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P128",
+      "start": 49310,
+      "end": 49450,
+      "text": "che",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P129",
+      "start": 49450,
+      "end": 52410,
+      "text": "gli",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P130",
+      "start": 52410,
+      "end": 52990,
+      "text": "colleghi",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P131",
+      "start": 52990,
+      "end": 53170,
+      "text": "e",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P132",
+      "start": 53170,
+      "end": 53410,
+      "text": "dalle",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P133",
+      "start": 53410,
+      "end": 54110,
+      "text": "autorizzazioni",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P134",
+      "start": 54110,
+      "end": 54310,
+      "text": "che",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P135",
+      "start": 54310,
+      "end": 54430,
+      "text": "gli",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P136",
+      "start": 54430,
+      "end": 54690,
+      "text": "dai.",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P137",
+      "start": 54690,
+      "end": 55550,
+      "text": "Puoi",
+      "scene": "S4",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P138",
+      "start": 55550,
+      "end": 55730,
+      "text": "anche",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P139",
+      "start": 55730,
+      "end": 56190,
+      "text": "assegnar",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P140",
+      "start": 56190,
+      "end": 56330,
+      "text": "gli",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P141",
+      "start": 56330,
+      "end": 56910,
+      "text": "istruzioni",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P142",
+      "start": 56910,
+      "end": 57130,
+      "text": "e",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P143",
+      "start": 57130,
+      "end": 57570,
+      "text": "competenze",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P144",
+      "start": 57570,
+      "end": 58250,
+      "text": "specifiche",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P145",
+      "start": 58250,
+      "end": 58490,
+      "text": "e",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P146",
+      "start": 58490,
+      "end": 58570,
+      "text": "se",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P147",
+      "start": 58570,
+      "end": 58750,
+      "text": "devi",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P148",
+      "start": 58750,
+      "end": 58990,
+      "text": "vedere",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P149",
+      "start": 58990,
+      "end": 59150,
+      "text": "il",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P150",
+      "start": 59150,
+      "end": 59270,
+      "text": "lavoro",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P151",
+      "start": 59270,
+      "end": 59550,
+      "text": "tra",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P152",
+      "start": 59550,
+      "end": 59970,
+      "text": "agenti.",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P153",
+      "start": 60390,
+      "end": 60690,
+      "text": "È",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P154",
+      "start": 60690,
+      "end": 61010,
+      "text": "utile",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P155",
+      "start": 61010,
+      "end": 61290,
+      "text": "quando",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P156",
+      "start": 61290,
+      "end": 61530,
+      "text": "un",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P157",
+      "start": 61530,
+      "end": 62010,
+      "text": "progetto",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P158",
+      "start": 62010,
+      "end": 62210,
+      "text": "ha",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P159",
+      "start": 62210,
+      "end": 62430,
+      "text": "fasi",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P160",
+      "start": 62430,
+      "end": 62810,
+      "text": "diverse,",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P161",
+      "start": 63250,
+      "end": 63370,
+      "text": "ad",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P162",
+      "start": 63370,
+      "end": 63710,
+      "text": "esempio",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P163",
+      "start": 63710,
+      "end": 64370,
+      "text": "ricerca,",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P164",
+      "start": 64570,
+      "end": 65070,
+      "text": "scrittura,",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P165",
+      "start": 65390,
+      "end": 65890,
+      "text": "grafica",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P166",
+      "start": 65890,
+      "end": 66070,
+      "text": "e",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P167",
+      "start": 66070,
+      "end": 66770,
+      "text": "revisione.",
+      "scene": "S5",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P168",
+      "start": 67530,
+      "end": 67790,
+      "text": "Però",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P169",
+      "start": 67790,
+      "end": 68330,
+      "text": "attenzione,",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P170",
+      "start": 68730,
+      "end": 68930,
+      "text": "può",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P171",
+      "start": 68930,
+      "end": 69510,
+      "text": "sbagliare,",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P172",
+      "start": 69930,
+      "end": 70330,
+      "text": "consumare",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P173",
+      "start": 70330,
+      "end": 70950,
+      "text": "rapidamente",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P174",
+      "start": 70950,
+      "end": 71110,
+      "text": "i",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P175",
+      "start": 71110,
+      "end": 71370,
+      "text": "limiti",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P176",
+      "start": 71370,
+      "end": 71550,
+      "text": "del",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P177",
+      "start": 71550,
+      "end": 71650,
+      "text": "tuo",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P178",
+      "start": 71650,
+      "end": 71970,
+      "text": "piano",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P179",
+      "start": 71970,
+      "end": 72270,
+      "text": "e",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P180",
+      "start": 72270,
+      "end": 72750,
+      "text": "produrre",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P181",
+      "start": 72750,
+      "end": 73250,
+      "text": "risultati",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P182",
+      "start": 73250,
+      "end": 73410,
+      "text": "da",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P183",
+      "start": 73410,
+      "end": 74050,
+      "text": "correggere.",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P184",
+      "start": 74790,
+      "end": 74970,
+      "text": "I",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P185",
+      "start": 74970,
+      "end": 75390,
+      "text": "strumenti",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P186",
+      "start": 75390,
+      "end": 75550,
+      "text": "come",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P187",
+      "start": 75550,
+      "end": 76250,
+      "text": "Codex",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P188",
+      "start": 76250,
+      "end": 76490,
+      "text": "o",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P189",
+      "start": 76490,
+      "end": 76730,
+      "text": "altri",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P190",
+      "start": 76730,
+      "end": 77150,
+      "text": "agenti",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P191",
+      "start": 77150,
+      "end": 77550,
+      "text": "possono",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P192",
+      "start": 77550,
+      "end": 77930,
+      "text": "essere",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P193",
+      "start": 77930,
+      "end": 78190,
+      "text": "più",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P194",
+      "start": 78190,
+      "end": 78550,
+      "text": "adatti,",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P195",
+      "start": 78750,
+      "end": 78870,
+      "text": "a",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P196",
+      "start": 78870,
+      "end": 79370,
+      "text": "seconda",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P197",
+      "start": 79370,
+      "end": 79790,
+      "text": "ovviamente",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P198",
+      "start": 79790,
+      "end": 80070,
+      "text": "del",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P199",
+      "start": 80070,
+      "end": 80290,
+      "text": "tipo",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P200",
+      "start": 80290,
+      "end": 80430,
+      "text": "di",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P201",
+      "start": 80430,
+      "end": 80790,
+      "text": "lavoro.",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P202",
+      "start": 80790,
+      "end": 81750,
+      "text": "Quindi",
+      "scene": "S6",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P203",
+      "start": 81750,
+      "end": 82210,
+      "text": "è",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P204",
+      "start": 82210,
+      "end": 82290,
+      "text": "il",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P205",
+      "start": 82290,
+      "end": 82630,
+      "text": "migliore",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P206",
+      "start": 82630,
+      "end": 82750,
+      "text": "in",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P207",
+      "start": 82750,
+      "end": 83750,
+      "text": "assoluto?",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P208",
+      "start": 83950,
+      "end": 84010,
+      "text": "Non",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P209",
+      "start": 84010,
+      "end": 84390,
+      "text": "esiste",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P210",
+      "start": 84390,
+      "end": 84490,
+      "text": "in",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P211",
+      "start": 84490,
+      "end": 84750,
+      "text": "realtà",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P212",
+      "start": 84750,
+      "end": 85010,
+      "text": "una",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P213",
+      "start": 85010,
+      "end": 85450,
+      "text": "risposta",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P214",
+      "start": 85450,
+      "end": 85830,
+      "text": "valida",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P215",
+      "start": 85830,
+      "end": 86050,
+      "text": "per",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P216",
+      "start": 86050,
+      "end": 86430,
+      "text": "tutti.",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P217",
+      "start": 86710,
+      "end": 86810,
+      "text": "Il",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P218",
+      "start": 86810,
+      "end": 87130,
+      "text": "punto",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P219",
+      "start": 87130,
+      "end": 87470,
+      "text": "è",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P220",
+      "start": 87470,
+      "end": 87930,
+      "text": "provarlo",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P221",
+      "start": 87930,
+      "end": 88050,
+      "text": "su",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P222",
+      "start": 88050,
+      "end": 88150,
+      "text": "un",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P223",
+      "start": 88150,
+      "end": 88590,
+      "text": "progetto",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P224",
+      "start": 88590,
+      "end": 89010,
+      "text": "reale,",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P225",
+      "start": 89070,
+      "end": 89650,
+      "text": "confrontare",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P226",
+      "start": 89650,
+      "end": 89950,
+      "text": "tempo,",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P227",
+      "start": 90210,
+      "end": 90650,
+      "text": "costi",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P228",
+      "start": 90650,
+      "end": 90650,
+      "text": "e",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P229",
+      "start": 90650,
+      "end": 91130,
+      "text": "qualità",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P230",
+      "start": 91130,
+      "end": 91690,
+      "text": "e",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P231",
+      "start": 91690,
+      "end": 92010,
+      "text": "vedere",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P232",
+      "start": 92010,
+      "end": 92310,
+      "text": "se",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P233",
+      "start": 92310,
+      "end": 92750,
+      "text": "funziona",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P234",
+      "start": 92750,
+      "end": 92970,
+      "text": "per",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    },
+    {
+      "id": "P235",
+      "start": 92970,
+      "end": 93150,
+      "text": "te.",
+      "scene": "S7",
+      "component": "A01",
+      "type": "voce",
+      "timing": "ASR stimato",
+      "verified": false
+    }
+  ],
+  "visible_words": [
+    {
+      "id": "V-S1-E01-01",
+      "scene": "S1",
+      "component": "S1-E01",
+      "start": 0,
+      "end": 10400,
+      "text": "LA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E01-02",
+      "scene": "S1",
+      "component": "S1-E01",
+      "start": 0,
+      "end": 10400,
+      "text": "DOMANDA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E02-01",
+      "scene": "S1",
+      "component": "S1-E02",
+      "start": 100,
+      "end": 10400,
+      "text": "È",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E02-02",
+      "scene": "S1",
+      "component": "S1-E02",
+      "start": 100,
+      "end": 10400,
+      "text": "davvero",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E02-03",
+      "scene": "S1",
+      "component": "S1-E02",
+      "start": 100,
+      "end": 10400,
+      "text": "il",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E03-01",
+      "scene": "S1",
+      "component": "S1-E03",
+      "start": 100,
+      "end": 10400,
+      "text": "migliore?",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E04-01",
+      "scene": "S1",
+      "component": "S1-E04",
+      "start": 5400,
+      "end": 10400,
+      "text": "DIPENDE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E05-01",
+      "scene": "S1",
+      "component": "S1-E05",
+      "start": 5400,
+      "end": 10400,
+      "text": "DAL",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E05-02",
+      "scene": "S1",
+      "component": "S1-E05",
+      "start": 5400,
+      "end": 10400,
+      "text": "COMPITO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E10-01",
+      "scene": "S1",
+      "component": "S1-E10",
+      "start": 7800,
+      "end": 10400,
+      "text": "Claude",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S1-E10-02",
+      "scene": "S1",
+      "component": "S1-E10",
+      "start": 7800,
+      "end": 10400,
+      "text": "Code",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E01-01",
+      "scene": "S2",
+      "component": "S2-E01",
+      "start": 10400,
+      "end": 23300,
+      "text": "DALLA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E01-02",
+      "scene": "S2",
+      "component": "S2-E01",
+      "start": 10400,
+      "end": 23300,
+      "text": "RISPOSTA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E01-03",
+      "scene": "S2",
+      "component": "S2-E01",
+      "start": 10400,
+      "end": 23300,
+      "text": "ALL'AZIONE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E02-01",
+      "scene": "S2",
+      "component": "S2-E02",
+      "start": 10400,
+      "end": 23300,
+      "text": "Un'idea",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E02-02",
+      "scene": "S2",
+      "component": "S2-E02",
+      "start": 10400,
+      "end": 23300,
+      "text": "diventa",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E03-01",
+      "scene": "S2",
+      "component": "S2-E03",
+      "start": 10400,
+      "end": 23300,
+      "text": "lavoro.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E04-01",
+      "scene": "S2",
+      "component": "S2-E04",
+      "start": 11200,
+      "end": 23300,
+      "text": "«Puoi",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E04-02",
+      "scene": "S2",
+      "component": "S2-E04",
+      "start": 11200,
+      "end": 23300,
+      "text": "aiutarmi?»",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E05-01",
+      "scene": "S2",
+      "component": "S2-E05",
+      "start": 11200,
+      "end": 23300,
+      "text": "▮",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E07-01",
+      "scene": "S2",
+      "component": "S2-E07",
+      "start": 17400,
+      "end": 23300,
+      "text": "FILE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E08-01",
+      "scene": "S2",
+      "component": "S2-E08",
+      "start": 18600,
+      "end": 23300,
+      "text": "PROGETTO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S2-E09-01",
+      "scene": "S2",
+      "component": "S2-E09",
+      "start": 19800,
+      "end": 23300,
+      "text": "RISULTATO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E01-01",
+      "scene": "S3",
+      "component": "S3-E01",
+      "start": 23300,
+      "end": 37100,
+      "text": "UN",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E01-02",
+      "scene": "S3",
+      "component": "S3-E01",
+      "start": 23300,
+      "end": 37100,
+      "text": "ESEMPIO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E01-03",
+      "scene": "S3",
+      "component": "S3-E01",
+      "start": 23300,
+      "end": 37100,
+      "text": "CONCRETO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E02-01",
+      "scene": "S3",
+      "component": "S3-E02",
+      "start": 23300,
+      "end": 37100,
+      "text": "Una",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E02-02",
+      "scene": "S3",
+      "component": "S3-E02",
+      "start": 23300,
+      "end": 37100,
+      "text": "pagina",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E03-01",
+      "scene": "S3",
+      "component": "S3-E03",
+      "start": 23300,
+      "end": 37100,
+      "text": "prende",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E03-02",
+      "scene": "S3",
+      "component": "S3-E03",
+      "start": 23300,
+      "end": 37100,
+      "text": "forma.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E16-01",
+      "scene": "S3",
+      "component": "S3-E16",
+      "start": 27000,
+      "end": 37100,
+      "text": "ESPLORA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E17-01",
+      "scene": "S3",
+      "component": "S3-E17",
+      "start": 28000,
+      "end": 37100,
+      "text": "MODIFICA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S3-E18-01",
+      "scene": "S3",
+      "component": "S3-E18",
+      "start": 29000,
+      "end": 37100,
+      "text": "CONTROLLA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E01-01",
+      "scene": "S4",
+      "component": "S4-E01",
+      "start": 37100,
+      "end": 54700,
+      "text": "OLTRE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E01-02",
+      "scene": "S4",
+      "component": "S4-E01",
+      "start": 37100,
+      "end": 54700,
+      "text": "IL",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E01-03",
+      "scene": "S4",
+      "component": "S4-E01",
+      "start": 37100,
+      "end": 54700,
+      "text": "CODICE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E02-01",
+      "scene": "S4",
+      "component": "S4-E02",
+      "start": 37100,
+      "end": 54700,
+      "text": "Gli",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E02-02",
+      "scene": "S4",
+      "component": "S4-E02",
+      "start": 37100,
+      "end": 54700,
+      "text": "strumenti",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E02-03",
+      "scene": "S4",
+      "component": "S4-E02",
+      "start": 37100,
+      "end": 54700,
+      "text": "si",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E03-01",
+      "scene": "S4",
+      "component": "S4-E03",
+      "start": 37100,
+      "end": 54700,
+      "text": "collegano.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E04-01",
+      "scene": "S4",
+      "component": "S4-E04",
+      "start": 39000,
+      "end": 54700,
+      "text": "IDEA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E08-01",
+      "scene": "S4",
+      "component": "S4-E08",
+      "start": 40500,
+      "end": 54700,
+      "text": "MATERIALI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E09-01",
+      "scene": "S4",
+      "component": "S4-E09",
+      "start": 41600,
+      "end": 54700,
+      "text": "ANIMAZIONE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E10-01",
+      "scene": "S4",
+      "component": "S4-E10",
+      "start": 42700,
+      "end": 54700,
+      "text": "VIDEO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-01",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "CAPACITÀ",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-02",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "E",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-03",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "PERMESSI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-04",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "DIPENDONO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-05",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "DAGLI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S4-E11-06",
+      "scene": "S4",
+      "component": "S4-E11",
+      "start": 49000,
+      "end": 54700,
+      "text": "STRUMENTI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E01-01",
+      "scene": "S5",
+      "component": "S5-E01",
+      "start": 54700,
+      "end": 67500,
+      "text": "UN",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E01-02",
+      "scene": "S5",
+      "component": "S5-E01",
+      "start": 54700,
+      "end": 67500,
+      "text": "PROGETTO,",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E01-03",
+      "scene": "S5",
+      "component": "S5-E01",
+      "start": 54700,
+      "end": 67500,
+      "text": "PIÙ",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E01-04",
+      "scene": "S5",
+      "component": "S5-E01",
+      "start": 54700,
+      "end": 67500,
+      "text": "RUOLI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E02-01",
+      "scene": "S5",
+      "component": "S5-E02",
+      "start": 54700,
+      "end": 67500,
+      "text": "Le",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E02-02",
+      "scene": "S5",
+      "component": "S5-E02",
+      "start": 54700,
+      "end": 67500,
+      "text": "idee",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E02-03",
+      "scene": "S5",
+      "component": "S5-E02",
+      "start": 54700,
+      "end": 67500,
+      "text": "si",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E03-01",
+      "scene": "S5",
+      "component": "S5-E03",
+      "start": 54700,
+      "end": 67500,
+      "text": "dividono.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E04-01",
+      "scene": "S5",
+      "component": "S5-E04",
+      "start": 57000,
+      "end": 67500,
+      "text": "RICERCA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E05-01",
+      "scene": "S5",
+      "component": "S5-E05",
+      "start": 57450,
+      "end": 67500,
+      "text": "SCRITTURA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E06-01",
+      "scene": "S5",
+      "component": "S5-E06",
+      "start": 57900,
+      "end": 67500,
+      "text": "GRAFICA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E07-01",
+      "scene": "S5",
+      "component": "S5-E07",
+      "start": 58350,
+      "end": 67500,
+      "text": "REVISIONE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E08-01",
+      "scene": "S5",
+      "component": "S5-E08",
+      "start": 65000,
+      "end": 67500,
+      "text": "UN",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E08-02",
+      "scene": "S5",
+      "component": "S5-E08",
+      "start": 65000,
+      "end": 67500,
+      "text": "SOLO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S5-E08-03",
+      "scene": "S5",
+      "component": "S5-E08",
+      "start": 65000,
+      "end": 67500,
+      "text": "PROGETTO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E01-01",
+      "scene": "S6",
+      "component": "S6-E01",
+      "start": 67500,
+      "end": 80800,
+      "text": "IL",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E01-02",
+      "scene": "S6",
+      "component": "S6-E01",
+      "start": 67500,
+      "end": 80800,
+      "text": "PUNTO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E01-03",
+      "scene": "S6",
+      "component": "S6-E01",
+      "start": 67500,
+      "end": 80800,
+      "text": "IMPORTANTE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E02-01",
+      "scene": "S6",
+      "component": "S6-E02",
+      "start": 67500,
+      "end": 80800,
+      "text": "Non",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E02-02",
+      "scene": "S6",
+      "component": "S6-E02",
+      "start": 67500,
+      "end": 80800,
+      "text": "tutto",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E02-03",
+      "scene": "S6",
+      "component": "S6-E02",
+      "start": 67500,
+      "end": 80800,
+      "text": "è",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E03-01",
+      "scene": "S6",
+      "component": "S6-E03",
+      "start": 67500,
+      "end": 80800,
+      "text": "automatico.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E05-01",
+      "scene": "S6",
+      "component": "S6-E05",
+      "start": 68000,
+      "end": 80800,
+      "text": "RISULTATO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E07-01",
+      "scene": "S6",
+      "component": "S6-E07",
+      "start": 72000,
+      "end": 80800,
+      "text": "DA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E07-02",
+      "scene": "S6",
+      "component": "S6-E07",
+      "start": 72000,
+      "end": 80800,
+      "text": "VERIFICARE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E10-01",
+      "scene": "S6",
+      "component": "S6-E10",
+      "start": 67500,
+      "end": 80800,
+      "text": "LIMITI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E10-02",
+      "scene": "S6",
+      "component": "S6-E10",
+      "start": 67500,
+      "end": 80800,
+      "text": "DI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E10-03",
+      "scene": "S6",
+      "component": "S6-E10",
+      "start": 67500,
+      "end": 80800,
+      "text": "UTILIZZO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E13-01",
+      "scene": "S6",
+      "component": "S6-E13",
+      "start": 76000,
+      "end": 80800,
+      "text": "SERVE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E13-02",
+      "scene": "S6",
+      "component": "S6-E13",
+      "start": 76000,
+      "end": 80800,
+      "text": "SEMPRE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S6-E13-03",
+      "scene": "S6",
+      "component": "S6-E13",
+      "start": 76000,
+      "end": 80800,
+      "text": "REVISIONE",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E01-01",
+      "scene": "S7",
+      "component": "S7-E01",
+      "start": 80800,
+      "end": 95380,
+      "text": "LA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E01-02",
+      "scene": "S7",
+      "component": "S7-E01",
+      "start": 80800,
+      "end": 95380,
+      "text": "RISPOSTA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E01-03",
+      "scene": "S7",
+      "component": "S7-E01",
+      "start": 80800,
+      "end": 95380,
+      "text": "ONESTA",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E02-01",
+      "scene": "S7",
+      "component": "S7-E02",
+      "start": 80800,
+      "end": 95380,
+      "text": "Il",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E02-02",
+      "scene": "S7",
+      "component": "S7-E02",
+      "start": 80800,
+      "end": 95380,
+      "text": "migliore?",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E03-01",
+      "scene": "S7",
+      "component": "S7-E03",
+      "start": 80800,
+      "end": 95380,
+      "text": "Provalo.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E05-01",
+      "scene": "S7",
+      "component": "S7-E05",
+      "start": 87000,
+      "end": 95380,
+      "text": "TEMPO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E06-01",
+      "scene": "S7",
+      "component": "S7-E06",
+      "start": 87000,
+      "end": 95380,
+      "text": "01",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E07-01",
+      "scene": "S7",
+      "component": "S7-E07",
+      "start": 87550,
+      "end": 95380,
+      "text": "COSTI",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E08-01",
+      "scene": "S7",
+      "component": "S7-E08",
+      "start": 87550,
+      "end": 95380,
+      "text": "02",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E09-01",
+      "scene": "S7",
+      "component": "S7-E09",
+      "start": 88100,
+      "end": 95380,
+      "text": "QUALITÀ",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E10-01",
+      "scene": "S7",
+      "component": "S7-E10",
+      "start": 88100,
+      "end": 95380,
+      "text": "03",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E11-01",
+      "scene": "S7",
+      "component": "S7-E11",
+      "start": 91000,
+      "end": 95380,
+      "text": "SUL",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E11-02",
+      "scene": "S7",
+      "component": "S7-E11",
+      "start": 91000,
+      "end": 95380,
+      "text": "TUO",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-S7-E11-03",
+      "scene": "S7",
+      "component": "S7-E11",
+      "start": 91000,
+      "end": 95380,
+      "text": "PROGETTO.",
+      "note": "Testo grafico; tempo del blocco e delle sue entrate, non allineamento vocale. Visibilità percettiva da verificare."
+    },
+    {
+      "id": "V-C001-01",
+      "component": "C001",
+      "start": 630,
+      "end": 2010,
+      "text": "Claude",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C001-02",
+      "component": "C001",
+      "start": 630,
+      "end": 2010,
+      "text": "Code",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C001-03",
+      "component": "C001",
+      "start": 630,
+      "end": 2010,
+      "text": "è",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C001-04",
+      "component": "C001",
+      "start": 630,
+      "end": 2010,
+      "text": "davvero",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C002-01",
+      "component": "C002",
+      "start": 1970,
+      "end": 3610,
+      "text": "una",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C002-02",
+      "component": "C002",
+      "start": 1970,
+      "end": 3610,
+      "text": "migliore",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C002-03",
+      "component": "C002",
+      "start": 1970,
+      "end": 3610,
+      "text": "intelligenza",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C002-04",
+      "component": "C002",
+      "start": 1970,
+      "end": 3610,
+      "text": "artificiale",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C003-01",
+      "component": "C003",
+      "start": 3570,
+      "end": 4210,
+      "text": "del",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C003-02",
+      "component": "C003",
+      "start": 3570,
+      "end": 4210,
+      "text": "momento,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C004-01",
+      "component": "C004",
+      "start": 4430,
+      "end": 6250,
+      "text": "dipende",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C004-02",
+      "component": "C004",
+      "start": 4430,
+      "end": 6250,
+      "text": "cosa",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C004-03",
+      "component": "C004",
+      "start": 4430,
+      "end": 6250,
+      "text": "devi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C004-04",
+      "component": "C004",
+      "start": 4430,
+      "end": 6250,
+      "text": "farci,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C005-01",
+      "component": "C005",
+      "start": 6270,
+      "end": 6730,
+      "text": "ma",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C005-02",
+      "component": "C005",
+      "start": 6270,
+      "end": 6730,
+      "text": "c'è",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C005-03",
+      "component": "C005",
+      "start": 6270,
+      "end": 6730,
+      "text": "un",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C006-01",
+      "component": "C006",
+      "start": 6690,
+      "end": 7810,
+      "text": "motivo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C006-02",
+      "component": "C006",
+      "start": 6690,
+      "end": 7810,
+      "text": "per",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C006-03",
+      "component": "C006",
+      "start": 6690,
+      "end": 7810,
+      "text": "cui",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C006-04",
+      "component": "C006",
+      "start": 6690,
+      "end": 7810,
+      "text": "tante",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C007-01",
+      "component": "C007",
+      "start": 7770,
+      "end": 9390,
+      "text": "persone",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C007-02",
+      "component": "C007",
+      "start": 7770,
+      "end": 9390,
+      "text": "lo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C007-03",
+      "component": "C007",
+      "start": 7770,
+      "end": 9390,
+      "text": "trovano",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C007-04",
+      "component": "C007",
+      "start": 7770,
+      "end": 9390,
+      "text": "interessante.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C008-01",
+      "component": "C008",
+      "start": 10370,
+      "end": 11430,
+      "text": "Quando",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C008-02",
+      "component": "C008",
+      "start": 10370,
+      "end": 11430,
+      "text": "parli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C008-03",
+      "component": "C008",
+      "start": 10370,
+      "end": 11430,
+      "text": "con",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C008-04",
+      "component": "C008",
+      "start": 10370,
+      "end": 11430,
+      "text": "uno",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C009-01",
+      "component": "C009",
+      "start": 11390,
+      "end": 12370,
+      "text": "non",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C009-02",
+      "component": "C009",
+      "start": 11390,
+      "end": 12370,
+      "text": "normale",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C009-03",
+      "component": "C009",
+      "start": 11390,
+      "end": 12370,
+      "text": "chat,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C010-01",
+      "component": "C010",
+      "start": 12430,
+      "end": 14010,
+      "text": "spesso",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C010-02",
+      "component": "C010",
+      "start": 12430,
+      "end": 14010,
+      "text": "ottiene",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C010-03",
+      "component": "C010",
+      "start": 12430,
+      "end": 14010,
+      "text": "una",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C010-04",
+      "component": "C010",
+      "start": 12430,
+      "end": 14010,
+      "text": "risposta",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C011-01",
+      "component": "C011",
+      "start": 13970,
+      "end": 14850,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C011-02",
+      "component": "C011",
+      "start": 13970,
+      "end": 14850,
+      "text": "poi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C011-03",
+      "component": "C011",
+      "start": 13970,
+      "end": 14850,
+      "text": "devi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C011-04",
+      "component": "C011",
+      "start": 13970,
+      "end": 14850,
+      "text": "fare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C012-01",
+      "component": "C012",
+      "start": 14810,
+      "end": 15690,
+      "text": "tu",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C012-02",
+      "component": "C012",
+      "start": 14810,
+      "end": 15690,
+      "text": "il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C012-03",
+      "component": "C012",
+      "start": 14810,
+      "end": 15690,
+      "text": "resto.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C013-01",
+      "component": "C013",
+      "start": 16250,
+      "end": 17550,
+      "text": "Con",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C013-02",
+      "component": "C013",
+      "start": 16250,
+      "end": 17550,
+      "text": "Claude",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C013-03",
+      "component": "C013",
+      "start": 16250,
+      "end": 17550,
+      "text": "Code",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C013-04",
+      "component": "C013",
+      "start": 16250,
+      "end": 17550,
+      "text": "invece",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C014-01",
+      "component": "C014",
+      "start": 17510,
+      "end": 19270,
+      "text": "puoi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C014-02",
+      "component": "C014",
+      "start": 17510,
+      "end": 19270,
+      "text": "affidare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C014-03",
+      "component": "C014",
+      "start": 17510,
+      "end": 19270,
+      "text": "un",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C014-04",
+      "component": "C014",
+      "start": 17510,
+      "end": 19270,
+      "text": "compito",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C015-01",
+      "component": "C015",
+      "start": 19230,
+      "end": 20110,
+      "text": "a",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C015-02",
+      "component": "C015",
+      "start": 19230,
+      "end": 20110,
+      "text": "un'agenta",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C015-03",
+      "component": "C015",
+      "start": 19230,
+      "end": 20110,
+      "text": "che",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C016-01",
+      "component": "C016",
+      "start": 20070,
+      "end": 21850,
+      "text": "lavora",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C016-02",
+      "component": "C016",
+      "start": 20070,
+      "end": 21850,
+      "text": "direttamente",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C016-03",
+      "component": "C016",
+      "start": 20070,
+      "end": 21850,
+      "text": "sui",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C016-04",
+      "component": "C016",
+      "start": 20070,
+      "end": 21850,
+      "text": "file",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C017-01",
+      "component": "C017",
+      "start": 21810,
+      "end": 22810,
+      "text": "del",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C017-02",
+      "component": "C017",
+      "start": 21810,
+      "end": 22810,
+      "text": "progetto.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C018-01",
+      "component": "C018",
+      "start": 23250,
+      "end": 23850,
+      "text": "Per",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C018-02",
+      "component": "C018",
+      "start": 23250,
+      "end": 23850,
+      "text": "esempio,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C019-01",
+      "component": "C019",
+      "start": 24390,
+      "end": 25310,
+      "text": "gli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C019-02",
+      "component": "C019",
+      "start": 24390,
+      "end": 25310,
+      "text": "chiedi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C019-03",
+      "component": "C019",
+      "start": 24390,
+      "end": 25310,
+      "text": "di",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C019-04",
+      "component": "C019",
+      "start": 24390,
+      "end": 25310,
+      "text": "costruire",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C020-01",
+      "component": "C020",
+      "start": 25270,
+      "end": 26330,
+      "text": "una",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C020-02",
+      "component": "C020",
+      "start": 25270,
+      "end": 26330,
+      "text": "pagina",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C020-03",
+      "component": "C020",
+      "start": 25270,
+      "end": 26330,
+      "text": "web,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C021-01",
+      "component": "C021",
+      "start": 26610,
+      "end": 27870,
+      "text": "puoi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C021-02",
+      "component": "C021",
+      "start": 26610,
+      "end": 27870,
+      "text": "esplorare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C021-03",
+      "component": "C021",
+      "start": 26610,
+      "end": 27870,
+      "text": "il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C021-04",
+      "component": "C021",
+      "start": 26610,
+      "end": 27870,
+      "text": "progetto,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C022-01",
+      "component": "C022",
+      "start": 27830,
+      "end": 29270,
+      "text": "modificare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C022-02",
+      "component": "C022",
+      "start": 27830,
+      "end": 29270,
+      "text": "più",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C022-03",
+      "component": "C022",
+      "start": 27830,
+      "end": 29270,
+      "text": "file,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C023-01",
+      "component": "C023",
+      "start": 29350,
+      "end": 31510,
+      "text": "eseguire",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C023-02",
+      "component": "C023",
+      "start": 29350,
+      "end": 31510,
+      "text": "comandi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C023-03",
+      "component": "C023",
+      "start": 29350,
+      "end": 31510,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C023-04",
+      "component": "C023",
+      "start": 29350,
+      "end": 31510,
+      "text": "controllare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C024-01",
+      "component": "C024",
+      "start": 31470,
+      "end": 32830,
+      "text": "addirittura",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C024-02",
+      "component": "C024",
+      "start": 31470,
+      "end": 32830,
+      "text": "il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C024-03",
+      "component": "C024",
+      "start": 31470,
+      "end": 32830,
+      "text": "risultato.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C025-01",
+      "component": "C025",
+      "start": 33310,
+      "end": 34490,
+      "text": "Non",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C025-02",
+      "component": "C025",
+      "start": 33310,
+      "end": 34490,
+      "text": "devi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C025-03",
+      "component": "C025",
+      "start": 33310,
+      "end": 34490,
+      "text": "copiare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C025-04",
+      "component": "C025",
+      "start": 33310,
+      "end": 34490,
+      "text": "ogni",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C026-01",
+      "component": "C026",
+      "start": 34450,
+      "end": 35570,
+      "text": "pezzo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C026-02",
+      "component": "C026",
+      "start": 34450,
+      "end": 35570,
+      "text": "di",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C026-03",
+      "component": "C026",
+      "start": 34450,
+      "end": 35570,
+      "text": "codici",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C026-04",
+      "component": "C026",
+      "start": 34450,
+      "end": 35570,
+      "text": "a",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C027-01",
+      "component": "C027",
+      "start": 35530,
+      "end": 36350,
+      "text": "mano",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C027-02",
+      "component": "C027",
+      "start": 35530,
+      "end": 36350,
+      "text": "quindi.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C028-01",
+      "component": "C028",
+      "start": 37010,
+      "end": 37770,
+      "text": "E",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C028-02",
+      "component": "C028",
+      "start": 37010,
+      "end": 37770,
+      "text": "non",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C028-03",
+      "component": "C028",
+      "start": 37010,
+      "end": 37770,
+      "text": "si",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C028-04",
+      "component": "C028",
+      "start": 37010,
+      "end": 37770,
+      "text": "ferma",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C029-01",
+      "component": "C029",
+      "start": 37730,
+      "end": 38670,
+      "text": "solo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C029-02",
+      "component": "C029",
+      "start": 37730,
+      "end": 38670,
+      "text": "al",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C029-03",
+      "component": "C029",
+      "start": 37730,
+      "end": 38670,
+      "text": "codice.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C030-01",
+      "component": "C030",
+      "start": 39010,
+      "end": 39970,
+      "text": "Con",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C030-02",
+      "component": "C030",
+      "start": 39010,
+      "end": 39970,
+      "text": "gli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C030-03",
+      "component": "C030",
+      "start": 39010,
+      "end": 39970,
+      "text": "strumenti",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C030-04",
+      "component": "C030",
+      "start": 39010,
+      "end": 39970,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C031-01",
+      "component": "C031",
+      "start": 39930,
+      "end": 41090,
+      "text": "l'integrazione",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C031-02",
+      "component": "C031",
+      "start": 39930,
+      "end": 41090,
+      "text": "giuste,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C032-01",
+      "component": "C032",
+      "start": 41290,
+      "end": 42470,
+      "text": "puoi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C032-02",
+      "component": "C032",
+      "start": 41290,
+      "end": 42470,
+      "text": "aiutarti",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C032-03",
+      "component": "C032",
+      "start": 41290,
+      "end": 42470,
+      "text": "a",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C032-04",
+      "component": "C032",
+      "start": 41290,
+      "end": 42470,
+      "text": "organizzare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C033-01",
+      "component": "C033",
+      "start": 42430,
+      "end": 44590,
+      "text": "materiali,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C033-02",
+      "component": "C033",
+      "start": 42430,
+      "end": 44590,
+      "text": "preparare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C033-03",
+      "component": "C033",
+      "start": 42430,
+      "end": 44590,
+      "text": "animazioni",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C033-04",
+      "component": "C033",
+      "start": 42430,
+      "end": 44590,
+      "text": "o",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C034-01",
+      "component": "C034",
+      "start": 44550,
+      "end": 45710,
+      "text": "lavorare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C034-02",
+      "component": "C034",
+      "start": 44550,
+      "end": 45710,
+      "text": "un",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C034-03",
+      "component": "C034",
+      "start": 44550,
+      "end": 45710,
+      "text": "video.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C035-01",
+      "component": "C035",
+      "start": 46210,
+      "end": 48390,
+      "text": "La",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C035-02",
+      "component": "C035",
+      "start": 46210,
+      "end": 48390,
+      "text": "capacità,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C035-03",
+      "component": "C035",
+      "start": 46210,
+      "end": 48390,
+      "text": "le",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C035-04",
+      "component": "C035",
+      "start": 46210,
+      "end": 48390,
+      "text": "capacità",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C036-01",
+      "component": "C036",
+      "start": 48350,
+      "end": 49430,
+      "text": "dipendono",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C036-02",
+      "component": "C036",
+      "start": 48350,
+      "end": 49430,
+      "text": "da",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C036-03",
+      "component": "C036",
+      "start": 48350,
+      "end": 49430,
+      "text": "ciò",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C036-04",
+      "component": "C036",
+      "start": 48350,
+      "end": 49430,
+      "text": "che",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C037-01",
+      "component": "C037",
+      "start": 49390,
+      "end": 53390,
+      "text": "gli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C037-02",
+      "component": "C037",
+      "start": 49390,
+      "end": 53390,
+      "text": "colleghi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C037-03",
+      "component": "C037",
+      "start": 49390,
+      "end": 53390,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C037-04",
+      "component": "C037",
+      "start": 49390,
+      "end": 53390,
+      "text": "dalle",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C038-01",
+      "component": "C038",
+      "start": 53350,
+      "end": 54670,
+      "text": "autorizzazioni",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C038-02",
+      "component": "C038",
+      "start": 53350,
+      "end": 54670,
+      "text": "che",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C038-03",
+      "component": "C038",
+      "start": 53350,
+      "end": 54670,
+      "text": "gli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C038-04",
+      "component": "C038",
+      "start": 53350,
+      "end": 54670,
+      "text": "dai.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C039-01",
+      "component": "C039",
+      "start": 54630,
+      "end": 56310,
+      "text": "Puoi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C039-02",
+      "component": "C039",
+      "start": 54630,
+      "end": 56310,
+      "text": "anche",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C039-03",
+      "component": "C039",
+      "start": 54630,
+      "end": 56310,
+      "text": "assegnar",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C039-04",
+      "component": "C039",
+      "start": 54630,
+      "end": 56310,
+      "text": "gli",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C040-01",
+      "component": "C040",
+      "start": 56270,
+      "end": 58230,
+      "text": "istruzioni",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C040-02",
+      "component": "C040",
+      "start": 56270,
+      "end": 58230,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C040-03",
+      "component": "C040",
+      "start": 56270,
+      "end": 58230,
+      "text": "competenze",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C040-04",
+      "component": "C040",
+      "start": 56270,
+      "end": 58230,
+      "text": "specifiche",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C041-01",
+      "component": "C041",
+      "start": 58190,
+      "end": 58970,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C041-02",
+      "component": "C041",
+      "start": 58190,
+      "end": 58970,
+      "text": "se",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C041-03",
+      "component": "C041",
+      "start": 58190,
+      "end": 58970,
+      "text": "devi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C041-04",
+      "component": "C041",
+      "start": 58190,
+      "end": 58970,
+      "text": "vedere",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C042-01",
+      "component": "C042",
+      "start": 58930,
+      "end": 60090,
+      "text": "il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C042-02",
+      "component": "C042",
+      "start": 58930,
+      "end": 60090,
+      "text": "lavoro",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C042-03",
+      "component": "C042",
+      "start": 58930,
+      "end": 60090,
+      "text": "tra",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C042-04",
+      "component": "C042",
+      "start": 58930,
+      "end": 60090,
+      "text": "agenti.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C043-01",
+      "component": "C043",
+      "start": 60330,
+      "end": 61510,
+      "text": "È",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C043-02",
+      "component": "C043",
+      "start": 60330,
+      "end": 61510,
+      "text": "utile",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C043-03",
+      "component": "C043",
+      "start": 60330,
+      "end": 61510,
+      "text": "quando",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C043-04",
+      "component": "C043",
+      "start": 60330,
+      "end": 61510,
+      "text": "un",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C044-01",
+      "component": "C044",
+      "start": 61470,
+      "end": 62930,
+      "text": "progetto",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C044-02",
+      "component": "C044",
+      "start": 61470,
+      "end": 62930,
+      "text": "ha",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C044-03",
+      "component": "C044",
+      "start": 61470,
+      "end": 62930,
+      "text": "fasi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C044-04",
+      "component": "C044",
+      "start": 61470,
+      "end": 62930,
+      "text": "diverse,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C045-01",
+      "component": "C045",
+      "start": 63190,
+      "end": 65190,
+      "text": "ad",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C045-02",
+      "component": "C045",
+      "start": 63190,
+      "end": 65190,
+      "text": "esempio",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C045-03",
+      "component": "C045",
+      "start": 63190,
+      "end": 65190,
+      "text": "ricerca,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C045-04",
+      "component": "C045",
+      "start": 63190,
+      "end": 65190,
+      "text": "scrittura,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C046-01",
+      "component": "C046",
+      "start": 65330,
+      "end": 66890,
+      "text": "grafica",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C046-02",
+      "component": "C046",
+      "start": 65330,
+      "end": 66890,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C046-03",
+      "component": "C046",
+      "start": 65330,
+      "end": 66890,
+      "text": "revisione.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C047-01",
+      "component": "C047",
+      "start": 67470,
+      "end": 68450,
+      "text": "Però",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C047-02",
+      "component": "C047",
+      "start": 67470,
+      "end": 68450,
+      "text": "attenzione,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C048-01",
+      "component": "C048",
+      "start": 68670,
+      "end": 69630,
+      "text": "può",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C048-02",
+      "component": "C048",
+      "start": 68670,
+      "end": 69630,
+      "text": "sbagliare,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C049-01",
+      "component": "C049",
+      "start": 69870,
+      "end": 71350,
+      "text": "consumare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C049-02",
+      "component": "C049",
+      "start": 69870,
+      "end": 71350,
+      "text": "rapidamente",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C049-03",
+      "component": "C049",
+      "start": 69870,
+      "end": 71350,
+      "text": "i",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C049-04",
+      "component": "C049",
+      "start": 69870,
+      "end": 71350,
+      "text": "limiti",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C050-01",
+      "component": "C050",
+      "start": 71310,
+      "end": 72250,
+      "text": "del",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C050-02",
+      "component": "C050",
+      "start": 71310,
+      "end": 72250,
+      "text": "tuo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C050-03",
+      "component": "C050",
+      "start": 71310,
+      "end": 72250,
+      "text": "piano",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C050-04",
+      "component": "C050",
+      "start": 71310,
+      "end": 72250,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C051-01",
+      "component": "C051",
+      "start": 72210,
+      "end": 74170,
+      "text": "produrre",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C051-02",
+      "component": "C051",
+      "start": 72210,
+      "end": 74170,
+      "text": "risultati",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C051-03",
+      "component": "C051",
+      "start": 72210,
+      "end": 74170,
+      "text": "da",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C051-04",
+      "component": "C051",
+      "start": 72210,
+      "end": 74170,
+      "text": "correggere.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C052-01",
+      "component": "C052",
+      "start": 74730,
+      "end": 76230,
+      "text": "I",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C052-02",
+      "component": "C052",
+      "start": 74730,
+      "end": 76230,
+      "text": "strumenti",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C052-03",
+      "component": "C052",
+      "start": 74730,
+      "end": 76230,
+      "text": "come",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C052-04",
+      "component": "C052",
+      "start": 74730,
+      "end": 76230,
+      "text": "Codex",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C053-01",
+      "component": "C053",
+      "start": 76190,
+      "end": 77530,
+      "text": "o",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C053-02",
+      "component": "C053",
+      "start": 76190,
+      "end": 77530,
+      "text": "altri",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C053-03",
+      "component": "C053",
+      "start": 76190,
+      "end": 77530,
+      "text": "agenti",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C053-04",
+      "component": "C053",
+      "start": 76190,
+      "end": 77530,
+      "text": "possono",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C054-01",
+      "component": "C054",
+      "start": 77490,
+      "end": 78850,
+      "text": "essere",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C054-02",
+      "component": "C054",
+      "start": 77490,
+      "end": 78850,
+      "text": "più",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C054-03",
+      "component": "C054",
+      "start": 77490,
+      "end": 78850,
+      "text": "adatti,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C054-04",
+      "component": "C054",
+      "start": 77490,
+      "end": 78850,
+      "text": "a",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C055-01",
+      "component": "C055",
+      "start": 78810,
+      "end": 80270,
+      "text": "seconda",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C055-02",
+      "component": "C055",
+      "start": 78810,
+      "end": 80270,
+      "text": "ovviamente",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C055-03",
+      "component": "C055",
+      "start": 78810,
+      "end": 80270,
+      "text": "del",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C055-04",
+      "component": "C055",
+      "start": 78810,
+      "end": 80270,
+      "text": "tipo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C056-01",
+      "component": "C056",
+      "start": 80230,
+      "end": 80770,
+      "text": "di",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C056-02",
+      "component": "C056",
+      "start": 80230,
+      "end": 80770,
+      "text": "lavoro.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C057-01",
+      "component": "C057",
+      "start": 80730,
+      "end": 82610,
+      "text": "Quindi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C057-02",
+      "component": "C057",
+      "start": 80730,
+      "end": 82610,
+      "text": "è",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C057-03",
+      "component": "C057",
+      "start": 80730,
+      "end": 82610,
+      "text": "il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C057-04",
+      "component": "C057",
+      "start": 80730,
+      "end": 82610,
+      "text": "migliore",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C058-01",
+      "component": "C058",
+      "start": 82570,
+      "end": 83870,
+      "text": "in",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C058-02",
+      "component": "C058",
+      "start": 82570,
+      "end": 83870,
+      "text": "assoluto?",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C059-01",
+      "component": "C059",
+      "start": 83890,
+      "end": 84730,
+      "text": "Non",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C059-02",
+      "component": "C059",
+      "start": 83890,
+      "end": 84730,
+      "text": "esiste",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C059-03",
+      "component": "C059",
+      "start": 83890,
+      "end": 84730,
+      "text": "in",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C059-04",
+      "component": "C059",
+      "start": 83890,
+      "end": 84730,
+      "text": "realtà",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C060-01",
+      "component": "C060",
+      "start": 84690,
+      "end": 86030,
+      "text": "una",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C060-02",
+      "component": "C060",
+      "start": 84690,
+      "end": 86030,
+      "text": "risposta",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C060-03",
+      "component": "C060",
+      "start": 84690,
+      "end": 86030,
+      "text": "valida",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C060-04",
+      "component": "C060",
+      "start": 84690,
+      "end": 86030,
+      "text": "per",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C061-01",
+      "component": "C061",
+      "start": 85990,
+      "end": 86550,
+      "text": "tutti.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C062-01",
+      "component": "C062",
+      "start": 86650,
+      "end": 87910,
+      "text": "Il",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C062-02",
+      "component": "C062",
+      "start": 86650,
+      "end": 87910,
+      "text": "punto",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C062-03",
+      "component": "C062",
+      "start": 86650,
+      "end": 87910,
+      "text": "è",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C062-04",
+      "component": "C062",
+      "start": 86650,
+      "end": 87910,
+      "text": "provarlo",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C063-01",
+      "component": "C063",
+      "start": 87870,
+      "end": 89050,
+      "text": "su",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C063-02",
+      "component": "C063",
+      "start": 87870,
+      "end": 89050,
+      "text": "un",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C063-03",
+      "component": "C063",
+      "start": 87870,
+      "end": 89050,
+      "text": "progetto",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C063-04",
+      "component": "C063",
+      "start": 87870,
+      "end": 89050,
+      "text": "reale,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C064-01",
+      "component": "C064",
+      "start": 89010,
+      "end": 90070,
+      "text": "confrontare",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C064-02",
+      "component": "C064",
+      "start": 89010,
+      "end": 90070,
+      "text": "tempo,",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C065-01",
+      "component": "C065",
+      "start": 90150,
+      "end": 91670,
+      "text": "costi",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C065-02",
+      "component": "C065",
+      "start": 90150,
+      "end": 91670,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C065-03",
+      "component": "C065",
+      "start": 90150,
+      "end": 91670,
+      "text": "qualità",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C065-04",
+      "component": "C065",
+      "start": 90150,
+      "end": 91670,
+      "text": "e",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C066-01",
+      "component": "C066",
+      "start": 91630,
+      "end": 92950,
+      "text": "vedere",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C066-02",
+      "component": "C066",
+      "start": 91630,
+      "end": 92950,
+      "text": "se",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C066-03",
+      "component": "C066",
+      "start": 91630,
+      "end": 92950,
+      "text": "funziona",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C066-04",
+      "component": "C066",
+      "start": 91630,
+      "end": 92950,
+      "text": "per",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    },
+    {
+      "id": "V-C067-01",
+      "component": "C067",
+      "start": 92910,
+      "end": 93270,
+      "text": "te.",
+      "note": "Sottotitolo: tutte le parole condividono il tempo del blocco."
+    }
+  ],
+  "audio": [
+    {
+      "id": "A01",
+      "start": 0,
+      "end": 95378,
+      "text": "Voce originale di William",
+      "note": "Copia voce.m4a; nessuna musica o effetto sonoro presente nel sorgente. Ascolto umano da effettuare."
+    }
+  ],
+  "transitions": [
+    {
+      "id": "T01",
+      "start": 10400,
+      "end": 10400,
+      "text": "S1 → S2: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    },
+    {
+      "id": "T02",
+      "start": 23300,
+      "end": 23300,
+      "text": "S2 → S3: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    },
+    {
+      "id": "T03",
+      "start": 37100,
+      "end": 37100,
+      "text": "S3 → S4: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    },
+    {
+      "id": "T04",
+      "start": 54700,
+      "end": 54700,
+      "text": "S4 → S5: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    },
+    {
+      "id": "T05",
+      "start": 67500,
+      "end": 67500,
+      "text": "S5 → S6: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    },
+    {
+      "id": "T06",
+      "start": 80800,
+      "end": 80800,
+      "text": "S6 → S7: taglio netto; nessuna dissolvenza tra scene nel sorgente."
+    }
+  ],
+  "issues": [
+    "C001 / C002: sovrapposizione di 40 ms.",
+    "C002 / C003: sovrapposizione di 40 ms.",
+    "C005 / C006: sovrapposizione di 40 ms.",
+    "C006 / C007: sovrapposizione di 40 ms.",
+    "C008 / C009: sovrapposizione di 40 ms.",
+    "C010 / C011: sovrapposizione di 40 ms.",
+    "C011 / C012: sovrapposizione di 40 ms.",
+    "C013 / C014: sovrapposizione di 40 ms.",
+    "C014 / C015: sovrapposizione di 40 ms.",
+    "C015 / C016: sovrapposizione di 40 ms.",
+    "C016 / C017: sovrapposizione di 40 ms.",
+    "C019 / C020: sovrapposizione di 40 ms.",
+    "C021 / C022: sovrapposizione di 40 ms.",
+    "C023 / C024: sovrapposizione di 40 ms.",
+    "C025 / C026: sovrapposizione di 40 ms.",
+    "C026 / C027: sovrapposizione di 40 ms.",
+    "C028 / C029: sovrapposizione di 40 ms.",
+    "C030 / C031: sovrapposizione di 40 ms.",
+    "C032 / C033: sovrapposizione di 40 ms.",
+    "C033 / C034: sovrapposizione di 40 ms.",
+    "C035 / C036: sovrapposizione di 40 ms.",
+    "C036 / C037: sovrapposizione di 40 ms.",
+    "C037 / C038: sovrapposizione di 40 ms.",
+    "C038 / C039: sovrapposizione di 40 ms.",
+    "C039 / C040: sovrapposizione di 40 ms.",
+    "C040 / C041: sovrapposizione di 40 ms.",
+    "C041 / C042: sovrapposizione di 40 ms.",
+    "C043 / C044: sovrapposizione di 40 ms.",
+    "C049 / C050: sovrapposizione di 40 ms.",
+    "C050 / C051: sovrapposizione di 40 ms.",
+    "C052 / C053: sovrapposizione di 40 ms.",
+    "C053 / C054: sovrapposizione di 40 ms.",
+    "C054 / C055: sovrapposizione di 40 ms.",
+    "C055 / C056: sovrapposizione di 40 ms.",
+    "C056 / C057: sovrapposizione di 40 ms.",
+    "C057 / C058: sovrapposizione di 40 ms.",
+    "C059 / C060: sovrapposizione di 40 ms.",
+    "C060 / C061: sovrapposizione di 40 ms.",
+    "C062 / C063: sovrapposizione di 40 ms.",
+    "C063 / C064: sovrapposizione di 40 ms.",
+    "C065 / C066: sovrapposizione di 40 ms.",
+    "C066 / C067: sovrapposizione di 40 ms.",
+    "C005: durata 460 ms, controllare leggibilità.",
+    "C067: durata 360 ms, controllare leggibilità.",
+    "P110: intervallo ASR nullo o invertito, riallineare.",
+    "P228: intervallo ASR nullo o invertito, riallineare."
+  ],
+  "sources": {
+    "videos\\claude-code-hyperframes\\index.html": "3d78a8666f807af52559b6803cde3da61363720ef8ab5bfe29ea8922bfb8ebe7",
+    "videos\\claude-code-hyperframes\\generate.py": "4f4c33ceddbc3566bc3c1668c249c0c029887c31dc73f9ef40170951e075422b",
+    "videos\\claude-code-hyperframes\\voce.m4a": "9cf14d740226c5966a56b091eb0c3b30f8bbb0448dceb38366c188fb7f9dec45",
+    "produzione\\claude-code-trascrizione.json": "e5627a26c4524372ab44432dc25f4c68708ccaff8ea10f69dd7e0c4cef4ff149",
+    "export\\claude-code-voce-william.mp4": "842f6cac034b7b91ecfdbc8c0aeb39bcbffd087db31e846774dbbf783064920d"
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it" data-composition-variables="[{&quot;id&quot;:&quot;ccTesto&quot;,&quot;type&quot;:&quot;string&quot;,&quot;label&quot;:&quot;Testo · contenuto&quot;,&quot;default&quot;:&quot;Titolo di esempio&quot;,&quot;maxLength&quot;:40},{&quot;id&quot;:&quot;ccFont&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Testo · font&quot;,&quot;default&quot;:&quot;Archivo Black&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Archivo Black&quot;,&quot;label&quot;:&quot;Archivo Black&quot;},{&quot;value&quot;:&quot;Inter&quot;,&quot;label&quot;:&quot;Inter&quot;},{&quot;value&quot;:&quot;Playfair Display&quot;,&quot;label&quot;:&quot;Playfair Display&quot;},{&quot;value&quot;:&quot;Space Mono&quot;,&quot;label&quot;:&quot;Space Mono&quot;},{&quot;value&quot;:&quot;EB Garamond&quot;,&quot;label&quot;:&quot;EB Garamond&quot;},{&quot;value&quot;:&quot;Oswald&quot;,&quot;label&quot;:&quot;Oswald&quot;},{&quot;value&quot;:&quot;Montserrat&quot;,&quot;label&quot;:&quot;Montserrat&quot;},{&quot;value&quot;:&quot;JetBrains Mono&quot;,&quot;label&quot;:&quot;JetBrains Mono&quot;}]},{&quot;id&quot;:&quot;ccDimensione&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Testo · dimensione (px)&quot;,&quot;default&quot;:38,&quot;min&quot;:16,&quot;max&quot;:120,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccColoreTesto&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Testo · colore&quot;,&quot;default&quot;:&quot;#FFFFFF&quot;},{&quot;id&quot;:&quot;ccColoreCasella&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Casella · riempimento&quot;,&quot;default&quot;:&quot;#E63946&quot;},{&quot;id&quot;:&quot;ccColoreBordo&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Casella · colore del bordo&quot;,&quot;default&quot;:&quot;#FFFFFF&quot;},{&quot;id&quot;:&quot;ccSpessore&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Casella · spessore del bordo (px, 0 = nessuno)&quot;,&quot;default&quot;:0,&quot;min&quot;:0,&quot;max&quot;:12,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccPadding&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Padding · generale (px)&quot;,&quot;default&quot;:26,&quot;min&quot;:0,&quot;max&quot;:120,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccPadX&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Padding · sinistra e destra (px, -1 = come il generale)&quot;,&quot;default&quot;:-1,&quot;min&quot;:-1,&quot;max&quot;:120,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccPadY&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Padding · sopra e sotto (px, -1 = come il generale)&quot;,&quot;default&quot;:-1,&quot;min&quot;:-1,&quot;max&quot;:120,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccRaggio&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Angoli · raggio (px)&quot;,&quot;default&quot;:28,&quot;min&quot;:0,&quot;max&quot;:120,&quot;step&quot;:1},{&quot;id&quot;:&quot;ccSA&quot;,&quot;type&quot;:&quot;boolean&quot;,&quot;label&quot;:&quot;Angoli · sopra a sinistra arrotondato&quot;,&quot;default&quot;:true},{&quot;id&quot;:&quot;ccSD&quot;,&quot;type&quot;:&quot;boolean&quot;,&quot;label&quot;:&quot;Angoli · sopra a destra arrotondato&quot;,&quot;default&quot;:false},{&quot;id&quot;:&quot;ccID&quot;,&quot;type&quot;:&quot;boolean&quot;,&quot;label&quot;:&quot;Angoli · in basso a destra arrotondato&quot;,&quot;default&quot;:true},{&quot;id&quot;:&quot;ccIS&quot;,&quot;type&quot;:&quot;boolean&quot;,&quot;label&quot;:&quot;Angoli · in basso a sinistra arrotondato&quot;,&quot;default&quot;:false},{&quot;id&quot;:&quot;ccForma&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Angoli · forma&quot;,&quot;default&quot;:&quot;uniforme&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;uniforme&quot;,&quot;label&quot;:&quot;Uniforme&quot;},{&quot;value&quot;:&quot;ellittica&quot;,&quot;label&quot;:&quot;Non uniforme (ellittica)&quot;}]},{&quot;id&quot;:&quot;ccDiscendenti&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Testo · offset per i caratteri che sporgono (px)&quot;,&quot;default&quot;:0,&quot;min&quot;:-20,&quot;max&quot;:20,&quot;step&quot;:1}]">
+<head>
+<meta charset="utf-8">
+<title>Preset · casella di testo adattiva (esempio minimo)</title>
+<style>
+  html, body { margin: 0; background: #0b0909; }
+  #root { position: relative; width: 540px; height: 960px; overflow: hidden; background: #14171f; }
+  #cx { position: absolute; overflow: visible; transform-origin: 0 50%; }
+  .f1 { font-family: "Archivo Black"; } .f2 { font-family: "Inter"; font-weight: 800; } .f3 { font-family: "Playfair Display"; font-weight: 700; }
+  .f4 { font-family: "Space Mono"; font-weight: 700; } .f5 { font-family: "EB Garamond"; font-weight: 700; } .f6 { font-family: "Oswald"; font-weight: 700; }
+  .f7 { font-family: "Montserrat"; font-weight: 800; } .f8 { font-family: "JetBrains Mono"; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="2.5" data-width="540" data-height="960" data-fps="100">
+  <div id="cx" class="clip" data-timeline-label="Casella di testo" data-start="0.2" data-duration="2.2" data-track-index="1"><span></span></div>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="module">
+  import {creaCasella} from './lib/casella.js';
+  const V = window.__hyperframes.getVariables();
+  const $ = id => document.getElementById(id);
+  const S = id => parseFloat($(id).dataset.start);
+  const casella = await creaCasella($('cx'), {
+    testo: V.ccTesto, font: V.ccFont, peso: 400, dimensione: V.ccDimensione, coloreTesto: V.ccColoreTesto, coloreCasella: V.ccColoreCasella,
+    coloreBordo: V.ccColoreBordo, spessoreBordo: V.ccSpessore, paddingTutti: V.ccPadding,
+    padding: {sinistra: V.ccPadX, destra: V.ccPadX, sopra: V.ccPadY, sotto: V.ccPadY}, raggio: V.ccRaggio,
+    angoli: {sa: V.ccSA, sd: V.ccSD, id: V.ccID, is: V.ccIS}, forma: V.ccForma, compensaDiscendenti: V.ccDiscendenti, x: 270, y: 480,
+  });
+  // La casella cresce dal lato sinistro e poi il testo compare: il testo si anima come blocco.
+  const tl = gsap.timeline({paused: true});
+  tl.fromTo($('cx'), {scaleX: 0}, {scaleX: 1, duration: 0.45, ease: 'expo.out'}, S('cx'));
+  tl.fromTo(casella.testo, {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, S('cx') + 0.25);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

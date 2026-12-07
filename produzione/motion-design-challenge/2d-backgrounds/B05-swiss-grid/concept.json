@@ -1,0 +1,64 @@
+{
+  "id": "B05",
+  "titolo": "Swiss Experimental Grid",
+  "motore": "HyperFrames, SVG + Inter / JetBrains Mono (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#f1efe9",
+    "nero": "#121212",
+    "rosso": "#e2231a",
+    "blu": "#1d4ed8",
+    "regole": "#cfcac0"
+  },
+  "composizione": "Griglia 12 × 8 con margine 72 px e gronda 16 px; blocchi in rosso, nero e blu solo su moduli interi; titolo «Raster» nella sua zona riservata; didascalie in mono con le misure vere della griglia.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.8,
+      "cosa": "le regole si tracciano, i blocchi crescono dal loro angolo (larghezza, poi altezza) con expo.out sfalsato"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.1,
+      "a": 3.3,
+      "cosa": "una fascia nera con testo attraversa la composizione; i blocchi si riallineano nell'impaginazione B (expo.inOut)"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.0,
+      "cosa": "scomposizione: ogni blocco si riduce a un modulo singolo, gira di 90°/180°/270° e si ricompone nell'impaginazione C; il titolo apre il tracking e sale nella fascia rossa"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "impaginazione C ferma; le didascalie riportano layout e tempo"
+    }
+  ],
+  "tecniche": [
+    "griglia modulare con coordinate reali",
+    "un solo controller di layout interpolato (null)",
+    "wipe di crescita per asse",
+    "transizione modulare blocco → modulo → blocco",
+    "fascia di testo in scorrimento",
+    "tracking animato",
+    "didascalie con dati veri (misure, tempo)"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.25,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 9,
+      "timing": 9,
+      "transizioni": 8,
+      "pulizia": 9
+    },
+    "nota": "Rigore svizzero, misure reali in didascalia, tre impaginazioni."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "C10",
+  "titolo": "BOOM!",
+  "combinazione": "Comic Pop Art × 3D Typography",
+  "motore": "HyperFrames + Three.js r187 (testo3d del kit, toon) (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "giallo": "#ffd60a",
+    "rosso": "#ff2e2e",
+    "blu": "#1f6bff",
+    "ciano": "#3fd6ff",
+    "magenta": "#ff3fa4",
+    "carta": "#fff6dc",
+    "nero": "#111111"
+  },
+  "composizione": "Vignetta a tutto quadro con cornice nera: raggi gialli e rossi con retino ciano, stella esplosiva crema al centro, «BOOM!» 3D davanti; «POW» e «ZAP» negli angoli opposti, punti esclamativi in orbita.",
+  "elementi": {
+    "principale": "«BOOM!» estrusa lettera per lettera, toon a 3 toni con contorno nero",
+    "secondari": [
+      "stella esplosiva 3D",
+      "«POW» 3D",
+      "«ZAP» 3D",
+      "sei punti esclamativi in orbita",
+      "raggi in rotazione",
+      "retino a punti",
+      "linee cinetiche",
+      "cornice della vignetta"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.9,
+      "cosa": "le lettere cadono una per una (0,13 s) con squash all'atterraggio, la stella esplode"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.9,
+      "a": 3.5,
+      "cosa": "POW e ZAP spuntano, i punti esclamativi entrano in orbita, le lettere oscillano e il gruppo gira"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 4.6,
+      "cosa": "lampo del retino e le lettere esplodono verso la camera ruotando, la stella si gonfia"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7,
+      "cosa": "le lettere tornano al loro posto con back.out e la parola si ricompone"
+    }
+  ],
+  "tecniche": [
+    "testo 3D per lettera con perno al centro",
+    "toon shading a 3 toni (gradientMap)",
+    "contorno inverted hull spinto lungo le normali",
+    "fondale a raggi, retino e linee cinetiche in shader",
+    "esplosione per lettera con direzione casuale seminata"
+  ],
+  "animazione_possibile": "ogni lettera è un perno separato (posizione, rotazione, scala); stella, parole secondarie, esclamativi e fondale sono livelli indipendenti",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "toon e contorno inverted hull funzionano; molto energico"
+  }
+}

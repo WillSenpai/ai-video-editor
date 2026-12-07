@@ -1,0 +1,769 @@
+{
+ "version": "1.0",
+ "joiner": "\n\n",
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Amazon ha appena creato la AI aperta più forte d'America. E invece di vendertela, te la regala: la puoi scaricare gratis, adesso, da internet. Si chiama Ergo, scrive codice da sola, e dentro ha 1.100 miliardi di numeri. Ma allora perché Amazon regala la sua AI più nuova, invece di fartela pagare? Il motivo sta in due parole che quasi nessuno ha capito: open weight.",
+   "function": "gancio",
+   "timing": {
+    "source": "estimated",
+    "start_ms": 0,
+    "end_ms": 18396,
+    "timing_note": "stima a 212 parole/min; da riallineare sulla voce montata"
+   },
+   "cues": [
+    {
+     "id": "s1-c1",
+     "kind": "delivery",
+     "target": "carattere",
+     "instruction": "amico informato che ti racconta una notizia appena uscita",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c2",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "attacco pieno dalla prima sillaba, ritmo svelto",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c3",
+     "kind": "emphasis",
+     "target": "più forte",
+     "instruction": "dare peso a «più forte»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      37,
+      46
+     ]
+    },
+    {
+     "id": "s1-c4",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "incredulo, sale su «regala»",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c5",
+     "kind": "emphasis",
+     "target": "regala",
+     "instruction": "dare peso a «regala»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ]
+    },
+    {
+     "id": "s1-c6",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "elenco staccato",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c7",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "informativo, rapido",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c8",
+     "kind": "emphasis",
+     "target": "1.100 miliardi",
+     "instruction": "dare peso a «1.100 miliardi»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      194,
+      208
+     ]
+    },
+    {
+     "id": "s1-c9",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "scandisci il numero",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c10",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "domanda vera, sospettosa",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c11",
+     "kind": "delivery",
+     "target": "carattere",
+     "instruction": "complice",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c12",
+     "kind": "emphasis",
+     "target": "pagare",
+     "instruction": "dare peso a «pagare»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      290,
+      296
+     ]
+    },
+    {
+     "id": "s1-c13",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "abbassa il volume, più vicino al microfono",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c14",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "rallenta, sillaba",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s1-c15",
+     "kind": "emphasis",
+     "target": "open weight",
+     "instruction": "dare peso a «open weight»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      355,
+      366
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Facci caso: un'AI, dentro, è fatta solo di numeri, imparati durante l'addestramento. Si chiamano pesi. Di solito un'azienda se li tiene chiusi nei suoi server, e tu ci parli da fuori, come a uno sportello. Qui invece te li danno: li scarichi, li modifichi, ci costruisci un prodotto e lo puoi pure vendere. Cioè, con le altre AI ti prestano la macchina. Qui ti regalano il motore.",
+   "function": "spiegazione open weight",
+   "timing": {
+    "source": "estimated",
+    "start_ms": 18396,
+    "end_ms": 37358,
+    "timing_note": "stima a 212 parole/min; da riallineare sulla voce montata"
+   },
+   "cues": [
+    {
+     "id": "s2-c1",
+     "kind": "delivery",
+     "target": "carattere",
+     "instruction": "spiegazione da bar, semplice",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c2",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "ritmo medio, sorriso nella voce",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c3",
+     "kind": "emphasis",
+     "target": "numeri",
+     "instruction": "dare peso a «numeri»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      43,
+      49
+     ]
+    },
+    {
+     "id": "s2-c4",
+     "kind": "emphasis",
+     "target": "pesi",
+     "instruction": "dare peso a «pesi»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      97,
+      101
+     ]
+    },
+    {
+     "id": "s2-c5",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "descrittivo, un po' ironico su «sportello»",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c6",
+     "kind": "emphasis",
+     "target": "sportello",
+     "instruction": "dare peso a «sportello»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      195,
+      204
+     ]
+    },
+    {
+     "id": "s2-c7",
+     "kind": "energy",
+     "target": "emozione",
+     "instruction": "stupore positivo",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c8",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "elenco che accelera",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c9",
+     "kind": "emphasis",
+     "target": "vendere",
+     "instruction": "dare peso a «vendere»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      298,
+      305
+     ]
+    },
+    {
+     "id": "s2-c10",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "rallenta, frase da ricordare",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c11",
+     "kind": "emphasis",
+     "target": "macchina",
+     "instruction": "dare peso a «macchina»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      344,
+      352
+     ]
+    },
+    {
+     "id": "s2-c12",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "stacco netto, energia su",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s2-c13",
+     "kind": "emphasis",
+     "target": "motore",
+     "instruction": "dare peso a «motore»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      373,
+      379
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "E perché proprio «d'America»? Perché la gara vera è con la Cina: le AI aperte più forti oggi sono cinesi. Tanto che nei grafici di Amazon stessa un'AI cinese, Kimi, su alcuni test batte ancora Ergo.",
+   "function": "gara con la Cina",
+   "timing": {
+    "source": "estimated",
+    "start_ms": 37358,
+    "end_ms": 47546,
+    "timing_note": "stima a 212 parole/min; da riallineare sulla voce montata"
+   },
+   "cues": [
+    {
+     "id": "s3-c1",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "retorico, sale su «d'America»",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s3-c2",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "risposta secca, più grave",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s3-c3",
+     "kind": "emphasis",
+     "target": "Cina",
+     "instruction": "dare peso a «Cina»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      59,
+      63
+     ]
+    },
+    {
+     "id": "s3-c4",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "ammiccante, «guarda caso»",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s3-c5",
+     "kind": "emphasis",
+     "target": "stessa",
+     "instruction": "dare peso a «stessa»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      138,
+      144
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "E ora arriviamo alla parte più furba. Quel motore pesa 626 gigabyte. Solo i file. Il tuo computer non riesce neanche ad accenderlo: servono server enormi. E chi affitta server di mestiere? Amazon. Infatti la stessa AI te la vende già accesa sul suo cloud: un dollaro ogni milione di token che le mandi, tre per ogni milione che ti risponde. Lo stesso giorno ha presentato anche un chip nuovo, il Trainium3SR, fatto apposta per far rispondere le AI più in fretta. E se la rivendi come servizio e fatturi più di 20 milioni di dollari, devi firmare un accordo con Amazon. Cioè: il motore è gratis, la benzina la vendono loro.",
+   "function": "il trucco: motore gratis, benzina loro",
+   "timing": {
+    "source": "estimated",
+    "start_ms": 47546,
+    "end_ms": 79244,
+    "timing_note": "stima a 212 parole/min; da riallineare sulla voce montata"
+   },
+   "cues": [
+    {
+     "id": "s4-c1",
+     "kind": "delivery",
+     "target": "carattere",
+     "instruction": "chi ha scoperto il trucco",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c2",
+     "kind": "energy",
+     "target": "emozione",
+     "instruction": "soddisfazione trattenuta",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c3",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "abbassa il tono, ritmo più lento",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c4",
+     "kind": "emphasis",
+     "target": "furba",
+     "instruction": "dare peso a «furba»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      31,
+      36
+     ]
+    },
+    {
+     "id": "s4-c5",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "colpo secco",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c6",
+     "kind": "emphasis",
+     "target": "626 gigabyte",
+     "instruction": "dare peso a «626 gigabyte»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      55,
+      67
+     ]
+    },
+    {
+     "id": "s4-c7",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "a parte, più piano",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c8",
+     "kind": "delivery",
+     "target": "vocalizzazione",
+     "instruction": "piccola risata dal naso, udibile",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c9",
+     "kind": "emphasis",
+     "target": "accenderlo",
+     "instruction": "dare peso a «accenderlo»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      120,
+      130
+     ]
+    },
+    {
+     "id": "s4-c10",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "domanda lenta, sospesa sull'ultima sillaba",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c11",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "risposta secca, una sola parola piena",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c12",
+     "kind": "emphasis",
+     "target": "Amazon",
+     "instruction": "dare peso a «Amazon»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ]
+    },
+    {
+     "id": "s4-c13",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "veloce e preciso, i numeri chiari",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c14",
+     "kind": "emphasis",
+     "target": "accesa",
+     "instruction": "dare peso a «accesa»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      234,
+      240
+     ]
+    },
+    {
+     "id": "s4-c15",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "informativo, aggiunta",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c16",
+     "kind": "emphasis",
+     "target": "fretta",
+     "instruction": "dare peso a «fretta»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      455,
+      461
+     ]
+    },
+    {
+     "id": "s4-c17",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "ironico, «e non finisce qui»",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c18",
+     "kind": "emphasis",
+     "target": "20 milioni",
+     "instruction": "dare peso a «20 milioni»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      510,
+      520
+     ]
+    },
+    {
+     "id": "s4-c19",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "rallenta, la frase chiave del video",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c20",
+     "kind": "energy",
+     "target": "emozione",
+     "instruction": "complicità",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c21",
+     "kind": "emphasis",
+     "target": "gratis",
+     "instruction": "dare peso a «gratis»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      587,
+      593
+     ]
+    },
+    {
+     "id": "s4-c22",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "mezzo tono più basso",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s4-c23",
+     "kind": "emphasis",
+     "target": "loro",
+     "instruction": "dare peso a «loro»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      617,
+      621
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Quindi la prossima volta che una big tech ti regala qualcosa, chiediti chi ti vende la benzina. Scrivi ERGO nei commenti e ti mando tutte le fonti.",
+   "function": "chiusura e commento",
+   "timing": {
+    "source": "estimated",
+    "start_ms": 79244,
+    "end_ms": 86885,
+    "timing_note": "stima a 212 parole/min; da riallineare sulla voce montata"
+   },
+   "cues": [
+    {
+     "id": "s5-c1",
+     "kind": "delivery",
+     "target": "carattere",
+     "instruction": "amico che ti mette in guardia",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s5-c2",
+     "kind": "intonation",
+     "target": "tono",
+     "instruction": "diretto, guardando in camera",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s5-c3",
+     "kind": "emphasis",
+     "target": "benzina",
+     "instruction": "dare peso a «benzina»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      87,
+      94
+     ]
+    },
+    {
+     "id": "s5-c4",
+     "kind": "pace",
+     "target": "consegna",
+     "instruction": "più leggero, sorriso, chiusura veloce",
+     "reason": "vedi interpretativo.md",
+     "technique_ids": [
+      "VOICE-PROSODY-001"
+     ]
+    },
+    {
+     "id": "s5-c5",
+     "kind": "emphasis",
+     "target": "ERGO",
+     "instruction": "dare peso a «ERGO»",
+     "reason": "parola che porta il fatto nuovo o la svolta",
+     "technique_ids": [
+      "VOICE-EMPH-001"
+     ],
+     "character_range": [
+      103,
+      107
+     ]
+    }
+   ]
+  }
+ ]
+}

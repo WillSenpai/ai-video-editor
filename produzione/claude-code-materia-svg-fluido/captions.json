@@ -1,0 +1,379 @@
+[
+  {
+    "startMs": 650,
+    "endMs": 3315,
+    "text": "È davvero la migliore IA?",
+    "scene": 0,
+    "lane": "lower-left",
+    "size": 38,
+    "color": "#f9eddf",
+    "words": [
+      "P003",
+      "P010"
+    ]
+  },
+  {
+    "startMs": 3590,
+    "endMs": 5250,
+    "text": "Dipende da cosa devi farci.",
+    "scene": 0,
+    "lane": "lower-left",
+    "size": 35,
+    "color": "#f9eddf",
+    "words": [
+      "P011",
+      "P014"
+    ]
+  },
+  {
+    "startMs": 5550,
+    "endMs": 8195,
+    "text": "Perché interessa a tante persone?",
+    "scene": 0,
+    "lane": "lower-left",
+    "size": 33,
+    "color": "#f9eddf",
+    "words": [
+      "P019",
+      "P026"
+    ]
+  },
+  {
+    "startMs": 9230,
+    "endMs": 12830,
+    "text": "In una chat ricevi una risposta.",
+    "scene": 1,
+    "lane": "upper-left",
+    "size": 33,
+    "color": "#ffdeba",
+    "words": [
+      "P027",
+      "P037"
+    ]
+  },
+  {
+    "startMs": 12830,
+    "endMs": 14495,
+    "text": "Poi il resto tocca a te.",
+    "scene": 1,
+    "lane": "upper-left",
+    "size": 35,
+    "color": "#ffdeba",
+    "words": [
+      "P038",
+      "P044"
+    ]
+  },
+  {
+    "startMs": 14850,
+    "endMs": 17830,
+    "text": "Con Claude Code puoi affidare un compito.",
+    "scene": 1,
+    "lane": "upper-left",
+    "size": 33,
+    "color": "#ffdeba",
+    "words": [
+      "P045",
+      "P052"
+    ]
+  },
+  {
+    "startMs": 17830,
+    "endMs": 21355,
+    "text": "L’agente lavora sui file del progetto.",
+    "scene": 1,
+    "lane": "upper-left",
+    "size": 31,
+    "color": "#ffdeba",
+    "words": [
+      "P053",
+      "P062"
+    ]
+  },
+  {
+    "startMs": 21890,
+    "endMs": 24875,
+    "text": "Per esempio: una pagina web.",
+    "scene": 2,
+    "lane": "lower-right",
+    "size": 38,
+    "color": "#deecff",
+    "words": [
+      "P064",
+      "P071"
+    ]
+  },
+  {
+    "startMs": 26430,
+    "endMs": 28790,
+    "text": "Modifica file ed esegue comandi.",
+    "scene": 2,
+    "lane": "lower-right",
+    "size": 31,
+    "color": "#deecff",
+    "words": [
+      "P076",
+      "P080"
+    ]
+  },
+  {
+    "startMs": 28790,
+    "endMs": 31375,
+    "text": "Controlla il risultato.",
+    "scene": 2,
+    "lane": "lower-right",
+    "size": 38,
+    "color": "#deecff",
+    "words": [
+      "P081",
+      "P085"
+    ]
+  },
+  {
+    "startMs": 31460,
+    "endMs": 34405,
+    "text": "Senza copiare il codice a mano.",
+    "scene": 2,
+    "lane": "lower-right",
+    "size": 31,
+    "color": "#deecff",
+    "words": [
+      "P086",
+      "P095"
+    ]
+  },
+  {
+    "startMs": 35120,
+    "endMs": 36780,
+    "text": "Non si ferma al codice.",
+    "scene": 3,
+    "lane": "upper-right",
+    "size": 38,
+    "color": "#efdcff",
+    "words": [
+      "P096",
+      "P102"
+    ]
+  },
+  {
+    "startMs": 37280,
+    "endMs": 39145,
+    "text": "Con gli strumenti giusti…",
+    "scene": 3,
+    "lane": "upper-right",
+    "size": 35,
+    "color": "#efdcff",
+    "words": [
+      "P104",
+      "P109"
+    ]
+  },
+  {
+    "startMs": 39400,
+    "endMs": 42260,
+    "text": "Puoi organizzare materiali e animazioni.",
+    "scene": 3,
+    "lane": "upper-right",
+    "size": 33,
+    "color": "#efdcff",
+    "words": [
+      "P110",
+      "P115"
+    ]
+  },
+  {
+    "startMs": 42260,
+    "endMs": 43920,
+    "text": "O lavorare a un video.",
+    "scene": 3,
+    "lane": "upper-right",
+    "size": 35,
+    "color": "#efdcff",
+    "words": [
+      "P116",
+      "P119"
+    ]
+  },
+  {
+    "startMs": 44195,
+    "endMs": 48320,
+    "text": "Dipende dagli strumenti e dai permessi.",
+    "scene": 3,
+    "lane": "upper-right",
+    "size": 33,
+    "color": "#efdcff",
+    "words": [
+      "P120",
+      "P133"
+    ]
+  },
+  {
+    "startMs": 48335,
+    "endMs": 52020,
+    "text": "Assegni istruzioni e competenze.",
+    "scene": 4,
+    "lane": "lower-left",
+    "size": 33,
+    "color": "#ffc79e",
+    "words": [
+      "P134",
+      "P141"
+    ]
+  },
+  {
+    "startMs": 52135,
+    "endMs": 53795,
+    "text": "Dividi il lavoro tra agenti.",
+    "scene": 4,
+    "lane": "lower-left",
+    "size": 35,
+    "color": "#ffc79e",
+    "words": [
+      "P143",
+      "P149"
+    ]
+  },
+  {
+    "startMs": 54035,
+    "endMs": 56580,
+    "text": "Utile nei progetti con più fasi.",
+    "scene": 4,
+    "lane": "lower-left",
+    "size": 33,
+    "color": "#ffc79e",
+    "words": [
+      "P150",
+      "P157"
+    ]
+  },
+  {
+    "startMs": 56895,
+    "endMs": 60540,
+    "text": "Ricerca, scrittura, grafica e revisione.",
+    "scene": 4,
+    "lane": "lower-left",
+    "size": 31,
+    "color": "#ffc79e",
+    "words": [
+      "P158",
+      "P164"
+    ]
+  },
+  {
+    "startMs": 60665,
+    "endMs": 62770,
+    "text": "Attenzione: può sbagliare.",
+    "scene": 5,
+    "lane": "upper-left",
+    "size": 38,
+    "color": "#f8d7e4",
+    "words": [
+      "P165",
+      "P168"
+    ]
+  },
+  {
+    "startMs": 63065,
+    "endMs": 65105,
+    "text": "Consuma i limiti del piano.",
+    "scene": 5,
+    "lane": "upper-left",
+    "size": 35,
+    "color": "#f8d7e4",
+    "words": [
+      "P169",
+      "P175"
+    ]
+  },
+  {
+    "startMs": 65105,
+    "endMs": 67310,
+    "text": "Può produrre risultati da correggere.",
+    "scene": 5,
+    "lane": "upper-left",
+    "size": 33,
+    "color": "#f8d7e4",
+    "words": [
+      "P176",
+      "P180"
+    ]
+  },
+  {
+    "startMs": 67925,
+    "endMs": 73925,
+    "text": "Altri agenti possono essere più adatti.",
+    "scene": 5,
+    "lane": "upper-left",
+    "size": 31,
+    "color": "#f8d7e4",
+    "words": [
+      "P181",
+      "P198"
+    ]
+  },
+  {
+    "startMs": 73925,
+    "endMs": 76790,
+    "text": "È il migliore in assoluto?",
+    "scene": 6,
+    "lane": "lower-right",
+    "size": 38,
+    "color": "#e2fbf4",
+    "words": [
+      "P199",
+      "P204"
+    ]
+  },
+  {
+    "startMs": 76800,
+    "endMs": 79405,
+    "text": "Non c’è una risposta valida per tutti.",
+    "scene": 6,
+    "lane": "lower-right",
+    "size": 31,
+    "color": "#e2fbf4",
+    "words": [
+      "P205",
+      "P213"
+    ]
+  },
+  {
+    "startMs": 79560,
+    "endMs": 81920,
+    "text": "Provalo su un progetto reale.",
+    "scene": 6,
+    "lane": "lower-right",
+    "size": 38,
+    "color": "#e2fbf4",
+    "words": [
+      "P214",
+      "P221"
+    ]
+  },
+  {
+    "startMs": 81920,
+    "endMs": 84540,
+    "text": "Confronta tempo, costi e qualità.",
+    "scene": 6,
+    "lane": "lower-right",
+    "size": 31,
+    "color": "#e2fbf4",
+    "words": [
+      "P222",
+      "P226"
+    ]
+  },
+  {
+    "startMs": 84540,
+    "endMs": 86200,
+    "text": "Verifica se funziona per te.",
+    "scene": 6,
+    "lane": "lower-right",
+    "size": 38,
+    "color": "#e2fbf4",
+    "words": [
+      "P227",
+      "P231"
+    ]
+  }
+]

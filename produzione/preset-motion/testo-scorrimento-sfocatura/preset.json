@@ -1,0 +1,202 @@
+{
+  "id": "testo-scorrimento-sfocatura",
+  "nome": "Scorrimento con sfocatura direzionale",
+  "versione": "1.0.0",
+  "data": "2026-11-19",
+  "motore": "HyperFrames",
+  "origine": {
+    "video": "4 After Effects Transitions You NEED",
+    "canale": "7 Minute AE Tutorials",
+    "url": "https://www.youtube.com/watch?v=zhLfhMCFsbM",
+    "tempi_del_video": "0:28-6:42",
+    "studiato_con": "skill eyes (claude-eyes)"
+  },
+  "descrizione": "Due blocchi (testo o schermate) scorrono uno dentro l'altro in 20 fotogrammi, con easy ease ad alta influenza e sfocatura solo nella direzione del moto. Quattro direzioni cambiando un solo parametro.",
+  "file": {
+    "modulo": "scorrimento.js",
+    "esempio": "esempio/index.html",
+    "anteprima": "anteprima/"
+  },
+  "impronta_modulo_sha256": "4631778cd83b4b3618927a9f1a8534a97e6201cdecbbe2b4a03ca889b73042ed",
+  "dipendenze": {
+    "nel_progetto": [
+      "lib/scorrimento.js",
+      "lib/gsap.min.js"
+    ],
+    "origine_delle_dipendenze": "produzione/claude-code-s1-hyperframes/lib/"
+  },
+  "clip": "div#a (inizio fino alla fine dello scorrimento) e div#b (inizio = inizio dello scorrimento); data-start di #b è l'istante della transizione",
+  "tempi": "durata dello scorrimento 20 fotogrammi a 30 fps = 0,667 s; esempio: da 1,0 a 1,667 s",
+  "parametri": [
+    {
+      "id": "sbTestoA",
+      "type": "string",
+      "label": "Blocco A · testo",
+      "default": "PRIMO TITOLO",
+      "maxLength": 40
+    },
+    {
+      "id": "sbTestoB",
+      "type": "string",
+      "label": "Blocco B · testo",
+      "default": "SECONDO TITOLO",
+      "maxLength": 40
+    },
+    {
+      "id": "sbFont",
+      "type": "enum",
+      "label": "Testo · font",
+      "default": "Archivo Black",
+      "options": [
+        {
+          "value": "Archivo Black",
+          "label": "Archivo Black"
+        },
+        {
+          "value": "Inter",
+          "label": "Inter"
+        },
+        {
+          "value": "Playfair Display",
+          "label": "Playfair Display"
+        },
+        {
+          "value": "Space Mono",
+          "label": "Space Mono"
+        },
+        {
+          "value": "EB Garamond",
+          "label": "EB Garamond"
+        },
+        {
+          "value": "Oswald",
+          "label": "Oswald"
+        },
+        {
+          "value": "Montserrat",
+          "label": "Montserrat"
+        },
+        {
+          "value": "JetBrains Mono",
+          "label": "JetBrains Mono"
+        }
+      ]
+    },
+    {
+      "id": "sbDimensione",
+      "type": "number",
+      "label": "Testo · dimensione (px)",
+      "default": 62,
+      "min": 20,
+      "max": 160,
+      "step": 1
+    },
+    {
+      "id": "sbColoreA",
+      "type": "color",
+      "label": "Blocco A · sfondo",
+      "default": "#1D3557"
+    },
+    {
+      "id": "sbColoreB",
+      "type": "color",
+      "label": "Blocco B · sfondo",
+      "default": "#E63946"
+    },
+    {
+      "id": "sbDirezione",
+      "type": "enum",
+      "label": "Scorrimento · direzione",
+      "default": "sinistra",
+      "options": [
+        {
+          "value": "sinistra",
+          "label": "Verso sinistra"
+        },
+        {
+          "value": "destra",
+          "label": "Verso destra"
+        },
+        {
+          "value": "giu",
+          "label": "Verso il basso"
+        },
+        {
+          "value": "su",
+          "label": "Verso l alto"
+        }
+      ]
+    },
+    {
+      "id": "sbDurata",
+      "type": "number",
+      "label": "Scorrimento · durata (s, 20 fotogrammi a 30 fps = 0,667)",
+      "default": 0.667,
+      "min": 0.2,
+      "max": 3,
+      "step": 0.01
+    },
+    {
+      "id": "sbInfluenza",
+      "type": "number",
+      "label": "Scorrimento · influenza dell easy ease (almeno 0,7)",
+      "default": 0.8,
+      "min": 0.33,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "sbSfocatura",
+      "type": "number",
+      "label": "Sfocatura · raggio (px, riferito a 1920 di larghezza; 0 = spenta)",
+      "default": 100,
+      "min": 0,
+      "max": 300,
+      "step": 5
+    }
+  ],
+  "mappa_dal_video": [
+    {
+      "after_effects": "Adjustment layer di 20 fotogrammi, tagliato con `Alt+[` / `Alt+]`",
+      "nel_preset": "durata predefinita 20/30 s = 0,667 s (`durata`)"
+    },
+    {
+      "after_effects": "Offset: 960 → 960 − 1920 (sinistra), +1920 (destra), 540 ± 1080 (giù/su)",
+      "nel_preset": "A scorre di una larghezza (o altezza) e B arriva adiacente; `direzione`"
+    },
+    {
+      "after_effects": "Fast Box Blur 0 → 100 → 0, dimensione Horizontal/Vertical",
+      "nel_preset": "SVG feGaussianBlur con deviazione su un solo asse; picco a metà; `sfocatura` (px riferiti a 1920 di larghezza)"
+    },
+    {
+      "after_effects": "Easy Ease (F9) con influenza simile in ingresso e in uscita, ≥ 70% (anche 100%)",
+      "nel_preset": "`influenza` = curva cubic-bezier(inf, 0, 1 − inf, 1)"
+    },
+    {
+      "after_effects": "Salvare come Animation Preset",
+      "nel_preset": "questo preset"
+    }
+  ],
+  "verifiche": {
+    "eseguite": [
+      "hyperframes check sull'esempio in progetto isolato: ok true, 0 errori (restano outside_safe_zone e line_unread dovuti al testo dell'esempio)",
+      "snapshot a 0,6 · 1,1 · 1,25 · 1,33 · 1,45 · 1,8 s con direzione «sinistra»: scorrimento adiacente, sfocatura orizzontale con picco a 1,33 s, blocco B a riposo a fine corsa"
+    ],
+    "non_eseguite": [
+      "fluidità e ritmo in riproduzione (i fotogrammi fissi non li mostrano)",
+      "render MP4 completo e tempo di render",
+      "uso del pannello Variabili nell'app con questo preset",
+      "rapporti d'aspetto diversi da 9:16",
+      "direzioni destra, su e giù (la logica è la stessa ma non le ho viste)"
+    ]
+  },
+  "limiti": [
+    "I due blocchi devono riempire il quadro ed essere `position:absolute`.",
+    "La sfocatura è un filtro SVG su elementi DOM: con elementi molto grandi o numerosi costa di più.",
+    "Il raggio del box blur di After Effects è convertito in deviazione standard (≈ 0,45 × raggio): l'aspetto è equivalente, non identico.",
+    "Il video lo usa tra due clip con un adjustment layer: qui l'effetto è sui due blocchi."
+  ],
+  "crediti": [
+    "Tecnica ispirata al tutorial indicato in «origine»: nessuna risorsa del video è stata copiata"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "A03",
+  "titolo": "Glass Refraction Universe",
+  "motore": "Blender 4.4 Cycles, profilo vetro (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "turchese": "#19d3c5",
+    "ambra": "#ffb23f",
+    "rosa": "#ff6fa8",
+    "blu": "#2f5bff",
+    "fondo": "#04070d"
+  },
+  "composizione": "Fuga bassa tra prismi verticali e sfere di vetro su un piano d'ardesia lucido; un fascio caldo entra da sinistra nella nebbia e colpisce il prisma centrale, che lo apre in uno spettro. Fondale curvo a gradiente turchese/blu che i vetri rifrangono.",
+  "livelli": [
+    "fondale curvo emissivo (turchese, blu, punto ambra)",
+    "piano d'ardesia lucido",
+    "prismi e sfere di vetro dispersivo",
+    "fascio volumetrico caldo",
+    "ventaglio spettrale di sei fasci",
+    "profondità di campo"
+  ],
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 1.5,
+      "cosa": "buio blu; il fascio si accende e illumina via via i vetri; la camera avanza bassa"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.5,
+      "a": 3.8,
+      "cosa": "carrello laterale tra i prismi (parallax), i prismi ruotano su sé stessi e le rifrazioni scorrono"
+    },
+    {
+      "nome": "hero",
+      "da": 3.8,
+      "a": 5.2,
+      "cosa": "il fascio attraversa il prisma centrale e il ventaglio spettrale si apre e spazza il piano mentre il prisma ruota"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7.0,
+      "cosa": "la camera si ferma sul prisma con lo spettro sul pavimento; le rotazioni rallentano fino a fermarsi"
+    }
+  ],
+  "tecniche": [
+    "dispersione con tre BSDF vetro (IOR 1,49/1,52/1,555 per canale)",
+    "caustiche MNEE dal fascio sui prismi",
+    "volume limitato per i raggi visibili",
+    "ventaglio spettrale con sei spot colorati guidati dalla rotazione del prisma",
+    "carrello con parallax e DOF"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.85,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 9,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 7,
+      "timing": 7,
+      "transizioni": 7,
+      "pulizia": 8
+    },
+    "nota": "Dispersione e spettro convincenti; il fondale è un po' fangoso, lo spettro è guidato a mano (dichiarato)."
+  }
+}

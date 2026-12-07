@@ -1,0 +1,27 @@
+Àmazon ha appéna creàto la AI apèrta più fòrte d'Amèrica.
+E invéce di vendértela, te la regàla: la puòi scaricàre gràtis, adèsso, da ìnternet.
+Si chiàma Èrgo, scrìve còdice da sóla, e déntro ha 1.100 miliàrdi di nùmeri.
+Ma allóra perché Àmazon regàla la sùa AI più nuòva, invéce di fàrtela pagàre?
+Il motìvo sta in dùe paròle che quàsi nessùno ha capìto: open weight.
+[PAUSA 0,5]
+Fàcci càso: un'AI, déntro, è fàtta sólo di nùmeri, imparàti durànte l'addestraménto, e quésti nùmeri si chiàmano pési.
+Di sòlito un'aziènda se li tiène chiùsi nei suòi sèrver, e tu ci pàrli da fuòri, cóme a ùno sportèllo.
+Qui invéce te li dànno: li scàrichi, li modìfichi, ci costruìsci un prodótto e lo puòi pùre véndere.
+Cioè, con le àltre AI ti prèstano la màcchina. Qui ti regàlano il motóre.
+E perché pròprio d'Amèrica? Perché la gàra véra è con la Cìna: le AI apèrte più fòrti òggi sóno cinési.
+Tànto che nei gràfici di Àmazon stéssa un'AI cinése, Kìmi, su alcùni test bàtte ancóra Èrgo.
+E óra arriviàmo àlla pàrte più fùrba.
+[PAUSA 0,8]
+Quel motóre pésa 626 gìgabyte. Sólo i file.
+Il tùo compùter non rièsce neanche ad accènderlo: sèrvono sèrver enórmi.
+E chi affìtta sèrver di mestière?
+[PAUSA 0,5]
+Àmazon.
+Infàtti la stéssa AI te la vénde già accésa sul sùo cloud: un dòllaro ógni milióne di tòken che le màndi, tre per ógni milióne che ti rispónde.
+Lo stésso giórno ha presentàto ànche un chip nuòvo, il Trainium3SR, fàtto appòsta per far rispóndere le AI più in frétta.
+E se la rivéndi cóme servìzio e fattùri più di 20 milióni di dòllari, dévi firmàre un accòrdo con Àmazon.
+Cioè: il motóre è gràtis,
+[PAUSA 0,4]
+la benzìna la véndono lóro.
+Quìndi la pròssima vòlta che ùna big tech ti regàla qualcòsa, chièditi chi ti vénde la benzìna.
+Scrìvi Èrgo nei comménti e ti màndo tùtte le fónti.

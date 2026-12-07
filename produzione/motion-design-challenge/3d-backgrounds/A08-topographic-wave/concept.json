@@ -1,0 +1,62 @@
+{
+  "id": "A08",
+  "titolo": "Topographic Wavefield",
+  "motore": "HyperFrames + Three.js r187 (isolinee nel fragment shader)",
+  "durata_s": 7,
+  "palette": {
+    "arancio": "#ff7a2f",
+    "viola": "#6b3cff",
+    "blu": "#2357ff",
+    "giallo": "#ffd23f",
+    "fondo": "#070818"
+  },
+  "composizione": "Carta topografica vista dall'alto che si inclina in un rilievo; tre strati di isolinee a densità diversa (16, 8, 4) che si separano in altezza; bordo sfumato circolare.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.6,
+      "cosa": "le isolinee si disegnano dal centro verso fuori, uno strato dopo l'altro; vista zenitale"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.6,
+      "a": 3.7,
+      "cosa": "increspature dai due epicentri, la camera si inclina e il rilievo si solleva; gli strati si separano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.7,
+      "a": 5.3,
+      "cosa": "un'onda lunga attraversa il campo e solleva le linee in una cresta gialla"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.3,
+      "a": 7,
+      "cosa": "il rilievo si abbassa, gli strati si richiudono con back.out, la camera risale a metà"
+    }
+  ],
+  "tecniche": [
+    "isolinee con fract + fwidth (antialias in spazio schermo)",
+    "curve maestre ogni cinque",
+    "rilievo fbm + onde radiali + onda viaggiante nel vertex shader",
+    "strati additivi a densità diverse",
+    "camera da zenitale a obliqua"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.15,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 9,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Isolinee eleganti; il rilievo 3D è meno evidente di quanto previsto."
+  }
+}

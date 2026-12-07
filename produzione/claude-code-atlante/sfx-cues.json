@@ -1,0 +1,77 @@
+{
+    "value":  [
+                  {
+                      "at":  3590,
+                      "sample":  "release",
+                      "gain":  -6,
+                      "duration":  0.38,
+                      "label":  "Smaterializzazione del marchio",
+                      "reason":  "Il soffio breve segue l\u0027apertura della maschera."
+                  },
+                  {
+                      "at":  20210,
+                      "sample":  "connect",
+                      "gain":  -8,
+                      "duration":  0.48,
+                      "label":  "Attivazione dei file",
+                      "reason":  "La connessione segnala che il comando ha raggiunto i file."
+                  },
+                  {
+                      "at":  30650,
+                      "sample":  "snap",
+                      "gain":  -7,
+                      "duration":  0.34,
+                      "label":  "Composizione della pagina",
+                      "reason":  "L\u0027attacco chiude l\u0027incastro dei moduli."
+                  },
+                  {
+                      "at":  41700,
+                      "sample":  "forward",
+                      "gain":  -8,
+                      "duration":  0.38,
+                      "label":  "Rifrazione della lente",
+                      "reason":  "Il passaggio sonoro sottolinea il cambio di direzione del raggio."
+                  },
+                  {
+                      "at":  59715,
+                      "sample":  "check",
+                      "gain":  -7,
+                      "duration":  0.36,
+                      "label":  "Revisione dei compiti",
+                      "reason":  "Il segnale chiude la sequenza dei ruoli."
+                  },
+                  {
+                      "at":  62065,
+                      "sample":  "error",
+                      "gain":  -9,
+                      "duration":  0.42,
+                      "label":  "Errore",
+                      "reason":  "Il suono di errore sottolinea la crepa illuminata dallo scanner."
+                  },
+                  {
+                      "at":  66545,
+                      "sample":  "redo",
+                      "gain":  -8,
+                      "duration":  0.4,
+                      "label":  "Correzione",
+                      "reason":  "Il suono di correzione accompagna la sostituzione del ponte sul banco."
+                  },
+                  {
+                      "at":  76800,
+                      "sample":  "wake",
+                      "gain":  -8,
+                      "duration":  0.43,
+                      "label":  "Tre criteri",
+                      "reason":  "La coda tonale accompagna la disposizione dei tre criteri."
+                  },
+                  {
+                      "at":  85160,
+                      "sample":  "sleep",
+                      "gain":  -7,
+                      "duration":  0.48,
+                      "label":  "Chiusura",
+                      "reason":  "Un accento discendente chiude il movimento."
+                  }
+              ],
+    "Count":  9
+}

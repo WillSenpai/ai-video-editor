@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code · revisione cinematografica</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151510;color:#f2e9d6;font:16px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:16px}h1,h2{font-family:Georgia,serif}h1{margin:.2rem 0}p{color:#d3c8b3}article{display:grid;grid-template-columns:minmax(220px,390px) minmax(0,1fr);gap:1.5rem}canvas{width:100%;display:block;aspect-ratio:9/16;border:1px solid #746448;background:#111}button,select{font:inherit;min-height:40px;background:#25231c;color:#fff;border:1px solid #8c7857;padding:.4rem .6rem}select{width:100%;margin-bottom:.7rem}label{display:block;margin-bottom:.25rem}input{width:100%;accent-color:#dfb36a}table{width:100%;border-collapse:collapse;font-size:.87rem}td,th{text-align:left;border-bottom:1px solid #625743;padding:.4rem}.words{overflow:auto;max-height:300px}tr[data-active]{background:#554023}output{font-variant-numeric:tabular-nums}.controls{display:flex;align-items:center;gap:.75rem;margin-top:.6rem}#why{min-height:3.5rem}@media(max-width:700px){article{grid-template-columns:1fr}canvas{max-width:420px;margin:auto}}
+</style>
+<main>
+<h1>Claude Code</h1><p>Anteprima cinematografica · 95,378 s · voce originale</p>
+<article><div>
+<canvas id="frame" width="540" height="960" aria-label="Anteprima verticale"></canvas>
+<div class="controls"><button id="play" disabled>Riproduci</button><output id="clock"></output></div>
+<label for="seek">Posizione</label><input id="seek" type="range" min="0" max="95378" value="0" step="1">
+<audio id="voice" preload="metadata" src="__AUDIO__"></audio>
+</div>
+<section>
+<h2>Storyboard</h2>
+<label for="scene">Scena</label><select id="scene"></select>
+<label for="element">Elemento</label><select id="element"></select>
+<button id="jump">Vai al timecode</button>
+<p id="why"></p>
+<h2>Trascrizione parola per parola</h2>
+<p>Tempi automatici da verificare all’ascolto. Montaggio ed esportazione soggetti alla revisione.</p>
+<div class="words"><table><thead><tr><th scope="col">Cue</th><th scope="col">Parola</th><th scope="col">Inizio</th><th scope="col">Fine</th></tr></thead><tbody id="words"></tbody></table></div>
+</section></article></main>
+<script>
+const scenes = __SCENES__;
+const segments = __SEGMENTS__;
+const words = segments.flatMap(segment => segment.words).map((word,index) => ({
+  id: index+1,
+  from: Math.round(word.start * 1000), to: Math.round(word.end * 1000),
+  text: word.word.trim().replace(/^Cloud$/i, 'Claude')
+}));
+const $ = id => document.getElementById(id);
+const canvas = $('frame'), ctx = canvas.getContext('2d'), voice = $('voice');
+const W = canvas.width, H = canvas.height;
+const gold = '#e4b36e', pale = '#f8ebd0', dim = '#8b7b63';
+const clamp = v => Math.min(1,Math.max(0,v));
+const ease = v => 1 - (1-clamp(v)) ** 3;
+const time = ms => new Date(ms).toISOString().slice(14,23);
+const beat = (ms, scene, n, length=550) => ease((ms-scene.elements[n][0])/length);
+function line(x,y,x2,y2,color=gold,width=2){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke()}
+function rect(x,y,w,h,color,outline=false){if(outline){ctx.strokeStyle=color;ctx.lineWidth=2;ctx.strokeRect(x,y,w,h)}else{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}}
+function text(str,x,y,size=34,color=pale,font='Georgia',align='left'){
+  ctx.font=`${size}px ${font}`;ctx.textAlign=align;ctx.fillStyle=color;ctx.fillText(str,x,y);
+}
+function glow(x,y,r,color,opacity){const g=ctx.createRadialGradient(x,y,1,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');ctx.save();ctx.globalAlpha=opacity;rectGradient(g);ctx.restore()}
+function rectGradient(g){ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+function title(str,y,amount,size=46,color=pale){ctx.save();ctx.globalAlpha*=amount;text(str,W/2,y+(1-amount)*25,size,color,'Georgia','center');ctx.restore()}
+const flecks = Array.from({length:340},(_,i)=>[(i*131.243)%W,(i*219.181)%H,(i*0.471)%1]);
+function base(ms,scene,index){
+  rect(0,0,W,H,'#12130f');
+  glow(110+(index%3)*165,370,520,['#70532b','#315856','#764439'][index%3],.65);
+  ctx.save();ctx.globalAlpha=.17;for(const [x,y,a] of flecks){ctx.fillStyle=a>.5?'#e5c7a8':'#000';ctx.fillRect(x,(y+ms*.003)%H,1.2,1.2)}ctx.restore();
+  rect(0,0,W,62,'#0b0b09');rect(0,H-128,W,128,'#0b0b09');
+  text(scene.name.toUpperCase(),33,39,15,'#dfc7a5','system-ui');text(String(index+1).padStart(2,'0')+' / 07',W-34,39,15,gold,'system-ui','right');
+  line(34,H-18,34+(W-68)*(ms/95378),H-18,gold,2);
+}
+function shot0(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), q=beat(ms,s,2), r=beat(ms,s,3);
+  ctx.save();ctx.translate(270,375);ctx.rotate(-.08+q*.08);ctx.globalAlpha=.15+q*.4;
+  for(let i=0;i<5;i++){ctx.beginPath();ctx.arc(0,0,64+i*21+q*22,0,Math.PI*2);ctx.strokeStyle=i===4?pale:gold;ctx.stroke()}
+  ctx.restore();
+  title('Claude',315,a*(1-r*.25),80);title('Code',402,b*(1-r*.25),104,gold);
+  title('È davvero il migliore?',525,q*(1-r*.78),40);
+  title('Dipende dal compito',614,r,44);
+}
+function shot1(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.globalAlpha=a;
+  rect(58,247,324,208,'#292b24');rect(58,247,324,208,dim,true);
+  for(let i=0;i<4;i++)line(82,305+i*24,250-i*26,305+i*24,dim,4);
+  line(382,350,382+80*b,350,pale,3);
+  ctx.restore();
+  if(c){const nodes=[[115,561],[270,670],[425,561]];
+    nodes.forEach(([x,y],i)=>{const p=clamp(c*3-i);line(220,456,220+(x-220)*p,456+(y-456)*p,gold,3);if(p>.78)rect(x-38,y-28,76,56,i===1?'#a77846':'#415250')});
+    title('Dentro il progetto',758,c,41);
+  }
+  if(d)glow(270,670,110,gold,d*.58);
+}
+function shot2(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.globalAlpha=.22+.78*a;
+  for(let i=0;i<3;i++){
+    const y=410+(i-1)*100*b*(1-d)+16*i;
+    ctx.save();ctx.translate(270,y);ctx.transform(1,.05,-.37,.8,0,0);
+    rect(-165,-96,330,192,['#584936','#897257','#d0ae79'][i]);rect(-165,-96,330,192,gold,true);
+    line(-140,-60,135,-60,'#2b291f',8);
+    for(let j=0;j<3;j++)rect(-137+j*92,-30,80,70,i===2?'#594b3b':'#302a24');
+    ctx.restore();
+  }
+  ctx.restore();glow(106+330*c,425,128,gold,c*(1-d)*.85);
+  title(d>.2?'La pagina prende forma':(c>.2?'Esegui i comandi':(b>.2?'Modifica i livelli':'Una pagina web')),680,1,39);
+}
+function shot3(ms,s){
+  const b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.translate(275,430);ctx.rotate(-.37+.24*b);
+  for(let i=-2;i<3;i++){
+    const x=i*144-((ms-s.from)*.016*c%144);
+    rect(x-66,-100,132,200,'#171810');rect(x-60,-71,120,142,['#304746','#573b32','#6f512f'][Math.abs(i)%3],false);
+    for(let j=0;j<4;j++){rect(x-57+j*30,-91,14,10,pale);rect(x-57+j*30,81,14,10,pale)}
+    ctx.beginPath();ctx.arc(x,-1,26+15*Math.sin(ms*.003+i),0,Math.PI*2);ctx.strokeStyle=pale;ctx.stroke();
+  }
+  ctx.restore();
+  if(d){ctx.globalAlpha=d;rect(69,257,402,343,gold,true);ctx.globalAlpha=1}
+  title(d>.15?'Strumenti e autorizzazioni':(c>.15?'Dagli strumenti al video':'Oltre il codice'),680,1,40);
+}
+function shot4(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ['Ricerca','Scrittura','Grafica','Revisione'].forEach((label,i)=>{
+    const y=342+i*97;
+    const p=[b,c,c,d][i], w=(178+i*37)*a+55*p;
+    line(74,y,74+w,y,dim,13);if(p>.01)line(74,y,74+w*p,y,gold,13);
+    text(label,74,y-19,27,p>.2?pale:dim,'system-ui');
+    if(i<3)line(74+w,y,74+w-27,y+97,'#786044',1);
+  });
+  title('Quattro contributi',236,a,49);
+}
+function shot5(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  const shift=(44+Math.sin(ms*.105)*6)*a*(1-c), y=323;
+  rect(93-shift,y,354,226,'#9e543f',true);rect(93+shift,y+shift*.6,354,226,gold,true);
+  ctx.save();ctx.globalAlpha=1-d*.9;line(156,412,375,412,dim,8);line(156,447,347,447,dim,8);ctx.restore();
+  if(d){rect(109,353,149,158,'#313d3b');rect(281,353,149,158,'#57463c');}
+  line(112,604,428,604,'#4c422e',7);line(112,604,428-210*b,604,gold,7);
+  title(d>.15?'Valuta le alternative':(c>.15?'Correggere il risultato':'Errore e limiti'),678,1,42);
+}
+function shot6(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  const fade=1-clamp((ms-93800)/1578);
+  ctx.save();ctx.globalAlpha=fade;
+  title('Il migliore in assoluto?',333,a*(1-b*.5),43);
+  ['Tempo','Costo','Qualità'].forEach((label,i)=>{
+    const x=101+i*169,p=clamp(c*2.3-i*.5);
+    glow(x,511,95,gold,p*.35);line(x,493,x,589,gold,p*3);text(label,x,639,27,p>.7?pale:dim,'Georgia','center')
+  });
+  title('Funziona per te?',749,d,46);
+  ctx.restore();
+}
+const shots=[shot0,shot1,shot2,shot3,shot4,shot5,shot6];
+function sceneAt(ms){return Math.max(0,scenes.findLastIndex(scene=>ms>=scene.from))}
+function captions(ms){
+  const index=words.findIndex(w=>w.from<=ms && w.to>=ms);
+  if(index<0)return;
+  const scene=scenes[sceneAt(ms)];
+  const local=words.filter(w=>w.from>=scene.from && w.from<scene.to);
+  const cursor=local.indexOf(words[index]);
+  if(cursor<0)return;
+  const sentence=local.slice(Math.floor(cursor/4)*4,Math.floor(cursor/4)*4+4);
+  ctx.font='26px system-ui';
+  const width=sentence.reduce((sum,w)=>sum+ctx.measureText(w.text).width,0)+10*(sentence.length-1);
+  const size=Math.min(26,26*(W-52)/width);
+  ctx.font=size+'px system-ui';
+  const chunks=sentence.map(w=>ctx.measureText(w.text).width);
+  let x=(W-chunks.reduce((sum,n)=>sum+n,0)-10*(sentence.length-1))/2;
+  sentence.forEach((w,i)=>{text(w.text,x,H-61,size,w===words[index]?gold:pale,'system-ui');x+=chunks[i]+10});
+}
+function show(ms){
+  const i=sceneAt(ms), scene=scenes[i];
+  base(ms,scene,i);shots[i](ms,scene);captions(ms);
+  const selected=i===Number($('scene').value);
+  if(selected){
+    const active=$('words').querySelector('[data-active]');
+    const word=words.find(w=>w.from<=ms&&w.to>=ms);
+    const item=word&&document.getElementById('w'+word.id);
+    if(active!==item){active?.removeAttribute('data-active');item?.setAttribute('data-active','');}
+  }
+  $('seek').value=ms;$('clock').textContent=time(ms)+' / 01:35.378';
+}
+const appendOption=(select,label,value)=>select.add(new Option(label,value));
+scenes.forEach((scene,i)=>appendOption($('scene'),time(scene.from)+' · '+scene.name,i));
+function updateReason(){const [ms,label,why]=scenes[Number($('scene').value)].elements[Number($('element').value)];const cue=words.find(word=>word.from===ms);$('why').textContent=time(ms)+(cue?' · W'+String(cue.id).padStart(3,'0')+' «'+cue.text+'»':'')+' · '+why;}
+function updateStoryboard(){
+  const scene=scenes[Number($('scene').value)];
+  $('element').replaceChildren();scene.elements.forEach(([ms,label],i)=>appendOption($('element'),label,i));updateReason();
+  const body=$('words');body.replaceChildren();
+  for(const w of words.filter(w=>w.from<scene.to&&w.to>scene.from)){
+    const row=body.insertRow();row.id='w'+w.id;
+    ['W'+String(w.id).padStart(3,'0'),w.text,time(w.from),time(w.to)].forEach(cell=>{row.insertCell().textContent=cell});
+  }
+}
+function seek(ms){voice.currentTime=ms/1000;show(ms);}
+function tick(){const ms=Math.min(95378,Math.round(voice.currentTime*1000));show(ms);if(!voice.paused)requestAnimationFrame(tick);}
+$('scene').onchange=()=>{updateStoryboard();seek(scenes[Number($('scene').value)].from)};
+$('element').onchange=updateReason;
+$('jump').onclick=()=>seek(scenes[Number($('scene').value)].elements[Number($('element').value)][0]);
+$('seek').oninput=()=>seek(Number($('seek').value));
+$('play').onclick=async()=>{if(!voice.paused){voice.pause();return;}if(Number($('seek').value)>=95370)seek(0);await voice.play();};
+voice.onloadedmetadata=()=>$('play').disabled=false;
+if(voice.readyState>=1)$('play').disabled=false;
+voice.onplay=()=>{$('play').textContent='Pausa';requestAnimationFrame(tick)};
+voice.onpause=()=>$('play').textContent='Riproduci';
+updateStoryboard();show(0);
+</script>

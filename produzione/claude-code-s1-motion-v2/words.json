@@ -1,0 +1,158 @@
+[
+  {
+    "id": "P001",
+    "text": "Claude",
+    "start": 120,
+    "end": 310
+  },
+  {
+    "id": "P002",
+    "text": "Code",
+    "start": 310,
+    "end": 650
+  },
+  {
+    "id": "P003",
+    "text": "è",
+    "start": 650,
+    "end": 830
+  },
+  {
+    "id": "P004",
+    "text": "davvero",
+    "start": 830,
+    "end": 1130
+  },
+  {
+    "id": "P005",
+    "text": "una",
+    "start": 1130,
+    "end": 1290
+  },
+  {
+    "id": "P006",
+    "text": "migliore",
+    "start": 1290,
+    "end": 1570
+  },
+  {
+    "id": "P007",
+    "text": "intelligenza",
+    "start": 1570,
+    "end": 2090
+  },
+  {
+    "id": "P008",
+    "text": "artificiale",
+    "start": 2090,
+    "end": 2730
+  },
+  {
+    "id": "P009",
+    "text": "del",
+    "start": 2730,
+    "end": 2870
+  },
+  {
+    "id": "P010",
+    "text": "momento,",
+    "start": 2870,
+    "end": 3190
+  },
+  {
+    "id": "P011",
+    "text": "dipende",
+    "start": 3590,
+    "end": 3970
+  },
+  {
+    "id": "P012",
+    "text": "cosa",
+    "start": 3970,
+    "end": 4170
+  },
+  {
+    "id": "P013",
+    "text": "devi",
+    "start": 4170,
+    "end": 4390
+  },
+  {
+    "id": "P014",
+    "text": "farci,",
+    "start": 4390,
+    "end": 4930
+  },
+  {
+    "id": "P015",
+    "text": "ma",
+    "start": 5130,
+    "end": 5270
+  },
+  {
+    "id": "P016",
+    "text": "c",
+    "start": 5270,
+    "end": 5370
+  },
+  {
+    "id": "P017",
+    "text": "'è",
+    "start": 5370,
+    "end": 5430
+  },
+  {
+    "id": "P018",
+    "text": "un",
+    "start": 5430,
+    "end": 5550
+  },
+  {
+    "id": "P019",
+    "text": "motivo",
+    "start": 5550,
+    "end": 5830
+  },
+  {
+    "id": "P020",
+    "text": "per",
+    "start": 5830,
+    "end": 6170
+  },
+  {
+    "id": "P021",
+    "text": "cui",
+    "start": 6170,
+    "end": 6290
+  },
+  {
+    "id": "P022",
+    "text": "tante",
+    "start": 6290,
+    "end": 6630
+  },
+  {
+    "id": "P023",
+    "text": "persone",
+    "start": 6630,
+    "end": 6990
+  },
+  {
+    "id": "P024",
+    "text": "lo",
+    "start": 6990,
+    "end": 7250
+  },
+  {
+    "id": "P025",
+    "text": "trovano",
+    "start": 7250,
+    "end": 7470
+  },
+  {
+    "id": "P026",
+    "text": "interessante.",
+    "start": 7470,
+    "end": 8070
+  }
+]

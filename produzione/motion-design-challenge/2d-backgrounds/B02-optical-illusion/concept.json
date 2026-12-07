@@ -1,0 +1,61 @@
+{
+  "id": "B02",
+  "titolo": "Optical Illusion",
+  "motore": "HyperFrames, shader GLSL su quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "bianco": "#f4f1ea",
+    "nero": "#0b0b0d",
+    "accento": "#ff3b1f"
+  },
+  "composizione": "Simmetria centrale assoluta in bianco e nero op-art; un solo accento vermiglio riservato all'hero.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "gli anelli concentrici si aprono dal centro fino a riempire il quadro"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.9,
+      "a": 3.3,
+      "cosa": "onde radiali che si propagano; settori a scacchi (XOR) che girano in versi opposti tra interno ed esterno"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 5.0,
+      "cosa": "wipe radiale: dal centro si apre un tunnel a spirale logaritmica che scorre all'infinito, con un braccio vermiglio"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "il tunnel si richiude, torna lo scacchiera-anelli che respira"
+    }
+  ],
+  "tecniche": [
+    "strisce con antialias fwidth",
+    "onda radiale (displacement di fase)",
+    "XOR anelli × settori (illusione di rotazione)",
+    "spirale logaritmica a bracci interi (senza cucitura atan)",
+    "wipe radiale tra campi",
+    "grana di stampa"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.95,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 7,
+      "originalita": 8,
+      "composizione": 9,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Op-art forte; strisce sottili ad alto contrasto molto dense (differenza mediana 40), da guardare a schermo intero."
+  }
+}

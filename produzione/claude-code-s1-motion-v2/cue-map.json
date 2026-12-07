@@ -1,0 +1,163 @@
+{
+    "scene":  "S1",
+    "version":  "motion-v2",
+    "durationMs":  9230,
+    "origin":  "Brief S1 e montaggio claude-code-materia-svg-particelle (timing.json e captions.json)",
+    "verification":  "Tempi stimati, da verificare all\u0027ascolto",
+    "cues":  {
+                 "claude":  {
+                                "id":  "S1-CLAUDE",
+                                "reference":  "Claude",
+                                "startMs":  120
+                            },
+                 "code":  {
+                              "id":  "S1-CODE",
+                              "reference":  "Code",
+                              "startMs":  310
+                          },
+                 "question":  {
+                                  "id":  "S1-QUESTION",
+                                  "reference":  "Concetto della prima domanda",
+                                  "startMs":  650,
+                                  "endMs":  3315,
+                                  "montageWordRange":  [
+                                                           "P003",
+                                                           "P010"
+                                                       ]
+                              },
+                 "answer":  {
+                                "id":  "S1-ANSWER",
+                                "reference":  "Dipende da cosa devi farci.",
+                                "startMs":  3590,
+                                "endMs":  5250,
+                                "montageWordRange":  [
+                                                         "P011",
+                                                         "P014"
+                                                     ]
+                            },
+                 "next":  {
+                              "id":  "S1-NEXT",
+                              "reference":  "Perché interessa a tante persone?",
+                              "startMs":  5550,
+                              "endMs":  8195,
+                              "montageWordRange":  [
+                                                       "P019",
+                                                       "P026"
+                                                   ]
+                          }
+             },
+    "events":  [
+                   {
+                       "element":  "s1-background",
+                       "cue":  "S1-CLAUDE",
+                       "startMs":  0,
+                       "endMs":  9230,
+                       "action":  "Fondo carbone di scena, anticipa la parola per continuità dal primo fotogramma."
+                   },
+                   {
+                       "element":  "s1-light",
+                       "cue":  "S1-CLAUDE",
+                       "startMs":  120,
+                       "endMs":  650,
+                       "action":  "Parallasse corta in controfase con l\u0027ingresso del logo."
+                   },
+                   {
+                       "element":  "s1-light",
+                       "cue":  "S1-QUESTION",
+                       "startMs":  650,
+                       "endMs":  3590,
+                       "action":  "Luce di rame si concentra mentre la camera si avvicina. Permane fino alla risposta."
+                   },
+                   {
+                       "element":  "s1-light",
+                       "cue":  "S1-ANSWER",
+                       "startMs":  3590,
+                       "endMs":  5550,
+                       "action":  "Luce perde intensità e migra verso la seconda domanda."
+                   },
+                   {
+                       "element":  "s1-light",
+                       "cue":  "S1-NEXT",
+                       "startMs":  5550,
+                       "endMs":  8290,
+                       "action":  "Ultimo spostamento tenue in direzione della dispersione, con coda fino allo spegnimento delle particelle."
+                   },
+                   {
+                       "element":  "s1-claude",
+                       "cue":  "S1-CLAUDE",
+                       "startMs":  120,
+                       "endMs":  350,
+                       "action":  "Ingresso del blocco Claude."
+                   },
+                   {
+                       "element":  "s1-code",
+                       "cue":  "S1-CODE",
+                       "startMs":  310,
+                       "endMs":  540,
+                       "action":  "Ingresso coordinato del blocco Code."
+                   },
+                   {
+                       "element":  "s1-title",
+                       "cue":  "S1-QUESTION",
+                       "startMs":  3115,
+                       "endMs":  3315,
+                       "action":  "Il nome resta visibile attraverso la domanda e si ritira con essa."
+                   },
+                   {
+                       "element":  "s1-logo",
+                       "cue":  "S1-CLAUDE",
+                       "startMs":  120,
+                       "endMs":  650,
+                       "action":  "Ingresso e assestamento dell\u0027estrusione."
+                   },
+                   {
+                       "element":  "s1-logo",
+                       "cue":  "S1-QUESTION",
+                       "startMs":  650,
+                       "endMs":  3590,
+                       "action":  "Avvicinamento lento; posa congelata dalla risposta per allineare mesh e punti."
+                   },
+                   {
+                       "element":  "s1-logo",
+                       "cue":  "S1-ANSWER",
+                       "startMs":  3590,
+                       "endMs":  4710,
+                       "action":  "Taglio progressivo della mesh con la stessa soglia da cui nascono le particelle."
+                   },
+                   {
+                       "element":  "s1-particles",
+                       "cue":  "S1-ANSWER",
+                       "startMs":  3590,
+                       "endMs":  8290,
+                       "action":  "Particelle dalla silhouette. La coda segue la seconda domanda e si spegne a 08.290."
+                   },
+                   {
+                       "element":  "s1-question",
+                       "cue":  "S1-QUESTION",
+                       "startMs":  650,
+                       "endMs":  3315,
+                       "action":  "Titolo editoriale È davvero la migliore IA?; riservare la zona caption al montaggio, senza doppione."
+                   },
+                   {
+                       "element":  "s1-next",
+                       "cue":  "S1-NEXT",
+                       "startMs":  5550,
+                       "endMs":  8195,
+                       "action":  "Domanda visibile Perché interessa a tante persone?; evitare il doppione anche qui."
+                   },
+                   {
+                       "element":  "s1-answer",
+                       "cue":  "S1-ANSWER",
+                       "startMs":  3590,
+                       "endMs":  5250,
+                       "action":  "Caption della risposta nella zona inferiore, ingresso 160ms pilotato dal frame."
+                   },
+                   {
+                       "element":  "s1-light",
+                       "cue":  "S1-NEXT",
+                       "startMs":  8195,
+                       "endMs":  9230,
+                       "action":  "Coda di luce fino al taglio originale verso S2; anticipazione della scena seguente senza altri testi."
+                   }
+               ]
+}

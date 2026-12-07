@@ -1,0 +1,64 @@
+{
+  "id": "B06",
+  "titolo": "Organic Fluid Shapes",
+  "motore": "HyperFrames, SVG con maschera gooey (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "corallo": "#ff6b5b",
+    "pesca": "#ffb36b",
+    "lilla": "#b48cff",
+    "teal": "#2ec4b6",
+    "rosa": "#ff7eb6",
+    "giallo": "#ffd66b",
+    "fondo": "#1a1433"
+  },
+  "composizione": "Masse liquide su notte viola; un solo campo di colore continuo (lineare che ruota + due radiali che vagano + luce) vive dentro la maschera, così le forme fuse hanno un unico gradiente; copia sfocata dietro per la profondità.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "i blob crescono con elastic.out sfalsato; quelli vicini sono già fusi"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.3,
+      "cosa": "deriva indipendente e morph continuo delle armoniche (2, 3, 5); le masse si toccano e si staccano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.3,
+      "a": 5.4,
+      "cosa": "confluenza in un'unica massa al centro con deformazione elastica, poi esplosione in nove gocce (expo.out)"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.4,
+      "a": 7,
+      "cosa": "le gocce si riaggregano in un arco equilibrato; il colore continua a scorrere"
+    }
+  ],
+  "tecniche": [
+    "contorno radiale ad armoniche animate (morph continuo)",
+    "gooey: feGaussianBlur + soglia alfa in feColorMatrix",
+    "maschera (track matte) su campo di gradienti animati",
+    "strato sfocato di profondità",
+    "grana animata con seme per fotogramma"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.7,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 7,
+      "fluidita": 8,
+      "originalita": 7,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Liquido credibile con campo di colore unico; la massa fusa al centro resta piccola."
+  }
+}

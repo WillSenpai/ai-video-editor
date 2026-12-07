@@ -1,0 +1,68 @@
+{
+  "id": "C03",
+  "titolo": "Error 404 Paradise",
+  "combinazione": "Vaporwave × Neo-Brutalism",
+  "motore": "HyperFrames, SVG con filtri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "rosa": "#ff9bd2",
+    "teal": "#53ecd5",
+    "lavanda": "#b69cff",
+    "giallo": "#fff275",
+    "viola": "#3a1f6e",
+    "nero": "#120f1a"
+  },
+  "composizione": "Tramonto vaporwave (sole a bande, pavimento a scacchi in prospettiva, palme) incorniciato da finestre di sistema brutaliste con bordo 6 px e ombra piena; la finestra della colonna a destra, il caricamento a sinistra.",
+  "elementi": {
+    "principale": "colonna dorica di marmo pastello nella finestra «colonna_dorica.obj»",
+    "secondari": [
+      "sole a bande che sale",
+      "pavimento a griglia che scorre verso la camera",
+      "due palme che ondeggiano",
+      "nove finestre d'errore",
+      "finestra di caricamento con percentuale",
+      "cursore",
+      "cielo a gradiente"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "il sole sale, la finestra della colonna cade con back.out, compare il caricamento"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.4,
+      "cosa": "le finestre d'errore compaiono una dopo l'altra (back.out), il caricamento si riempie, le scanalature scorrono (finta rotazione del cilindro)"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.0,
+      "cosa": "le finestre d'errore si allineano in cascata, poi collassano verso il centro mentre la finestra della colonna si espande quasi a tutto schermo"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "la colonna davanti al tramonto dentro la finestra grande; il cursore arriva e clicca la X"
+    }
+  ],
+  "tecniche": [
+    "marmo con feTurbulence colorato",
+    "volume cilindrico finto con gradiente e scanalature compresse ai bordi",
+    "pavimento prospettico procedurale",
+    "sole a bande in clipPath",
+    "finestre brutaliste con ombra piena",
+    "cascata e collasso sfalsati"
+  ],
+  "animazione_possibile": "ogni finestra è un gruppo separato (posizione, scala, ombra); sole, pavimento, palme, colonna e cursore sono livelli indipendenti",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "la cascata di finestre d'errore è leggibile e ironica; il busto è statico"
+  }
+}

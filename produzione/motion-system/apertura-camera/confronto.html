@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confronto motion | Claude Code</title>
+<style>
+body{font:18px system-ui;margin:0;background:#f5efe5;color:#211b17}
+main{max-width:62rem;margin:auto;padding:2rem 1rem}
+h1{font-family:Georgia,serif;margin:0 0 .5rem}
+.controls{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
+button,select{font:inherit;padding:.55rem .7rem}
+.columns{display:grid;grid-template-columns:minmax(0,20rem) 1fr;gap:1.5rem}
+.stage{position:relative;aspect-ratio:9/16;background:#161616;overflow:hidden}
+video,iframe{position:absolute;left:0;top:0;border:0}
+video{width:100%;height:100%}
+iframe{width:1080px;height:1920px;transform-origin:top left}
+input{width:100%}
+li{margin:.6rem 0}
+@media(max-width:640px){.columns{grid-template-columns:1fr}.stage{max-width:20rem}}
+</style>
+<main>
+<h1>Claude Code · confronto apertura</h1>
+<p>Confronto con la stessa voce, le stesse caption e gli stessi intervalli della prova motion.</p>
+<div class="controls">
+
+<label>Versione <select id="version"><option value="a">A · Pilot precedente</option><option value="b">B · Avvicinamento</option></select></label>
+<button id="play">Riproduci scena</button><button id="pause">Pausa</button>
+</div>
+<div class="columns">
+<div>
+<div class="stage" id="stage">
+<iframe id="baseline" title="Pilot precedente" src="../pilot/preview.html"></iframe>
+<iframe id="variant" hidden title="Variante motion" src="preview.html"></iframe>
+</div>
+<label>Posizione <output id="clock"></output><input id="seek" type="range" step=".001"></label>
+</div>
+<div>
+<h2 id="title"></h2>
+<p id="intent"></p>
+<ul id="marks"></ul>
+<p>Le caption restano quelle della composizione. I riferimenti temporali del parlato sono stime ASR.</p>
+<details><summary>Caption e tempi della scena</summary><ul id="captions"></ul></details><p id="status" role="status"></p>
+</div>
+</div>
+<audio id="voice" preload="metadata" src="voce.m4a"></audio>
+</main>
+<script src="../pilot/captions.js"></script><script> const find = id => document.getElementById(id);
+const baseline = find('baseline');
+const voice = find('voice');
+const variant = find('variant');
+
+const version = find('version');
+const seek = find('seek');
+const opening = {start:0,end:10.4,title:'Apertura · Un avvicinamento continuo',intent:'La camera si avvicina al titolo mentre emerge la domanda. Il movimento si ferma sulla risposta a 4,49 s, lasciandole il tempo di essere letta.',marks:[[.69,'Claude e avvicinamento'],[1.21,'Code'],[1.55,'È davvero'],[2.19,'il migliore?'],[4.49,'DIPENDE DAL COMPITO']]};
+let position = 0;
+const active = () => voice;
+const current = () => opening;
+function format(time) {
+  const ms = Math.round(time * 1000);
+  return String(Math.floor(ms / 60000)).padStart(2,'0') + ':' + String(Math.floor(ms / 1000) % 60).padStart(2,'0') + '.' + String(ms % 1000).padStart(3,'0');
+}
+function show(time) {
+  position = time;
+  seek.value = time;
+  find('clock').textContent = format(time);
+  (version.value === 'b' ? variant : baseline).contentWindow?.postMessage({ position: time }, '*');
+}
+function pause() { voice.pause(); }
+function go(time) {
+  pause();
+  active().currentTime = time;
+  show(time);
+}
+function selectScene() {
+  const item = current();
+  seek.min = item.start;
+  seek.max = item.end;
+  find('title').textContent = item.title;
+  find('intent').textContent = item.intent;
+  find('marks').replaceChildren(...item.marks.map(([time, label]) => {
+    const row = document.createElement('li');
+    const mark = document.createElement('button');
+    mark.textContent = format(time) + ' · ' + label;
+    mark.onclick = () => go(time);
+    row.append(mark);
+    return row;
+  }));
+  find('captions').replaceChildren(...window.PilotCaptions.filter(caption => caption.end > item.start && caption.start < item.end).map(caption => {
+    const row = document.createElement('li');
+    const mark = document.createElement('button');
+    mark.textContent = format(caption.start) + ' – ' + format(caption.end) + ' · ' + caption.text
+      .replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+    mark.onclick = () => go(Math.max(item.start, caption.start));
+    row.append(mark);
+    return row;
+  }));
+  go(item.start);
+}
+function tick() {
+  const media = active();
+  if (!media.paused) {
+    if (media.currentTime >= current().end) go(current().end);
+    else show(media.currentTime);
+  }
+  requestAnimationFrame(tick);
+}
+find('play').onclick = async () => {
+  const media = active();
+  media.currentTime = position >= current().end ? current().start : position;
+  try { await media.play(); find('status').textContent = ''; }
+  catch (error) { find('status').textContent = 'Riproduzione non disponibile: ' + error.message; }
+};
+find('pause').onclick = pause;
+version.onchange = () => {
+  pause();
+  baseline.hidden = version.value === 'b';
+  variant.hidden = version.value === 'a';
+  go(position);
+};
+variant.onload = () => show(position);
+baseline.onload = () => show(position);
+seek.oninput = () => go(Number(seek.value));
+new ResizeObserver(() => {
+  baseline.style.transform = variant.style.transform = 'scale(' + find('stage').clientWidth / 1080 + ')';
+}).observe(find('stage'));
+selectScene();
+tick();
+</script>
+</html>
+
+
+

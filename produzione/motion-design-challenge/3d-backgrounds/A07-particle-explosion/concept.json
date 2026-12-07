@@ -1,0 +1,64 @@
+{
+  "id": "A07",
+  "titolo": "Particle Explosion",
+  "motore": "HyperFrames + Three.js r187 (Points con vertex shader analitico, UnrealBloom)",
+  "durata_s": 7,
+  "palette": {
+    "oro": "#ffc24a",
+    "magenta": "#ff2fa0",
+    "blu": "#3b6bff",
+    "bianco": "#fff6ea",
+    "fondo": "#04050c"
+  },
+  "composizione": "Centro assoluto: tutto nasce e torna nel punto focale; la camera parte dentro l'esplosione e si allontana per abbracciare la forma. Polvere ferma lontana per la profondità.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 0.8,
+      "cosa": "lampo e onda d'urto, 60.000 particelle sparate in una corona schiacciata"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.8,
+      "a": 2.4,
+      "cosa": "nube che rallenta, turbolenza simplex, colori oro, magenta e blu"
+    },
+    {
+      "nome": "hero",
+      "da": 2.4,
+      "a": 5.2,
+      "cosa": "attrazione sfalsata: la polvere si condensa sugli spigoli e sui vertici di un icosaedro che gira, con due impulsi di luce"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7.0,
+      "cosa": "la forma si scioglie in una nebulosa di fumo che resta in scena"
+    }
+  ],
+  "tecniche": [
+    "particelle in forma chiusa nel vertex shader (deterministiche in qualsiasi ordine)",
+    "attrazione con ritardo per particella (overlapping)",
+    "scie con due copie fantasma a t - dt",
+    "profondità di campo per punto (dimensione e alfa)",
+    "bloom HDR",
+    "lampo e onda d'urto in spazio schermo"
+  ],
+  "nota": "Il piano prevedeva una simulazione a passo fisso con cache; la forma chiusa dà lo stesso risultato visivo, è esattamente deterministica e non ha bisogno di cache.",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.15,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 9,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Esplosione, icosaedro di polvere e nebulosa finale; colori un po' rosati nell'hero."
+  }
+}

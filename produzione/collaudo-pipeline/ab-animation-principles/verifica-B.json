@@ -1,0 +1,17 @@
+{
+  "revision": "ab-B-animation-principles",
+  "scene_count": 1,
+  "event_count": 6,
+  "text_blocks": 3,
+  "text_blocks_with_box": 3,
+  "cue_sources": {
+    "estimated": 5
+  },
+  "errors": [],
+  "warnings": [],
+  "manual": [
+    "Riprodurre con audio per verificare sincronismo, ritmo e fluidit\u00e0.",
+    "Controllare fotogrammi effettivi su schermo piccolo, contrasto e collisioni.",
+    "Valutare se il movimento chiarisce il contenuto e migliora la variante di riferimento."
+  ]
+}

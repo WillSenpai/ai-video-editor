@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ascolto A/B · DeepFilterNet</title>
+<style>
+body{margin:0;background:#f5f2ea;color:#202520;font:1rem system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:1rem}
+section{border-top:1px solid #a5aaa3;padding-block:1rem}
+audio{display:block;width:100%;margin:.4rem 0 1rem}
+</style>
+<main>
+<h1>Ascolto A/B della voce</h1>
+<p>Stesso estratto di 12 secondi, a volume comparabile. Ascolta attacchi, consonanti e pause.</p>
+<section>
+<h2>Registrazione di partenza</h2>
+<label for="clean-a">A · Voce di riferimento</label>
+<audio id="clean-a" controls preload="none" src="../audio-pipeline/runs/voice-ac9d6b1e17d34b3a91c1cef6e8c227ee/comparison-reference.wav"></audio>
+<label for="clean-b">B · Voce trattata</label>
+<audio id="clean-b" controls preload="none" src="../audio-pipeline/runs/voice-ac9d6b1e17d34b3a91c1cef6e8c227ee/treated.wav"></audio>
+</section>
+<section>
+<h2>Stessa registrazione con rumore rosa aggiunto</h2>
+<label for="noise-a">A · Voce con rumore</label>
+<audio id="noise-a" controls preload="none" src="../audio-pipeline/runs/voice-e4dd964bd5eb4f83abd3ee4f49835886/comparison-reference.wav"></audio>
+<label for="noise-b">B · Voce trattata</label>
+<audio id="noise-b" controls preload="none" src="../audio-pipeline/runs/voice-e4dd964bd5eb4f83abd3ee4f49835886/treated.wav"></audio>
+</section>
+<script>
+const players = [...document.querySelectorAll('audio')];
+for (const player of players) {
+  player.addEventListener('play', () => {
+    const previous = players.find(other => other !== player && !other.paused);
+    if (previous && previous.closest('section') === player.closest('section') && player.readyState >= 1) {
+      player.currentTime = previous.currentTime;
+    }
+    for (const other of players) if (other !== player) other.pause();
+  });
+}
+</script>
+</main>
+</html>

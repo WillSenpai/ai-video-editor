@@ -1,0 +1,60 @@
+# Caption del reel Ergo: una riga = una caption (frase intera, ≤ ~44 caratteri); * = parola chiave.
+Amazon ha appena creato
+la AI aperta più *forte d'America
+e invece di vendertela, te la *regala.
+La puoi scaricare *gratis,
+adesso, da internet.
+Si chiama *Ergo, scrive codice da sola
+e dentro ha *1.100 miliardi di numeri.
+Ma allora perché Amazon regala
+la sua AI più nuova
+invece di fartela *pagare?
+Il motivo sta in due parole
+che quasi nessuno ha capito:
+*open *weight.
+Facci caso: una AI, dentro,
+è fatta solo di *numeri,
+imparati durante l'addestramento,
+e questi numeri si chiamano *pesi.
+Di solito un'azienda se li tiene
+chiusi nei suoi server
+e tu ci parli da fuori, come a uno *sportello.
+Qui invece te li *danno:
+li scarichi, li modifichi,
+ci costruisci un prodotto
+e lo puoi pure *vendere.
+Cioè, con le altre AI
+ti prestano la *macchina.
+Qui ti regalano il *motore.
+E perché proprio d'America?
+Perché la gara vera è con la *Cina:
+le AI aperte più forti oggi sono cinesi,
+tanto che nei grafici di Amazon stessa
+una AI cinese, *Kimi,
+su alcuni test batte ancora Ergo.
+E ora arriviamo alla parte più *furba.
+Quel motore pesa *626 gigabyte.
+Solo i file.
+Il tuo computer non riesce
+neanche ad *accenderlo:
+servono server *enormi.
+E chi affitta server di mestiere?
+*Amazon.
+Infatti la stessa AI te la vende
+già *accesa sul suo cloud:
+un *dollaro ogni milione di token che le mandi,
+*tre per ogni milione che ti risponde.
+Lo stesso giorno ha presentato
+anche un chip nuovo, il *Trainium *3SR,
+fatto apposta per far rispondere
+le AI più in *fretta.
+E se la rivendi come servizio
+e fatturi più di *20 milioni di dollari,
+devi firmare un accordo con Amazon.
+Cioè: il motore è *gratis,
+la benzina la vendono *loro.
+Quindi la prossima volta
+che una big tech ti regala qualcosa,
+chiediti chi ti vende la *benzina.
+Scrivi *ERGO nei commenti
+e ti mando tutte le fonti.

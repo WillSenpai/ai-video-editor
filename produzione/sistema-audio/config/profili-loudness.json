@@ -1,0 +1,36 @@
+{
+  "_nota": "Profili di partenza da verificare sul file esportato. Non sono valori universali: le piattaforme cambiano normalizzazione e i numeri da soli non approvano un mix.",
+  "preview": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -1.0,
+    "lra": 11,
+    "tolleranzaLu": 1.0
+  },
+  "youtube_longform": {
+    "integratedLufs": -14,
+    "truePeakDbtp": -1.0,
+    "lra": 11,
+    "tolleranzaLu": 1.0,
+    "stato": "approvato da William per le prove (2026-11-23)"
+  },
+  "shorts_tiktok_reels": {
+    "integratedLufs": -14,
+    "truePeakDbtp": -1.0,
+    "lra": 9,
+    "tolleranzaLu": 1.0,
+    "stato": "approvato da William per le prove (2026-11-23)"
+  },
+  "standard": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -1.0,
+    "lra": 11,
+    "tolleranzaLu": 1.0
+  },
+  "anteprima_solo_sfx": {
+    "integratedLufs": -20,
+    "truePeakDbtp": -1.0,
+    "lra": 20,
+    "tolleranzaLu": 1.0,
+    "stato": "per anteprime senza voce né musica: la loudness integrata di soli effetti radi non è confrontabile con un mix parlato"
+  }
+}

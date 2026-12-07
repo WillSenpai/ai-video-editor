@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it" data-composition-variables="[{&quot;id&quot;:&quot;focale&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;Camera · preset (focale in mm)&quot;,&quot;default&quot;:&quot;35&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;15&quot;,&quot;label&quot;:&quot;15 mm&quot;},{&quot;value&quot;:&quot;20&quot;,&quot;label&quot;:&quot;20 mm&quot;},{&quot;value&quot;:&quot;24&quot;,&quot;label&quot;:&quot;24 mm&quot;},{&quot;value&quot;:&quot;28&quot;,&quot;label&quot;:&quot;28 mm&quot;},{&quot;value&quot;:&quot;35&quot;,&quot;label&quot;:&quot;35 mm&quot;},{&quot;value&quot;:&quot;50&quot;,&quot;label&quot;:&quot;50 mm&quot;},{&quot;value&quot;:&quot;80&quot;,&quot;label&quot;:&quot;80 mm&quot;},{&quot;value&quot;:&quot;135&quot;,&quot;label&quot;:&quot;135 mm&quot;},{&quot;value&quot;:&quot;200&quot;,&quot;label&quot;:&quot;200 mm&quot;}]},{&quot;id&quot;:&quot;influenza&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Movimenti · influenza dell easy ease (stessa velocità per tutti)&quot;,&quot;default&quot;:0.8,&quot;min&quot;:0.33,&quot;max&quot;:1,&quot;step&quot;:0.01},{&quot;id&quot;:&quot;otturatore&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Sfocatura di movimento · angolo dell otturatore (0 = spenta)&quot;,&quot;default&quot;:180,&quot;min&quot;:0,&quot;max&quot;:360,&quot;step&quot;:5},{&quot;id&quot;:&quot;campioni&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;Sfocatura di movimento · campioni per fotogramma&quot;,&quot;default&quot;:12,&quot;min&quot;:2,&quot;max&quot;:32,&quot;step&quot;:1}]">
+<head>
+<meta charset="utf-8">
+<title>Montaggio 3D · esempio con camera virtuale e catena di null</title>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js"}}</script>
+<style>
+  html, body { margin: 0; background: #0b0909; }
+  #root { position: relative; width: 540px; height: 960px; overflow: hidden; background: #0e0e10; }
+  #cam { position: absolute; left: 0; top: 0; width: 540px; height: 960px; }
+  .mov { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3.6" data-width="540" data-height="960" data-fps="100">
+  <canvas id="cam" class="clip" data-timeline-label="Scena 3D" width="540" height="960" data-start="0" data-duration="3.6" data-track-index="1"></canvas>
+  <!-- Un clip per movimento = un null. data-start e data-duration sono i keyframe; data-pos / data-rot / data-scale i valori finali, relativi al padre. -->
+  <div id="mov1" class="clip mov" data-timeline-label="Movimento 1 · orbita" data-start="0.3" data-duration="0.9" data-track-index="2" data-rot="0 90 0"></div>
+  <div id="mov2" class="clip mov" data-timeline-label="Movimento 2 · avvicinamento" data-start="1" data-duration="0.9" data-track-index="3" data-pos="0 1.2 -5"></div>
+  <div id="mov3" class="clip mov" data-timeline-label="Movimento 3 · inclinazione" data-start="1.7" data-duration="0.9" data-track-index="4" data-rot="25 0 0"></div>
+  <div id="mov4" class="clip mov" data-timeline-label="Movimento 4 · allontanamento" data-start="2.4" data-duration="1" data-track-index="5" data-pos="0 0 6"></div>
+</div>
+<script src="lib/gsap.min.js"></script>
+<script type="module">
+  import * as T from 'three';
+  import {CameraRig, cameraDaPreset, faceCamera, creaMotionBlur} from './lib/camera3d.js';
+
+  const V = window.__hyperframes.getVariables();
+  const $ = id => document.getElementById(id);
+  const S = el => parseFloat(el.dataset.start), D = el => parseFloat(el.dataset.duration);
+  const vec = (s, def) => s ? s.trim().split(/\s+/).map(Number) : def;
+  const raw = hex => new T.Color().setStyle(hex, T.LinearSRGBColorSpace);        // valori sRGB invariati
+
+  const canvas = $('cam');
+  const renderer = new T.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true});
+  renderer.setSize(540, 960, false);
+  renderer.outputColorSpace = T.LinearSRGBColorSpace;
+  const scene = new T.Scene(); scene.background = raw('#0e0e10');
+
+  // Quattro livelli numerati in cerchio attorno al centro (come nel video, 14:48), a profondità diverse.
+  const tex = (n, bg, fg) => {
+    const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+    g.fillStyle = bg; g.beginPath(); g.arc(128, 128, 120, 0, Math.PI * 2); g.fill();
+    g.fillStyle = fg; g.font = '700 150px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), 128, 138);
+    return new T.CanvasTexture(c);
+  };
+  const disc = (n, bg, fg, x, z) => {
+    const m = new T.Mesh(new T.PlaneGeometry(2, 2), new T.MeshBasicMaterial({map: tex(n, bg, fg), transparent: true}));
+    m.position.set(x, 0, z); scene.add(m); return m;
+  };
+  const d1 = disc(1, '#ffffff', '#000000', -2.8, 2.8), d1b = disc(5, '#ffb15a', '#000000', -2.8, 2.8);
+  const d2 = disc(2, '#ffffff', '#000000', 2.8, 2.8), d3 = disc(3, '#ffffff', '#000000', 2.8, -2.8), d4 = disc(4, '#ffffff', '#000000', -2.8, -2.8);
+  const livelli = [d1, d1b, d2, d3, d4];
+
+  // Camera dal preset scelto, a distanza fissa dal centro; il null orbitale è il primo della catena.
+  const camera = cameraDaPreset(Number(V.focale), 540, 960);
+  camera.position.set(0, 0, 11);
+  const rig = new CameraRig(scene, camera, {influenza: V.influenza});
+  for (const el of document.querySelectorAll('.mov')) {
+    rig.aggiungi({nome: el.id, inizio: S(el), fine: S(el) + D(el), posizione: vec(el.dataset.pos, [0, 0, 0]), rotazione: vec(el.dataset.rot, [0, 0, 0]), scala: Number(el.dataset.scale || 1)});
+  }
+
+  // Cambio di livello nel punto di massima velocità del secondo movimento: «1» diventa «5» senza che si noti.
+  const taglio = rig.picco(1);
+  const aggiorna = t => {
+    rig.valuta(t);
+    d1.visible = t < taglio; d1b.visible = t >= taglio;
+    faceCamera(livelli, camera);                                      // orientamento automatico verso la camera
+    scene.updateMatrixWorld(true);
+  };
+  const blur = creaMotionBlur(renderer, scene, camera, {fps: 100, otturatore: V.otturatore, campioni: Math.round(V.campioni)});
+  const disegna = t => {
+    if (V.otturatore > 0) blur.render(t, aggiorna);
+    else { aggiorna(t); renderer.render(scene, camera); }
+  };
+  window.addEventListener('hf-seek', e => disegna(e.detail.time));
+  disegna(0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = gsap.timeline({paused: true});
+</script>
+</body>
+</html>

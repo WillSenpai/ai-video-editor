@@ -1,0 +1,249 @@
+{
+  "id": "testo-casella-adattiva",
+  "nome": "Casella di testo adattiva",
+  "versione": "1.0.0",
+  "data": "2026-11-19",
+  "motore": "HyperFrames",
+  "origine": {
+    "video": "5 Motion Graphic Tricks You'll Use Every Day!",
+    "canale": "7 Minute AE Tutorials",
+    "url": "https://www.youtube.com/watch?v=ZGfJ3DmZec4",
+    "tempi_del_video": "7:24-10:40",
+    "studiato_con": "skill eyes (claude-eyes)"
+  },
+  "descrizione": "Una casella che misura il testo e si adatta, con padding generale e per lato, angoli arrotondati attivabili uno per uno e forma uniforme o ellittica. Se il testo cambia la casella lo segue.",
+  "file": {
+    "modulo": "casella.js",
+    "esempio": "esempio/index.html",
+    "anteprima": "anteprima/"
+  },
+  "impronta_modulo_sha256": "7bbc325a4f25103cbb72a8ff4445cad1753d80433fea4041bbb559366de0c51d",
+  "dipendenze": {
+    "nel_progetto": [
+      "lib/casella.js",
+      "lib/gsap.min.js"
+    ],
+    "origine_delle_dipendenze": "produzione/claude-code-s1-hyperframes/lib/"
+  },
+  "clip": "div#cx (position:absolute) con un figlio per il testo; data-start = comparsa",
+  "tempi": "casella cresce in 0,45 s da sinistra, poi il testo compare in 0,3 s (esempio)",
+  "parametri": [
+    {
+      "id": "ccTesto",
+      "type": "string",
+      "label": "Testo · contenuto",
+      "default": "Titolo di esempio",
+      "maxLength": 40
+    },
+    {
+      "id": "ccFont",
+      "type": "enum",
+      "label": "Testo · font",
+      "default": "Archivo Black",
+      "options": [
+        {
+          "value": "Archivo Black",
+          "label": "Archivo Black"
+        },
+        {
+          "value": "Inter",
+          "label": "Inter"
+        },
+        {
+          "value": "Playfair Display",
+          "label": "Playfair Display"
+        },
+        {
+          "value": "Space Mono",
+          "label": "Space Mono"
+        },
+        {
+          "value": "EB Garamond",
+          "label": "EB Garamond"
+        },
+        {
+          "value": "Oswald",
+          "label": "Oswald"
+        },
+        {
+          "value": "Montserrat",
+          "label": "Montserrat"
+        },
+        {
+          "value": "JetBrains Mono",
+          "label": "JetBrains Mono"
+        }
+      ]
+    },
+    {
+      "id": "ccDimensione",
+      "type": "number",
+      "label": "Testo · dimensione (px)",
+      "default": 38,
+      "min": 16,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "ccColoreTesto",
+      "type": "color",
+      "label": "Testo · colore",
+      "default": "#FFFFFF"
+    },
+    {
+      "id": "ccColoreCasella",
+      "type": "color",
+      "label": "Casella · riempimento",
+      "default": "#E63946"
+    },
+    {
+      "id": "ccColoreBordo",
+      "type": "color",
+      "label": "Casella · colore del bordo",
+      "default": "#FFFFFF"
+    },
+    {
+      "id": "ccSpessore",
+      "type": "number",
+      "label": "Casella · spessore del bordo (px, 0 = nessuno)",
+      "default": 0,
+      "min": 0,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "ccPadding",
+      "type": "number",
+      "label": "Padding · generale (px)",
+      "default": 26,
+      "min": 0,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "ccPadX",
+      "type": "number",
+      "label": "Padding · sinistra e destra (px, -1 = come il generale)",
+      "default": -1,
+      "min": -1,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "ccPadY",
+      "type": "number",
+      "label": "Padding · sopra e sotto (px, -1 = come il generale)",
+      "default": -1,
+      "min": -1,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "ccRaggio",
+      "type": "number",
+      "label": "Angoli · raggio (px)",
+      "default": 28,
+      "min": 0,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "ccSA",
+      "type": "boolean",
+      "label": "Angoli · sopra a sinistra arrotondato",
+      "default": true
+    },
+    {
+      "id": "ccSD",
+      "type": "boolean",
+      "label": "Angoli · sopra a destra arrotondato",
+      "default": false
+    },
+    {
+      "id": "ccID",
+      "type": "boolean",
+      "label": "Angoli · in basso a destra arrotondato",
+      "default": true
+    },
+    {
+      "id": "ccIS",
+      "type": "boolean",
+      "label": "Angoli · in basso a sinistra arrotondato",
+      "default": false
+    },
+    {
+      "id": "ccForma",
+      "type": "enum",
+      "label": "Angoli · forma",
+      "default": "uniforme",
+      "options": [
+        {
+          "value": "uniforme",
+          "label": "Uniforme"
+        },
+        {
+          "value": "ellittica",
+          "label": "Non uniforme (ellittica)"
+        }
+      ]
+    },
+    {
+      "id": "ccDiscendenti",
+      "type": "number",
+      "label": "Testo · offset per i caratteri che sporgono (px)",
+      "default": 0,
+      "min": -20,
+      "max": 20,
+      "step": 1
+    }
+  ],
+  "mappa_dal_video": [
+    {
+      "after_effects": "2D Text Box Shape (preset di After Effects)",
+      "nel_preset": "`creaCasella(el, opzioni)`: l'elemento diventa la casella, il testo è il suo figlio"
+    },
+    {
+      "after_effects": "Padding: overall e left/right/up/down",
+      "nel_preset": "`paddingTutti` e `padding: {sinistra, destra, sopra, sotto}` (−1 = come il generale)"
+    },
+    {
+      "after_effects": "Round Corners + enable per corner",
+      "nel_preset": "`raggio` e `angoli: {sa, sd, id, is}`"
+    },
+    {
+      "after_effects": "Shape sotto Round Corners: uniform roundness",
+      "nel_preset": "`forma: 'uniforme' | 'ellittica'"
+    },
+    {
+      "after_effects": "Offset per caratteri che sporgono",
+      "nel_preset": "`compensaDiscendenti` (px)"
+    },
+    {
+      "after_effects": "Si può disattivare lo stroke; colore da Shape Layer",
+      "nel_preset": "`spessoreBordo`, `coloreBordo`, `coloreCasella`"
+    }
+  ],
+  "verifiche": {
+    "eseguite": [
+      "hyperframes check sull'esempio in progetto isolato: ok true, 0 errori (restano outside_safe_zone e first_frame_empty dovuti all'esempio)",
+      "snapshot a 0,1 · 0,45 · 0,9 · 1,5 s: casella che si adatta alla larghezza del testo, angoli sopra-sinistra e in basso-destra arrotondati, crescita da sinistra"
+    ],
+    "non_eseguite": [
+      "fluidità e ritmo in riproduzione (i fotogrammi fissi non li mostrano)",
+      "render MP4 completo e tempo di render",
+      "uso del pannello Variabili nell'app con questo preset",
+      "rapporti d'aspetto diversi da 9:16",
+      "forma ellittica e angoli diversi dai predefiniti",
+      "bordo (spessore maggiore di 0)"
+    ]
+  },
+  "limiti": [
+    "Una sola riga di testo.",
+    "Il video avverte che con gli animatori di testo la casella non segue ogni carattere: qui il testo si anima come blocco.",
+    "La misura è presa dopo il caricamento del font: la funzione è asincrona; richiamare `aggiorna(testo)` se il testo cambia.",
+    "Non è stato provato con testi su più righe né con font diversi da Archivo Black."
+  ],
+  "crediti": [
+    "Tecnica ispirata al tutorial indicato in «origine»: nessuna risorsa del video è stata copiata"
+  ]
+}

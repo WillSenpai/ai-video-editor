@@ -1,0 +1,45 @@
+{
+ "projectId": "ore-libere-v3",
+ "durationSeconds": 69.344,
+ "profile": "shorts_tiktok_reels",
+ "voice": {
+  "assetId": "voice-voce-ore-libere-trattata-v4-e41cda82",
+  "startSeconds": 1.5,
+  "process": {
+   "compressor": false
+  }
+ },
+ "music": [
+  {
+   "assetId": "music-valzer-circo-creepy-ore-libere-0f040a0e",
+   "startSeconds": 0,
+   "endSeconds": 69.344,
+   "gainDb": -6,
+   "fadeInSeconds": 0.3,
+   "fadeOutSeconds": 3.0,
+   "carveDb": 5
+  }
+ ],
+ "ducking": {
+  "mode": "envelope",
+  "windows": [
+   [
+    1.45,
+    44.44
+   ],
+   [
+    44.97,
+    58.21
+   ],
+   [
+    58.75,
+    65.74
+   ]
+  ],
+  "reductionDb": 12,
+  "attackSeconds": 0.12,
+  "holdSeconds": 0.15,
+  "releaseSeconds": 0.45
+ },
+ "sfx": []
+}

@@ -1,0 +1,15 @@
+{
+  "compositions/components/aurora-drift.html": "bf700650e032fc4f81ece1b88ab0bfb92f042f4ae40a4be02509b6e50be34c23",
+  "compositions/components/blur-in.html": "d93d9598c3b00699d9289df3dc19138c1f023fc01c25f4ab6f6e679b09cdb563",
+  "compositions/components/caption-clip-wipe.html": "5675efd493c78d3a50a744ae4eb4b2b60fff97c231a5b756f8991581fbe569c8",
+  "compositions/components/caption-editorial-emphasis.html": "6144571b6c73dbdec282284fe2277d3c958e15cddaf362295ba9cca02e705d1c",
+  "compositions/components/caption-highlight.html": "95e9b174d7f72af405e7d78d3ea7315e400d73dcede708b7743453d2660fc5c6",
+  "compositions/components/caption-pill-karaoke.html": "cdbbc72af7fbac440c0bf5750cf9e3d4ded20f26588b00ac79399342ca60b3e3",
+  "compositions/components/cursor-zoom-follow.html": "827327986216100b6c20c0e136dfcafa177fa247eab851514c705ef61a9afafe",
+  "compositions/components/grain-field.html": "2e2e06e1164a413d5625ffb4de2d4aa0e2bfc3175c8c342be735d28b884e451f",
+  "compositions/components/grain-overlay.html": "97a0da8f26feca9574abcf08b8186cef10ea4819b2aeabc30547ae16ed9ae80d",
+  "compositions/lib/shaders.iife.js": "6ad60b5fe00c6f092ddc9ccc6138743d89401e2886d550b275fc8ce0d0345f2d",
+  "compositions/lib/shaders.THIRD-PARTY-LICENSES.txt": "ace6fbd142afaa20894b285ab6d4e20f164f6ec8557978d23db36197f1bc067c",
+  "compositions/mesh-gradient.html": "da0dee21b885a921cde44792a26539635fe15042f35e09ef0556c04532bee7b3",
+  "compositions/mk-background.html": "4a6ebd8ad9c04b4c0f54865ab51be06a81ec78c6145b0b5068777025860aee31"
+}

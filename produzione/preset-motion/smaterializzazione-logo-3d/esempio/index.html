@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it" data-composition-variables="[{&quot;id&quot;:&quot;cRame&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;01 Palette · rame (logo e accenti)&quot;,&quot;default&quot;:&quot;#D97757&quot;},{&quot;id&quot;:&quot;dLogoIn&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Logo · dissolvenza d ingresso, durata (s)&quot;,&quot;default&quot;:0.15,&quot;min&quot;:0,&quot;max&quot;:2,&quot;step&quot;:0.01},{&quot;id&quot;:&quot;eLogoIn&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;11 Logo · dissolvenza d ingresso, easing&quot;,&quot;default&quot;:&quot;none&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;power3.out&quot;,&quot;label&quot;:&quot;Decelera (power3 out)&quot;},{&quot;value&quot;:&quot;expo.out&quot;,&quot;label&quot;:&quot;Decelera forte (expo out)&quot;},{&quot;value&quot;:&quot;back.out(1.4)&quot;,&quot;label&quot;:&quot;Rimbalzo (back out)&quot;},{&quot;value&quot;:&quot;circ.out&quot;,&quot;label&quot;:&quot;Circolare (circ out)&quot;},{&quot;value&quot;:&quot;sine.inOut&quot;,&quot;label&quot;:&quot;Dolce (sine in-out)&quot;},{&quot;value&quot;:&quot;power2.inOut&quot;,&quot;label&quot;:&quot;Bilanciata (power2 in-out)&quot;},{&quot;value&quot;:&quot;power4.inOut&quot;,&quot;label&quot;:&quot;Decisa (power4 in-out)&quot;},{&quot;value&quot;:&quot;power2.in&quot;,&quot;label&quot;:&quot;Accelera (power2 in)&quot;},{&quot;value&quot;:&quot;power3.in&quot;,&quot;label&quot;:&quot;Accelera forte (power3 in)&quot;},{&quot;value&quot;:&quot;expo.in&quot;,&quot;label&quot;:&quot;Accelera molto (expo in)&quot;},{&quot;value&quot;:&quot;back.in(1.4)&quot;,&quot;label&quot;:&quot;Rincula (back in)&quot;},{&quot;value&quot;:&quot;none&quot;,&quot;label&quot;:&quot;Lineare&quot;}]},{&quot;id&quot;:&quot;pDiss&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Logo · smaterializzazione del solido, durata (s)&quot;,&quot;default&quot;:0.85,&quot;min&quot;:0.3,&quot;max&quot;:4,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;pVita&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Particelle · vita dopo il distacco (s)&quot;,&quot;default&quot;:0.7,&quot;min&quot;:0.2,&quot;max&quot;:4,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;pIntens&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Particelle · luminosita&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;pScie&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Particelle · lunghezza delle scie&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:4,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;pVento&quot;,&quot;type&quot;:&quot;number&quot;,&quot;label&quot;:&quot;11 Particelle · vento e turbolenza&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.05},{&quot;id&quot;:&quot;pQualita&quot;,&quot;type&quot;:&quot;enum&quot;,&quot;label&quot;:&quot;11 Particelle · quantita (Bassa 47k, Media 140k, Alta 280k)&quot;,&quot;default&quot;:&quot;Media&quot;,&quot;options&quot;:[{&quot;value&quot;:&quot;Bassa&quot;,&quot;label&quot;:&quot;Bassa&quot;},{&quot;value&quot;:&quot;Media&quot;,&quot;label&quot;:&quot;Media&quot;},{&quot;value&quot;:&quot;Alta&quot;,&quot;label&quot;:&quot;Alta&quot;}]}]">
+<head>
+<meta charset="utf-8">
+<title>Preset · smaterializzazione logo 3D (esempio minimo)</title>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js","three/addons/":"./lib/three/addons/"}}</script>
+<style>
+  html, body { margin: 0; background: #0b0909; }
+  #root { position: relative; width: 540px; height: 960px; overflow: hidden; background: #161313; }
+  #logo { position: absolute; left: 0; top: 0; width: 540px; height: 674px; z-index: 20; -webkit-mask-image: linear-gradient(#000 91%, transparent); }
+  .cue { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; }
+</style>
+</head>
+<body>
+<!-- Sagoma del logo: l'unico elemento da sostituire. Vedi README del preset per i vincoli (viewBox 24×24, centro 12 / 12.5). -->
+<svg id="brand" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="display:none"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#D97757" fill-rule="evenodd"></path></svg>
+
+<div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="540" data-height="960" data-fps="100">
+  <!-- 1. Il clip del preset. L'inizio del clip e l'inizio della dissolvenza d'ingresso. Durata consigliata: fine della smaterializzazione. -->
+  <canvas id="logo" class="clip" data-timeline-label="Logo 3D e particelle" width="540" height="674" data-start="0" data-duration="5.1" data-track-index="1"></canvas>
+  <!-- 2. I due cue da cui il preset ricava le sue fasi. Spostarli nella timeline sposta spinta in avanti e smaterializzazione.
+          In una produzione vera sono i clip delle parole (id w-e e w-dipende): qui sono segnaposto invisibili. -->
+  <div id="w-e" class="clip cue" data-timeline-label="Cue · spinta in avanti" data-start="0.65" data-duration="2.9" data-track-index="2"></div>
+  <div id="w-dipende" class="clip cue" data-timeline-label="Cue · inizio smaterializzazione" data-start="3.59" data-duration="1.5" data-track-index="3"></div>
+</div>
+
+<script src="lib/gsap.min.js"></script>
+<script type="module">
+  import {createLogo} from './lib/logo3d.js';
+
+  const V = window.__hyperframes.getVariables();
+  const $ = id => document.getElementById(id);
+  const S = id => parseFloat($(id).dataset.start);
+
+  const logo = createLogo($('logo'), $('brand').outerHTML, {
+    color: V.cRame, intensity: V.pIntens, streak: V.pScie, wind: V.pVento,
+    dissolve: V.pDiss, life: V.pVita, quality: V.pQualita,
+  });
+  // Le fasi in ms: ingresso (inizio del clip), spinta in avanti e smaterializzazione (inizio dei due cue).
+  const phases = () => ({claude: S('logo') * 1000, question: S('w-e') * 1000, answer: S('w-dipende') * 1000});
+  window.addEventListener('hf-seek', e => logo.draw(e.detail.time * 1000, phases()));
+  logo.draw(0, phases());
+
+  // Dissolvenza d'ingresso del clip: opacità da 0 a 100% in dLogoIn secondi dall'inizio del clip.
+  const tl = gsap.timeline({paused: true});
+  tl.fromTo($('logo'), {opacity: 0}, {opacity: 1, duration: V.dLogoIn, ease: V.eLogoIn}, S('logo'));
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

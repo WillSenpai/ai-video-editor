@@ -1,0 +1,128 @@
+{
+ "incudine": {
+  "assetId": "sfx-anvil-drop-d946a405",
+  "titolo": "Anvil Drop",
+  "file": "assets/sfx/incudine.wav",
+  "dur": 0.753,
+  "peak": -14,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "metallo": {
+  "assetId": "sfx-metal-hit-1-58ad1199",
+  "titolo": "METAL HIT (1)",
+  "file": "assets/sfx/metallo.wav",
+  "dur": 5,
+  "peak": -1.8,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "colpo-sordo": {
+  "assetId": "sfx-deep-solid-hit-ca621d03",
+  "titolo": "Deep solid hit",
+  "file": "assets/sfx/colpo-sordo.wav",
+  "dur": 3.06,
+  "peak": -14.8,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "sub": {
+  "assetId": "sfx-cinematic-sub-drop-02-f7f0101a",
+  "titolo": "Cinematic Sub Drop - 02",
+  "file": "assets/sfx/sub.wav",
+  "dur": 3.324,
+  "peak": -7.6,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "tintinnio": {
+  "assetId": "sfx-glittering-clink-02-ff0a59cd",
+  "titolo": "Glittering Clink 02",
+  "file": "assets/sfx/tintinnio.wav",
+  "dur": 2,
+  "peak": -5.3,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "tocco-1": {
+  "assetId": "sfx-impactsoft-medium-001-7642a4fd",
+  "titolo": "impactSoft medium 001",
+  "file": "assets/sfx/tocco-1.wav",
+  "dur": 0.18,
+  "peak": -0.9,
+  "license": "CC0-1.0",
+  "source": "impact-sounds"
+ },
+ "tocco-2": {
+  "assetId": "sfx-impactsoft-medium-002-5069e357",
+  "titolo": "impactSoft medium 002",
+  "file": "assets/sfx/tocco-2.wav",
+  "dur": 0.132,
+  "peak": -1,
+  "license": "CC0-1.0",
+  "source": "impact-sounds"
+ },
+ "tocco-3": {
+  "assetId": "sfx-impactsoft-medium-003-5c4a1f35",
+  "titolo": "impactSoft medium 003",
+  "file": "assets/sfx/tocco-3.wav",
+  "dur": 0.137,
+  "peak": -0.9,
+  "license": "CC0-1.0",
+  "source": "impact-sounds"
+ },
+ "salita": {
+  "assetId": "sfx-deep-riser-a25365e5",
+  "titolo": "Deep riser",
+  "file": "assets/sfx/salita.wav",
+  "dur": 3.746,
+  "peak": -14.3,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "campana": {
+  "assetId": "sfx-done-bell-538ef76e",
+  "titolo": "Done Bell",
+  "file": "assets/sfx/campana.wav",
+  "dur": 2.643,
+  "peak": -3.9,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "whoosh-a": {
+  "assetId": "sfx-page-11-whoosh-swish-sounds-5-9a8e6096",
+  "titolo": "Page 11 - Whoosh_ Swish Sounds_5",
+  "file": "assets/sfx/whoosh-a.wav",
+  "dur": 0.764,
+  "peak": -0.4,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "whoosh-b": {
+  "assetId": "sfx-page-11-whoosh-swish-sounds-4-3ae47a3a",
+  "titolo": "Page 11 - Whoosh_ Swish Sounds_4",
+  "file": "assets/sfx/whoosh-b.wav",
+  "dur": 0.929,
+  "peak": 0,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "whoosh-c": {
+  "assetId": "sfx-page-12-whoosh-swish-sounds-7-d2f2cb32",
+  "titolo": "Page 12 - Whoosh_ Swish Sounds_7",
+  "file": "assets/sfx/whoosh-c.wav",
+  "dur": 0.816,
+  "peak": -0.8,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ },
+ "cigolio": {
+  "assetId": "sfx-comical-creaking-sound-f2869e70",
+  "titolo": "Comical Creaking Sound",
+  "file": "assets/sfx/cigolio.wav",
+  "dur": 1.961,
+  "peak": -23.3,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX"
+ }
+}

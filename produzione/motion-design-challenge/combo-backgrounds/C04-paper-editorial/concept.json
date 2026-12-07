@@ -1,0 +1,70 @@
+{
+  "id": "C04",
+  "titolo": "Cut & Print",
+  "combinazione": "Paper Cutout × Editorial Design",
+  "motore": "HyperFrames, SVG con filtri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "tavolo": "#2b3045",
+    "carta": "#f3ede2",
+    "inchiostro": "#1d2a44",
+    "vermiglio": "#e4572e",
+    "ocra": "#e0a43a",
+    "salvia": "#8fae9a",
+    "rosa": "#e9a6a1"
+  },
+  "composizione": "Doppia pagina di rivista su un tavolo blu notte, con coriandoli di carta ai lati; a sinistra il capolettera A e il titolo, a destra strisce strappate, citazione fissata col nastro e dischi impilati.",
+  "elementi": {
+    "principale": "capolettera «A» in tre strati di carta che si separano",
+    "secondari": [
+      "titolo serif in due righe",
+      "colonne di testo che si scrivono",
+      "tre strisce di carta strappata",
+      "citazione con nastro adesivo",
+      "dischi di carta impilati",
+      "numeri di pagina",
+      "coriandoli sul tavolo",
+      "seconda doppia pagina «Strati»"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.9,
+      "cosa": "il libro si posa sul tavolo, il capolettera si separa in strati, le strisce si srotolano"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.9,
+      "a": 3.4,
+      "cosa": "il testo si scrive riga per riga, la citazione cade inclinata e il nastro la fissa, i dischi si impilano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.45,
+      "a": 4.75,
+      "cosa": "la pagina destra gira attorno alla piega con ombra e scopre la seconda doppia pagina"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.75,
+      "a": 7,
+      "cosa": "nella nuova doppia pagina i dischi concentrici crescono e il testo si scrive; i coriandoli fluttuano"
+    }
+  ],
+  "tecniche": [
+    "grana di carta (feTurbulence + feDiffuseLighting)",
+    "bordi strappati (feDisplacementMap)",
+    "ombre portate per strato",
+    "girata di pagina con scaleX attorno alla piega",
+    "testo come righe che si allungano (trim)",
+    "capolettera in parallasse a strati"
+  ],
+  "animazione_possibile": "ogni strato del capolettera, ogni striscia, la citazione, il nastro, i dischi e la pagina che gira sono gruppi separati",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "la pagina che si volta è credibile dopo la correzione del retro"
+  }
+}

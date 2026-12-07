@@ -1,0 +1,68 @@
+{
+  "id": "C20",
+  "titolo": "Rosone",
+  "combinazione": "Stained Glass × Voronoi generativo",
+  "motore": "HyperFrames, shader GLSL a quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "piombo": "#14110f",
+    "rubino": "#b3122e",
+    "cobalto": "#173f9e",
+    "smeraldo": "#0f7a4f",
+    "ambra": "#e59a1a",
+    "viola": "#5b2a86",
+    "luce": "#fff2c8"
+  },
+  "composizione": "Rosone circolare al centro a simmetria 12, circondato da una vetrata a Voronoi libero a tutto quadro; due archi a sesto acuto per lato in piombo; raggi di luce che escono dal rosone; vignetta da navata.",
+  "elementi": {
+    "principale": "rosone di Voronoi in coordinate polari a 12 spicchi",
+    "secondari": [
+      "vetrata a Voronoi libero con semi che si muovono",
+      "piombatura che si salda",
+      "anelli di piombo del rosone",
+      "archi a sesto acuto",
+      "raggi di luce",
+      "grana e bolle del vetro",
+      "ciclo di colore per cella"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "la piombatura si stringe da larga e scura a sottile e scopre il vetro, la luce sale"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.6,
+      "cosa": "le celle esterne respirano (semi in movimento), i colori ciclano piano, compaiono i raggi"
+    },
+    {
+      "nome": "hero",
+      "da": 3.6,
+      "a": 5.2,
+      "cosa": "il sole passa dietro: un'onda di luce radiale accende le celle, il rosone ruota di uno spicchio e la densità delle celle raddoppia"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "la densità torna, la luce si assesta, i raggi restano morbidi"
+    }
+  ],
+  "tecniche": [
+    "Voronoi con distanza esatta dal bordo (F2-F1)",
+    "Voronoi in coordinate polari con piegatura a specchio (simmetria 12)",
+    "piombatura come soglia sulla distanza dal bordo",
+    "onda gaussiana radiale di luce",
+    "god rays procedurali per angolo"
+  ],
+  "animazione_possibile": "saldatura, luce, onda, rotazione del rosone, densità delle celle, raggi e ciclo di colore sono uniform separate",
+  "loop": false,
+  "punteggio": {
+    "totale": 9.0,
+    "nota": "rosone a 12 spicchi con Voronoi polare molto ricco; onda di luce e raddoppio delle celle"
+  }
+}

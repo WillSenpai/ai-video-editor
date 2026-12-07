@@ -1,0 +1,68 @@
+{
+  "id": "C09",
+  "titolo": "Val Generativa",
+  "combinazione": "Generative Art × Topographic Design",
+  "motore": "HyperFrames, canvas 2D (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "fondo": "#0f1b2d",
+    "teal": "#2e8076",
+    "sabbia": "#ecd6a0",
+    "isoipse": "#e8c98a",
+    "maestre": "#ffe7b0",
+    "torrente": "#4fd1ff",
+    "sentiero": "#ff5d8f"
+  },
+  "composizione": "Carta topografica a tutto quadro vista dall'alto, con tinta ipsometrica morbida; massiccio a sinistra, nuova vetta a destra, sentiero in diagonale, legenda in alto a sinistra e rosa dei venti in basso a destra.",
+  "elementi": {
+    "principale": "campo di isoipse generative (30 livelli, maestre ogni 5)",
+    "secondari": [
+      "tinta ipsometrica",
+      "torrente di 260 particelle che scende il pendio",
+      "sentiero tratteggiato con escursionista e anello d'onda",
+      "quote delle cime con contatore",
+      "rosa dei venti",
+      "reticolo e coordinate",
+      "legenda"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "le isoipse e la tinta si rivelano dal massiccio verso fuori, compaiono legenda e rosa"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.4,
+      "cosa": "il rilievo evolve lentamente (rumore nel tempo), il torrente scorre, il sentiero si disegna con l'escursionista"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.8,
+      "cosa": "sorge una nuova vetta: le curve si addensano, un'increspatura ad anelli si propaga, il torrente devia, la quota conta fino a 2.800"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.8,
+      "a": 7,
+      "cosa": "l'increspatura si spegne, l'escursionista raggiunge la cima"
+    }
+  ],
+  "tecniche": [
+    "marching squares a ogni fotogramma",
+    "tinta ipsometrica da griglia piccola ingrandita con interpolazione",
+    "particelle che seguono il gradiente (integrazione deterministica per vita)",
+    "tratteggio in scorrimento (lineDashOffset)",
+    "campana gaussiana + onda radiale smorzata nel campo"
+  ],
+  "animazione_possibile": "campo, isoipse, tinta, torrente, sentiero, quote, rosa e legenda sono livelli disegnati separatamente; il rilievo è un controllo (nuova vetta, increspatura)",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "tinte ipsometriche e marching squares danno una carta vera"
+  }
+}

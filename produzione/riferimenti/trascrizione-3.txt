@@ -1,0 +1,12 @@
+[0.00-7.00] Per la dashboard, dai a Claude un'immagine di riferimento di quello che vuoi e te la fa praticamente
+[7.00-12.08] il primo colpo. Questa richieste 5 minuti. La modalità vocale per parlargli invece di
+[12.08-15.72] scrivere, un salto enorme di produttività. Collega i level apps se vuoi davvero la voce
+[15.72-20.76] inglese di Jarvis e diventi Tommy Stark. Clauding Chrome per dagli accesso al tuo
+[20.76-33.12] browser. L'MCP di Revenue Cat per tenere d'occhio gli incassi dell'app e l'MCP di
+[33.12-40.44] Buffer per pubblicarsi tutte le piattaforme con un solo comando. Meta ha lanciato un
+[40.44-43.88] MCP ufficiale per le inserzioni, così lanci più campagne e gli dai più soldi.
+[44.16-52.88] MCP di Gmail metti tutte le domande frequenti in un file markdown e Claude
+[52.88-60.16] si gestisce Dogs il 90% dell'assistenza cliente. Definisci dei subagenti su misura
+[60.16-63.70] e dagli le schile i connettori giusti. Così la gente principale passa ogni lavoro a
+[63.70-73.84] quello dato. Imposta tutto questo briefing come attività plentabile.
+[73.84-79.32] Comenta a Jarvis e ti mando la lista di tutto quello che ho nominato.

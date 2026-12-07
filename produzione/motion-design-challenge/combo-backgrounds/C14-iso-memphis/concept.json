@@ -1,0 +1,70 @@
+{
+  "id": "C14",
+  "titolo": "Piazza Iso",
+  "combinazione": "Isometric World × Memphis",
+  "motore": "HyperFrames, SVG con proiezione isometrica calcolata (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "fondo": "#ffe3ec",
+    "lastra": "#fff6ea",
+    "rosa": "#ff6fae",
+    "giallo": "#ffd23f",
+    "blu": "#3a5bff",
+    "verde": "#2fc49a",
+    "viola": "#8b5cf6",
+    "acqua": "#5fd4ff",
+    "nero": "#1c1630"
+  },
+  "composizione": "Piazza isometrica a scacchiera che riempie il quadro; padiglione a gradoni al centro, blocchi e cilindri a motivi Memphis attorno, piscina a sinistra, sentiero tratteggiato circolare, squiggle negli angoli.",
+  "elementi": {
+    "principale": "padiglione a gradoni che cresce di piani",
+    "secondari": [
+      "sette blocchi con facce a pois, righe, zigzag, griglia",
+      "due cilindri",
+      "piscina con onde",
+      "sentiero tratteggiato",
+      "pallina che rimbalza lungo il sentiero",
+      "quattro squiggle sospesi",
+      "lastrico a scacchiera che si posa"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.4,
+      "cosa": "il lastrico si posa a onda dall'angolo, i blocchi crescono dal suolo uno dopo l'altro, il padiglione si alza"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.4,
+      "cosa": "la pallina percorre il sentiero rimbalzando, la piscina ondeggia, gli squiggle si disegnano e ondeggiano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.8,
+      "cosa": "il padiglione cresce di tre piani con pop sfalsato e un'onda di salti attraversa i blocchi in diagonale"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.8,
+      "a": 7,
+      "cosa": "la piazza si assesta, la camera (scala e traslazione) scivola piano"
+    }
+  ],
+  "tecniche": [
+    "proiezione isometrica calcolata",
+    "ordinamento dei pezzi per profondità (x+y)",
+    "pattern Memphis sulle facce",
+    "onda di salti con ritardo dalla diagonale",
+    "crescita dal suolo con back.out"
+  ],
+  "animazione_possibile": "ogni blocco, cilindro, piano del padiglione, la pallina e gli squiggle sono elementi separati con altezza e posizione animabili",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "mondo isometrico pulito; le facce Memphis potrebbero animare il pattern"
+  }
+}

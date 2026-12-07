@@ -1,0 +1,68 @@
+{
+  "id": "C01",
+  "titolo": "Grid Brutal",
+  "combinazione": "Neo-Brutalism × Swiss Design",
+  "motore": "HyperFrames, SVG + Archivo Black / Inter / JetBrains Mono (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#eeebe3",
+    "nero": "#111111",
+    "rosso": "#e8321e",
+    "giallo": "#ffd900",
+    "blu": "#2346ff"
+  },
+  "composizione": "Griglia svizzera a 12 colonne; il numerale «07» gigante a sinistra, tagliato da una finestra e attraversato da una barra rossa; a destra moduli brutalisti (bordo 5 px, ombra piena) allineati alle colonne.",
+  "elementi": {
+    "principale": "numerale 07 → 08 in un rullo mascherato",
+    "secondari": [
+      "scheda indice gialla",
+      "blocco blu con freccia",
+      "etichetta mono",
+      "codice a barre con scansione",
+      "bollino rosso con testo su percorso",
+      "regole rosse",
+      "banda a scacchi in scorrimento",
+      "crocini di registro"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.1,
+      "cosa": "le colonne si tracciano, il numerale sale nella finestra, i moduli cadono sul loro posto e aprono l'ombra"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.1,
+      "a": 3.45,
+      "cosa": "barra rossa che attraversa, regole che si disegnano, scansione del codice a barre, bollino che gira, banda che scorre"
+    },
+    {
+      "nome": "hero",
+      "da": 3.45,
+      "a": 4.7,
+      "cosa": "il rullo porta 07 a 08 mentre tutti i moduli si riallineano su una nuova impaginazione (expo.inOut sfalsato) e le ombre si allungano"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.7,
+      "a": 7,
+      "cosa": "impaginazione B ferma, la scheda dice 08/12, bollino e banda continuano"
+    }
+  ],
+  "tecniche": [
+    "griglia modulare con un'unica funzione di layout interpolata",
+    "rullo di cifre in clipPath",
+    "ombre piene animate",
+    "testo su percorso",
+    "trim delle regole",
+    "banda a scacchi in loop"
+  ],
+  "animazione_possibile": "ogni modulo è un gruppo SVG separato (posizione, dimensione, ombra); numerale, bollino, banda e regole sono livelli indipendenti",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "il rullo di cifre è il momento più forte; la griglia potrebbe avere una seconda ricomposizione"
+  }
+}

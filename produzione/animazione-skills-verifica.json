@@ -1,0 +1,79 @@
+{
+  "agentId": "2714c771-6d25-4db5-8fe6-d022dbff1196",
+  "backup": "produzione\\animazione-skills-backup-2026-11-18T08-08-29-760Z",
+  "skillAccess": [
+    {
+      "name": "motion-design",
+      "path": "/home/william/.agents/skills/motion-design/SKILL.md",
+      "readable": true,
+      "sha256": "8729ecbc7e5736c1295baaa8ba0384bb4b1aac9cf91b83fcdc64d9548a57bb19"
+    },
+    {
+      "name": "remotion-best-practices",
+      "path": "/home/william/.agents/skills/remotion-best-practices/SKILL.md",
+      "readable": true,
+      "sha256": "84b35db9692d574ce3af7a9ce3f90b6cfc8d3cc4e755dcbd5ae3ec6481a08274"
+    },
+    {
+      "name": "gsap-timeline",
+      "path": "/home/william/.agents/skills/gsap-timeline/SKILL.md",
+      "readable": true,
+      "sha256": "fbe7a2b9e66e66d2c956f650583d48385498b677ba1292f1dce9d1ffb1a77ea0"
+    },
+    {
+      "name": "kinetic-typography",
+      "path": "/home/william/.agents/skills/kinetic-typography/SKILL.md",
+      "readable": true,
+      "sha256": "dccdc99cfc48081e12a6eaeaf117145554feb2edb517d97a16e53891b73b5b8f"
+    }
+  ],
+  "skillHashes": {
+    "motion-design": "8729ecbc7e5736c1295baaa8ba0384bb4b1aac9cf91b83fcdc64d9548a57bb19",
+    "remotion-best-practices": "84b35db9692d574ce3af7a9ce3f90b6cfc8d3cc4e755dcbd5ae3ec6481a08274",
+    "gsap-timeline": "fbe7a2b9e66e66d2c956f650583d48385498b677ba1292f1dce9d1ffb1a77ea0",
+    "kinetic-typography": "dccdc99cfc48081e12a6eaeaf117145554feb2edb517d97a16e53891b73b5b8f"
+  },
+  "paperclipHash": "b6d91c116a52c09c4eeb096232654b9c4977a126fa03896b23e82354f860de71",
+  "configurationVerified": true,
+  "runsDispatched": 1,
+  "finalChecks": {
+    "toml_valid": true,
+    "skills": [
+      {
+        "skill": "motion-design",
+        "project_and_global_match": true
+      },
+      {
+        "skill": "remotion-best-practices",
+        "project_and_global_match": true
+      },
+      {
+        "skill": "gsap-timeline",
+        "project_and_global_match": true
+      },
+      {
+        "skill": "kinetic-typography",
+        "project_and_global_match": true
+      }
+    ],
+    "pipeline_paths_valid": true
+  },
+  "smokeIssueId": "5da6a738-6647-4d02-aad3-89aa820669af",
+  "smokeIdentifier": "STU-9",
+  "smokeStatus": "non eseguito: run fallito per provider_quota (limite abbonamento Codex), 0 token",
+  "smokeRun": {
+    "runId": "baeadf8a-b99c-4405-9b2e-66169173339b",
+    "errorCode": "provider_quota",
+    "startedAt": "2026-11-18T08:11:57.985Z",
+    "finishedAt": "2026-11-18T08:12:05.908Z",
+    "limiteIndicatoDalServizio": "riprovare il 20 novembre 2026 alle 22:04",
+    "note": "Paperclip ha pianificato un controllo automatico (recovery.provider_quota); non rilanciare finche il limite non si azzera."
+  },
+  "paperclipHashPrimaDellaRiparazione": "6b9fc58289b9a9ff6c639ca793ce9f683b2fc3c12c70140078bb835b869ea053",
+  "riparazione": {
+    "data": "2026-11-18",
+    "problema": "collega-skill-animazione.cjs non era idempotente: produzione/x.md e sottostringa di flusso-produzione/x.md, quindi la seconda esecuzione ha raddoppiato i percorsi in 6 righe delle istruzioni Paperclip.",
+    "esito": "Istruzioni ripristinate dal backup precedente + blocco attuale; 0 percorsi doppi, contenuto fuori dal blocco identico al backup. Script corretto con lookbehind.",
+    "copiaDelContenutoErrato": "produzione/animazione-skills-backup-2026-11-18T08-08-29-760Z/paperclip-AGENTS.con-percorsi-doppi.md"
+  }
+}

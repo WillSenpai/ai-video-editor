@@ -1,0 +1,277 @@
+{
+  "id": "testo-burst-pop",
+  "nome": "Burst pop su una parola",
+  "versione": "1.0.0",
+  "data": "2026-11-19",
+  "motore": "HyperFrames",
+  "origine": {
+    "video": "5 Motion Graphic Tricks You'll Use Every Day!",
+    "canale": "7 Minute AE Tutorials",
+    "url": "https://www.youtube.com/watch?v=ZGfJ3DmZec4",
+    "tempi_del_video": "1:55-3:45",
+    "studiato_con": "skill eyes (claude-eyes)"
+  },
+  "descrizione": "Raggi che esplodono attorno a una parola e ricadono, per dare enfasi. Tutti i parametri del preset «Burst Pop» di After Effects sono esposti.",
+  "file": {
+    "modulo": "burst-pop.js",
+    "esempio": "esempio/index.html",
+    "anteprima": "anteprima/"
+  },
+  "impronta_modulo_sha256": "1f9bc021f98fbca4541e0861aab289b42b126b02a7ac3661da6b939a7168b5c4",
+  "dipendenze": {
+    "nel_progetto": [
+      "lib/burst-pop.js",
+      "lib/gsap.min.js"
+    ],
+    "origine_delle_dipendenze": "produzione/claude-code-s1-hyperframes/lib/"
+  },
+  "clip": "canvas#bp (quadrato, centrato sulla parola); data-start = istante dell'esplosione; data-duration = `durata`",
+  "tempi": "durata predefinita 0,7 s; il testo fa un «pop» di scala 0,55 → 1 con overshoot sullo stesso istante",
+  "parametri": [
+    {
+      "id": "bpTesto",
+      "type": "string",
+      "label": "Testo · contenuto",
+      "default": "POP!",
+      "maxLength": 20
+    },
+    {
+      "id": "bpFont",
+      "type": "enum",
+      "label": "Testo · font",
+      "default": "Archivo Black",
+      "options": [
+        {
+          "value": "Archivo Black",
+          "label": "Archivo Black"
+        },
+        {
+          "value": "Inter",
+          "label": "Inter"
+        },
+        {
+          "value": "Playfair Display",
+          "label": "Playfair Display"
+        },
+        {
+          "value": "Space Mono",
+          "label": "Space Mono"
+        },
+        {
+          "value": "EB Garamond",
+          "label": "EB Garamond"
+        },
+        {
+          "value": "Oswald",
+          "label": "Oswald"
+        },
+        {
+          "value": "Montserrat",
+          "label": "Montserrat"
+        },
+        {
+          "value": "JetBrains Mono",
+          "label": "JetBrains Mono"
+        }
+      ]
+    },
+    {
+      "id": "bpDimensione",
+      "type": "number",
+      "label": "Testo · dimensione (px)",
+      "default": 92,
+      "min": 30,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "bpColoreTesto",
+      "type": "color",
+      "label": "Testo · colore",
+      "default": "#FFFFFF"
+    },
+    {
+      "id": "bpColore",
+      "type": "color",
+      "label": "Burst · colore",
+      "default": "#FFD166"
+    },
+    {
+      "id": "bpParticelle",
+      "type": "number",
+      "label": "Burst · particelle (raggi)",
+      "default": 14,
+      "min": 3,
+      "max": 48,
+      "step": 1
+    },
+    {
+      "id": "bpLunghezza",
+      "type": "number",
+      "label": "Burst · lunghezza",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "bpInterno",
+      "type": "number",
+      "label": "Burst · raggio interno (px)",
+      "default": 130,
+      "min": 0,
+      "max": 250,
+      "step": 1
+    },
+    {
+      "id": "bpEsterno",
+      "type": "number",
+      "label": "Burst · raggio esterno (px)",
+      "default": 225,
+      "min": 20,
+      "max": 400,
+      "step": 1
+    },
+    {
+      "id": "bpSpessore",
+      "type": "number",
+      "label": "Burst · spessore del tratto (px)",
+      "default": 5,
+      "min": 1,
+      "max": 24,
+      "step": 1
+    },
+    {
+      "id": "bpDistribuzione",
+      "type": "number",
+      "label": "Burst · distribuzione (gradi, 360 = attorno)",
+      "default": 360,
+      "min": 30,
+      "max": 360,
+      "step": 5
+    },
+    {
+      "id": "bpCasuale",
+      "type": "number",
+      "label": "Burst · distribuzione casuale",
+      "default": 0.25,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "bpGravita",
+      "type": "number",
+      "label": "Burst · gravità (px)",
+      "default": 80,
+      "min": 0,
+      "max": 400,
+      "step": 5
+    },
+    {
+      "id": "bpTorsione",
+      "type": "number",
+      "label": "Burst · torsione (gradi)",
+      "default": 0,
+      "min": -180,
+      "max": 180,
+      "step": 5
+    },
+    {
+      "id": "bpCurva",
+      "type": "enum",
+      "label": "Burst · curva",
+      "default": "quartica",
+      "options": [
+        {
+          "value": "quartica",
+          "label": "Quartica (predefinita)"
+        },
+        {
+          "value": "cubica",
+          "label": "Cubica"
+        },
+        {
+          "value": "quadratica",
+          "label": "Quadratica"
+        },
+        {
+          "value": "esponenziale",
+          "label": "Esponenziale"
+        }
+      ]
+    },
+    {
+      "id": "bpDurata",
+      "type": "number",
+      "label": "Burst · durata (s)",
+      "default": 0.7,
+      "min": 0.2,
+      "max": 3,
+      "step": 0.05
+    }
+  ],
+  "mappa_dal_video": [
+    {
+      "after_effects": "Burst Particles",
+      "nel_preset": "`particelle`"
+    },
+    {
+      "after_effects": "Burst Color",
+      "nel_preset": "`colore`"
+    },
+    {
+      "after_effects": "Burst Length",
+      "nel_preset": "`lunghezza` (la coda parte prima se è piccola)"
+    },
+    {
+      "after_effects": "Burst Inner / Outer Radius",
+      "nel_preset": "`raggioInterno`, `raggioEsterno`"
+    },
+    {
+      "after_effects": "Stroke Width",
+      "nel_preset": "`spessore`"
+    },
+    {
+      "after_effects": "Burst Distribute (360° predefinito) e Random Burst Distribute",
+      "nel_preset": "`distribuzione`, `casuale` (con seme fisso)"
+    },
+    {
+      "after_effects": "Burst Gravity (80 predefinito; a 250 si vede bene)",
+      "nel_preset": "`gravita` (px di caduta alla fine)"
+    },
+    {
+      "after_effects": "Burst Twist",
+      "nel_preset": "`torsione` (gradi)"
+    },
+    {
+      "after_effects": "Burst Easing: quattro curve, quartica predefinita",
+      "nel_preset": "`curva`: quartica, cubica, quadratica, esponenziale"
+    },
+    {
+      "after_effects": "Burst Animate: si regola spostando il keyframe",
+      "nel_preset": "`durata` (e `data-start` del clip)"
+    }
+  ],
+  "verifiche": {
+    "eseguite": [
+      "hyperframes check sull'esempio in progetto isolato: ok true, 0 errori (resta outside_safe_zone dovuto al testo)",
+      "snapshot a 0,45 · 0,55 · 0,7 · 0,9 · 1,15 s: raggi che si allungano, la coda li raggiunge e restano punti, gravità, dissolvenza; difetto corretto in prova: con il raggio interno iniziale i raggi attraversavano la parola"
+    ],
+    "non_eseguite": [
+      "fluidità e ritmo in riproduzione (i fotogrammi fissi non li mostrano)",
+      "render MP4 completo e tempo di render",
+      "uso del pannello Variabili nell'app con questo preset",
+      "rapporti d'aspetto diversi da 9:16",
+      "distribuzione minore di 360°, torsione, gravità elevata, altre curve"
+    ]
+  },
+  "limiti": [
+    "Disegno 2D su canvas: il burst è centrato sul canvas.",
+    "Le quattro curve del preset originale non sono documentate nel video: ho scelto quattro curve di uscita (quartica, cubica, quadratica, esponenziale); la quartica è quella predefinita come nel video.",
+    "I valori predefiniti dei raggi sono stati scelti per una parola larga circa 240 px: per parole più grandi alzare il raggio interno."
+  ],
+  "crediti": [
+    "Tecnica ispirata al tutorial indicato in «origine»: nessuna risorsa del video è stata copiata"
+  ]
+}

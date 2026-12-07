@@ -1,0 +1,66 @@
+{
+  "id": "B03",
+  "titolo": "Paper Cutout",
+  "motore": "HyperFrames, SVG con filtri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "cielo": "#bfe0e6",
+    "sole": "#f6b13a",
+    "teal": "#1d9a95",
+    "senape": "#e8a92e",
+    "corallo": "#ec6a58",
+    "notte": "#243a6b",
+    "rosa": "#f39bc0"
+  },
+  "composizione": "Paesaggio a quinte di carta (cinque strati) sotto un cielo con sole e nuvole; il centro del quadro si apre come un teatrino pop-up.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.3,
+      "cosa": "le quinte salgono una dopo l'altra (back.out), le ombre si allungano"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.3,
+      "a": 3.4,
+      "cosa": "parallax: ogni strato scorre a velocità diversa, il sole sale, le nuvole viaggiano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.2,
+      "cosa": "le quinte si aprono a sipario dal centro (ogni strato con il suo ritardo) e rivelano un fiore di 14 petali che si dispiega"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "il fiore si richiude, le quinte rientrano dal fondo al primo piano con back.out e la scena si ricompone"
+    }
+  ],
+  "tecniche": [
+    "bordi strappati con feTurbulence + feDisplacementMap",
+    "grana di carta con feDiffuseLighting moltiplicata",
+    "ombre che crescono con la separazione",
+    "parallax a cinque piani",
+    "clipPath per dividere ogni quinta (track matte)",
+    "apertura a sipario con perno sugli angoli",
+    "petali con stagger e back.out"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.75,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 7,
+      "composizione": 7,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Quinte di carta e sipario pop-up; la grana della carta è appena percepibile."
+  }
+}

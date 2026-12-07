@@ -1,0 +1,345 @@
+[
+  {
+    "text": "Perché in certi periodi le",
+    "startMs": 1690,
+    "endMs": 3310,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "aziende assumono e in altre",
+    "startMs": 3310,
+    "endMs": 4990,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "iniziano a tagliare il personale?",
+    "startMs": 4990,
+    "endMs": 7110,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Una parte della risposta è",
+    "startMs": 7770,
+    "endMs": 9510,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "nel ciclo economico, ovvero l",
+    "startMs": 9510,
+    "endMs": 11610,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "'alternarsi di fasi di crescita",
+    "startMs": 11610,
+    "endMs": 13190,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "e",
+    "startMs": 13190,
+    "endMs": 13290,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "di rallentamento dell'attività economica.",
+    "startMs": 13290,
+    "endMs": 15130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Partiamo dall'espansione. Le imprese",
+    "startMs": 15570,
+    "endMs": 17950,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "producono",
+    "startMs": 17950,
+    "endMs": 18730,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "di più, gli investimenti possono",
+    "startMs": 18730,
+    "endMs": 20370,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "aumentare e spesso cresce anche",
+    "startMs": 20370,
+    "endMs": 22170,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "l'occupazione. Poi",
+    "startMs": 22170,
+    "endMs": 23890,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "arriamo al picco, questo è",
+    "startMs": 23890,
+    "endMs": 25950,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "il punto in cui la",
+    "startMs": 25950,
+    "endMs": 26730,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fase di crescita si interrompe",
+    "startMs": 26730,
+    "endMs": 28150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "prima",
+    "startMs": 28150,
+    "endMs": 28410,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "di una contrazione. Lo si",
+    "startMs": 28410,
+    "endMs": 30170,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "riconosce infatti osservando i dati",
+    "startMs": 30170,
+    "endMs": 32210,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "nel tempo, non con un",
+    "startMs": 32210,
+    "endMs": 33950,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "segnale preciso in anticipo. Durante",
+    "startMs": 33950,
+    "endMs": 36530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "questa contrazione l'attività economica",
+    "startMs": 36530,
+    "endMs": 38630,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "diminuisce, le imprese possono vendere",
+    "startMs": 38630,
+    "endMs": 41050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "meno, rinviare investimenti e ridurre",
+    "startMs": 41050,
+    "endMs": 43390,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "il",
+    "startMs": 43390,
+    "endMs": 43590,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "personale. Se il calo è",
+    "startMs": 43590,
+    "endMs": 45810,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "troppo ampio e dura abbastanza,",
+    "startMs": 45810,
+    "endMs": 47670,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "in quel caso si parlerà",
+    "startMs": 48230,
+    "endMs": 49350,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "di una recessione. Il minimo",
+    "startMs": 49350,
+    "endMs": 52030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "è il punto in cui",
+    "startMs": 52030,
+    "endMs": 53170,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la discesa termina, non",
+    "startMs": 53170,
+    "endMs": 54670,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "significa però che le difficoltà",
+    "startMs": 54670,
+    "endMs": 56270,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "siano sparite, molte persone imprese",
+    "startMs": 56270,
+    "endMs": 58570,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "infatti",
+    "startMs": 58570,
+    "endMs": 59150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "possono ancora sentire gli effetti.",
+    "startMs": 60770,
+    "endMs": 62990,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Da lì può iniziare la",
+    "startMs": 63930,
+    "endMs": 65750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ripresa,",
+    "startMs": 65750,
+    "endMs": 66290,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "produzione e domanda tornano a",
+    "startMs": 66690,
+    "endMs": 68130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "crescere, anche se non necessariamente",
+    "startMs": 68130,
+    "endMs": 69870,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "alla",
+    "startMs": 69870,
+    "endMs": 70210,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "stessa velocità in tutti i",
+    "startMs": 70210,
+    "endMs": 71410,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "settori. Queste fasi aiutano a",
+    "startMs": 71410,
+    "endMs": 73930,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "leggere quello",
+    "startMs": 73930,
+    "endMs": 74550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "che accade nell'economia, ma",
+    "startMs": 74550,
+    "endMs": 76210,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "i cicli non seguono un",
+    "startMs": 76210,
+    "endMs": 77450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "calendario fisso,",
+    "startMs": 77450,
+    "endMs": 78330,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "durate intensità cambiano e riconoscerli",
+    "startMs": 78610,
+    "endMs": 81170,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "non basta prevedere il",
+    "startMs": 81170,
+    "endMs": 82530,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "futuro.",
+    "startMs": 82530,
+    "endMs": 82850,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

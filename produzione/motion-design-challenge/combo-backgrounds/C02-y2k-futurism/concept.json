@@ -1,0 +1,65 @@
+{
+  "id": "C02",
+  "titolo": "Chrome Millennium",
+  "combinazione": "Y2K × Futurismo Digitale",
+  "motore": "HyperFrames + Three.js r187 (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "lilla": "#c7b8ff",
+    "azzurro": "#9fd8ff",
+    "rosa": "#ff7ad9",
+    "argento": "#e8ecf4",
+    "viola": "#7a5cff"
+  },
+  "composizione": "Cielo pastello a gradiente verticale; al centro una stella cromata a quattro punte circondata da anelli in orbita; attorno bolle iridescenti, sfera wireframe, CD e scintille a profondità diverse.",
+  "elementi": {
+    "principale": "stella cromata a quattro punte estrusa e smussata",
+    "secondari": [
+      "tre anelli cromati in orbita",
+      "11 bolle di vetro iridescenti",
+      "sfera wireframe",
+      "CD iridescente",
+      "26 scintille a croce",
+      "cielo a gradiente"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "la stella entra ruotando da piccola (back.out), gli anelli si aprono, le bolle compaiono una dopo l'altra"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.5,
+      "cosa": "anelli su orbite inclinate a velocità diverse, bolle che salgono e ondeggiano, CD e sfera che girano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 4.6,
+      "cosa": "la stella fa un giro completo con pop di scala, le bolle scoppiano in un'esplosione di scintille, la camera passa nell'anello"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.6,
+      "a": 7,
+      "cosa": "le bolle rinascono con back.out sfalsato, tutto torna a fluttuare"
+    }
+  ],
+  "tecniche": [
+    "shape con curve quadratiche estrusa e smussata",
+    "cromo e iridescenza fisica (MeshPhysical iridescence, transmission)",
+    "orbite inclinate",
+    "sprite additivi a croce",
+    "camera che attraversa un anello"
+  ],
+  "animazione_possibile": "ogni oggetto 3D è separato (stella, anelli, bolle, sfera, CD, scintille) con trasformazioni proprie",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "nell'hero la camera passa dentro l'anello: un salto di 4,7 su 1,8 a 4,33 s (oggetto vicino alla camera), percepibile solo a fotogramma singolo"
+  }
+}

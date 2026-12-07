@@ -1,0 +1,2698 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 8 has 67 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s7\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s7",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 8,
+    "findings": [
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.question-lead",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 105,
+          "top": 290,
+          "right": 594.77,
+          "bottom": 397.8,
+          "width": 489.77,
+          "height": 107.8
+        },
+        "text": "È davvero",
+        "fixHint": "Text is 490px x 108px inside 490px x 108px and overflows by up to 12px; increase the text box height to at least ~120px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 12
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 105,
+          "y": 290,
+          "width": 489.77,
+          "height": 107.8
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.question-lead",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 105,
+          "top": 278,
+          "right": 594.77,
+          "bottom": 385,
+          "width": 489.77,
+          "height": 107
+        },
+        "containerSelector": "div.question-lead",
+        "text": "È davvero",
+        "fixHint": "Text is 490px x 107px inside 490px x 108px and overflows by up to 12px; increase the container height to at least ~120px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 105,
+          "top": 290,
+          "right": 594.77,
+          "bottom": 397.8,
+          "width": 489.77,
+          "height": 107.8
+        },
+        "overflow": {
+          "top": 12
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 105,
+          "y": 278,
+          "width": 489.77,
+          "height": 107
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.question-end",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 105,
+          "top": 397.8,
+          "right": 594.77,
+          "bottom": 506.59,
+          "width": 489.77,
+          "height": 108.8
+        },
+        "text": "il migliore?",
+        "fixHint": "Text is 490px x 109px inside 490px x 109px and overflows by up to 17px; increase the text box height to at least ~126px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 17
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 105,
+          "y": 397.8,
+          "width": 489.77,
+          "height": 108.8
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.question-end > em:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 176.38,
+          "top": 412.8,
+          "right": 510.77,
+          "bottom": 522.8,
+          "width": 334.39,
+          "height": 110
+        },
+        "containerSelector": "div.question-end",
+        "text": "migliore?",
+        "fixHint": "Text is 334px x 110px inside 490px x 109px and overflows by up to 16px; increase the container height to at least ~125px or shrink font-size from 110px to ~109px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 105,
+          "top": 397.8,
+          "right": 594.77,
+          "bottom": 506.59,
+          "width": 489.77,
+          "height": 108.8
+        },
+        "overflow": {
+          "bottom": 16.21
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 176.38,
+          "y": 412.8,
+          "width": 334.39,
+          "height": 110
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.word-claude",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 150,
+          "top": 825,
+          "right": 930,
+          "bottom": 931.39,
+          "width": 780,
+          "height": 106.39
+        },
+        "text": "Claude",
+        "fixHint": "Text is 780px x 106px inside 780px x 106px and overflows by up to 15px; increase the text box height to at least ~121px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 150,
+          "y": 825,
+          "width": 780,
+          "height": 106.39
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.word-code",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 150,
+          "top": 931.39,
+          "right": 930,
+          "bottom": 1037.78,
+          "width": 780,
+          "height": 106.39
+        },
+        "text": "Code",
+        "fixHint": "Text is 780px x 106px inside 780px x 106px and overflows by up to 15px; increase the text box height to at least ~121px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 150,
+          "y": 931.39,
+          "width": 780,
+          "height": 106.39
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.299,
+        "selector": "div.question-end > em:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 176.38,
+          "top": 379.8,
+          "right": 510.77,
+          "bottom": 523.8,
+          "width": 334.39,
+          "height": 144
+        },
+        "containerSelector": "div.question-end",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 105,
+          "top": 397.8,
+          "right": 594.77,
+          "bottom": 506.59,
+          "width": 489.77,
+          "height": 108.8
+        },
+        "overflow": {
+          "top": 18,
+          "bottom": 17.21
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 176.38,
+          "y": 379.8,
+          "width": 334.39,
+          "height": 144
+        },
+        "firstSeen": 5.299,
+        "lastSeen": 5.299,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.299
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 79.483,
+        "selector": "span.err",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 204.05,
+          "top": 708.54,
+          "right": 505.88,
+          "bottom": 783.97,
+          "width": 301.84,
+          "height": 75.42
+        },
+        "containerSelector": "div.strike",
+        "text": "RISULTATO",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.04,
+        "lifetime": {
+          "start": 67.5,
+          "end": 80.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 204.05,
+          "y": 708.54,
+          "width": 301.84,
+          "height": 75.42
+        },
+        "firstSeen": 79.483,
+        "lastSeen": 79.483,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          79.483
+        ]
+      }
+    ],
+    "duration": 95.38,
+    "samples": [
+      5.299,
+      15.897,
+      26.494,
+      37.092,
+      47.69,
+      58.288,
+      68.886,
+      79.483,
+      90.081
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      5.299,
+      26.494,
+      47.69,
+      68.886,
+      90.081
+    ],
+    "checked": 32,
+    "passed": 32
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 27,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ma c'è un\" (3 words) is on screen 0.43 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "ma c'è un",
+        "selector": "#cap4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 386.48,
+          "y": 1350,
+          "width": 227.03999999999996,
+          "height": 59
+        },
+        "time": 6.339,
+        "words": 3,
+        "seconds": 0.428,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 5.892,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.051,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.21,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.369,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 6.529,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 6.688,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 6.847,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.006,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.165,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"motivo per cui tante\" (4 words) is on screen 1.07 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "motivo per cui tante",
+        "selector": "#cap5",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.84,
+          "y": 1350,
+          "width": 472.32,
+          "height": 59
+        },
+        "time": 6.768,
+        "words": 4,
+        "seconds": 1.074,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 6.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.529,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.688,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.847,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.006,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.165,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.325,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.484,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.643,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.802,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 7.962,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.121,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.28,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Quando parli con uno\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Quando parli con uno",
+        "selector": "#cap7",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 247.25,
+          "y": 1350,
+          "width": 505.48,
+          "height": 59
+        },
+        "time": 10.439,
+        "words": 4,
+        "seconds": 1.035,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 10.032,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.191,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.35,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.509,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 10.669,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 10.828,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 10.987,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.146,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.305,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.465,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.624,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.783,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.942,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"non normale chat,\" (3 words) is on screen 0.87 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "non normale chat,",
+        "selector": "#cap8",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 285,
+          "y": 1350,
+          "width": 429.98,
+          "height": 59
+        },
+        "time": 11.475,
+        "words": 3,
+        "seconds": 0.866,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 11.146,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.305,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.465,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.624,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.783,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 11.942,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 12.102,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 12.261,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 12.42,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.579,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.739,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e poi devi fare\" (4 words) is on screen 0.87 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e poi devi fare",
+        "selector": "#cap10",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 334.72,
+          "y": 1350,
+          "width": 330.54999999999995,
+          "height": 59
+        },
+        "time": 14.042,
+        "words": 4,
+        "seconds": 0.866,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 13.694,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.853,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.012,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.172,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 14.331,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 14.49,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 14.649,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 14.809,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 14.968,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.127,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.286,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tu il resto.\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "tu il resto.",
+        "selector": "#cap11",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 381.66,
+          "y": 1350,
+          "width": 236.68,
+          "height": 59
+        },
+        "time": 14.908,
+        "words": 3,
+        "seconds": 0.766,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 14.49,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.649,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.809,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.968,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 15.127,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 15.286,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 15.446,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 15.605,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 15.764,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.923,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.082,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"a un'agenta che\" (3 words) is on screen 0.84 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "a un'agenta che",
+        "selector": "#cap14",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 310.61,
+          "y": 1350,
+          "width": 378.77,
+          "height": 59
+        },
+        "time": 19.307,
+        "words": 3,
+        "seconds": 0.836,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 18.949,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.108,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.267,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.426,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.586,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.745,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.904,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.063,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.382,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.541,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"gli chiedi di costruire\" (4 words) is on screen 0.87 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "gli chiedi di costruire",
+        "selector": "#cap18",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 252.34,
+          "y": 1350,
+          "width": 495.29999999999995,
+          "height": 59
+        },
+        "time": 24.472,
+        "words": 4,
+        "seconds": 0.866,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 24.044,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.203,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.363,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.522,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.681,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.84,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.999,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.159,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.318,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.477,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.636,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.796,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"una pagina web,\" (3 words) is on screen 0.97 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "una pagina web,",
+        "selector": "#cap19",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 305.11,
+          "y": 1350,
+          "width": 389.77,
+          "height": 59
+        },
+        "time": 25.338,
+        "words": 3,
+        "seconds": 0.965,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 24.999,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.159,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.318,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.477,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.636,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.796,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.955,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 26.114,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 26.273,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 26.433,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.751,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"puoi esplorare il progetto,\" (4 words) is on screen 1.20 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "puoi esplorare il progetto,",
+        "selector": "#cap20",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 195.36,
+          "y": 1350,
+          "width": 609.28,
+          "height": 59
+        },
+        "time": 26.701,
+        "words": 4,
+        "seconds": 1.204,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 26.273,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.433,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.751,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 26.91,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.069,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.229,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.388,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.547,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.706,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 27.866,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 28.025,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.184,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.343,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Non devi copiare ogni\" (4 words) is on screen 1.13 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Non devi copiare ogni",
+        "selector": "#cap24",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 243.45,
+          "y": 1350,
+          "width": 513.0799999999999,
+          "height": 59
+        },
+        "time": 33.409,
+        "words": 4,
+        "seconds": 1.134,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 32.961,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.279,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.439,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 33.598,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 33.757,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 33.916,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.076,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.235,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.394,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.553,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.713,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.872,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"pezzo di codici a\" (4 words) is on screen 1.07 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "pezzo di codici a",
+        "selector": "#cap25",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 304.28,
+          "y": 1350,
+          "width": 391.4200000000001,
+          "height": 59
+        },
+        "time": 34.543,
+        "words": 4,
+        "seconds": 1.065,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 34.076,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.235,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.394,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.553,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.713,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 34.872,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 35.031,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 35.19,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 35.35,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 35.509,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 35.668,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.827,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.986,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"E non si ferma\" (4 words) is on screen 0.71 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "E non si ferma",
+        "selector": "#cap27",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 333.34,
+          "y": 1350,
+          "width": 333.3,
+          "height": 59
+        },
+        "time": 37.101,
+        "words": 4,
+        "seconds": 0.707,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 36.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.783,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.942,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.101,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 37.26,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 37.42,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 37.579,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 37.738,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 37.897,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.056,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.216,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"solo al codice.\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "solo al codice.",
+        "selector": "#cap28",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 329.89,
+          "y": 1350,
+          "width": 340.19999999999993,
+          "height": 59
+        },
+        "time": 37.808,
+        "words": 3,
+        "seconds": 0.826,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 37.42,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.579,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.738,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.897,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 38.056,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 38.216,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 38.375,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 38.534,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 38.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.853,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.012,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Con gli strumenti e\" (4 words) is on screen 0.91 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Con gli strumenti e",
+        "selector": "#cap29",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 276.83,
+          "y": 1350,
+          "width": 446.34,
+          "height": 59
+        },
+        "time": 39.101,
+        "words": 4,
+        "seconds": 0.905,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 38.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.853,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.012,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.171,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 39.33,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 39.49,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 39.649,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 39.808,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 39.967,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 40.126,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.286,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.445,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"puoi aiutarti a organizzare\" (4 words) is on screen 1.13 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "puoi aiutarti a organizzare",
+        "selector": "#cap31",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 190.19,
+          "y": 1350,
+          "width": 619.6099999999999,
+          "height": 59
+        },
+        "time": 41.37,
+        "words": 4,
+        "seconds": 1.135,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 40.923,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.082,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.241,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.4,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 41.56,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 41.719,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 41.878,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 42.037,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 42.196,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 42.356,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 42.515,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.674,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.833,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 22 text elements stay under it for 0.5 s or more, the smallest \"VIDEO\" at 15 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "VIDEO",
+        "selector": "div.node.n3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 627.58,
+          "y": 1100.63,
+          "width": 54.84,
+          "height": 18.74
+        },
+        "time": 45.381,
+        "times": [
+          0.796,
+          4.618,
+          10.509,
+          21.815,
+          22.292,
+          22.292,
+          23.407,
+          37.101,
+          42.674,
+          43.789,
+          45.381,
+          48.725,
+          54.776,
+          61.782,
+          67.514,
+          70.062,
+          73.565,
+          80.89,
+          89.807,
+          90.285,
+          90.762,
+          92.514
+        ],
+        "fontPx": 15.39,
+        "floorPx": 28,
+        "seconds": 9.395,
+        "elements": [
+          {
+            "selector": "div.node.n3",
+            "text": "VIDEO",
+            "fontPx": 15.39,
+            "time": 45.381,
+            "seconds": 9.395
+          },
+          {
+            "selector": "div.node.n2",
+            "text": "ANIMAZIONE",
+            "fontPx": 17.21,
+            "time": 43.789,
+            "seconds": 10.987
+          },
+          {
+            "selector": "div.footnote",
+            "text": "CAPACITÀ E PERMESSI DIPENDONO DAGLI STRUMENTI",
+            "fontPx": 18,
+            "time": 48.725,
+            "seconds": 6.051
+          },
+          {
+            "selector": "div.supervision",
+            "text": "SERVE SEMPRE REVISIONE",
+            "fontPx": 18,
+            "time": 73.565,
+            "seconds": 7.325
+          },
+          {
+            "selector": "div.metric.m1 > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 20,
+            "time": 89.807,
+            "seconds": 5.573
+          },
+          {
+            "selector": "div.metric.m2 > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 20,
+            "time": 90.285,
+            "seconds": 5.095
+          },
+          {
+            "selector": "div.metric.m3 > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 20,
+            "time": 90.762,
+            "seconds": 4.618
+          },
+          {
+            "selector": "div.node.n1",
+            "text": "MATERIALI",
+            "fontPx": 20.76,
+            "time": 42.674,
+            "seconds": 12.102
+          },
+          {
+            "selector": "div.answer > span:nth-of-type(1)",
+            "text": "DAL COMPITO",
+            "fontPx": 21.36,
+            "time": 4.618,
+            "seconds": 5.891
+          },
+          {
+            "selector": "#s1 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "LA DOMANDA",
+            "fontPx": 22,
+            "time": 0.796,
+            "seconds": 9.713
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "DALLA RISPOSTA ALL'AZIONE",
+            "fontPx": 22,
+            "time": 10.509,
+            "seconds": 12.898
+          },
+          {
+            "selector": "#s3 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "UN ESEMPIO CONCRETO",
+            "fontPx": 22,
+            "time": 23.407,
+            "seconds": 13.694
+          },
+          {
+            "selector": "#s4 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "OLTRE IL CODICE",
+            "fontPx": 22,
+            "time": 37.101,
+            "seconds": 17.675
+          },
+          {
+            "selector": "#s5 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "UN PROGETTO, PIÙ RUOLI",
+            "fontPx": 22,
+            "time": 54.776,
+            "seconds": 12.738
+          },
+          {
+            "selector": "#s6 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "IL PUNTO IMPORTANTE",
+            "fontPx": 22,
+            "time": 67.514,
+            "seconds": 13.376
+          },
+          {
+            "selector": "div.meter-label",
+            "text": "LIMITI DI UTILIZZO",
+            "fontPx": 22,
+            "time": 70.062,
+            "seconds": 10.828
+          },
+          {
+            "selector": "#s7 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "LA RISPOSTA ONESTA",
+            "fontPx": 22,
+            "time": 80.89,
+            "seconds": 14.49
+          },
+          {
+            "selector": "div.endline",
+            "text": "SUL TUO PROGETTO.",
+            "fontPx": 24,
+            "time": 92.514,
+            "seconds": 2.866
+          },
+          {
+            "selector": "div.assembly",
+            "text": "UN SOLO PROGETTO",
+            "fontPx": 25,
+            "time": 61.782,
+            "seconds": 5.732
+          },
+          {
+            "selector": "div.folder.f1",
+            "text": "FILE",
+            "fontPx": 27,
+            "time": 21.815,
+            "seconds": 1.592
+          },
+          {
+            "selector": "div.folder.f2",
+            "text": "PROGETTO",
+            "fontPx": 27,
+            "time": 22.292,
+            "seconds": 1.115
+          },
+          {
+            "selector": "div.folder.f3",
+            "text": "RISULTATO",
+            "fontPx": 27,
+            "time": 22.292,
+            "seconds": 1.115
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"dipendono da ciò che\" (4 words) is on screen 1.03 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "dipendono da ciò che",
+        "selector": "#cap35",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 247.59,
+          "y": 1350,
+          "width": 504.79999999999995,
+          "height": 59
+        },
+        "time": 48.437,
+        "words": 4,
+        "seconds": 1.035,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 48.088,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.247,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.407,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.566,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 48.725,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 48.884,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 49.043,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 49.203,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 49.362,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 49.521,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.68,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.84,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.82 s (49.52–53.34 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 49.521,
+        "seconds": 3.822,
+        "floorSeconds": 3,
+        "until": 53.343
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e se devi vedere\" (4 words) is on screen 0.80 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e se devi vedere",
+        "selector": "#cap40",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 308.48,
+          "y": 1350,
+          "width": 383.03999999999996,
+          "height": 59
+        },
+        "time": 58.279,
+        "words": 4,
+        "seconds": 0.796,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 57.801,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.96,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.279,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 58.438,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 58.597,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 58.757,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 58.916,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.075,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 59.234,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 59.394,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"il lavoro tra agenti.\" (4 words) is on screen 1.11 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "il lavoro tra agenti.",
+        "selector": "#cap41",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 280.25,
+          "y": 1350,
+          "width": 439.5,
+          "height": 59
+        },
+        "time": 59.075,
+        "words": 4,
+        "seconds": 1.114,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 58.597,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.757,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.916,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 59.075,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.234,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.394,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.553,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.712,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 59.871,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 60.03,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 60.19,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 60.349,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 60.508,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"È utile quando un\" (4 words) is on screen 1.11 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "È utile quando un",
+        "selector": "#cap42",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 296.61,
+          "y": 1350,
+          "width": 406.77,
+          "height": 59
+        },
+        "time": 60.508,
+        "words": 4,
+        "seconds": 1.115,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 60.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 60.19,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 60.349,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 60.508,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 60.667,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 60.827,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 60.986,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 61.145,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 61.304,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 61.464,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 61.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.782,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.941,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"del tuo piano e\" (4 words) is on screen 0.96 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "del tuo piano e",
+        "selector": "#cap49",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 327.72,
+          "y": 1350,
+          "width": 344.55999999999995,
+          "height": 59
+        },
+        "time": 71.495,
+        "words": 4,
+        "seconds": 0.955,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 71.017,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 71.177,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 71.336,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 71.495,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 71.654,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 71.814,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 71.973,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 72.132,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 72.291,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 72.451,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.61,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.769,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Non esiste in realtà\" (4 words) is on screen 0.80 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Non esiste in realtà",
+        "selector": "#cap58",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 272.92,
+          "y": 1350,
+          "width": 454.16,
+          "height": 59
+        },
+        "time": 84.075,
+        "words": 4,
+        "seconds": 0.796,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 83.597,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 83.756,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 83.915,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 84.075,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 84.234,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 84.393,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 84.552,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 84.711,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 84.871,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 85.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 85.189,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"su un progetto reale,\" (4 words) is on screen 1.11 s (±0.08 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "su un progetto reale,",
+        "selector": "#cap62",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 254.97,
+          "y": 1350,
+          "width": 490.05999999999995,
+          "height": 59
+        },
+        "time": 88.055,
+        "words": 4,
+        "seconds": 1.115,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 87.578,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 87.737,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 87.896,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 88.055,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 88.215,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 88.374,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 88.533,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 88.692,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 88.851,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 89.011,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 89.17,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 89.329,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 89.488,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"te.\" (1 word) is on screen 0.16 s (±0.08 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "te.",
+        "selector": "#cap66",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 468.19,
+          "y": 1350,
+          "width": 63.60999999999996,
+          "height": 59
+        },
+        "time": 93.151,
+        "words": 1,
+        "seconds": 0.159,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 92.673,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.832,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.992,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.151,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 93.31,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.469,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.628,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.1590000000000007,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "4b7e124e-956c-4a63-86fc-672ff549420a",
+    "revision": null,
+    "report": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\motion-system\\pilot\\.hyperframes\\artifacts\\checks\\4b7e124e-956c-4a63-86fc-672ff549420a.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.34",
+    "latestVersion": "0.9.44",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-14T07:17:54.837Z",
+    "skillsOutdated": 1,
+    "skillsMissing": 6
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "projectId": "ore-libere-v0",
+  "durationSeconds": 47.0,
+  "profile": "anteprima_solo_sfx",
+  "sfx": [
+    {
+      "assetId": "sfx-impactsoft-heavy-001-4d009636",
+      "startSample": 0,
+      "gainDb": -6.0,
+      "cueId": "F0"
+    },
+    {
+      "assetId": "sfx-maximize-003-df16f25d",
+      "startSample": 145824,
+      "gainDb": -10.2,
+      "cueId": "F95"
+    },
+    {
+      "assetId": "sfx-scroll-002-6fbcda22",
+      "startSample": 279998,
+      "gainDb": -15.1,
+      "cueId": "F175"
+    },
+    {
+      "assetId": "sfx-pluck-001-be97ec48",
+      "startSample": 344000,
+      "gainDb": -11.4,
+      "cueId": "F215"
+    },
+    {
+      "assetId": "sfx-minimize-001-8481912b",
+      "startSample": 423997,
+      "gainDb": -10.1,
+      "cueId": "F265"
+    },
+    {
+      "assetId": "sfx-impactsoft-medium-002-5069e357",
+      "startSample": 487950,
+      "gainDb": -10.0,
+      "cueId": "F305"
+    },
+    {
+      "assetId": "sfx-minimize-003-400e1041",
+      "startSample": 567996,
+      "gainDb": -10.0,
+      "cueId": "F355"
+    },
+    {
+      "assetId": "sfx-impactsoft-medium-003-5c4a1f35",
+      "startSample": 631950,
+      "gainDb": -10.1,
+      "cueId": "F395"
+    },
+    {
+      "assetId": "sfx-minimize-005-4e6792a9",
+      "startSample": 711420,
+      "gainDb": -10.4,
+      "cueId": "F445"
+    },
+    {
+      "assetId": "sfx-impactsoft-medium-004-b0a4dea9",
+      "startSample": 775952,
+      "gainDb": -10.0,
+      "cueId": "F485"
+    },
+    {
+      "assetId": "sfx-confirmation-002-33b17a9a",
+      "startSample": 903997,
+      "gainDb": -6.0,
+      "cueId": "F565"
+    },
+    {
+      "assetId": "sfx-bong-001-d21d0f0b",
+      "startSample": 1036783,
+      "gainDb": -15.1,
+      "cueId": "F648"
+    },
+    {
+      "assetId": "sfx-glitch-001-da78c642",
+      "startSample": 1191995,
+      "gainDb": -14.9,
+      "cueId": "F745"
+    },
+    {
+      "assetId": "sfx-glass-002-08e972c7",
+      "startSample": 1211198,
+      "gainDb": -15.0,
+      "cueId": "F757"
+    },
+    {
+      "assetId": "sfx-glass-004-2379b58f",
+      "startSample": 1235199,
+      "gainDb": -15.7,
+      "cueId": "F772"
+    },
+    {
+      "assetId": "sfx-impactglass-light-000-d750cf88",
+      "startSample": 1263997,
+      "gainDb": -14.5,
+      "cueId": "F790"
+    },
+    {
+      "assetId": "sfx-glass-005-1f6c8800",
+      "startSample": 1335998,
+      "gainDb": -10.0,
+      "cueId": "F835"
+    },
+    {
+      "assetId": "sfx-impactsoft-medium-000-7d3ba0bb",
+      "startSample": 1399953,
+      "gainDb": -15.0,
+      "cueId": "F875"
+    },
+    {
+      "assetId": "sfx-maximize-006-f050b3bb",
+      "startSample": 1607986,
+      "gainDb": -10.1,
+      "cueId": "F1005"
+    },
+    {
+      "assetId": "sfx-scratch-002-2b07edaf",
+      "startSample": 1655997,
+      "gainDb": -6.0,
+      "cueId": "F1035"
+    },
+    {
+      "assetId": "sfx-select-004-eb6cb435",
+      "startSample": 1783273,
+      "gainDb": -10.3,
+      "cueId": "F1115"
+    },
+    {
+      "assetId": "sfx-select-005-ad09146e",
+      "startSample": 1839271,
+      "gainDb": -9.7,
+      "cueId": "F1150"
+    },
+    {
+      "assetId": "sfx-confirmation-004-568967a3",
+      "startSample": 1893978,
+      "gainDb": -10.1,
+      "cueId": "F1185"
+    },
+    {
+      "assetId": "sfx-maximize-009-b4d56386",
+      "startSample": 1967766,
+      "gainDb": -6.1,
+      "cueId": "F1230"
+    },
+    {
+      "assetId": "sfx-question-002-46056f10",
+      "startSample": 2140233,
+      "gainDb": -10.1,
+      "cueId": "F1338"
+    }
+  ]
+}

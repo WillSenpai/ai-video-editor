@@ -1,0 +1,66 @@
+{
+  "id": "C05",
+  "titolo": "Liquid Retina",
+  "combinazione": "Op Art × Psychedelic",
+  "motore": "HyperFrames, shader GLSL su quad (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "arancio": "#ff6a13",
+    "magenta": "#ff1f8e",
+    "acido": "#b7ff1a",
+    "viola": "#5b1ad6",
+    "crema": "#fff3d6",
+    "notte": "#14051f"
+  },
+  "composizione": "Campo a tutto quadro di strisce concentriche a cinque lobi attorno al centro, deformate come liquido; sei lenti dal bordo crema orbitano a distanze diverse.",
+  "elementi": {
+    "principale": "bersaglio a cinque lobi al centro, che pulsa",
+    "secondari": [
+      "sei lenti che ruotano e invertono il pattern",
+      "bordi crema delle lenti",
+      "raggi radiali",
+      "palette che cicla",
+      "vignetta",
+      "grana"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "il campo si apre a iride dal centro, le lenti compaiono una dopo l'altra (back.out)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.4,
+      "cosa": "il warping cresce, le lenti orbitano su ellissi diverse in versi opposti, i colori ciclano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.4,
+      "cosa": "il campo si scioglie (warp forte), le lenti confluiscono in una lente grande che ingrandisce il centro"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.4,
+      "a": 7,
+      "cosa": "il warping cala, le lenti tornano in orbita, il pattern torna concentrico"
+    }
+  ],
+  "tecniche": [
+    "strisce con antialias fwidth",
+    "domain warping con rumore simplex",
+    "lenti come regioni con trasformazione e inversione del campo",
+    "ciclo di palette",
+    "rivelazione a iride"
+  ],
+  "animazione_possibile": "ogni lente è un parametro (posizione, raggio, rotazione interna) animabile da sola; warp, zoom e ciclo colore sono controlli globali",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "molto ipnotico; a schermo piccolo il moiré può affaticare"
+  }
+}

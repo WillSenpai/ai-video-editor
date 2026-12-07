@@ -1,0 +1,31 @@
+# Script «Amazon regala la sua AI» per VoxCPM2 — una riga = una generazione
+# (…) all'inizio = stile della voce, non si legge. [laughing] = suono non verbale.
+# ⏸ = fra le due generazioni il montaggio lascia una pausa voluta della durata indicata (vedi voice/copione.txt).
+
+01 (a confident young Italian man, conversational, fast pace, telling breaking news to a friend) Àmazon ha appéna creàto la AI apèrta più fòrte d'Amèrica.
+02 (incredulous, rising on the key word, then matter-of-fact) E invéce di vendértela, te la regàla: la puòi scaricàre gràtis, adèsso, da ìnternet.
+03 (informative, quick, the number spoken slowly and clearly) Si chiàma Èrgo, scrìve còdice da sóla, e déntro ha 1.100 miliàrdi di nùmeri.
+04 (suspicious, a genuine question, complicit tone) Ma allóra perché Àmazon regàla la sùa AI più nuòva, invéce di fàrtela pagàre?
+05 (lower voice, intriguing, slowing down on the last two words) Il motìvo sta in dùe paròle che quàsi nessùno ha capìto: open weight.
+   ⏸ 0,5 s
+06 (friendly, explaining simply, a smile in the voice) Fàcci càso: un'AI, déntro, è fàtta sólo di nùmeri, imparàti durànte l'addestraménto, e quésti nùmeri si chiàmano pési.
+07 (descriptive, slightly ironic) Di sòlito un'aziènda se li tiène chiùsi nei suòi sèrver, e tu ci pàrli da fuòri, cóme a ùno sportèllo.
+08 (amazed, speeding up through the list) Qui invéce te li dànno: li scàrichi, li modìfichi, ci costruìsci un prodótto e lo puòi pùre véndere.
+09 (slow and memorable, then a strong emphasis on the last word) Cioè, con le àltre AI ti prèstano la màcchina. Qui ti regàlano il motóre.
+10 (rhetorical question, then a short serious answer) E perché pròprio d'Amèrica? Perché la gàra véra è con la Cìna: le AI apèrte più fòrti òggi sóno cinési.
+11 (knowing, a little mischievous) Tànto che nei gràfici di Àmazon stéssa un'AI cinése, Kìmi, su alcùni test bàtte ancóra Èrgo.
+12 (conspiratorial, slower, lower) E óra arriviàmo àlla pàrte più fùrba.
+   ⏸ 0,8 s
+13 (blunt, then quieter as an aside) Quel motóre pésa 626 gìgabyte. Sólo i file.
+14 (amused) [laughing] Il tùo compùter non rièsce neanche ad accènderlo: sèrvono sèrver enórmi.
+15 (slow question, suspended at the end) E chi affìtta sèrver di mestière?
+   ⏸ 0,5 s
+16 (deadpan, one flat word) Àmazon.
+17 (fast and clear, numbers well articulated) Infàtti la stéssa AI te la vénde già accésa sul sùo cloud: un dòllaro ógni milióne di tòken che le màndi, tre per ógni milióne che ti rispónde.
+18 (informative, adding a detail) Lo stésso giórno ha presentàto ànche un chip nuòvo, il Trainium3SR, fàtto appòsta per far rispóndere le AI più in frétta.
+19 (ironic, "and it's not over") E se la rivéndi cóme servìzio e fattùri più di 20 milióni di dòllari, dévi firmàre un accòrdo con Àmazon.
+20 (slow, knowing, the key line of the video) Cioè: il motóre è gràtis,
+   ⏸ 0,4 s
+21 (half a tone lower, complicit) la benzìna la véndono lóro.
+22 (direct, warning, looking into the camera) Quìndi la pròssima vòlta che ùna big tech ti regàla qualcòsa, chièditi chi ti vénde la benzìna.
+23 (lighter, smiling, quick close) Scrìvi Èrgo nei comménti e ti màndo tùtte le fónti.

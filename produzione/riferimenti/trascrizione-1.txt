@@ -1,0 +1,23 @@
+[0.00-4.00] Tutti montano i video con Cloud Code ma nessuno ti dice come o te lo chiudono dietro una risorsa.
+[4.00-10.00] Quindi ti mostro tutto. Ogni prompt, ogni passo e ogni risorse che ti serve per costruirti il tuo editor video con le AI.
+[10.00-14.00] Ok, prima di tutto serve Cloud Code, ma non usarlo nel browser, scarica l'app desk.
+[14.00-17.00] Poi crea una cartella sul computer e chiama la AI Video Editor.
+[17.00-19.00] Dentro quella cartella crea tre sotto cartelle.
+[19.00-23.00] Una per il girato, una per i riferimenti e una per gli export.
+[23.00-27.00] Poi apri una nuova chat di Cloud Code, vai sul locale e scegli la cartella che hai appena creato.
+[27.00-29.00] Ora Cloud può leggere i tuoi file.
+[29.00-31.00] Adesso Cloud servono un po' gli strumenti per montare.
+[31.00-35.00] Tagli il link di tutto quello che vedi a schermo e di gli installare con questo prompt.
+[35.00-38.00] A questo punto è il momento di fissare il tuo stile di montaggio.
+[38.00-41.00] Puoi far copiare a Cloud un altro creator mandandogli da 3 a 5 link dei suoi video.
+[41.00-43.00] Oppure fai copiare il tuo stile allo stesso modo.
+[43.00-46.00] Qualunque scelta fai, dai a Cloud questo prompt.
+[46.00-48.00] Tu dirai lo stile e ti creerà uno schiede di stile.
+[48.00-50.00] Infine gira il video come fai sempre.
+[50.00-53.00] Metti il girato nel primo sotto cartella che abbiamo fatto all'inizio
+[53.00-55.00] e dai a Cloud questo prompt per fartelo montare.
+[55.00-58.00] Fai tagli, i sottotitoli e aggiunge anche la musica.
+[58.00-60.00] Mette tutti in uno storyboard da rivedere
+[60.00-64.00] e se qualcosa non ti piace, digli di sistemarla come faresti con un montatore vero.
+[64.00-66.00] Ecco tutto il procedimento.
+[66.00-69.00] Commenta motion e dimando tutti gli strumenti e i prompt.

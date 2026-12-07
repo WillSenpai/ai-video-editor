@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "computedHash": "eaa235ffb687ffa3817920cb01b757cb2020c857bbb0ab66ab3d0fbf15eea3f7"
+    },
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "skillPath": "skills/media-use/SKILL.md",
+      "computedHash": "370c579e40b76e4c8a3ecee85fd165a466964375474ff5f492d9286e14eb099d"
+    },
+    "remotion-video-reviewer": {
+      "source": "ncklrs/startup-os-skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-video-reviewer/SKILL.md",
+      "computedHash": "4b190f795be6fa80702375f951ee2ee2828904bbf928c2ec36e13075c0b5cd46"
+    },
+    "technical-video-script": {
+      "source": "samber/developer-relations-skills",
+      "sourceType": "github",
+      "skillPath": "skills/technical-video-script/SKILL.md",
+      "computedHash": "9e555830ba9d8a42282633f20a6f6606f90cfc17695f5e3c9849a128030e611f"
+    },
+    "voicestudio": {
+      "source": "debpalash/VoiceStudio",
+      "sourceType": "github",
+      "skillPath": "skills/voicestudio/SKILL.md",
+      "computedHash": "6aa8905113afc1cb1e0ce4c5825143f3ab0d002987b1bf0fc56ada0500782495"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "taglio": [
+   0.0,
+   1.93
+  ],
+  "stima": [
+   0.0,
+   1.92
+  ],
+  "motivo": "respiro e rumore prima della prima parola (il parlato attacca a 1,97 s)"
+ },
+ {
+  "taglio": [
+   10.29,
+   10.765
+  ],
+  "stima": [
+   10.27,
+   10.77
+  ],
+  "motivo": "falso inizio «e chi…» prima di «e c'è chi la compra»"
+ },
+ {
+  "taglio": [
+   29.17,
+   29.835
+  ],
+  "stima": [
+   29.17,
+   29.83
+  ],
+  "motivo": "intercalare «praticamente» (cioè praticamente BMW…)"
+ },
+ {
+  "taglio": [
+   32.425,
+   33.125
+  ],
+  "stima": [
+   32.395,
+   33.125
+  ],
+  "motivo": "ripetizione «macchina da famiglia da famiglia»: via «famiglia da» in mezzo (William: «macchina» era tagliata)"
+ },
+ {
+  "taglio": [
+   34.27,
+   34.88
+  ],
+  "stima": [
+   34.26,
+   34.87
+  ],
+  "motivo": "intercalare «praticamente» (così praticamente tu…)"
+ },
+ {
+  "taglio": [
+   70.545,
+   71.2
+  ],
+  "stima": [
+   70.53,
+   71.2
+  ],
+  "motivo": "intercalare «praticamente» (cioè praticamente tu guidi…)"
+ },
+ {
+  "taglio": [
+   74.955,
+   75.41
+  ],
+  "stima": [
+   74.97,
+   75.405
+  ],
+  "motivo": "intercalare «ovviamente» (la lascio ovviamente sotto casa)"
+ },
+ {
+  "taglio": [
+   78.415,
+   78.84
+  ],
+  "stima": [
+   78.4,
+   78.835
+  ],
+  "motivo": "intercalare «ovviamente» (non te li puoi ovviamente permettere)"
+ }
+]

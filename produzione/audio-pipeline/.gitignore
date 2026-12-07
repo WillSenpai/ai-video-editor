@@ -1,0 +1,7 @@
+.venv/
+.deps/
+__pycache__/
+runs/
+tools/deepfilter/deep-filter.exe
+tools/deepfilter/DeepFilterNet3_onnx.tar.gz
+tools/deepfilter/prova-input.wav

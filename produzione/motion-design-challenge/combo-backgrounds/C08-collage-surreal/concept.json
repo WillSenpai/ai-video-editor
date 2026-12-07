@@ -1,0 +1,71 @@
+{
+  "id": "C08",
+  "titolo": "La Porta del Giorno",
+  "combinazione": "Maximalist Collage × Surrealismo",
+  "motore": "HyperFrames, SVG con pattern e filtri (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "cielo": "#ffb85c",
+    "corallo": "#ff6f59",
+    "sabbia": "#f2d0a4",
+    "verde": "#2f9e7a",
+    "rosso": "#e2342b",
+    "blu": "#2140a8",
+    "notte": "#0e1440",
+    "oro": "#f5c23c"
+  },
+  "composizione": "Collage di ritagli con ombre da carta incollata: cielo al tramonto con raggi a strisce, deserto a scacchi, al centro una porta in piedi; attorno scala a pois, nuvole a retino, pesce volante, orologio molle, scala a pioli, timbri.",
+  "elementi": {
+    "principale": "porta verde con cornice a righe, in piedi nel deserto",
+    "secondari": [
+      "scala sospesa a pois",
+      "tre nuvole a retino con bordo strappato",
+      "pesce volante",
+      "orologio che si scioglie",
+      "scala a pioli verso la luna",
+      "tre timbri",
+      "raggi che ruotano",
+      "luna"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.2,
+      "cosa": "i ritagli vengono «incollati» uno dopo l'altro (scivolano con una piccola rotazione e back.out)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.2,
+      "a": 3.4,
+      "cosa": "il pesce attraversa il cielo, le nuvole viaggiano, i raggi ruotano, l'orologio comincia a colare"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 5.0,
+      "cosa": "la porta si spalanca e dietro c'è la notte: il vano si allarga a tutto il quadro portando con sé la luna"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "il mondo è diventato notte; i ritagli restano, la luna sale, l'orologio è sciolto"
+    }
+  ],
+  "tecniche": [
+    "pattern SVG come texture di carta (righe, pois, scacchi, retino, stelle)",
+    "ombre da carta incollata",
+    "bordi strappati (feDisplacementMap)",
+    "apertura in prospettiva (scala + skew sul cardine)",
+    "maschera che si espande (clipPath)",
+    "morph del percorso (orologio che cola)"
+  ],
+  "animazione_possibile": "ogni ritaglio è un gruppo separato con posizione, rotazione e scala; porta (anta e cornice), vano notturno e luna sono livelli indipendenti",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.0,
+    "nota": "composizione ricca; la porta nel cielo potrebbe aprirsi con più profondità"
+  }
+}

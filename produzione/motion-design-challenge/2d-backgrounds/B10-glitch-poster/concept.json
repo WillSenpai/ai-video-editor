@@ -1,0 +1,63 @@
+{
+  "id": "B10",
+  "titolo": "Glitch Poster",
+  "motore": "HyperFrames, canvas 2D (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "carta": "#efe9dc",
+    "rosa": "#ff48b0",
+    "blu": "#0078bf",
+    "giallo": "#ffe800"
+  },
+  "composizione": "Manifesto editoriale in stampa risograph a tre inchiostri: titolo «SEGNALE / RUMORE», disco giallo, arco blu, colonna di testo e numero /07; le sovrapposizioni in multiply creano il quarto colore (arancio).",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.7,
+      "cosa": "i tre passaggi di stampa entrano uno alla volta (giallo, rosa, blu) da direzioni diverse"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 0.7,
+      "a": 3.3,
+      "cosa": "glitch temporizzati su sette battiti: fuori registro degli strati, strisce orizzontali spostate, colonne che colano (slit-scan), barra rosa"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 5.0,
+      "cosa": "il manifesto si frantuma in 24 strisce verticali che scivolano in versi alterni e poi si ricompongono con back.out sfalsato"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "manifesto pulito, un ultimo guizzo a 6,3 s"
+    }
+  ],
+  "tecniche": [
+    "strati d'inchiostro separati in multiply (risograph)",
+    "fuori registro come separazione cromatica",
+    "displacement a strisce",
+    "slit-scan (colonne stirate)",
+    "frammentazione/ricostruzione a strisce",
+    "rumore a 15 fps (distorsione temporale)"
+  ],
+  "nota": "Volutamente diverso da A05: qui il glitch è di stampa e piatto, là digitale e tridimensionale.",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.2,
+    "criteri": {
+      "estetica": 9,
+      "complessita": 8,
+      "fluidita": 7,
+      "originalita": 9,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Risograph convincente; il rumore a 15 fps è voluto ma appare come fotogrammi ripetuti."
+  }
+}

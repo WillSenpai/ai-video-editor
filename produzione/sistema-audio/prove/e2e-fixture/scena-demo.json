@@ -1,0 +1,171 @@
+{
+  "revision": "e2e-fixture-demo",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "S1",
+      "start_ms": 0,
+      "end_ms": 25000,
+      "objective": "prova tecnica",
+      "composition": "demo",
+      "family": "demo",
+      "acceptance": "demo",
+      "cues": [
+        {
+          "id": "C01",
+          "text": "Claude",
+          "start_ms": 120,
+          "end_ms": 520,
+          "source": "estimated"
+        },
+        {
+          "id": "C02",
+          "text": "Code",
+          "start_ms": 310,
+          "end_ms": 710,
+          "source": "estimated"
+        },
+        {
+          "id": "C03",
+          "text": "È davvero il migliore?",
+          "start_ms": 650,
+          "end_ms": 1050,
+          "source": "estimated"
+        },
+        {
+          "id": "C04",
+          "text": "Dipende dal compito",
+          "start_ms": 3590,
+          "end_ms": 3990,
+          "source": "estimated"
+        },
+        {
+          "id": "C05",
+          "text": "La risposta",
+          "start_ms": 10690,
+          "end_ms": 11090,
+          "source": "estimated"
+        },
+        {
+          "id": "C06",
+          "text": "Il resto",
+          "start_ms": 14110,
+          "end_ms": 14510,
+          "source": "estimated"
+        },
+        {
+          "id": "C07",
+          "text": "Il progetto",
+          "start_ms": 14850,
+          "end_ms": 15250,
+          "source": "estimated"
+        },
+        {
+          "id": "C08",
+          "text": "I file",
+          "start_ms": 20210,
+          "end_ms": 20610,
+          "source": "estimated"
+        },
+        {
+          "id": "C09",
+          "text": "Una pagina web",
+          "start_ms": 24050,
+          "end_ms": 24450,
+          "source": "estimated"
+        }
+      ],
+      "events": [
+        {
+          "id": "E01",
+          "cue": "C01",
+          "technique": "rivelazione",
+          "target": "Claude",
+          "start_ms": 120,
+          "end_ms": 520
+        },
+        {
+          "id": "E02",
+          "cue": "C02",
+          "technique": "rivelazione",
+          "target": "Code",
+          "start_ms": 310,
+          "end_ms": 710
+        },
+        {
+          "id": "E03",
+          "cue": "C03",
+          "technique": "rivelazione",
+          "target": "È davvero il migliore?",
+          "start_ms": 650,
+          "end_ms": 1050
+        },
+        {
+          "id": "E04",
+          "cue": "C04",
+          "technique": "enfasi",
+          "target": "Dipende dal compito",
+          "start_ms": 3590,
+          "end_ms": 3990
+        },
+        {
+          "id": "E05",
+          "cue": "C05",
+          "technique": "trasformazione",
+          "target": "La risposta",
+          "start_ms": 10690,
+          "end_ms": 11090
+        },
+        {
+          "id": "E06",
+          "cue": "C06",
+          "technique": "dissolvenza",
+          "target": "Il resto",
+          "start_ms": 14110,
+          "end_ms": 14510
+        },
+        {
+          "id": "E07",
+          "cue": "C07",
+          "technique": "transizione",
+          "target": "Il progetto",
+          "start_ms": 14850,
+          "end_ms": 15250
+        },
+        {
+          "id": "E08",
+          "cue": "C08",
+          "technique": "contatore",
+          "target": "I file",
+          "start_ms": 20210,
+          "end_ms": 20610
+        },
+        {
+          "id": "E09",
+          "cue": "C09",
+          "technique": "rivelazione",
+          "target": "Una pagina web",
+          "start_ms": 24050,
+          "end_ms": 24450
+        },
+        {
+          "id": "X1",
+          "cue": "C01",
+          "technique": "sezione",
+          "target": "sezione",
+          "start_ms": 9230,
+          "end_ms": 9630
+        },
+        {
+          "id": "X2",
+          "cue": "C01",
+          "technique": "zoom",
+          "target": "sezione",
+          "start_ms": 21850,
+          "end_ms": 22250
+        }
+      ]
+    }
+  ]
+}

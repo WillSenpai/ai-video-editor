@@ -1,0 +1,296 @@
+{
+  "id": "testo-particelle-wipe",
+  "nome": "Testo in particelle con wipe",
+  "versione": "1.0.0",
+  "data": "2026-11-19",
+  "motore": "HyperFrames",
+  "origine": {
+    "video": "Particle Transition in After Effects",
+    "canale": "7 Minute AE Tutorials",
+    "url": "https://www.youtube.com/watch?v=Mc9PMn-TyPY",
+    "tempi_del_video": "0:14-14:30",
+    "studiato_con": "skill eyes (claude-eyes)"
+  },
+  "descrizione": "Il testo si dissolve in particelle con un wipe lineare con piuma (o si compone dalle particelle, in senso inverso). Tre strati di particelle (scie lunghe, getto laterale, vortice breve), turbolenza e colore che passa a un 20% della luminosità.",
+  "file": {
+    "modulo": "testo-particelle.js",
+    "esempio": "esempio/index.html",
+    "anteprima": "anteprima/"
+  },
+  "impronta_modulo_sha256": "4e8f28937ae1c5aeb76c05c5eeea298c3385ee2ceb0b6cdcfb32579472b72155",
+  "dipendenze": {
+    "nel_progetto": [
+      "lib/testo-particelle.js",
+      "lib/gsap.min.js",
+      "lib/three/three.module.js",
+      "lib/three/three.core.js"
+    ],
+    "origine_delle_dipendenze": "produzione/claude-code-s1-hyperframes/lib/"
+  },
+  "clip": "canvas#tp (larghezza del quadro, altezza ≥ 2× quella del testo); data-start = inizio del wipe; data-duration = durata del wipe + vita delle particelle",
+  "tempi": "totale = durata + vita; esempio con i valori predefiniti: 1,6 + 1,2 = 2,8 s",
+  "parametri": [
+    {
+      "id": "tpTesto",
+      "type": "string",
+      "label": "Testo · contenuto (a capo con ·)",
+      "default": "Testo di esempio",
+      "maxLength": 60
+    },
+    {
+      "id": "tpFont",
+      "type": "enum",
+      "label": "Testo · font",
+      "default": "Archivo Black",
+      "options": [
+        {
+          "value": "Archivo Black",
+          "label": "Archivo Black"
+        },
+        {
+          "value": "Inter",
+          "label": "Inter"
+        },
+        {
+          "value": "Playfair Display",
+          "label": "Playfair Display"
+        },
+        {
+          "value": "Space Mono",
+          "label": "Space Mono"
+        },
+        {
+          "value": "EB Garamond",
+          "label": "EB Garamond"
+        },
+        {
+          "value": "Oswald",
+          "label": "Oswald"
+        },
+        {
+          "value": "Montserrat",
+          "label": "Montserrat"
+        },
+        {
+          "value": "JetBrains Mono",
+          "label": "JetBrains Mono"
+        }
+      ]
+    },
+    {
+      "id": "tpDimensione",
+      "type": "number",
+      "label": "Testo · dimensione (px)",
+      "default": 78,
+      "min": 20,
+      "max": 220,
+      "step": 1
+    },
+    {
+      "id": "tpColore",
+      "type": "color",
+      "label": "Testo · colore (le particelle nascono da qui)",
+      "default": "#7FE3FF"
+    },
+    {
+      "id": "tpModo",
+      "type": "enum",
+      "label": "Effetto · direzione",
+      "default": "out",
+      "options": [
+        {
+          "value": "out",
+          "label": "Dissolvi in particelle"
+        },
+        {
+          "value": "in",
+          "label": "Componi da particelle"
+        }
+      ]
+    },
+    {
+      "id": "tpDurata",
+      "type": "number",
+      "label": "Wipe · durata del fronte (s)",
+      "default": 1.6,
+      "min": 0.3,
+      "max": 6,
+      "step": 0.05
+    },
+    {
+      "id": "tpPiuma",
+      "type": "number",
+      "label": "Wipe · piuma (sfumatura, frazione del testo)",
+      "default": 0.12,
+      "min": 0.01,
+      "max": 0.6,
+      "step": 0.01
+    },
+    {
+      "id": "tpAngolo",
+      "type": "number",
+      "label": "Wipe · direzione (gradi, 0 = da sinistra a destra)",
+      "default": 0,
+      "min": -180,
+      "max": 180,
+      "step": 5
+    },
+    {
+      "id": "tpVita",
+      "type": "number",
+      "label": "Particelle · vita dopo il distacco (s)",
+      "default": 1.2,
+      "min": 0.2,
+      "max": 6,
+      "step": 0.05
+    },
+    {
+      "id": "tpIntensita",
+      "type": "number",
+      "label": "Particelle · luminosità",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "id": "tpScie",
+      "type": "number",
+      "label": "Particelle · lunghezza delle scie",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "id": "tpVento",
+      "type": "number",
+      "label": "Particelle · vento",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "id": "tpTurbolenza",
+      "type": "number",
+      "label": "Particelle · turbolenza (Turbulent Displace)",
+      "default": 1,
+      "min": 0,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "id": "tpQualita",
+      "type": "enum",
+      "label": "Particelle · quantità",
+      "default": "Media",
+      "options": [
+        {
+          "value": "Bassa",
+          "label": "Bassa (38k)"
+        },
+        {
+          "value": "Media",
+          "label": "Media (106k)"
+        },
+        {
+          "value": "Alta",
+          "label": "Alta (212k)"
+        }
+      ]
+    },
+    {
+      "id": "tpMisto",
+      "type": "enum",
+      "label": "Particelle · fusione",
+      "default": "Additivo",
+      "options": [
+        {
+          "value": "Additivo",
+          "label": "Additivo (luminoso, per fondi scuri)"
+        },
+        {
+          "value": "Normale",
+          "label": "Normale (per fondi chiari)"
+        }
+      ]
+    },
+    {
+      "id": "tpOmbra",
+      "type": "enum",
+      "label": "Testo · ombra",
+      "default": "si",
+      "options": [
+        {
+          "value": "si",
+          "label": "Con ombra"
+        },
+        {
+          "value": "no",
+          "label": "Senza ombra"
+        }
+      ]
+    }
+  ],
+  "mappa_dal_video": [
+    {
+      "after_effects": "Linear Wipe con sfumatura (feather 50), keyframe con easy ease",
+      "nel_preset": "maschera del testo con fronte che avanza e piuma (`piuma`, `durata`, `angolo`)"
+    },
+    {
+      "after_effects": "Particle Systems II ×3 (first, second, third effect)",
+      "nel_preset": "tre strati: scie lunghe (longevità 4), getto laterale («Jet Sideways», sfocatura 2), vortice breve («Twirly», longevità 1, opacità oscillante)"
+    },
+    {
+      "after_effects": "Source alpha inheritance",
+      "nel_preset": "le particelle nascono dai pixel del testo, nell'istante in cui il fronte li attraversa"
+    },
+    {
+      "after_effects": "Producer: posizione X da 0 a larghezza, raggio Y 13-50, wiggle",
+      "nel_preset": "fronte che attraversa tutto il testo; grana casuale sul fronte"
+    },
+    {
+      "after_effects": "Physics: velocity 0,3, inherent velocity 30/45, gravity −0,3 (verso l'alto), resistance 20",
+      "nel_preset": "vento (`vento`) dietro al fronte e leggermente in alto, con cono di dispersione"
+    },
+    {
+      "after_effects": "Turbulent Displace: amount 35, size 100, complexity 3, evolution = tempo × 135, random seed = indice × 3",
+      "nel_preset": "rumore simplex a due ottave (`turbolenza`); seme diverso per strato"
+    },
+    {
+      "after_effects": "Birth color = colore del testo, Death color = birth × 0,2",
+      "nel_preset": "colore del testo → 20% della luminosità lungo la vita"
+    },
+    {
+      "after_effects": "Drop Shadow (distanza 50, morbidezza 70-150, opacità 50-100%)",
+      "nel_preset": "ombra CSS opzionale sul canvas (`tpOmbra`)"
+    }
+  ],
+  "verifiche": {
+    "eseguite": [
+      "hyperframes check sull'esempio in progetto isolato: ok true, 0 errori di lint, 0 errori di runtime (restano canvas_content_at_edge e first_frame_empty)",
+      "snapshot a 1,4 · 2,0 · 2,6 s in modo «Dissolvi» e a 0,9 · 1,6 · 2,4 · 3,3 s in modo «Componi»: testo ciano con ombra, pennacchio piumato dietro al fronte, bordi del canvas senza taglio netto, fotogramma finale pulito",
+      "tre difetti trovati e corretti in prova: testo bianco invece del colore scelto; banda bianca sovraesposta; pennacchio tagliato dal bordo del canvas"
+    ],
+    "non_eseguite": [
+      "fluidità e ritmo in riproduzione (i fotogrammi fissi non li mostrano)",
+      "render MP4 completo e tempo di render",
+      "uso del pannello Variabili nell'app con questo preset",
+      "rapporti d'aspetto diversi da 9:16"
+    ]
+  },
+  "limiti": [
+    "Il motore di After Effects (Particle Systems II) non è riproducibile: sono replicati i principi visivi e i parametri principali, non il risultato pixel per pixel.",
+    "Il canvas deve avere margine attorno al testo: le particelle sfumano da sole vicino ai bordi del canvas (12% del lato minore).",
+    "La sorgente è solo testo; per un logo vedi il preset «smaterializzazione-logo-3d».",
+    "Particelle additive: su fondi chiari usare la fusione «Normale».",
+    "«Componi» dura quanto «Dissolvi» (durata del wipe + vita delle particelle); il testo è completo solo alla fine del clip.",
+    "Il testo va rasterizzato dopo il caricamento del font: la funzione è asincrona."
+  ],
+  "crediti": [
+    "Rumore simplex 3D: Ian McEwan, Ashima Arts (MIT), variante di Stefan Gustavson",
+    "Three.js (MIT)",
+    "Tecnica ispirata al tutorial indicato in «origine»: nessuna risorsa del video è stata copiata"
+  ]
+}

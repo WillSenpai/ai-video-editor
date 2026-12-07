@@ -1,0 +1,45 @@
+{
+  "_nota": "Motore di selezione SFX (modulo 5). Per ogni evento visivo: effetto, intensità, sync, rapporto con la voce, quando evitarlo, alternative. effect=null significa silenzio deliberato. Euristiche iniziali (non regole verificate): da confermare con l'ascolto e il feedback.",
+  "mappaTecniche": {
+    "rivelazione": "text_enter",
+    "uscita": "text_exit",
+    "enfasi": "emphasis",
+    "trasformazione": "scene_reveal",
+    "transizione": "camera_transition",
+    "zoom": "fast_zoom",
+    "contatore": "counter_complete",
+    "dissolvenza": "slow_fade",
+    "taglio": "transition_cut",
+    "sezione": "section_change"
+  },
+  "densita": {
+    "minGapSeconds": 0.6,
+    "maxPerTenSeconds": 5,
+    "repeatWindowSeconds": 8,
+    "voiceOverlapExtraDb": -6,
+    "maxIntensityGap": 2,
+    "maxDurationRatio": 3,
+    "durataPrevistaPerIntensita": {"low": 0.6, "medium": 1.0, "high": 2.0}
+  },
+  "eventi": {
+    "text_enter": {"query": "whoosh morbido breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "testo lento in dissolvenza o ingressi ravvicinati (<0,6 s)", "alternative": ["click morbido", "nessun effetto"]},
+    "text_exit": {"query": null, "priority": 1, "motivo": "le uscite di testo raramente meritano un suono: silenzio di default"},
+    "emphasis": {"query": "pop leggero breve", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true, "evitareQuando": "l'enfasi cade su una parola già accentuata dalla voce", "alternative": ["nessun effetto"]},
+    "scale_up": {"query": "whoosh breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
+    "fast_zoom": {"query": "whoosh breve", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
+    "whip_pan": {"query": "whoosh", "intensity": "medium", "gainDb": -15, "syncPoint": "peak", "priority": 2, "voiceSafe": true},
+    "camera_transition": {"query": "whoosh cinematic", "intensity": "medium", "gainDb": -14, "syncPoint": "peak", "priority": 3, "voiceSafe": true, "durataPrevistaSeconds": 2.0, "alternative": ["riser + impact se cambio di sezione importante"]},
+    "ui_click": {"query": "click interfaccia", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "più di 3 click in 2 secondi"},
+    "notification": {"query": "notifica breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
+    "counter_complete": {"query": "pop leggero breve", "intensity": "low", "gainDb": -17, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "tick a ogni numero: usare solo la fine del conteggio"},
+    "scene_reveal": {"query": "impact non aggressivo", "intensity": "low", "gainDb": -16, "syncPoint": "transient", "priority": 3, "voiceSafe": true},
+    "glitch": {"query": "glitch digitale breve", "intensity": "medium", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
+    "cinematic_impact": {"query": "impact cinematografico", "intensity": "high", "gainDb": -12, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "evitareQuando": "sotto una frase della voce"},
+    "object_appear": {"query": "pop leggero", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
+    "collision": {"query": "impact breve", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
+    "light_flash": {"query": "digitale breve", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
+    "transition_cut": {"query": null, "priority": 1, "motivo": "il taglio netto spesso funziona meglio in silenzio"},
+    "section_change": {"query": "impact cinematografico", "intensity": "medium", "gainDb": -14, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "preRiser": true, "evitareQuando": "il video è calmo o documentaristico"},
+    "slow_fade": {"query": null, "priority": 0, "motivo": "fade lento: nessun effetto"}
+  }
+}

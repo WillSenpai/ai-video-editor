@@ -1,0 +1,1502 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code · Atlante · Storyboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11171e;color:#f1f4f8;font:16px/1.5 system-ui}main{max-width:1050px;margin:auto;padding:24px 16px}a{color:#ffd19f}h1{font-size:clamp(2rem,7vw,3.5rem);margin:0}h2{margin-top:2rem}label{display:block;font-weight:600;margin-top:12px}select,button{font:inherit;background:#283440;color:#f3f5fa;border:1px solid #75849a;border-radius:5px;padding:6px}select,audio{width:100%}button,summary{cursor:pointer}details{margin:.55rem 0}.layout{display:grid;grid-template-columns:minmax(165px,270px) minmax(0,1fr);gap:20px}.control{background:#1d2630;border-radius:10px;padding:16px}.muted{color:#bac6d5}.shot{display:block;width:100%;background:radial-gradient(ellipse at center,#253347,#101620 70%);aspect-ratio:9/16;border:1px solid #475875;border-radius:6px}.focus-shot svg{max-width:240px}.focus-shot{margin:0}.composition{display:grid;grid-template-columns:repeat(3,minmax(0,154px));gap:10px}.composition figure,.stills figure{margin:0}.stills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.stills img{display:block;width:100%;max-width:270px;height:auto;border:1px solid #475875;border-radius:6px}.composition figcaption{font-size:.8rem;margin-top:.3rem}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;border-bottom:1px solid #465565;padding:7px;white-space:nowrap}time,.table-wrap{font-variant-numeric:tabular-nums}.caption-list{display:grid;gap:8px}.caption-list button{text-align:left}.caption-sample{border:1px solid #526481;border-radius:6px;padding:12px;margin:10px 0;background:#182331}.caption-sample strong{display:block;line-height:1.16}@media(max-width:640px){.layout{grid-template-columns:1fr}.focus-shot svg{max-width:160px}}
+</style>
+<main>
+<h1>Claude Code · Atlante</h1>
+<p><strong>Da revisionare</strong> · 00:00.000–01:26.710 · 7 scene · verticale 9:16</p>
+<p><a href="http://localhost:3086/ClaudeCodeAtlante">Apri in Remotion Studio</a> · <a href="../claude-code-materia-svg-transizioni/storyboard.html">Versione precedente</a></p>
+<p>Nuovi oggetti e fondi dinamici scritti in codice. Il marchio iniziale si dissolve nella propria sagoma e non si ricompone. Proseguono la registrazione di William, la musica e gli effetti del mix precedente.</p>
+<label for="scene">Scena</label><select id="scene"></select>
+<p id="scene-time" class="muted"></p>
+<h2>Inquadrature</h2>
+<div id="stills" class="stills" aria-label="Fotogrammi di Remotion Studio"></div>
+<p class="muted">Sotto i fotogrammi: schemi di inizio, sviluppo e fine. Verifica il movimento in Studio.</p>
+<div class="composition" aria-label="Sviluppo visivo della scena">
+ <figure><svg id="start" class="shot" viewBox="0 -93 240 426" aria-hidden="true"></svg><figcaption>Inizio</figcaption></figure>
+ <figure><svg id="middle" class="shot" viewBox="0 -93 240 426" aria-hidden="true"></svg><figcaption>Sviluppo</figcaption></figure>
+ <figure><svg id="end" class="shot" viewBox="0 -93 240 426" aria-hidden="true"></svg><figcaption>Finale</figcaption></figure>
+</div>
+<h2>Livelli e cue</h2>
+<div class="layout">
+<figure class="focus-shot"><svg id="focus" class="shot" viewBox="0 -93 240 426" aria-hidden="true"></svg><figcaption class="muted">Componente evidenziato nello schema</figcaption></figure>
+<div class="control">
+<label for="cue">Elemento</label><select id="cue"></select>
+<h3 id="element"></h3><time id="interval"></time><p id="why"></p><p id="layer" class="muted"></p><p id="wordCue" class="muted"></p>
+<p><button id="play">Ascolta dal cue</button></p><audio id="audio" preload="metadata" controls src="./voce-sfx-cue.m4a"></audio><p role="status" id="status" class="muted"></p>
+</div></div>
+<h2>Sottotitoli a schermo</h2>
+<p>Testi editoriali. L’intervallo è di visibilità; le singole parole condividono il tempo del blocco. La trascrizione del parlato è separata sotto.</p>
+<div id="captionList" class="caption-list"></div><div id="captionSample" class="caption-sample" aria-live="polite"></div>
+<h2>Parole a schermo</h2>
+<p>Inizio incluso, fine esclusa. Le entrate sfumate iniziano dal primo fotogramma con opacità positiva; la percezione sul telefono può arrivare qualche fotogramma dopo.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">ID</th><th scope="col">Tipo</th><th scope="col">Parola</th><th scope="col">Inizio</th><th scope="col">Fine</th></tr></thead><tbody id="visual-words"></tbody></table></div>
+<h2>Suono della scena</h2>
+<p>Il lettore usa il mix completo: voce di William, musica ed effetti. Gli accenti della scena sono elencati sotto.</p><div id="sfxList" class="caption-list"></div>
+<h2>Trascrizione parola per parola</h2>
+<p>Tempi ASR stimati dalla registrazione montata V3, da verificare all’ascolto. «Claude» normalizzato dove l’ASR riportava «Cloud».</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">ID</th><th scope="col">Parola</th><th scope="col">Inizio</th><th scope="col">Fine</th><th scope="col">Audio</th></tr></thead><tbody id="words"></tbody></table></div>
+<section><h2>Transizioni tra scene</h2><p>Maschere scritte in Remotion sui tagli esistenti. Freefield serve come riferimento.</p><details><summary>T01 - Passaggio laterale - 00:09.020 / 00:09.480</summary><p>Taglio 00:09.230. Riprende la direzione di lettura verso il confronto con la chat, dopo che le particelle sono scomparse.</p></details><details><summary>T02 - Apertura verticale - 00:21.650 / 00:22.090</summary><p>Taglio 00:21.850. Introduce la pagina come una superficie che si apre, prima che il primo modulo entri in scena.</p></details><details><summary>T03 - Taglio obliquo - 00:34.940 / 00:35.340</summary><p>Taglio 00:35.120. Segnala il cambio di prospettiva dall’esempio della pagina al confronto tra strumenti.</p></details><details><summary>T04 - Controcampo laterale - 00:48.175 / 00:48.535</summary><p>Taglio 00:48.335. Inverte il vettore del passaggio per aprire il nuovo argomento e lascia la didascalia in primo piano.</p></details><details><summary>T05 - Risalita verticale - 01:00.495 / 01:00.875</summary><p>Taglio 01:00.665. Stacca dalla sequenza precedente prima che entrino gli elementi del nuovo passaggio.</p></details><details><summary>T06 - Passaggio alla sintesi - 01:13.765 / 01:14.185</summary><p>Taglio 01:13.925. Porta lo sguardo verso la chiusura, mantenendo leggibili i primi criteri che entrano sul taglio.</p></details></section>
+</main>
+<script>
+const scenes=[["Il logo si dissolve","Tende di luce rame","Le lame di luce scorrono dietro al logo; il contrasto resta sul marchio.",[[120,650,"Claude","Entrata del primo blocco sul nome."],[310,650,"Code","Il secondo blocco completa il nome."],[830,3590,"Marchio in campo","La camera tiene il marchio al centro durante la domanda."],[3590,4710,"Marchio → particelle","La sagoma cede ai punti generati dalla forma originale."],[4710,8290,"Dispersione","Le particelle continuano senza geometria e spariscono prima dello stacco."]]],["Dalla risposta ai file","Reticolo in transito","Le linee scorrono dietro ai percorsi del comando.",[[10690,14850,"Nastro di carta","La chat restituisce una risposta separata dal progetto."],[12370,14850,"Avanzamento del nastro","L’uscita materiale evidenzia il confine tra risposta e lavoro manuale."],[14850,21850,"Deviatoio del progetto","L’azione lascia il nastro e si dirama nel progetto."],[20210,21850,"Diramazioni attive","L’impulso raggiunge i file."]]],["Da file a pagina","Reticolo da disegno","Il reticolo dà una direzione comune ai pezzi che convergono.",[[24050,35120,"Browser esploso","I livelli disaccoppiati chiariscono che una pagina è fatta di parti."],[26430,35120,"Livello del file","La modifica si applica a un pezzo della pagina."],[28230,35120,"Elemento di interazione","Un comando rimette in movimento i livelli."],[30650,35120,"Pagina assemblata","Il browser ricomposto mostra un esito verificabile."]]],["Oltre il codice","Coni di luce in movimento","La luce si sposta mentre entrano materiali e animazioni.",[[36200,48335,"Sistema ottico","Obiettivo e raggi fanno da metafora del montaggio."],[39960,48335,"Materiali","I materiali entrano nel percorso della luce."],[41700,48335,"Livelli animati","Gli strati cambiano posizione nel fascio."],[43320,48335,"Immagine proiettata","Il quadro risultante rende visibile il passaggio verso il video."]]],["Divisione del lavoro","Tracciati di instradamento","Le corsie preparano la lettura delle diramazioni.",[[49975,60665,"Distributore di compiti","La macchina instrada un lavoro verso postazioni distinte."],[57355,60665,"Ricerca","Il primo ramo visualizza l’avvio del flusso."],[58215,60665,"Scrittura","Una seconda diramazione distingue il lavoro sul testo."],[59035,60665,"Grafica","La grafica ha un proprio punto di arrivo."],[59715,60665,"Revisione","Il controllo chiude la sequenza."]]],["Limiti e alternative","Scansione diagnostica","Un passaggio luminoso accompagna il controllo del banco.",[[62065,66545,"Guasto isolato","Il banco rende localizzabile il guasto."],[64245,66545,"Controllo del limite","La prova resta leggibile prima della correzione."],[66545,73925,"Correzione","Il nuovo collegamento mostra la riparazione."],[68685,73925,"Percorso Codex","Un secondo percorso mostra che la scelta dipende dal compito."]]],["La scelta sul progetto","Cerchi di messa a fuoco","I cerchi guidano il centro ottico mentre emergono i criteri.",[[73925,76800,"Apertura del confronto","Prepara tre strumenti per valutare un progetto."],[76800,86710,"Tre strumenti","Mette a confronto i criteri senza simulare misure reali."],[82500,86710,"Cronometro","Dà un oggetto riconoscibile al criterio del tempo."],[83060,86710,"Gettoni","I gettoni rendono riconoscibile il costo."],[83500,86710,"Lente di qualità","La lente traduce la verifica del risultato."],[85160,86710,"Chiusura del confronto","Riporta la scelta al progetto dello spettatore."]]]];
+const art=[["M63 97h32V74h50v23h31v51h-17v24h-16v-24h-45v24H81v-24H63z M91 114h11m37 0h11","M20 120Q100 45 220 85 M20 144Q123 74 224 114","M73 130h2m12 26h1m14 -21h2m19 13h1m12 -44h2m17 52h2m25 -36h2m10 44h2m19 -70h2"],["M38 65h80v73H38z M52 80h48m-48 13h42m-42 13h30m18 32v35l-8 8-9-8-8 8-9-8-9 8-9-8v-35","M97 119h48v60m0-60 35-37h27m-62 37h62m-62 0 35 37h27","M206 68h18v20h-18z M206 105h18v20h-18z M206 142h18v20h-18z"],["M54 46h132v129H54z M54 68h132","M70 85h102v52H70z M74 125l29-25 26 18 20-17 16 19 M71 150h70","M36 67h132v128H36z M72 25h132v128"],["M76 73h29l12 18v58l-12 18H76l-12-18V91z M80 83v74m23-74v74","M117 110l84-48m-84 66 84 48 M20 119h43","M199 55h25v127h-25z M171 71h26v95h-26m-26-83h26v70h-26"],["M49 84h48v74H49z M58 105h26m-26 17h16 M97 119h29v49 M126 119V73","M126 73h56m-56 31h56m-56 32h56m-56 32h56","M183 65h29v16h-29z M183 96h29v16h-29z M183 128h29v16h-29z M183 160h29v16h-29z"],["M30 68h180v102H30z M47 88h44v42H47z M110 89l25 34m0-34-25 34 M158 88h33v42h-33","M91 108h29m19 0h20m-68 4 31 39 37-39","M72 55h44m32 0h31 M160 143l8 7 15-14 M38 192h163"],["M28 117a28 28 0 1 1 56 0 28 28 0 1 1-56 0m28-27v-11m-8 0h16m-8 38 9-14","M99 106a20 7 0 1 0 40 0 20 7 0 1 0-40 0m0 0v26a20 7 0 0 0 40 0v-26m-40 9a20 7 0 0 0 40 0m-40 9a20 7 0 0 0 40 0","M160 110a23 23 0 1 1 46 0 23 23 0 1 1-46 0m40 17 23 23 M174 110h18m-9-9v18"]];
+const bounds=[0,9230,21850,35120,48335,60665,73925,86710];
+const segments=[
+  {
+    "start": 0.12,
+    "end": 4.39,
+    "text": " Cloud Code è davvero una migliore intelligenza artificiale del momento, dipende cosa devi",
+    "words": [
+      {
+        "start": 0.12,
+        "end": 0.31,
+        "word": " Cloud"
+      },
+      {
+        "start": 0.31,
+        "end": 0.65,
+        "word": " Code"
+      },
+      {
+        "start": 0.65,
+        "end": 0.83,
+        "word": " è"
+      },
+      {
+        "start": 0.83,
+        "end": 1.13,
+        "word": " davvero"
+      },
+      {
+        "start": 1.13,
+        "end": 1.29,
+        "word": " una"
+      },
+      {
+        "start": 1.29,
+        "end": 1.57,
+        "word": " migliore"
+      },
+      {
+        "start": 1.57,
+        "end": 2.09,
+        "word": " intelligenza"
+      },
+      {
+        "start": 2.09,
+        "end": 2.73,
+        "word": " artificiale"
+      },
+      {
+        "start": 2.73,
+        "end": 2.87,
+        "word": " del"
+      },
+      {
+        "start": 2.87,
+        "end": 3.19,
+        "word": " momento,"
+      },
+      {
+        "start": 3.59,
+        "end": 3.97,
+        "word": " dipende"
+      },
+      {
+        "start": 3.97,
+        "end": 4.17,
+        "word": " cosa"
+      },
+      {
+        "start": 4.17,
+        "end": 4.39,
+        "word": " devi"
+      }
+    ]
+  },
+  {
+    "start": 4.39,
+    "end": 8.07,
+    "text": " farci, ma c'è un motivo per cui tante persone lo trovano interessante.",
+    "words": [
+      {
+        "start": 4.39,
+        "end": 4.93,
+        "word": " farci,"
+      },
+      {
+        "start": 5.13,
+        "end": 5.27,
+        "word": " ma"
+      },
+      {
+        "start": 5.27,
+        "end": 5.37,
+        "word": " c"
+      },
+      {
+        "start": 5.37,
+        "end": 5.43,
+        "word": "'è"
+      },
+      {
+        "start": 5.43,
+        "end": 5.55,
+        "word": " un"
+      },
+      {
+        "start": 5.55,
+        "end": 5.83,
+        "word": " motivo"
+      },
+      {
+        "start": 5.83,
+        "end": 6.17,
+        "word": " per"
+      },
+      {
+        "start": 6.17,
+        "end": 6.29,
+        "word": " cui"
+      },
+      {
+        "start": 6.29,
+        "end": 6.63,
+        "word": " tante"
+      },
+      {
+        "start": 6.63,
+        "end": 6.99,
+        "word": " persone"
+      },
+      {
+        "start": 6.99,
+        "end": 7.25,
+        "word": " lo"
+      },
+      {
+        "start": 7.25,
+        "end": 7.47,
+        "word": " trovano"
+      },
+      {
+        "start": 7.47,
+        "end": 8.07,
+        "word": " interessante."
+      }
+    ]
+  },
+  {
+    "start": 9.23,
+    "end": 13.89,
+    "text": " Quando parli con uno non normale chat, spesso ottiene una risposta e poi devi fare tu",
+    "words": [
+      {
+        "start": 9.23,
+        "end": 9.55,
+        "word": " Quando"
+      },
+      {
+        "start": 9.55,
+        "end": 9.95,
+        "word": " parli"
+      },
+      {
+        "start": 9.95,
+        "end": 10.11,
+        "word": " con"
+      },
+      {
+        "start": 10.11,
+        "end": 10.25,
+        "word": " uno"
+      },
+      {
+        "start": 10.25,
+        "end": 10.33,
+        "word": " non"
+      },
+      {
+        "start": 10.33,
+        "end": 10.69,
+        "word": " normale"
+      },
+      {
+        "start": 10.69,
+        "end": 11.05,
+        "word": " chat,"
+      },
+      {
+        "start": 11.29,
+        "end": 11.73,
+        "word": " spesso"
+      },
+      {
+        "start": 11.73,
+        "end": 12.17,
+        "word": " ottiene"
+      },
+      {
+        "start": 12.17,
+        "end": 12.37,
+        "word": " una"
+      },
+      {
+        "start": 12.37,
+        "end": 12.83,
+        "word": " risposta"
+      },
+      {
+        "start": 12.83,
+        "end": 13.11,
+        "word": " e"
+      },
+      {
+        "start": 13.11,
+        "end": 13.27,
+        "word": " poi"
+      },
+      {
+        "start": 13.27,
+        "end": 13.41,
+        "word": " devi"
+      },
+      {
+        "start": 13.41,
+        "end": 13.67,
+        "word": " fare"
+      },
+      {
+        "start": 13.67,
+        "end": 13.89,
+        "word": " tu"
+      }
+    ]
+  },
+  {
+    "start": 13.89,
+    "end": 14.37,
+    "text": " il resto.",
+    "words": [
+      {
+        "start": 13.89,
+        "end": 14.11,
+        "word": " il"
+      },
+      {
+        "start": 14.11,
+        "end": 14.37,
+        "word": " resto."
+      }
+    ]
+  },
+  {
+    "start": 14.85,
+    "end": 20.41,
+    "text": " Con Cloud Code invece puoi affidare un compito a un'agenta che lavora direttamente sui file",
+    "words": [
+      {
+        "start": 14.85,
+        "end": 14.99,
+        "word": " Con"
+      },
+      {
+        "start": 14.99,
+        "end": 15.25,
+        "word": " Cloud"
+      },
+      {
+        "start": 15.25,
+        "end": 15.77,
+        "word": " Code"
+      },
+      {
+        "start": 15.77,
+        "end": 16.11,
+        "word": " invece"
+      },
+      {
+        "start": 16.11,
+        "end": 16.87,
+        "word": " puoi"
+      },
+      {
+        "start": 16.87,
+        "end": 17.21,
+        "word": " affidare"
+      },
+      {
+        "start": 17.21,
+        "end": 17.39,
+        "word": " un"
+      },
+      {
+        "start": 17.39,
+        "end": 17.83,
+        "word": " compito"
+      },
+      {
+        "start": 17.83,
+        "end": 18.09,
+        "word": " a"
+      },
+      {
+        "start": 18.09,
+        "end": 18.23,
+        "word": " un"
+      },
+      {
+        "start": 18.23,
+        "end": 18.49,
+        "word": "'agenta"
+      },
+      {
+        "start": 18.49,
+        "end": 18.67,
+        "word": " che"
+      },
+      {
+        "start": 18.67,
+        "end": 18.99,
+        "word": " lavora"
+      },
+      {
+        "start": 18.99,
+        "end": 19.69,
+        "word": " direttamente"
+      },
+      {
+        "start": 19.69,
+        "end": 20.21,
+        "word": " sui"
+      },
+      {
+        "start": 20.21,
+        "end": 20.41,
+        "word": " file"
+      }
+    ]
+  },
+  {
+    "start": 20.41,
+    "end": 21.23,
+    "text": " del progetto.",
+    "words": [
+      {
+        "start": 20.41,
+        "end": 20.63,
+        "word": " del"
+      },
+      {
+        "start": 20.63,
+        "end": 21.23,
+        "word": " progetto."
+      }
+    ]
+  },
+  {
+    "start": 21.85,
+    "end": 26.43,
+    "text": " Per esempio, gli chiedi di costruire una pagina web, puoi esplorare il progetto,",
+    "words": [
+      {
+        "start": 21.85,
+        "end": 21.89,
+        "word": " Per"
+      },
+      {
+        "start": 21.89,
+        "end": 22.27,
+        "word": " esempio,"
+      },
+      {
+        "start": 22.99,
+        "end": 23.01,
+        "word": " gli"
+      },
+      {
+        "start": 23.01,
+        "end": 23.29,
+        "word": " chiedi"
+      },
+      {
+        "start": 23.29,
+        "end": 23.37,
+        "word": " di"
+      },
+      {
+        "start": 23.37,
+        "end": 23.87,
+        "word": " costruire"
+      },
+      {
+        "start": 23.87,
+        "end": 24.05,
+        "word": " una"
+      },
+      {
+        "start": 24.05,
+        "end": 24.33,
+        "word": " pagina"
+      },
+      {
+        "start": 24.33,
+        "end": 24.75,
+        "word": " web,"
+      },
+      {
+        "start": 25.21,
+        "end": 25.31,
+        "word": " puoi"
+      },
+      {
+        "start": 25.31,
+        "end": 25.73,
+        "word": " esplorare"
+      },
+      {
+        "start": 25.73,
+        "end": 25.87,
+        "word": " il"
+      },
+      {
+        "start": 25.87,
+        "end": 26.43,
+        "word": " progetto,"
+      }
+    ]
+  },
+  {
+    "start": 26.43,
+    "end": 31.25,
+    "text": " modificare più file, eseguire comandi e controllare addirittura il risultato.",
+    "words": [
+      {
+        "start": 26.43,
+        "end": 27.05,
+        "word": " modificare"
+      },
+      {
+        "start": 27.05,
+        "end": 27.29,
+        "word": " più"
+      },
+      {
+        "start": 27.29,
+        "end": 27.69,
+        "word": " file,"
+      },
+      {
+        "start": 27.95,
+        "end": 28.23,
+        "word": " eseguire"
+      },
+      {
+        "start": 28.23,
+        "end": 28.79,
+        "word": " comandi"
+      },
+      {
+        "start": 28.79,
+        "end": 29.47,
+        "word": " e"
+      },
+      {
+        "start": 29.47,
+        "end": 30.07,
+        "word": " controllare"
+      },
+      {
+        "start": 30.07,
+        "end": 30.49,
+        "word": " addirittura"
+      },
+      {
+        "start": 30.49,
+        "end": 30.65,
+        "word": " il"
+      },
+      {
+        "start": 30.65,
+        "end": 31.25,
+        "word": " risultato."
+      }
+    ]
+  },
+  {
+    "start": 31.46,
+    "end": 34.28,
+    "text": " Non devi copiare ogni pezzo di codici a mano quindi.",
+    "words": [
+      {
+        "start": 31.46,
+        "end": 31.78,
+        "word": " Non"
+      },
+      {
+        "start": 31.78,
+        "end": 32.0,
+        "word": " devi"
+      },
+      {
+        "start": 32.0,
+        "end": 32.38,
+        "word": " copiare"
+      },
+      {
+        "start": 32.38,
+        "end": 32.56,
+        "word": " ogni"
+      },
+      {
+        "start": 32.56,
+        "end": 33.02,
+        "word": " pezzo"
+      },
+      {
+        "start": 33.02,
+        "end": 33.16,
+        "word": " di"
+      },
+      {
+        "start": 33.16,
+        "end": 33.52,
+        "word": " codici"
+      },
+      {
+        "start": 33.52,
+        "end": 33.64,
+        "word": " a"
+      },
+      {
+        "start": 33.64,
+        "end": 33.92,
+        "word": " mano"
+      },
+      {
+        "start": 33.92,
+        "end": 34.28,
+        "word": " quindi."
+      }
+    ]
+  },
+  {
+    "start": 35.12,
+    "end": 36.6,
+    "text": " E non si ferma solo al codice.",
+    "words": [
+      {
+        "start": 35.12,
+        "end": 35.26,
+        "word": " E"
+      },
+      {
+        "start": 35.26,
+        "end": 35.36,
+        "word": " non"
+      },
+      {
+        "start": 35.36,
+        "end": 35.5,
+        "word": " si"
+      },
+      {
+        "start": 35.5,
+        "end": 35.84,
+        "word": " ferma"
+      },
+      {
+        "start": 35.84,
+        "end": 36.0,
+        "word": " solo"
+      },
+      {
+        "start": 36.0,
+        "end": 36.2,
+        "word": " al"
+      },
+      {
+        "start": 36.2,
+        "end": 36.6,
+        "word": " codice."
+      }
+    ]
+  },
+  {
+    "start": 37.12,
+    "end": 41.7,
+    "text": " Con gli strumenti e l'integrazione giuste, aiutarti a organizzare materiali, preparare",
+    "words": [
+      {
+        "start": 37.12,
+        "end": 37.28,
+        "word": " Con"
+      },
+      {
+        "start": 37.28,
+        "end": 37.42,
+        "word": " gli"
+      },
+      {
+        "start": 37.42,
+        "end": 37.94,
+        "word": " strumenti"
+      },
+      {
+        "start": 37.94,
+        "end": 38.04,
+        "word": " e"
+      },
+      {
+        "start": 38.04,
+        "end": 38.08,
+        "word": " l"
+      },
+      {
+        "start": 38.08,
+        "end": 38.56,
+        "word": "'integrazione"
+      },
+      {
+        "start": 38.56,
+        "end": 39.02,
+        "word": " giuste,"
+      },
+      {
+        "start": 39.4,
+        "end": 39.86,
+        "word": " aiutarti"
+      },
+      {
+        "start": 39.86,
+        "end": 39.96,
+        "word": " a"
+      },
+      {
+        "start": 39.96,
+        "end": 40.54,
+        "word": " organizzare"
+      },
+      {
+        "start": 40.54,
+        "end": 41.24,
+        "word": " materiali,"
+      },
+      {
+        "start": 41.3,
+        "end": 41.7,
+        "word": " preparare"
+      }
+    ]
+  },
+  {
+    "start": 41.7,
+    "end": 43.64,
+    "text": " animazioni o lavorare un video.",
+    "words": [
+      {
+        "start": 41.7,
+        "end": 42.26,
+        "word": " animazioni"
+      },
+      {
+        "start": 42.26,
+        "end": 42.66,
+        "word": " o"
+      },
+      {
+        "start": 42.66,
+        "end": 43.1,
+        "word": " lavorare"
+      },
+      {
+        "start": 43.1,
+        "end": 43.32,
+        "word": " un"
+      },
+      {
+        "start": 43.32,
+        "end": 43.64,
+        "word": " video."
+      }
+    ]
+  },
+  {
+    "start": 44.195,
+    "end": 47.755,
+    "text": " Le capacità dipendono da ciò che gli colleghi e dalle autorizzazioni",
+    "words": [
+      {
+        "start": 44.195,
+        "end": 44.375,
+        "word": " Le"
+      },
+      {
+        "start": 44.375,
+        "end": 44.955,
+        "word": " capacità"
+      },
+      {
+        "start": 44.955,
+        "end": 45.395,
+        "word": " dipendono"
+      },
+      {
+        "start": 45.395,
+        "end": 45.555,
+        "word": " da"
+      },
+      {
+        "start": 45.555,
+        "end": 45.815,
+        "word": " ciò"
+      },
+      {
+        "start": 45.815,
+        "end": 45.835,
+        "word": " che"
+      },
+      {
+        "start": 45.835,
+        "end": 45.995,
+        "word": " gli"
+      },
+      {
+        "start": 45.995,
+        "end": 46.515,
+        "word": " colleghi"
+      },
+      {
+        "start": 46.515,
+        "end": 46.695,
+        "word": " e"
+      },
+      {
+        "start": 46.695,
+        "end": 46.975,
+        "word": " dalle"
+      },
+      {
+        "start": 46.975,
+        "end": 47.755,
+        "word": " autorizzazioni"
+      }
+    ]
+  },
+  {
+    "start": 47.755,
+    "end": 48.195,
+    "text": " che gli dai.",
+    "words": [
+      {
+        "start": 47.755,
+        "end": 47.875,
+        "word": " che"
+      },
+      {
+        "start": 47.875,
+        "end": 47.995,
+        "word": " gli"
+      },
+      {
+        "start": 47.995,
+        "end": 48.195,
+        "word": " dai."
+      }
+    ]
+  },
+  {
+    "start": 48.335,
+    "end": 53.195,
+    "text": " Puoi anche assegnar gli istruzioni e competenze specifiche e se devi vedere il lavoro tra",
+    "words": [
+      {
+        "start": 48.335,
+        "end": 49.195,
+        "word": " Puoi"
+      },
+      {
+        "start": 49.195,
+        "end": 49.375,
+        "word": " anche"
+      },
+      {
+        "start": 49.375,
+        "end": 49.835,
+        "word": " assegnar"
+      },
+      {
+        "start": 49.835,
+        "end": 49.975,
+        "word": " gli"
+      },
+      {
+        "start": 49.975,
+        "end": 50.555,
+        "word": " istruzioni"
+      },
+      {
+        "start": 50.555,
+        "end": 50.775,
+        "word": " e"
+      },
+      {
+        "start": 50.775,
+        "end": 51.215,
+        "word": " competenze"
+      },
+      {
+        "start": 51.215,
+        "end": 51.895,
+        "word": " specifiche"
+      },
+      {
+        "start": 51.895,
+        "end": 52.135,
+        "word": " e"
+      },
+      {
+        "start": 52.135,
+        "end": 52.215,
+        "word": " se"
+      },
+      {
+        "start": 52.215,
+        "end": 52.395,
+        "word": " devi"
+      },
+      {
+        "start": 52.395,
+        "end": 52.635,
+        "word": " vedere"
+      },
+      {
+        "start": 52.635,
+        "end": 52.795,
+        "word": " il"
+      },
+      {
+        "start": 52.795,
+        "end": 52.915,
+        "word": " lavoro"
+      },
+      {
+        "start": 52.915,
+        "end": 53.195,
+        "word": " tra"
+      }
+    ]
+  },
+  {
+    "start": 53.195,
+    "end": 53.615,
+    "text": " agenti.",
+    "words": [
+      {
+        "start": 53.195,
+        "end": 53.615,
+        "word": " agenti."
+      }
+    ]
+  },
+  {
+    "start": 54.035,
+    "end": 59.715,
+    "text": " È utile quando un progetto ha fasi diverse, ad esempio ricerca, scrittura, grafica e",
+    "words": [
+      {
+        "start": 54.035,
+        "end": 54.335,
+        "word": " È"
+      },
+      {
+        "start": 54.335,
+        "end": 54.655,
+        "word": " utile"
+      },
+      {
+        "start": 54.655,
+        "end": 54.935,
+        "word": " quando"
+      },
+      {
+        "start": 54.935,
+        "end": 55.175,
+        "word": " un"
+      },
+      {
+        "start": 55.175,
+        "end": 55.655,
+        "word": " progetto"
+      },
+      {
+        "start": 55.655,
+        "end": 55.855,
+        "word": " ha"
+      },
+      {
+        "start": 55.855,
+        "end": 56.075,
+        "word": " fasi"
+      },
+      {
+        "start": 56.075,
+        "end": 56.455,
+        "word": " diverse,"
+      },
+      {
+        "start": 56.895,
+        "end": 57.015,
+        "word": " ad"
+      },
+      {
+        "start": 57.015,
+        "end": 57.355,
+        "word": " esempio"
+      },
+      {
+        "start": 57.355,
+        "end": 58.015,
+        "word": " ricerca,"
+      },
+      {
+        "start": 58.215,
+        "end": 58.715,
+        "word": " scrittura,"
+      },
+      {
+        "start": 59.035,
+        "end": 59.535,
+        "word": " grafica"
+      },
+      {
+        "start": 59.535,
+        "end": 59.715,
+        "word": " e"
+      }
+    ]
+  },
+  {
+    "start": 59.715,
+    "end": 60.415,
+    "text": " revisione.",
+    "words": [
+      {
+        "start": 59.715,
+        "end": 60.415,
+        "word": " revisione."
+      }
+    ]
+  },
+  {
+    "start": 60.665,
+    "end": 65.885,
+    "text": " Però attenzione, può sbagliare, consumare rapidamente i limiti del tuo piano e produrre",
+    "words": [
+      {
+        "start": 60.665,
+        "end": 60.925,
+        "word": " Però"
+      },
+      {
+        "start": 60.925,
+        "end": 61.465,
+        "word": " attenzione,"
+      },
+      {
+        "start": 61.865,
+        "end": 62.065,
+        "word": " può"
+      },
+      {
+        "start": 62.065,
+        "end": 62.645,
+        "word": " sbagliare,"
+      },
+      {
+        "start": 63.065,
+        "end": 63.465,
+        "word": " consumare"
+      },
+      {
+        "start": 63.465,
+        "end": 64.085,
+        "word": " rapidamente"
+      },
+      {
+        "start": 64.085,
+        "end": 64.245,
+        "word": " i"
+      },
+      {
+        "start": 64.245,
+        "end": 64.505,
+        "word": " limiti"
+      },
+      {
+        "start": 64.505,
+        "end": 64.685,
+        "word": " del"
+      },
+      {
+        "start": 64.685,
+        "end": 64.785,
+        "word": " tuo"
+      },
+      {
+        "start": 64.785,
+        "end": 65.105,
+        "word": " piano"
+      },
+      {
+        "start": 65.105,
+        "end": 65.405,
+        "word": " e"
+      },
+      {
+        "start": 65.405,
+        "end": 65.885,
+        "word": " produrre"
+      }
+    ]
+  },
+  {
+    "start": 65.885,
+    "end": 67.185,
+    "text": " risultati da correggere.",
+    "words": [
+      {
+        "start": 65.885,
+        "end": 66.385,
+        "word": " risultati"
+      },
+      {
+        "start": 66.385,
+        "end": 66.545,
+        "word": " da"
+      },
+      {
+        "start": 66.545,
+        "end": 67.185,
+        "word": " correggere."
+      }
+    ]
+  },
+  {
+    "start": 67.925,
+    "end": 72.925,
+    "text": " I strumenti come Codex o altri agenti possono essere più adatti, a seconda ovviamente",
+    "words": [
+      {
+        "start": 67.925,
+        "end": 68.105,
+        "word": " I"
+      },
+      {
+        "start": 68.105,
+        "end": 68.525,
+        "word": " strumenti"
+      },
+      {
+        "start": 68.525,
+        "end": 68.685,
+        "word": " come"
+      },
+      {
+        "start": 68.685,
+        "end": 69.385,
+        "word": " Codex"
+      },
+      {
+        "start": 69.385,
+        "end": 69.625,
+        "word": " o"
+      },
+      {
+        "start": 69.625,
+        "end": 69.865,
+        "word": " altri"
+      },
+      {
+        "start": 69.865,
+        "end": 70.285,
+        "word": " agenti"
+      },
+      {
+        "start": 70.285,
+        "end": 70.685,
+        "word": " possono"
+      },
+      {
+        "start": 70.685,
+        "end": 71.065,
+        "word": " essere"
+      },
+      {
+        "start": 71.065,
+        "end": 71.325,
+        "word": " più"
+      },
+      {
+        "start": 71.325,
+        "end": 71.685,
+        "word": " adatti,"
+      },
+      {
+        "start": 71.885,
+        "end": 72.005,
+        "word": " a"
+      },
+      {
+        "start": 72.005,
+        "end": 72.505,
+        "word": " seconda"
+      },
+      {
+        "start": 72.505,
+        "end": 72.925,
+        "word": " ovviamente"
+      }
+    ]
+  },
+  {
+    "start": 72.925,
+    "end": 73.925,
+    "text": " del tipo di lavoro.",
+    "words": [
+      {
+        "start": 72.925,
+        "end": 73.205,
+        "word": " del"
+      },
+      {
+        "start": 73.205,
+        "end": 73.425,
+        "word": " tipo"
+      },
+      {
+        "start": 73.425,
+        "end": 73.565,
+        "word": " di"
+      },
+      {
+        "start": 73.565,
+        "end": 73.925,
+        "word": " lavoro."
+      }
+    ]
+  },
+  {
+    "start": 73.925,
+    "end": 76.665,
+    "text": " Quindi è il migliore in assoluto?",
+    "words": [
+      {
+        "start": 73.925,
+        "end": 74.885,
+        "word": " Quindi"
+      },
+      {
+        "start": 74.885,
+        "end": 75.345,
+        "word": " è"
+      },
+      {
+        "start": 75.345,
+        "end": 75.425,
+        "word": " il"
+      },
+      {
+        "start": 75.425,
+        "end": 75.765,
+        "word": " migliore"
+      },
+      {
+        "start": 75.765,
+        "end": 75.885,
+        "word": " in"
+      },
+      {
+        "start": 75.885,
+        "end": 76.665,
+        "word": " assoluto?"
+      }
+    ]
+  },
+  {
+    "start": 76.8,
+    "end": 79.28,
+    "text": " Non esiste in realtà una risposta valida per tutti.",
+    "words": [
+      {
+        "start": 76.8,
+        "end": 76.86,
+        "word": " Non"
+      },
+      {
+        "start": 76.86,
+        "end": 77.24,
+        "word": " esiste"
+      },
+      {
+        "start": 77.24,
+        "end": 77.34,
+        "word": " in"
+      },
+      {
+        "start": 77.34,
+        "end": 77.6,
+        "word": " realtà"
+      },
+      {
+        "start": 77.6,
+        "end": 77.86,
+        "word": " una"
+      },
+      {
+        "start": 77.86,
+        "end": 78.3,
+        "word": " risposta"
+      },
+      {
+        "start": 78.3,
+        "end": 78.68,
+        "word": " valida"
+      },
+      {
+        "start": 78.68,
+        "end": 78.9,
+        "word": " per"
+      },
+      {
+        "start": 78.9,
+        "end": 79.28,
+        "word": " tutti."
+      }
+    ]
+  },
+  {
+    "start": 79.56,
+    "end": 84.86,
+    "text": " Il punto è provarlo su un progetto reale, confrontare tempo, costi qualità e vedere",
+    "words": [
+      {
+        "start": 79.56,
+        "end": 79.66,
+        "word": " Il"
+      },
+      {
+        "start": 79.66,
+        "end": 79.98,
+        "word": " punto"
+      },
+      {
+        "start": 79.98,
+        "end": 80.32,
+        "word": " è"
+      },
+      {
+        "start": 80.32,
+        "end": 80.78,
+        "word": " provarlo"
+      },
+      {
+        "start": 80.78,
+        "end": 80.9,
+        "word": " su"
+      },
+      {
+        "start": 80.9,
+        "end": 81.0,
+        "word": " un"
+      },
+      {
+        "start": 81.0,
+        "end": 81.44,
+        "word": " progetto"
+      },
+      {
+        "start": 81.44,
+        "end": 81.86,
+        "word": " reale,"
+      },
+      {
+        "start": 81.92,
+        "end": 82.5,
+        "word": " confrontare"
+      },
+      {
+        "start": 82.5,
+        "end": 82.8,
+        "word": " tempo,"
+      },
+      {
+        "start": 83.06,
+        "end": 83.5,
+        "word": " costi"
+      },
+      {
+        "start": 83.5,
+        "end": 83.98,
+        "word": " qualità"
+      },
+      {
+        "start": 83.98,
+        "end": 84.54,
+        "word": " e"
+      },
+      {
+        "start": 84.54,
+        "end": 84.86,
+        "word": " vedere"
+      }
+    ]
+  },
+  {
+    "start": 84.86,
+    "end": 86.0,
+    "text": " se funziona per te.",
+    "words": [
+      {
+        "start": 84.86,
+        "end": 85.16,
+        "word": " se"
+      },
+      {
+        "start": 85.16,
+        "end": 85.6,
+        "word": " funziona"
+      },
+      {
+        "start": 85.6,
+        "end": 85.82,
+        "word": " per"
+      },
+      {
+        "start": 85.82,
+        "end": 86.0,
+        "word": " te."
+      }
+    ]
+  }
+]
+;
+const captions=[{"startMs":650,"endMs":3315,"text":"È davvero la migliore IA?","scene":0,"lane":"lower-left","size":38,"color":"#f9eddf","words":["P003","P010"]},{"startMs":3590,"endMs":5250,"text":"Dipende da cosa devi farci.","scene":0,"lane":"lower-left","size":35,"color":"#f9eddf","words":["P011","P014"]},{"startMs":5550,"endMs":8195,"text":"Perché interessa a tante persone?","scene":0,"lane":"lower-left","size":33,"color":"#f9eddf","words":["P019","P026"]},{"startMs":9230,"endMs":12830,"text":"In una chat ricevi una risposta.","scene":1,"lane":"upper-left","size":33,"color":"#ffdeba","words":["P027","P037"]},{"startMs":12830,"endMs":14495,"text":"Poi il resto tocca a te.","scene":1,"lane":"upper-left","size":35,"color":"#ffdeba","words":["P038","P044"]},{"startMs":14850,"endMs":17830,"text":"Con Claude Code puoi affidare un compito.","scene":1,"lane":"upper-left","size":33,"color":"#ffdeba","words":["P045","P052"]},{"startMs":17830,"endMs":21355,"text":"L’agente lavora sui file del progetto.","scene":1,"lane":"upper-left","size":31,"color":"#ffdeba","words":["P053","P062"]},{"startMs":21890,"endMs":24875,"text":"Per esempio: una pagina web.","scene":2,"lane":"lower-right","size":38,"color":"#deecff","words":["P064","P071"]},{"startMs":26430,"endMs":28790,"text":"Modifica file ed esegue comandi.","scene":2,"lane":"lower-right","size":31,"color":"#deecff","words":["P076","P080"]},{"startMs":28790,"endMs":31375,"text":"Controlla il risultato.","scene":2,"lane":"lower-right","size":38,"color":"#deecff","words":["P081","P085"]},{"startMs":31460,"endMs":34405,"text":"Senza copiare il codice a mano.","scene":2,"lane":"lower-right","size":31,"color":"#deecff","words":["P086","P095"]},{"startMs":35120,"endMs":36780,"text":"Non si ferma al codice.","scene":3,"lane":"upper-right","size":38,"color":"#efdcff","words":["P096","P102"]},{"startMs":37280,"endMs":39145,"text":"Con gli strumenti giusti…","scene":3,"lane":"upper-right","size":35,"color":"#efdcff","words":["P104","P109"]},{"startMs":39400,"endMs":42260,"text":"Puoi organizzare materiali e animazioni.","scene":3,"lane":"upper-right","size":33,"color":"#efdcff","words":["P110","P115"]},{"startMs":42260,"endMs":43920,"text":"O lavorare a un video.","scene":3,"lane":"upper-right","size":35,"color":"#efdcff","words":["P116","P119"]},{"startMs":44195,"endMs":48320,"text":"Dipende dagli strumenti e dai permessi.","scene":3,"lane":"upper-right","size":33,"color":"#efdcff","words":["P120","P133"]},{"startMs":48335,"endMs":52020,"text":"Assegni istruzioni e competenze.","scene":4,"lane":"lower-left","size":33,"color":"#ffc79e","words":["P134","P141"]},{"startMs":52135,"endMs":53795,"text":"Dividi il lavoro tra agenti.","scene":4,"lane":"lower-left","size":35,"color":"#ffc79e","words":["P143","P149"]},{"startMs":54035,"endMs":56580,"text":"Utile nei progetti con più fasi.","scene":4,"lane":"lower-left","size":33,"color":"#ffc79e","words":["P150","P157"]},{"startMs":56895,"endMs":60540,"text":"Ricerca, scrittura, grafica e revisione.","scene":4,"lane":"lower-left","size":31,"color":"#ffc79e","words":["P158","P164"]},{"startMs":60665,"endMs":62770,"text":"Attenzione: può sbagliare.","scene":5,"lane":"upper-left","size":38,"color":"#f8d7e4","words":["P165","P168"]},{"startMs":63065,"endMs":65105,"text":"Consuma i limiti del piano.","scene":5,"lane":"upper-left","size":35,"color":"#f8d7e4","words":["P169","P175"]},{"startMs":65105,"endMs":67310,"text":"Può produrre risultati da correggere.","scene":5,"lane":"upper-left","size":33,"color":"#f8d7e4","words":["P176","P180"]},{"startMs":67925,"endMs":73925,"text":"Altri agenti possono essere più adatti.","scene":5,"lane":"upper-left","size":31,"color":"#f8d7e4","words":["P181","P198"]},{"startMs":73925,"endMs":76790,"text":"È il migliore in assoluto?","scene":6,"lane":"lower-right","size":38,"color":"#e2fbf4","words":["P199","P204"]},{"startMs":76800,"endMs":79405,"text":"Non c’è una risposta valida per tutti.","scene":6,"lane":"lower-right","size":31,"color":"#e2fbf4","words":["P205","P213"]},{"startMs":79560,"endMs":81920,"text":"Provalo su un progetto reale.","scene":6,"lane":"lower-right","size":38,"color":"#e2fbf4","words":["P214","P221"]},{"startMs":81920,"endMs":84540,"text":"Confronta tempo, costi e qualità.","scene":6,"lane":"lower-right","size":31,"color":"#e2fbf4","words":["P222","P226"]},{"startMs":84540,"endMs":86200,"text":"Verifica se funziona per te.","scene":6,"lane":"lower-right","size":38,"color":"#e2fbf4","words":["P227","P231"]}];
+const foley=[{"at":3590,"sample":"release","gain":-6,"duration":0.38,"label":"Smaterializzazione del marchio","reason":"Il soffio breve segue l'apertura della maschera."},{"at":20210,"sample":"connect","gain":-8,"duration":0.48,"label":"Attivazione dei file","reason":"La connessione segnala che il comando ha raggiunto i file."},{"at":30650,"sample":"snap","gain":-7,"duration":0.34,"label":"Composizione della pagina","reason":"L'attacco chiude l'incastro dei moduli."},{"at":41700,"sample":"forward","gain":-8,"duration":0.38,"label":"Cambio d'angolo della pellicola","reason":"Il movimento sonoro accompagna il passaggio di prospettiva."},{"at":59715,"sample":"check","gain":-7,"duration":0.36,"label":"Revisione dei compiti","reason":"Il segnale chiude la sequenza dei ruoli."},{"at":62065,"sample":"error","gain":-9,"duration":0.42,"label":"Errore","reason":"L'attacco irregolare sottolinea il segnale distorto."},{"at":66545,"sample":"redo","gain":-8,"duration":0.4,"label":"Correzione","reason":"Un secondo gesto sonoro accompagna il ritorno al tracciato pulito."},{"at":76800,"sample":"wake","gain":-8,"duration":0.43,"label":"Indicatori","reason":"La coda tonale accompagna la disposizione dei tre criteri."},{"at":85160,"sample":"sleep","gain":-7,"duration":0.48,"label":"Chiusura","reason":"Un accento discendente chiude il movimento."}];
+
+const $=id=>document.getElementById(id);
+const fmt=t=>String(Math.floor(t/60000)).padStart(2,'0')+':'+String(Math.floor(t/1000)%60).padStart(2,'0')+'.'+String(t%1000).padStart(3,'0');
+const audio=$('audio');
+let until=0;
+async function play(start,end){try{audio.currentTime=start/1000;until=end/1000;await audio.play();$('status').textContent='';}catch(e){$('status').textContent='Riproduzione non disponibile: '+e.message;}}
+audio.addEventListener('timeupdate',()=>{if(until&&audio.currentTime>=until){until=0;audio.pause();}});
+audio.addEventListener('error',()=>{$('status').textContent='Il file audio locale non è disponibile.';});
+const add=(parent,tag,content)=>{const n=document.createElement(tag);n.textContent=content;parent.append(n);return n;};
+const active=()=>Number($('scene').value);
+const words=segments.flatMap(s=>s.words).map((w,i)=>({text:w.word.trim().replace(/^Cloud\b/,'Claude'),start:Math.round(w.start*1000),end:Math.round(w.end*1000),id:'P'+String(i+1).padStart(3,'0')}));
+function draw(svg,scene,stage,focus=-2){
+ svg.replaceChildren();
+ const ns='http://www.w3.org/2000/svg';
+ const path=(d,stroke,width,opacity=1)=>{const p=document.createElementNS(ns,'path');for(const [k,v] of Object.entries({d,stroke,'stroke-width':width,opacity,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'}))p.setAttribute(k,v);svg.append(p);};
+ const colors=['#ff956e','#62d6de','#94c1ff','#e9a3ff','#a5e3a2','#ffad79','#f8d59b'];
+ const opacity=focus===-1?.72:.18;
+ for(let i=0;i<6;i++){
+  const offset=stage*11+i*34;
+  const r=32+i*30+stage*9;
+  const back=[
+   'M'+(offset-90)+' -93l102 426',
+   'M120 95 L'+(offset-8)+' 333 M0 '+(113+i*i*8)+'H240',
+   'M'+offset+' -93v426 M0 '+(i*65-33+stage*6)+'h240',
+   'M'+(offset-25)+' -93L'+(242-offset)+' 333',
+   'M0 '+(18+i*49)+'h54l19 12h87l22 -13h58',
+   'M0 '+(26+i*48)+'h240 M'+(68+stage*40)+' -93v426',
+   'M'+(120-r)+' 120a'+r+' '+Math.round(r*.76)+' 0 1 0 '+(2*r)+' 0a'+r+' '+Math.round(r*.76)+' 0 1 0 '+(-2*r)+' 0'
+  ][scene];
+  path(back,colors[scene],scene===0||scene===3?5:1,opacity);
+ }
+ if(scene===0&&stage===2)return;
+ if(scene===0&&stage===1){
+  for(let i=0;i<38;i++){const a=i*2.4,r=12+Math.sqrt(i)*12,x=120+r*Math.cos(a),y=115+r*.75*Math.sin(a);path('M'+x+' '+y+'h1',colors[scene],i%4===0?3:1.5,.85);}
+  return;
+ }
+ art[scene].slice(0,stage+1).forEach((d,i)=>path(d,colors[scene],focus>=0&&i===focus%3?4:2.2,focus===-1?.22:(i===stage?1:.72)));
+}
+function updateCue(){
+ const s=active(),k=Number($('cue').value),[title,bg,why,items]=scenes[s];
+ const [start,end,name,reason]=k<0?[bounds[s],bounds[s+1],bg,why]:items[k];
+ const word=words.find(w=>w.start<=start&&w.end>start)??words.find(w=>w.start>=start&&w.start<end);
+ $('element').textContent='S'+(s+1)+(k<0?'-BG':'-E'+(k+1))+' · '+name;
+ $('interval').textContent=fmt(start)+'–'+fmt(end);
+ $('why').textContent=reason;
+ $('layer').textContent=k<0?'Livello 1 · fondo animato a pieno quadro · disegno originale in codice':'Livello '+(s===0&&k<2?'4 · titolo':'2 · oggetto o azione')+' · '+(s===0&&k>=2?'marchio @thesvg/react, geometria e particelle in codice':'grafica in codice');
+ $('wordCue').textContent=k<0?'Per tutta la scena.':word?'Riferimento ASR stimato: '+word.id+' «'+word.text+'» · '+fmt(word.start):'Riferimento: inizio scena.';
+ draw($('focus'),s,s===0?(k===3?1:k===4?2:0):Math.min(2,k+1),k);
+ $('play').onclick=()=>play(start,end);
+}
+const objectLabels=[
+ [[130,650,'Claude','titolo'],[320,650,'Code','titolo']],
+ [[10700,21850,'CHAT'],[14860,21850,'REPOSITORY'],[14860,21850,'HTML CSS JS']],
+ [],[],
+ [[48340,60670,'SMISTATORE RICERCA SCRITTURA GRAFICA REVISIONE']],
+ [[62070,64560,'ERRORE'],[64560,67180,'CONTROLLA'],[67180,73930,'CORRETTO'],[68690,73930,'VIA CODEX']],
+ [[76810,86710,'TEMPO COSTI QUALITÀ']]
+];
+const frameTime=ms=>Math.ceil(ms/10)*10;
+function updateVisualWords(s,here){
+ const table=$('visual-words');table.replaceChildren();
+ const append=(t0,t1,label,kind,i)=>{
+  for(const [j,w] of label.split(/\s+/).entries()){
+   const row=add(table,'tr','');
+   for(const field of ['S'+(s+1)+'-'+(kind==='sottotitolo'?'S':'T')+(i+1)+'.'+(j+1),kind,w,fmt(t0),fmt(t1)])add(row,'td',field);
+  }
+ };
+ objectLabels[s].forEach(([t0,t1,label,kind],i)=>append(t0,t1,label,kind??'etichetta grafica',i));
+ here.forEach((c,i)=>append(frameTime(c.startMs),frameTime(c.endMs),c.text,'sottotitolo',i));
+}
+function updateScene(){
+ const s=active(),box=$('cue');
+ box.replaceChildren(new Option('Sfondo · '+scenes[s][1],-1));
+ scenes[s][3].forEach((e,i)=>box.add(new Option('S'+(s+1)+'-E'+(i+1)+' · '+e[2],i)));
+ $('scene-time').textContent=fmt(bounds[s])+'–'+fmt(bounds[s+1]);
+  const stills=$('stills');
+ stills.replaceChildren();
+ const shots=[[105,415,835],[2050],[3120],[4440],[6010],[6930],[8440]][s];
+ for(const frame of shots){
+   const figure=add(stills,'figure','');
+   const image=add(figure,'img','');image.loading='lazy';image.src='./still-'+frame+'.png';image.alt='Inquadratura della scena '+(s+1)+' a '+fmt(frame*10);
+   add(figure,'figcaption','Da Studio · '+fmt(frame*10));
+ }
+ ['start','middle','end'].forEach((id,i)=>draw($(id),s,i));updateCue();
+ const list=$('captionList'), sample=$('captionSample'); list.replaceChildren();sample.replaceChildren();
+ const display=c=>{
+  sample.replaceChildren();
+  const text=add(sample,'strong',c.text);text.style.color=c.color;text.style.fontFamily=c.fontFamily??'Segoe UI, sans-serif';text.style.fontSize='clamp(1rem, 5vw, '+c.size+'px)';
+  add(sample,'p',fmt(c.startMs)+'–'+fmt(c.endMs)+' · '+c.lane+' · '+c.size+' px · '+c.color+' · parole voce '+c.words.join('–'));
+  const button=add(sample,'button','Ascolta il passaggio');button.onclick=()=>play(c.startMs,c.endMs);
+ };
+ const here=captions.filter(c=>c.scene===s);
+ for(const c of here){const button=add(list,'button',fmt(c.startMs)+' · '+c.text);button.onclick=()=>display(c);}
+ if(here.length)display(here[0]);updateVisualWords(s,here);
+ const sound=$('sfxList');sound.replaceChildren();
+ const names={3590:'Smaterializzazione',20210:'Arrivo ai file',30650:'Incastro del browser',41700:'Movimento dei livelli',59715:'Controllo finale dei compiti',62065:'Guasto',66545:'Riparazione',76800:'Ingresso dei criteri',85160:'Chiusura'};
+ for(const cue of foley.filter(c=>c.at>=bounds[s]&&c.at<bounds[s+1])){
+  const row=add(sound,'div','');row.className='caption-sample';
+  add(row,'strong',fmt(cue.at)+'–'+fmt(cue.at+Math.round(cue.duration*1000))+' · '+names[cue.at]);
+  add(row,'p',cue.sample+' · '+cue.gain+' dB nella scheda del mix');
+  const button=add(row,'button','Ascolta nel mix');button.onclick=()=>play(Math.max(bounds[s],cue.at-750),Math.min(bounds[s+1],cue.at+950));
+ }
+ $('words').replaceChildren();
+ for(const w of words.filter(w=>w.start>=bounds[s]&&w.start<bounds[s+1])){
+  const row=add($('words'),'tr','');for(const v of [w.id,w.text,fmt(w.start),fmt(w.end)])add(row,'td',v);
+  const button=add(add(row,'td',''),'button','Ascolta');button.setAttribute('aria-label','Ascolta '+w.text+' da '+fmt(w.start));button.onclick=()=>play(w.start,Math.min(bounds[s+1],Math.max(w.end+350,w.start+800)));
+ }
+}
+scenes.forEach((scene,i)=>$('scene').add(new Option((i+1)+' · '+scene[0],i)));
+$('scene').onchange=updateScene;$('cue').onchange=updateCue;updateScene();
+
+</script>

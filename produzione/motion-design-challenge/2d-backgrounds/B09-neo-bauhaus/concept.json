@@ -1,0 +1,63 @@
+{
+  "id": "B09",
+  "titolo": "Neo Bauhaus",
+  "motore": "HyperFrames, SVG (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "rosso": "#e63223",
+    "blu": "#1d48b8",
+    "giallo": "#f5c518",
+    "nero": "#151515",
+    "bianco": "#f1ede2"
+  },
+  "composizione": "Griglia 8 × 4 di tessere da 240 px su campo nero: ogni tessera ha un fondo primario e una figura (quarto di cerchio, semicerchio, cerchio, triangolo, linee) ritagliata nel modulo.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 0.9,
+      "cosa": "le tessere compaiono in diagonale (back.out), le linee si tracciano"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.3,
+      "cosa": "quattro battute da 0,5 s: a ogni battuta circa metà delle figure ruota di 90° con overshoot, creando incastri sempre diversi"
+    },
+    {
+      "nome": "hero",
+      "da": 3.4,
+      "a": 4.5,
+      "cosa": "le figure si ritirano ruotando, crescono archi di Truchet orientati a scacchiera: le curve si saldano oltre i bordi e generano cerchi tricolori continui"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.2,
+      "a": 7,
+      "cosa": "un'onda di respiro di scala attraversa la griglia per colonne; la struttura resta"
+    }
+  ],
+  "tecniche": [
+    "griglia modulare con figure primarie",
+    "clipPath per tessera (matte)",
+    "rotazioni a tempo (battute) con back.out",
+    "trim path sugli archi",
+    "tassellatura di Truchet orientata (generazione di una struttura nuova)",
+    "stagger diagonale"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.7,
+    "criteri": {
+      "estetica": 9,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 9,
+      "composizione": 9,
+      "timing": 9,
+      "transizioni": 9,
+      "pulizia": 9
+    },
+    "nota": "La generazione Truchet dell'hero è il miglior momento della serie 2D."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "A10",
+  "titolo": "Volumetric Light Dimension",
+  "motore": "Blender 4.4 Cycles, profilo volume + compositor (scena.py)",
+  "durata_s": 7,
+  "palette": {
+    "ciano": "#19e0ff",
+    "arancio": "#ff8a2a",
+    "magenta": "#ff2fa8",
+    "viola": "#7b3cff",
+    "fondo": "#020104"
+  },
+  "composizione": "Volo basso su una griglia prospettica che si perde nel buio; cinque fasci dall'alto in fila prospettica; pulviscolo sospeso in primo piano.",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0.0,
+      "a": 2.2,
+      "cosa": "la griglia si accende, poi i cinque fasci uno dopo l'altro (0,32 s di scarto)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 2.2,
+      "a": 3.5,
+      "cosa": "i fasci spazzano il pavimento, un'onda di luce ciano attraversa la griglia"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 4.9,
+      "cosa": "tutti i fasci convergono in un incrocio; impulso di luce e seconda onda radiale; la camera sale e guarda l'incrocio"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.9,
+      "a": 7.0,
+      "cosa": "i fasci si riaprono a ventaglio, la camera si stabilizza"
+    }
+  ],
+  "tecniche": [
+    "volume limitato con densità modulata da rumore",
+    "spot colorati animati (accensione expo.out sfalsata)",
+    "griglia procedurale emissiva con onda radiale (tempo da nodo Valore)",
+    "pulviscolo emissivo",
+    "glare del compositor (fog glow + streaks)",
+    "camera fly-through con DOF"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 7.85,
+    "criteri": {
+      "estetica": 8,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 7,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Fasci volumetrici e incrocio d'hero; resta vicino all'immaginario da palco."
+  }
+}

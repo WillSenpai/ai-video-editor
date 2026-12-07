@@ -1,0 +1,43 @@
+{
+  "scene": "S1",
+  "version": "motion-v3-kinetic",
+  "durationMs": 9230,
+  "origin": "Parole e tempi da claude-code-s1-motion-v2/words.json (montaggio esistente). Logo e particelle restano pilotati da claude-code-s1-motion-v2/cue-map.json.",
+  "verification": "Tempi stimati, da verificare all'ascolto",
+  "motion": {
+    "enter": "cubic-bezier(0.2, 0, 0, 1)",
+    "leave": "cubic-bezier(0.3, 0, 1, 1)",
+    "source": "motion-design (LottieFiles), archetipo Corporate: la scelta con animation-principles resta aperta (produzione/collaudo-pipeline/ab-animation-principles)"
+  },
+  "rows": {
+    "title": {"top": 96,  "fontSize": 70, "weight": 800, "lineHeight": 1.08, "tracking": "-.045em"},
+    "q1":    {"top": 548, "fontSize": 50, "weight": 800, "lineHeight": 1.12, "tracking": "-.025em"},
+    "q2":    {"top": 608, "fontSize": 50, "weight": 800, "lineHeight": 1.12, "tracking": "-.025em"},
+    "hero":  {"top": 556, "fontSize": 76, "weight": 800, "lineHeight": 1.08, "tracking": "-.04em"},
+    "cap":   {"top": 746, "fontSize": 35, "weight": 700, "lineHeight": 1.15, "tracking": "-.02em"},
+    "n1":    {"top": 468, "fontSize": 50, "weight": 800, "lineHeight": 1.12, "tracking": "-.025em"},
+    "n2":    {"top": 528, "fontSize": 50, "weight": 800, "lineHeight": 1.12, "tracking": "-.025em"}
+  },
+  "blocks": [
+    {"id": "S1-B01", "el": "claude",   "row": "title", "text": "Claude",           "words": ["P001"],         "startMs": 120,  "enterMs": 300, "exitMs": 3115, "leaveMs": 200},
+    {"id": "S1-B02", "el": "code",     "row": "title", "text": "Code",             "words": ["P002"],         "startMs": 310,  "enterMs": 300, "exitMs": 3155, "leaveMs": 200, "accent": true},
+    {"id": "S1-B03", "el": "q-e",      "row": "q1",    "text": "È",                "words": ["P003"],         "startMs": 650,  "enterMs": 300, "exitMs": 3115, "leaveMs": 200},
+    {"id": "S1-B04", "el": "q-davvero","row": "q1",    "text": "davvero",          "words": ["P004"],         "startMs": 830,  "enterMs": 300, "exitMs": 3155, "leaveMs": 200},
+    {"id": "S1-B05", "el": "q-la",     "row": "q2",    "text": "la",               "words": ["P005"],         "startMs": 1130, "enterMs": 300, "exitMs": 3195, "leaveMs": 200, "note": "il parlato dice «una»; l'etichetta riassume il concetto"},
+    {"id": "S1-B06", "el": "q-migliore","row": "q2",   "text": "migliore",         "words": ["P006"],         "startMs": 1290, "enterMs": 300, "exitMs": 3235, "leaveMs": 200, "emphasis": true},
+    {"id": "S1-B07", "el": "q-ia",     "row": "q2",    "text": "IA?",              "words": ["P007", "P008"], "startMs": 1570, "enterMs": 300, "exitMs": 3275, "leaveMs": 200, "note": "entra su «intelligenza»; «IA» riassume «intelligenza artificiale»"},
+    {"id": "S1-B08", "el": "dipende",  "row": "hero",  "text": "Dipende",          "words": ["P011"],         "startMs": 3590, "enterMs": 360, "exitMs": 5050, "leaveMs": 200, "accent": true},
+    {"id": "S1-B09", "el": "cap-da-cosa","row": "cap", "text": "da cosa",          "words": ["P012"],         "startMs": 3970, "enterMs": 300, "exitMs": 5050, "leaveMs": 200},
+    {"id": "S1-B10", "el": "cap-devi", "row": "cap",   "text": "devi",             "words": ["P013"],         "startMs": 4170, "enterMs": 300, "exitMs": 5090, "leaveMs": 200},
+    {"id": "S1-B11", "el": "cap-farci","row": "cap",   "text": "farci.",           "words": ["P014"],         "startMs": 4390, "enterMs": 300, "exitMs": 5130, "leaveMs": 200},
+    {"id": "S1-B12", "el": "n-perche", "row": "n1",    "text": "Perché interessa", "words": ["P019"],         "startMs": 5550, "enterMs": 340, "exitMs": 7955, "leaveMs": 200, "note": "il concetto «interessa» riassume «interessante» pronunciato a 7470"},
+    {"id": "S1-B13", "el": "n-tante",  "row": "n2",    "text": "a tante",          "words": ["P022"],         "startMs": 6290, "enterMs": 300, "exitMs": 7995, "leaveMs": 200},
+    {"id": "S1-B14", "el": "n-persone","row": "n2",    "text": "persone?",         "words": ["P023"],         "startMs": 6630, "enterMs": 300, "exitMs": 8035, "leaveMs": 200, "emphasis": true}
+  ],
+  "light": {
+    "times":   [120, 650, 3590, 5550, 8290, 9230],
+    "x":       [0, -18, -4, 34, 56, 110],
+    "y":       [0, -8, 4, -4, -16, -22],
+    "opacity": [0.55, 0.76, 0.76, 0.44, 0.26, 0.18]
+  }
+}

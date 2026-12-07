@@ -1,0 +1,87 @@
+{
+  "versione": 1,
+  "aggiornato": "2026-11-19",
+  "preset": [
+    {
+      "id": "smaterializzazione-logo-3d",
+      "nome": "Smaterializzazione logo 3D",
+      "versione": "1.0.0",
+      "motore": "HyperFrames",
+      "cartella": "smaterializzazione-logo-3d/",
+      "manifest": "smaterializzazione-logo-3d/preset.json",
+      "parole_chiave": [
+        "logo",
+        "3D",
+        "particelle",
+        "dissoluzione",
+        "smaterializzazione",
+        "three.js",
+        "hyperframes"
+      ]
+    },
+    {
+      "id": "testo-particelle-wipe",
+      "nome": "Testo in particelle con wipe",
+      "versione": "1.0.0",
+      "motore": "HyperFrames",
+      "cartella": "testo-particelle-wipe/",
+      "manifest": "testo-particelle-wipe/preset.json",
+      "parole_chiave": [
+        "testo",
+        "particelle",
+        "wipe",
+        "dissoluzione",
+        "three.js",
+        "hyperframes"
+      ]
+    },
+    {
+      "id": "testo-scorrimento-sfocatura",
+      "nome": "Scorrimento con sfocatura direzionale",
+      "versione": "1.0.0",
+      "motore": "HyperFrames",
+      "cartella": "testo-scorrimento-sfocatura/",
+      "manifest": "testo-scorrimento-sfocatura/preset.json",
+      "parole_chiave": [
+        "testo",
+        "transizione",
+        "scorrimento",
+        "sfocatura",
+        "offset",
+        "hyperframes"
+      ]
+    },
+    {
+      "id": "testo-casella-adattiva",
+      "nome": "Casella di testo adattiva",
+      "versione": "1.0.0",
+      "motore": "HyperFrames",
+      "cartella": "testo-casella-adattiva/",
+      "manifest": "testo-casella-adattiva/preset.json",
+      "parole_chiave": [
+        "testo",
+        "casella",
+        "box",
+        "padding",
+        "angoli",
+        "hyperframes"
+      ]
+    },
+    {
+      "id": "testo-burst-pop",
+      "nome": "Burst pop su una parola",
+      "versione": "1.0.0",
+      "motore": "HyperFrames",
+      "cartella": "testo-burst-pop/",
+      "manifest": "testo-burst-pop/preset.json",
+      "parole_chiave": [
+        "testo",
+        "burst",
+        "pop",
+        "enfasi",
+        "raggi",
+        "hyperframes"
+      ]
+    }
+  ]
+}

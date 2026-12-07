@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code · revisione cinematografica</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151510;color:#f2e9d6;font:16px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:16px}h1,h2{font-family:Georgia,serif}h1{margin:.2rem 0}p{color:#d3c8b3}article{display:grid;grid-template-columns:minmax(220px,390px) minmax(0,1fr);gap:1.5rem}canvas{width:100%;display:block;aspect-ratio:9/16;border:1px solid #746448;background:#111}button,select{font:inherit;min-height:40px;background:#25231c;color:#fff;border:1px solid #8c7857;padding:.4rem .6rem}select{width:100%;margin-bottom:.7rem}label{display:block;margin-bottom:.25rem}input{width:100%;accent-color:#dfb36a}table{width:100%;border-collapse:collapse;font-size:.87rem}td,th{text-align:left;border-bottom:1px solid #625743;padding:.4rem}.words{overflow:auto;max-height:300px}tr[data-active]{background:#554023}output{font-variant-numeric:tabular-nums}.controls{display:flex;align-items:center;gap:.75rem;margin-top:.6rem}#why{min-height:3.5rem}@media(max-width:700px){article{grid-template-columns:1fr}canvas{max-width:420px;margin:auto}}
+
+#player .controls{flex-wrap:wrap}
+#player:fullscreen,#player.player-expanded{box-sizing:border-box;background:#0b0b0b;color:#fff;padding:8px 16px;display:grid;grid-template-rows:minmax(0,1fr) auto auto auto;justify-items:center;gap:4px;width:100%;height:100%}
+#player.player-expanded{position:fixed;inset:0;z-index:100}
+#player:fullscreen canvas,#player.player-expanded canvas{width:auto;height:100%;max-width:100%;object-fit:contain;border:0;min-height:0}
+#player:fullscreen input,#player.player-expanded input{width:min(90vw,40rem)}
+body,main,article,#player{margin:0;padding:0;width:540px;height:960px;display:block;overflow:hidden}main>p,main>h1,article>section,#player>.controls,#player>label,#player>input{display:none}#player canvas{width:540px;height:960px;max-width:none;border:0}</style>
+<main id="main" data-composition-id="main" data-start="0" data-duration="86.710" data-width="540" data-height="960"><p>Apertura CRT · Lemo-Opuscar e Freefield</p><p>Revisione voce V3 · rimossi i tentativi ripetuti nel passaggio sulle capacità. Tempi stimati dopo i tagli.</p>
+<h1>Claude Code</h1><p>Anteprima cinematografica · 86,710 s · registrazione di William, montaggio voce V3</p>
+<article><div id="player">
+<canvas id="frame" width="540" height="960" aria-label="Anteprima verticale"></canvas>
+<div class="controls"><button id="play" disabled>Riproduci</button><output id="clock"></output><button type="button" id="fullscreen" aria-pressed="false">Schermo intero</button></div>
+<label for="seek">Posizione</label><input id="seek" type="range" min="0" max="86710" value="0" step="1">
+<audio id="voice" class="clip" data-start="0" data-duration="86.710" data-track-index="1" preload="metadata" src="voce-sfx-musica.m4a"></audio>
+</div>
+<section>
+<h2>Storyboard</h2>
+<label for="scene">Scena</label><select id="scene"></select>
+<label for="element">Elemento</label><select id="element"></select>
+<button id="jump">Vai al timecode</button>
+<p id="why"></p>
+<h2>Trascrizione parola per parola</h2>
+<p>Tempi automatici da verificare all’ascolto. Montaggio ed esportazione soggetti alla revisione.</p>
+<div class="words"><table><thead><tr><th scope="col">Cue</th><th scope="col">Parola</th><th scope="col">Inizio</th><th scope="col">Fine</th></tr></thead><tbody id="words"></tbody></table></div>
+</section></article></main>
+<script src="gsap.min.js"></script><script>
+const scenes = [{"name": "Avvio del terminale", "from": 0, "to": 9230, "elements": [[0, "Accensione CRT", "Il monitor si accende da un punto a una linea. Lo shader della demo Lemo costruisce la luce e la grana del display."], [120, "Claude", "Il primo blocco entra sull’attacco della voce. È il testo principale del terminale."], [310, "Code", "Il secondo blocco completa il nome sull’accento successivo."], [650, "È davvero il migliore?", "Il Crash zoom Freefield avvicina leggermente il display quando inizia la domanda. Il testo della domanda resta fermo dopo l’avvicinamento."], [3590, "Dipende dal compito", "Il fosforo vira al blu e la risposta sostituisce la domanda sul cue «dipende»."], [3590, "Dal terminale ai file", "Un comando si dirama verso tre file quando entra la risposta. Il movimento anticipa il lavoro sul progetto, spiegato subito dopo."]]}, {"name": "Dalla risposta all’azione", "from": 9230, "to": 21850, "elements": [[10690, "La risposta", "Un rettangolo di proiezione mostra lo scambio in chat."], [14110, "Il resto", "La coda del fascio lascia spazio al lavoro da fare."], [14850, "Il progetto", "Una traccia luminosa collega i file e mostra dove agisce l’agente."], [20210, "I file", "Tre percorsi convergono nella cartella di progetto."]]}, {"name": "La pagina prende corpo", "from": 21850, "to": 35120, "elements": [[24050, "Una pagina web", "Un foglio in prospettiva anticipa il risultato."], [26430, "Modifica", "I livelli della pagina si sollevano quando la voce cita i file."], [28230, "Comandi", "Una riga luminosa attraversa i livelli e ne lega le modifiche."], [30650, "Il risultato", "I livelli si ricompongono in una pagina leggibile."]]}, {"name": "Dal codice al video", "from": 35120, "to": 48335, "elements": [[35120, "Oltre il codice", "Un cambio di contesto apre la scena come un’inquadratura nuova."], [37420, "Strumenti", "L’asse della proiezione ruota mentre il racconto introduce le integrazioni."], [41700, "Animazioni e video", "Una sequenza di fotogrammi attraversa l’inquadratura."], [47055, "Autorizzazioni", "Una cornice delimita ciò che si può fare con strumenti e permessi."]]}, {"name": "Il lavoro si divide", "from": 48335, "to": 60665, "elements": [[48335, "Ruoli distinti", "Quattro tracce escono da un’unica sequenza."], [57355, "Ricerca", "La prima traccia identifica il contributo della ricerca."], [58215, "Scrittura e grafica", "Le due tracce centrali affiancano i contributi."], [59715, "Revisione", "La quarta traccia chiude il montaggio sulla parola corrispondente."]]}, {"name": "Il costo della correzione", "from": 60665, "to": 73925, "elements": [[62065, "Può sbagliare", "Una sfasatura visiva segnala l’errore."], [64245, "Limiti", "Una linea si accorcia per indicare il consumo, senza una scala inventata."], [66545, "Da correggere", "Le due immagini tornano a registro."], [68685, "Altri strumenti", "Le due proiezioni affiancate lasciano aperta la scelta."]]}, {"name": "La prova finale", "from": 73925, "to": 86710, "elements": [[73925, "Il migliore in assoluto?", "Un’inquadratura spoglia riporta l’attenzione alla domanda."], [76800, "Dipende", "L’immagine si amplia e lascia spazio ai tre criteri."], [82500, "Tempo · Costo · Qualità", "Tre fasci di luce separano i criteri per il confronto."], [85160, "Funziona per te?", "L’immagine si spegne gradualmente sulla domanda finale."]]}];
+const segments = [{"start": 0.12, "end": 4.39, "text": " Cloud Code è davvero una migliore intelligenza artificiale del momento, dipende cosa devi", "words": [{"start": 0.12, "end": 0.31, "word": " Cloud"}, {"start": 0.31, "end": 0.65, "word": " Code"}, {"start": 0.65, "end": 0.83, "word": " è"}, {"start": 0.83, "end": 1.13, "word": " davvero"}, {"start": 1.13, "end": 1.29, "word": " una"}, {"start": 1.29, "end": 1.57, "word": " migliore"}, {"start": 1.57, "end": 2.09, "word": " intelligenza"}, {"start": 2.09, "end": 2.73, "word": " artificiale"}, {"start": 2.73, "end": 2.87, "word": " del"}, {"start": 2.87, "end": 3.19, "word": " momento,"}, {"start": 3.59, "end": 3.97, "word": " dipende"}, {"start": 3.97, "end": 4.17, "word": " cosa"}, {"start": 4.17, "end": 4.39, "word": " devi"}]}, {"start": 4.39, "end": 8.07, "text": " farci, ma c'è un motivo per cui tante persone lo trovano interessante.", "words": [{"start": 4.39, "end": 4.93, "word": " farci,"}, {"start": 5.13, "end": 5.27, "word": " ma"}, {"start": 5.27, "end": 5.37, "word": " c"}, {"start": 5.37, "end": 5.43, "word": "'è"}, {"start": 5.43, "end": 5.55, "word": " un"}, {"start": 5.55, "end": 5.83, "word": " motivo"}, {"start": 5.83, "end": 6.17, "word": " per"}, {"start": 6.17, "end": 6.29, "word": " cui"}, {"start": 6.29, "end": 6.63, "word": " tante"}, {"start": 6.63, "end": 6.99, "word": " persone"}, {"start": 6.99, "end": 7.25, "word": " lo"}, {"start": 7.25, "end": 7.47, "word": " trovano"}, {"start": 7.47, "end": 8.07, "word": " interessante."}]}, {"start": 9.23, "end": 13.89, "text": " Quando parli con uno non normale chat, spesso ottiene una risposta e poi devi fare tu", "words": [{"start": 9.23, "end": 9.55, "word": " Quando"}, {"start": 9.55, "end": 9.95, "word": " parli"}, {"start": 9.95, "end": 10.11, "word": " con"}, {"start": 10.11, "end": 10.25, "word": " uno"}, {"start": 10.25, "end": 10.33, "word": " non"}, {"start": 10.33, "end": 10.69, "word": " normale"}, {"start": 10.69, "end": 11.05, "word": " chat,"}, {"start": 11.29, "end": 11.73, "word": " spesso"}, {"start": 11.73, "end": 12.17, "word": " ottiene"}, {"start": 12.17, "end": 12.37, "word": " una"}, {"start": 12.37, "end": 12.83, "word": " risposta"}, {"start": 12.83, "end": 13.11, "word": " e"}, {"start": 13.11, "end": 13.27, "word": " poi"}, {"start": 13.27, "end": 13.41, "word": " devi"}, {"start": 13.41, "end": 13.67, "word": " fare"}, {"start": 13.67, "end": 13.89, "word": " tu"}]}, {"start": 13.89, "end": 14.37, "text": " il resto.", "words": [{"start": 13.89, "end": 14.11, "word": " il"}, {"start": 14.11, "end": 14.37, "word": " resto."}]}, {"start": 14.85, "end": 20.41, "text": " Con Cloud Code invece puoi affidare un compito a un'agenta che lavora direttamente sui file", "words": [{"start": 14.85, "end": 14.99, "word": " Con"}, {"start": 14.99, "end": 15.25, "word": " Cloud"}, {"start": 15.25, "end": 15.77, "word": " Code"}, {"start": 15.77, "end": 16.11, "word": " invece"}, {"start": 16.11, "end": 16.87, "word": " puoi"}, {"start": 16.87, "end": 17.21, "word": " affidare"}, {"start": 17.21, "end": 17.39, "word": " un"}, {"start": 17.39, "end": 17.83, "word": " compito"}, {"start": 17.83, "end": 18.09, "word": " a"}, {"start": 18.09, "end": 18.23, "word": " un"}, {"start": 18.23, "end": 18.49, "word": "'agenta"}, {"start": 18.49, "end": 18.67, "word": " che"}, {"start": 18.67, "end": 18.99, "word": " lavora"}, {"start": 18.99, "end": 19.69, "word": " direttamente"}, {"start": 19.69, "end": 20.21, "word": " sui"}, {"start": 20.21, "end": 20.41, "word": " file"}]}, {"start": 20.41, "end": 21.23, "text": " del progetto.", "words": [{"start": 20.41, "end": 20.63, "word": " del"}, {"start": 20.63, "end": 21.23, "word": " progetto."}]}, {"start": 21.85, "end": 26.43, "text": " Per esempio, gli chiedi di costruire una pagina web, puoi esplorare il progetto,", "words": [{"start": 21.85, "end": 21.89, "word": " Per"}, {"start": 21.89, "end": 22.27, "word": " esempio,"}, {"start": 22.99, "end": 23.01, "word": " gli"}, {"start": 23.01, "end": 23.29, "word": " chiedi"}, {"start": 23.29, "end": 23.37, "word": " di"}, {"start": 23.37, "end": 23.87, "word": " costruire"}, {"start": 23.87, "end": 24.05, "word": " una"}, {"start": 24.05, "end": 24.33, "word": " pagina"}, {"start": 24.33, "end": 24.75, "word": " web,"}, {"start": 25.21, "end": 25.31, "word": " puoi"}, {"start": 25.31, "end": 25.73, "word": " esplorare"}, {"start": 25.73, "end": 25.87, "word": " il"}, {"start": 25.87, "end": 26.43, "word": " progetto,"}]}, {"start": 26.43, "end": 31.25, "text": " modificare più file, eseguire comandi e controllare addirittura il risultato.", "words": [{"start": 26.43, "end": 27.05, "word": " modificare"}, {"start": 27.05, "end": 27.29, "word": " più"}, {"start": 27.29, "end": 27.69, "word": " file,"}, {"start": 27.95, "end": 28.23, "word": " eseguire"}, {"start": 28.23, "end": 28.79, "word": " comandi"}, {"start": 28.79, "end": 29.47, "word": " e"}, {"start": 29.47, "end": 30.07, "word": " controllare"}, {"start": 30.07, "end": 30.49, "word": " addirittura"}, {"start": 30.49, "end": 30.65, "word": " il"}, {"start": 30.65, "end": 31.25, "word": " risultato."}]}, {"start": 31.46, "end": 34.28, "text": " Non devi copiare ogni pezzo di codici a mano quindi.", "words": [{"start": 31.46, "end": 31.78, "word": " Non"}, {"start": 31.78, "end": 32.0, "word": " devi"}, {"start": 32.0, "end": 32.38, "word": " copiare"}, {"start": 32.38, "end": 32.56, "word": " ogni"}, {"start": 32.56, "end": 33.02, "word": " pezzo"}, {"start": 33.02, "end": 33.16, "word": " di"}, {"start": 33.16, "end": 33.52, "word": " codici"}, {"start": 33.52, "end": 33.64, "word": " a"}, {"start": 33.64, "end": 33.92, "word": " mano"}, {"start": 33.92, "end": 34.28, "word": " quindi."}]}, {"start": 35.12, "end": 36.6, "text": " E non si ferma solo al codice.", "words": [{"start": 35.12, "end": 35.26, "word": " E"}, {"start": 35.26, "end": 35.36, "word": " non"}, {"start": 35.36, "end": 35.5, "word": " si"}, {"start": 35.5, "end": 35.84, "word": " ferma"}, {"start": 35.84, "end": 36.0, "word": " solo"}, {"start": 36.0, "end": 36.2, "word": " al"}, {"start": 36.2, "end": 36.6, "word": " codice."}]}, {"start": 37.12, "end": 41.7, "text": " Con gli strumenti e l'integrazione giuste, aiutarti a organizzare materiali, preparare", "words": [{"start": 37.12, "end": 37.28, "word": " Con"}, {"start": 37.28, "end": 37.42, "word": " gli"}, {"start": 37.42, "end": 37.94, "word": " strumenti"}, {"start": 37.94, "end": 38.04, "word": " e"}, {"start": 38.04, "end": 38.08, "word": " l"}, {"start": 38.08, "end": 38.56, "word": "'integrazione"}, {"start": 38.56, "end": 39.02, "word": " giuste,"}, {"start": 39.4, "end": 39.86, "word": " aiutarti"}, {"start": 39.86, "end": 39.96, "word": " a"}, {"start": 39.96, "end": 40.54, "word": " organizzare"}, {"start": 40.54, "end": 41.24, "word": " materiali,"}, {"start": 41.3, "end": 41.7, "word": " preparare"}]}, {"start": 41.7, "end": 43.64, "text": " animazioni o lavorare un video.", "words": [{"start": 41.7, "end": 42.26, "word": " animazioni"}, {"start": 42.26, "end": 42.66, "word": " o"}, {"start": 42.66, "end": 43.1, "word": " lavorare"}, {"start": 43.1, "end": 43.32, "word": " un"}, {"start": 43.32, "end": 43.64, "word": " video."}]}, {"start": 44.195, "end": 47.755, "text": " Le capacità dipendono da ciò che gli colleghi e dalle autorizzazioni", "words": [{"start": 44.195, "end": 44.375, "word": " Le"}, {"start": 44.375, "end": 44.955, "word": " capacità"}, {"start": 44.955, "end": 45.395, "word": " dipendono"}, {"start": 45.395, "end": 45.555, "word": " da"}, {"start": 45.555, "end": 45.815, "word": " ciò"}, {"start": 45.815, "end": 45.835, "word": " che"}, {"start": 45.835, "end": 45.995, "word": " gli"}, {"start": 45.995, "end": 46.515, "word": " colleghi"}, {"start": 46.515, "end": 46.695, "word": " e"}, {"start": 46.695, "end": 46.975, "word": " dalle"}, {"start": 46.975, "end": 47.755, "word": " autorizzazioni"}]}, {"start": 47.755, "end": 48.195, "text": " che gli dai.", "words": [{"start": 47.755, "end": 47.875, "word": " che"}, {"start": 47.875, "end": 47.995, "word": " gli"}, {"start": 47.995, "end": 48.195, "word": " dai."}]}, {"start": 48.335, "end": 53.195, "text": " Puoi anche assegnar gli istruzioni e competenze specifiche e se devi vedere il lavoro tra", "words": [{"start": 48.335, "end": 49.195, "word": " Puoi"}, {"start": 49.195, "end": 49.375, "word": " anche"}, {"start": 49.375, "end": 49.835, "word": " assegnar"}, {"start": 49.835, "end": 49.975, "word": " gli"}, {"start": 49.975, "end": 50.555, "word": " istruzioni"}, {"start": 50.555, "end": 50.775, "word": " e"}, {"start": 50.775, "end": 51.215, "word": " competenze"}, {"start": 51.215, "end": 51.895, "word": " specifiche"}, {"start": 51.895, "end": 52.135, "word": " e"}, {"start": 52.135, "end": 52.215, "word": " se"}, {"start": 52.215, "end": 52.395, "word": " devi"}, {"start": 52.395, "end": 52.635, "word": " vedere"}, {"start": 52.635, "end": 52.795, "word": " il"}, {"start": 52.795, "end": 52.915, "word": " lavoro"}, {"start": 52.915, "end": 53.195, "word": " tra"}]}, {"start": 53.195, "end": 53.615, "text": " agenti.", "words": [{"start": 53.195, "end": 53.615, "word": " agenti."}]}, {"start": 54.035, "end": 59.715, "text": " È utile quando un progetto ha fasi diverse, ad esempio ricerca, scrittura, grafica e", "words": [{"start": 54.035, "end": 54.335, "word": " È"}, {"start": 54.335, "end": 54.655, "word": " utile"}, {"start": 54.655, "end": 54.935, "word": " quando"}, {"start": 54.935, "end": 55.175, "word": " un"}, {"start": 55.175, "end": 55.655, "word": " progetto"}, {"start": 55.655, "end": 55.855, "word": " ha"}, {"start": 55.855, "end": 56.075, "word": " fasi"}, {"start": 56.075, "end": 56.455, "word": " diverse,"}, {"start": 56.895, "end": 57.015, "word": " ad"}, {"start": 57.015, "end": 57.355, "word": " esempio"}, {"start": 57.355, "end": 58.015, "word": " ricerca,"}, {"start": 58.215, "end": 58.715, "word": " scrittura,"}, {"start": 59.035, "end": 59.535, "word": " grafica"}, {"start": 59.535, "end": 59.715, "word": " e"}]}, {"start": 59.715, "end": 60.415, "text": " revisione.", "words": [{"start": 59.715, "end": 60.415, "word": " revisione."}]}, {"start": 60.665, "end": 65.885, "text": " Però attenzione, può sbagliare, consumare rapidamente i limiti del tuo piano e produrre", "words": [{"start": 60.665, "end": 60.925, "word": " Però"}, {"start": 60.925, "end": 61.465, "word": " attenzione,"}, {"start": 61.865, "end": 62.065, "word": " può"}, {"start": 62.065, "end": 62.645, "word": " sbagliare,"}, {"start": 63.065, "end": 63.465, "word": " consumare"}, {"start": 63.465, "end": 64.085, "word": " rapidamente"}, {"start": 64.085, "end": 64.245, "word": " i"}, {"start": 64.245, "end": 64.505, "word": " limiti"}, {"start": 64.505, "end": 64.685, "word": " del"}, {"start": 64.685, "end": 64.785, "word": " tuo"}, {"start": 64.785, "end": 65.105, "word": " piano"}, {"start": 65.105, "end": 65.405, "word": " e"}, {"start": 65.405, "end": 65.885, "word": " produrre"}]}, {"start": 65.885, "end": 67.185, "text": " risultati da correggere.", "words": [{"start": 65.885, "end": 66.385, "word": " risultati"}, {"start": 66.385, "end": 66.545, "word": " da"}, {"start": 66.545, "end": 67.185, "word": " correggere."}]}, {"start": 67.925, "end": 72.925, "text": " I strumenti come Codex o altri agenti possono essere più adatti, a seconda ovviamente", "words": [{"start": 67.925, "end": 68.105, "word": " I"}, {"start": 68.105, "end": 68.525, "word": " strumenti"}, {"start": 68.525, "end": 68.685, "word": " come"}, {"start": 68.685, "end": 69.385, "word": " Codex"}, {"start": 69.385, "end": 69.625, "word": " o"}, {"start": 69.625, "end": 69.865, "word": " altri"}, {"start": 69.865, "end": 70.285, "word": " agenti"}, {"start": 70.285, "end": 70.685, "word": " possono"}, {"start": 70.685, "end": 71.065, "word": " essere"}, {"start": 71.065, "end": 71.325, "word": " più"}, {"start": 71.325, "end": 71.685, "word": " adatti,"}, {"start": 71.885, "end": 72.005, "word": " a"}, {"start": 72.005, "end": 72.505, "word": " seconda"}, {"start": 72.505, "end": 72.925, "word": " ovviamente"}]}, {"start": 72.925, "end": 73.925, "text": " del tipo di lavoro.", "words": [{"start": 72.925, "end": 73.205, "word": " del"}, {"start": 73.205, "end": 73.425, "word": " tipo"}, {"start": 73.425, "end": 73.565, "word": " di"}, {"start": 73.565, "end": 73.925, "word": " lavoro."}]}, {"start": 73.925, "end": 76.665, "text": " Quindi è il migliore in assoluto?", "words": [{"start": 73.925, "end": 74.885, "word": " Quindi"}, {"start": 74.885, "end": 75.345, "word": " è"}, {"start": 75.345, "end": 75.425, "word": " il"}, {"start": 75.425, "end": 75.765, "word": " migliore"}, {"start": 75.765, "end": 75.885, "word": " in"}, {"start": 75.885, "end": 76.665, "word": " assoluto?"}]}, {"start": 76.8, "end": 79.28, "text": " Non esiste in realtà una risposta valida per tutti.", "words": [{"start": 76.8, "end": 76.86, "word": " Non"}, {"start": 76.86, "end": 77.24, "word": " esiste"}, {"start": 77.24, "end": 77.34, "word": " in"}, {"start": 77.34, "end": 77.6, "word": " realtà"}, {"start": 77.6, "end": 77.86, "word": " una"}, {"start": 77.86, "end": 78.3, "word": " risposta"}, {"start": 78.3, "end": 78.68, "word": " valida"}, {"start": 78.68, "end": 78.9, "word": " per"}, {"start": 78.9, "end": 79.28, "word": " tutti."}]}, {"start": 79.56, "end": 84.86, "text": " Il punto è provarlo su un progetto reale, confrontare tempo, costi qualità e vedere", "words": [{"start": 79.56, "end": 79.66, "word": " Il"}, {"start": 79.66, "end": 79.98, "word": " punto"}, {"start": 79.98, "end": 80.32, "word": " è"}, {"start": 80.32, "end": 80.78, "word": " provarlo"}, {"start": 80.78, "end": 80.9, "word": " su"}, {"start": 80.9, "end": 81.0, "word": " un"}, {"start": 81.0, "end": 81.44, "word": " progetto"}, {"start": 81.44, "end": 81.86, "word": " reale,"}, {"start": 81.92, "end": 82.5, "word": " confrontare"}, {"start": 82.5, "end": 82.8, "word": " tempo,"}, {"start": 83.06, "end": 83.5, "word": " costi"}, {"start": 83.5, "end": 83.98, "word": " qualità"}, {"start": 83.98, "end": 84.54, "word": " e"}, {"start": 84.54, "end": 84.86, "word": " vedere"}]}, {"start": 84.86, "end": 86.0, "text": " se funziona per te.", "words": [{"start": 84.86, "end": 85.16, "word": " se"}, {"start": 85.16, "end": 85.6, "word": " funziona"}, {"start": 85.6, "end": 85.82, "word": " per"}, {"start": 85.82, "end": 86.0, "word": " te."}]}];
+const words = segments.flatMap(segment => segment.words).map((word,index) => ({
+  id: index+1,
+  from: Math.round(word.start * 1000), to: Math.round(word.end * 1000),
+  text: word.word.trim().replace(/^Cloud$/i, 'Claude')
+}));
+const $ = id => document.getElementById(id);
+const canvas = $('frame'), ctx = canvas.getContext('2d'), voice = $('voice');
+const W = canvas.width, H = canvas.height;
+const gold = '#e4b36e', pale = '#f8ebd0', dim = '#8b7b63';
+const clamp = v => Math.min(1,Math.max(0,v));
+const ease = v => 1 - (1-clamp(v)) ** 3;
+const time = ms => new Date(ms).toISOString().slice(14,23);
+const beat = (ms, scene, n, length=550) => ease((ms-scene.elements[n][0])/length);
+function line(x,y,x2,y2,color=gold,width=2){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke()}
+function rect(x,y,w,h,color,outline=false){if(outline){ctx.strokeStyle=color;ctx.lineWidth=2;ctx.strokeRect(x,y,w,h)}else{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}}
+function text(str,x,y,size=34,color=pale,font='Georgia',align='left'){
+  ctx.font=`${size}px ${font}`;ctx.textAlign=align;ctx.fillStyle=color;ctx.fillText(str,x,y);
+}
+function glow(x,y,r,color,opacity){const g=ctx.createRadialGradient(x,y,1,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');ctx.save();ctx.globalAlpha=opacity;rectGradient(g);ctx.restore()}
+function rectGradient(g){ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+function title(str,y,amount,size=46,color=pale){ctx.save();ctx.globalAlpha*=amount;text(str,W/2,y+(1-amount)*25,size,color,'Georgia','center');ctx.restore()}
+const flecks = Array.from({length:340},(_,i)=>[(i*131.243)%W,(i*219.181)%H,(i*0.471)%1]);
+function base(ms,scene,index){
+  rect(0,0,W,H,'#12130f');
+  glow(110+(index%3)*165,370,520,['#70532b','#315856','#764439'][index%3],.65);
+  ctx.save();ctx.globalAlpha=.17;for(const [x,y,a] of flecks){ctx.fillStyle=a>.5?'#e5c7a8':'#000';ctx.fillRect(x,(y+ms*.003)%H,1.2,1.2)}ctx.restore();
+  rect(0,0,W,62,'#0b0b09');rect(0,H-128,W,128,'#0b0b09');
+}
+/* Lemo-Opuscar CRT demo: MIT License
+
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
+// Monochrome-phosphor CRT post-process (WebGL2). Adapted from core/post/crt.js: removes the videotape chroma bleed and the RGB raster (a monochrome monitor has no shadow mask),
+// replaced by an intensity → colour mapping for P3 amber phosphor + a second channel (earth blue) + curved-screen barrel distortion + rounded screen corners + glass reflection + power on / off.
+// Input: scene canvas R = amber intensity, G = earth-blue intensity (values >1 are expressed by drawing twice additively; saturates at 1).
+const VS = `#version 300 es
+in vec2 p; out vec2 uv; void main(){ uv = p*.5+.5; gl_Position = vec4(p,0,1); }`;
+const PRE = `#version 300 es
+precision highp float; in vec2 uv; out vec4 o; uniform sampler2D scene; uniform vec2 px;
+void main(){ vec3 c = texture(scene,uv).rgb*.4 + (texture(scene,uv+px*vec2(1,1)).rgb + texture(scene,uv+px*vec2(-1,1)).rgb + texture(scene,uv+px*vec2(1,-1)).rgb + texture(scene,uv+px*vec2(-1,-1)).rgb)*.15; o = vec4(c,1); }`;
+const DOWN = `#version 300 es
+precision highp float; in vec2 uv; out vec4 o; uniform sampler2D src; uniform vec2 px;
+void main(){ vec3 c = texture(src,uv).rgb*.25 + (texture(src,uv+px*vec2(1,1)).rgb + texture(src,uv+px*vec2(-1,1)).rgb + texture(src,uv+px*vec2(1,-1)).rgb + texture(src,uv+px*vec2(-1,-1)).rgb)*.1875; o = vec4(c,1); }`;
+const BLUR = `#version 300 es
+precision highp float; in vec2 uv; out vec4 o; uniform sampler2D src; uniform vec2 dir;
+void main(){ float w[5] = float[](.2270270270, .1945945946, .1216216216, .0540540541, .0162162162);
+  vec3 c = texture(src,uv).rgb*w[0]; for(int i=1;i<5;i++){ c += (texture(src,uv+dir*float(i)*1.5).rgb + texture(src,uv-dir*float(i)*1.5).rgb)*w[i]; } o = vec4(c,1); }`;
+const COMP = `#version 300 es
+precision highp float; in vec2 uv; out vec4 o;
+uniform sampler2D scene, b1, b2, b3, b4; uniform vec2 res;
+uniform float frame, curv, zoom, scan, glow, halo, beam, noiseA, flick, power, off, corner, refl, expo, earthSat;
+uniform vec3 amber, amberLo, amberHi, earth, glass;
+float h1(float n){ return fract(sin(n*127.1+311.7)*43758.5453); }
+float h2(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
+float sdRound(vec2 p, vec2 b, float r){ vec2 q = abs(p)-b+r; return length(max(q,0.0)) + min(max(q.x,q.y),0.0) - r; }
+vec3 phos(float a){                       // amber phosphor: orange in the darks, white where overexposed
+  vec3 c = mix(amberLo, amber, smoothstep(.0, .55, a)) * a;
+  c += amberHi * smoothstep(.62, 1.25, a) * .55;
+  return c; }
+vec3 phosE(float e){ vec3 c = earth * e; c += vec3(.92,.97,1.0) * smoothstep(.65, 1.3, e) * .45; return c; }
+void main(){
+  // curved screen: barrel distortion
+  vec2 cc = (uv - .5) * 2.0;
+  vec2 d = cc; d.x *= 1.0 + curv * d.y * d.y * .9; d.y *= 1.0 + curv * 1.25 * d.x * d.x;
+  d /= zoom;
+  // power on: bright dot → horizontal line → full screen; power off: full screen → horizontal line → bright dot
+  float sx = 1.0, sy = 1.0, boost = 0.0;
+  if (power < 1.0) { sx = smoothstep(0.0, .35, power); sy = max(.004, smoothstep(.35, 1.0, power)); boost = pow(1.0 - sy, 3.0) * 1.4; }
+  if (off > 0.0) { sy = max(.004, 1.0 - smoothstep(0.0, .45, off)); sx = max(.002, 1.0 - smoothstep(.45, .85, off)); boost = max(boost, pow(1.0 - sy, 2.0) * 1.2); }
+  vec2 q = vec2(d.x / max(sx, .001), d.y / sy) * .5 + .5;
+  // electron beam: a slight horizontal smear (scan direction)
+  vec2 s = 1.0 / res;
+  vec3 sc = texture(scene, q).rgb * .6 + (texture(scene, q + s*vec2(beam,0)).rgb + texture(scene, q - s*vec2(beam,0)).rgb) * .2;
+  float a = sc.r * expo, e = sc.g * expo;
+  vec3 B = texture(b1,q).rgb*.5 + texture(b2,q).rgb*.55 + texture(b3,q).rgb*.5 + texture(b4,q).rgb*.45;
+  vec3 Hh = texture(b3,q).rgb*.6 + texture(b4,q).rgb;
+  vec3 c = phos(a) + phosE(e) * earthSat;
+  c += (amber * B.r + earth * B.g) * glow + (amberLo * Hh.r + earth * .8 * Hh.g) * halo;
+  // scanlines: 3px period, the dark gaps narrow where bright
+  vec2 P = uv * res;
+  float L = clamp(max(a, e), 0.0, 1.0);
+  float ph = .5 - .5 * cos(6.2831853 * (q.y * res.y) / 3.0);
+  c *= 1.0 - scan * ph * (1.0 - .55 * L);
+  // screen-glass base colour (unexcited phosphor isn't pure black) + signal noise + high-voltage flicker
+  float inside = 1.0 - smoothstep(-.004, .004, sdRound(d, vec2(1.0), .09));
+  vec2 dd = d; float vig = 1.0 - corner * (.35 * dot(dd, dd) + .9 * dd.x*dd.x*dd.y*dd.y);
+  c += glass * vig;
+  c += (h2(P + frame * 17.0) - .5) * noiseA * (.5 + L);
+  c *= 1.0 + (h1(frame * .73) - .5) * flick;
+  c *= vig;
+  // glass reflection: a large, very faint diagonal highlight top left + a dark ring round the screen edge
+  float r = smoothstep(.9, .0, length(dd - vec2(-.55, .6))) * refl;
+  c += vec3(1.0, .93, .85) * r * .03;
+  c *= inside;
+  // outside the screen: the plastic bezel of the case, with the screen's glow falling on its inner edge
+  float edge = sdRound(d, vec2(1.0), .09);
+  vec3 bezel = vec3(.018, .015, .013) + (amber * B.r + earth * B.g) * .22 * smoothstep(.12, .0, edge);
+  c = mix(bezel, c, inside);
+  // power on / off: bright centre line
+  c = c * (1.0 + boost) + min(expo, 1.0) * boost * vec3(1.0, .82, .55) * smoothstep(.012, 0.0, abs(uv.y - .5)) * step(abs(uv.x - .5), max(sx, .004) * .5) * inside;
+  o = vec4(clamp(c, 0., 1.), 1);
+}`;
+
+function makeCRT(cv) {
+  const gl = cv.getContext('webgl2', { preserveDrawingBuffer: true, antialias: false, alpha: false });
+  const W = cv.width, H = cv.height;
+  const sh = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(x)); return x; };
+  const prog = fs => { const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.bindAttribLocation(p, 0, 'p'); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p)); return p; };
+  const P = { pre: prog(PRE), down: prog(DOWN), blur: prog(BLUR), comp: prog(COMP) };
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  const tex = (w, h) => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); return t; };
+  const fbo = (w, h) => { const t = tex(w, h), f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); return { t, f, w, h }; };
+  const tScene = tex(W, H);
+  const L = [2, 4, 8, 16].map(d => ({ a: fbo(Math.ceil(W / d), Math.ceil(H / d)), b: fbo(Math.ceil(W / d), Math.ceil(H / d)) }));
+  const U = (p, n) => gl.getUniformLocation(p, n);
+  const draw = (target) => { if (target) { gl.bindFramebuffer(gl.FRAMEBUFFER, target.f); gl.viewport(0, 0, target.w, target.h); } else { gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H); } gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+  const bindT = (unit, t) => { gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t); };
+
+  const params = { curv: .045, zoom: 1.0, scan: .3, glow: .55, halo: .22, beam: .8, noiseA: .025, flick: .012, power: 1, off: 0,
+    corner: .55, refl: 1, expo: 1, earthSat: 1,
+    amber: [1.0, .69, .0], amberLo: [1.0, .40, .02], amberHi: [1.0, .92, .72], earth: [.72, .88, 1.0], glass: [.034, .024, .017] };
+
+  function render(scene, frame, over = {}) {
+    const o = Object.assign({}, params, over);
+    gl.bindTexture(gl.TEXTURE_2D, tScene); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, scene);
+    gl.useProgram(P.pre); bindT(0, tScene); gl.uniform1i(U(P.pre, 'scene'), 0); gl.uniform2f(U(P.pre, 'px'), 1 / W, 1 / H);
+    draw(L[0].a);
+    for (let i = 0; i < L.length; i++) {
+      const lv = L[i];
+      if (i > 0) { gl.useProgram(P.down); bindT(0, L[i - 1].a.t); gl.uniform1i(U(P.down, 'src'), 0); gl.uniform2f(U(P.down, 'px'), 1 / L[i - 1].a.w, 1 / L[i - 1].a.h); draw(lv.a); }
+      gl.useProgram(P.blur); gl.uniform1i(U(P.blur, 'src'), 0);
+      bindT(0, lv.a.t); gl.uniform2f(U(P.blur, 'dir'), 1 / lv.a.w, 0); draw(lv.b);
+      bindT(0, lv.b.t); gl.uniform2f(U(P.blur, 'dir'), 0, 1 / lv.a.h); draw(lv.a);
+    }
+    const p = P.comp; gl.useProgram(p);
+    bindT(0, tScene); for (let i = 0; i < 4; i++) bindT(i + 1, L[i].a.t);
+    ['scene', 'b1', 'b2', 'b3', 'b4'].forEach((n, i) => gl.uniform1i(U(p, n), i));
+    gl.uniform2f(U(p, 'res'), W, H); gl.uniform1f(U(p, 'frame'), frame);
+    for (const k of ['curv', 'zoom', 'scan', 'glow', 'halo', 'beam', 'noiseA', 'flick', 'power', 'off', 'corner', 'refl', 'expo', 'earthSat']) {
+      if (!Number.isFinite(o[k])) throw new Error('crt param NaN: ' + k);
+      gl.uniform1f(U(p, k), o[k]);
+    }
+    for (const k of ['amber', 'amberLo', 'amberHi', 'earth', 'glass']) gl.uniform3fv(U(p, k), o[k]);
+    draw(null);
+  }
+  return { render, params };
+}
+
+/* Freefield: MIT License
+
+Copyright (c) 2026 Sammir Femat (neuregex)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ */
+const freefieldOpening = (()=>{
+// CSS and timeline recipes. Sample with normalized time from 0 to 1.
+// Coordinates are relative to the stage dimensions, so recipes scale to vertical video.
+const cameras = [
+  {}, { z: .32, d: .8 }, { z: -.25, d: -.8 }, { z: .24 }, { z: -.2 },
+  { z: .52, ease: 'crash' }, { z: .38, d: -.95, mode: 'dolly-zoom' },
+  { ry: -22, x: .12 }, { ry: 22, x: -.12 }, { x: -.9, ry: 22, blur: 24, ease: 'whip' },
+  { rx: -18, y: .16 }, { rx: 18, y: -.16 },
+  { x: .22, d: -.65 }, { x: -.22, d: .65 },
+  { x: .12, d: -.9 }, { x: -.12, d: .9 },
+  { ry: 45, x: .08, mode: 'arc' }, { ry: -45, x: -.08, mode: 'arc' },
+  { y: .24, d: -.55 }, { y: -.24, d: .55 },
+  { y: .25, z: -.24, rx: 24, d: -.6 }, { y: -.25, z: .24, rx: -24, d: .6 },
+  { y: -.03, z: .16, d: .85, mode: 'tracking' },
+  { x: -.25, d: -.65, mode: 'tracking' },
+  { mode: 'handheld' }, { z: .23, mode: 'pov' },
+  { y: .15, r: 12, d: -.8, mode: 'snorricam' },
+  { ry: -70, rx: 18, x: -.15, ease: 'whip', mode: 'arc' },
+  { mode: 'rack' }, { ry: 72, rx: 38, y: .1, mode: 'arc' },
+  { z: -.5, y: .2, rx: 40, d: .65 },
+  { x: -.3, y: .2, rx: 42, r: 8 },
+  { ry: 115, d: .45, mode: 'arc' },
+];
+
+const controls = [
+  {}, { y: .18 }, { y: -.18 }, { x: .18 }, { x: -.18 },
+  { z: .24 }, { z: -.2 }, { r: -24 }, { r: 24 },
+];
+
+const looks = {
+  anime: ['#e3f6ff', '#1c315a', 'saturate(1.55) contrast(1.2)', 'cel'],
+  claymation: ['#e2c2a4', '#452637', 'saturate(.86) contrast(1.05)', 'clay', 12],
+  watercolor: ['#f7f1e1', '#635572', 'saturate(.72) contrast(.86) blur(.45px)', 'paper'],
+  'comic-book': ['#ffd75a', '#240d36', 'contrast(1.45) saturate(1.6)', 'dots'],
+  'felt-toy': ['#e3d1bf', '#512c4c', 'saturate(.8) contrast(.9)', 'fabric', 12],
+  'oil-painting': ['#c6a572', '#3c302e', 'sepia(.23) saturate(1.12)', 'canvas'],
+  'brick-toy': ['#ffec98', '#092f66', 'saturate(1.6) contrast(1.12)', 'studs'],
+  cyberpunk: ['#150829', '#ff73f5', 'contrast(1.35) saturate(1.78) hue-rotate(22deg)', 'scanlines'],
+  'paper-cutout': ['#f4dec4', '#49322e', 'saturate(.9) drop-shadow(3px 5px 2px #36231c66)', 'paper', 12],
+  'pencil-sketch': ['#faf6eb', '#3c3839', 'grayscale(1) contrast(1.48)', 'hatch'],
+  'film-noir': ['#252426', '#eee6d2', 'grayscale(1) contrast(1.65)', 'vignette'],
+  'ukiyo-e': ['#ead4aa', '#1d3e4f', 'sepia(.28) saturate(.78) contrast(1.16)', 'paper'],
+  'stained-glass': ['#212046', '#ffe3a1', 'saturate(2) contrast(1.34)', 'glass'],
+  'low-poly-3d': ['#d5ede8', '#20455e', 'saturate(1.25) contrast(1.12)', 'facets'],
+  charcoal: ['#ece8de', '#302c2b', 'grayscale(1) contrast(1.8)', 'hatch'],
+  'pop-art': ['#ff5eb3', '#17143e', 'saturate(2) contrast(1.32)', 'dots'],
+};
+
+const grades = [
+  'contrast(1.18) saturate(1.25) sepia(.16)',
+  'sepia(.4) contrast(.86) saturate(.84)',
+  'grayscale(.82) contrast(1.42) sepia(.12) hue-rotate(157deg)',
+  'contrast(.78) brightness(1.15) saturate(.74)',
+  'grayscale(1) contrast(1.65)',
+  'sepia(.3) saturate(1.4) brightness(1.08)',
+];
+
+const effectRecipes = {
+  deflate: { scaleY: -.72, scaleX: .12 },
+  inflate: { scaleY: .22, scaleX: .32 },
+  rotate: { camera: { r: 360 } },
+  squish: { scaleY: -.52, scaleX: .4 },
+  crush: { scaleY: -.82, scaleX: .24 },
+  'orbit-360': { camera: { ry: 360, mode: 'arc' } },
+  'arc-shot': { camera: cameras[16] },
+  'bullet-time': { camera: cameras[32] },
+  'crane-down': { camera: cameras[21] },
+  'crane-over-head': { camera: { rx: 70, y: .24, z: -.15, mode: 'arc' } },
+  'crane-up': { camera: cameras[20] },
+  'crash-zoom-in': { camera: cameras[5] },
+  'dolly-zoom': { camera: cameras[6] },
+};
+
+const n = (value) => Number(value.toFixed(4));
+const clamp = (p) => Math.min(1, Math.max(0, p));
+
+function time(progress) {
+  if (!Number.isFinite(progress)) throw new TypeError('Il progresso deve essere un numero finito.');
+  return clamp(progress);
+}
+
+function easing(p, kind) {
+  if (kind === 'crash') return 1 - (1 - p) ** 5;
+  if (kind === 'whip') return p < .5 ? 4 * p ** 3 : 1 - ((-2 * p + 2) ** 3) / 2;
+  return p * p * (3 - 2 * p);
+}
+
+function cameraSample(config, t, layer, depth) {
+  const { x = 0, y = 0, z = 0, rx = 0, ry = 0, r = 0, blur = 0, d = 0, ease, mode } = config;
+  const p = easing(t, ease);
+  const near = layer !== 'background';
+  const parallax = near ? 1 : .5;
+  const shake = ['handheld', 'pov'].includes(mode);
+  const stable = mode === 'snorricam' && near;
+  const dx = stable ? 0 : x * p * parallax + (shake ? .012 * Math.sin(t * 41) : 0);
+  const dy = stable ? 0 : y * p * parallax + (shake ? .009 * Math.sin(t * 59) : 0);
+  const scale = 1 + (mode === 'dolly-zoom' && near ? 0 : z) * p;
+  const depthShift = stable ? 0 : d * p * depth;
+  const focus = mode === 'rack' ? 8 * (near ? p : 1 - p) : blur * Math.sin(Math.PI * p);
+  return {
+    transform: `translate3d(${n(dx * 100)}%, ${n(dy * 100)}%, ${n(depthShift)}px) rotateX(${n(rx * p)}deg) rotateY(${n(ry * p)}deg) rotateZ(${n(stable ? 0 : r * p)}deg) scale(${n(scale)})`,
+    filter: `blur(${n(focus)}px)`,
+  };
+}
+
+function operation(id) {
+  const [app, field, location] = id.split('/');
+  const index = Number(location) - 1;
+  if (field === 'moves' && app === 'cinema-video' && cameras[index]) return { camera: cameras[index] };
+  if (field === 'camera' && app === 'camera-moves' && controls[index]) return { camera: controls[index] };
+  if (app === 'mixed-media' && field === 'style') {
+    const look = Object.values(looks)[index];
+    if (look) return { look };
+  }
+  if (app === 'color-grade' && field === 'look' && grades[index]) return { grade: grades[index] };
+  if (app === 'effects' && field === 'effect') {
+    // Posizioni del campo effect nel commit Freefield dichiarato nel catalogo.
+    const order = ['angry','crying','laughing','puppies','steam','money-rain','cakeify','crush','deflate','electrify','explode','inflate','rotate','squish','orbit-360','arc-shot','bullet-time','car-chase','crane-down','crane-over-head','crane-up','crash-zoom-in','dolly-zoom','hero-run'];
+    const effect = effectRecipes[order[index]];
+    if (effect) return effect;
+  }
+  return undefined;
+}
+
+function hasRecipe(id) {
+  return Boolean(operation(id));
+}
+
+function sampleMotion(id, progress, { layer = 'foreground', depth = 120 } = {}) {
+  const t = time(progress);
+  const recipe = operation(id);
+  if (!recipe) throw new RangeError(`Voce senza ricetta eseguibile: ${id}`);
+  if (recipe.camera) return cameraSample(recipe.camera, t, layer, depth);
+  if (recipe.grade) return { filter: recipe.grade };
+  if (recipe.look) {
+    const [backgroundColor, color, filter, texture, steps] = recipe.look;
+    const phase = steps ? Math.floor(t * steps) / steps : t;
+    return {
+      stage: { backgroundColor, color },
+      asset: { filter, transform: steps ? `translateY(${n(-1.5 * Math.sin(Math.PI * phase))}%)` : undefined },
+      texture,
+    };
+  }
+  if (layer === 'background') return {};
+  const p = easing(t);
+  return { transform: `scale(${n(1 + recipe.scaleX * p)}, ${n(1 + recipe.scaleY * p)})`, transformOrigin: 'center bottom' };
+}
+
+const transitions = ['crossfade', 'whip', 'wipe', 'match-scale'];
+
+function sampleTransition(name, progress) {
+  const t = time(progress);
+  const p = easing(t);
+  switch (name) {
+    case 'crossfade':
+      return { from: { opacity: 1 - p }, to: { opacity: p } };
+    case 'whip':
+      return {
+        from: { transform: `translateX(${n(-105 * p)}%)`, filter: `blur(${n(18 * Math.sin(Math.PI * p))}px)` },
+        to: { transform: `translateX(${n(105 * (1 - p))}%)`, filter: `blur(${n(18 * Math.sin(Math.PI * p))}px)` },
+      };
+    case 'wipe':
+      return { from: { opacity: 1 }, to: { clipPath: `inset(0 ${n((1 - p) * 100)}% 0 0)` } };
+    case 'match-scale':
+      return {
+        from: { opacity: 1 - p, transform: `scale(${n(1 + .22 * p)})` },
+        to: { opacity: p, transform: `scale(${n(.82 + .18 * p)})` },
+      };
+    default:
+      throw new RangeError(`Transizione sconosciuta: ${name}`);
+  }
+}
+
+return {sampleMotion};
+})();
+let terminalCrt;
+let terminalSignal;
+let terminalPixels;
+function drawTerminalSignal(ms,s) {
+  if (!terminalPixels) {
+    terminalPixels = document.createElement('canvas');
+    terminalPixels.width = W;
+    terminalPixels.height = H;
+    terminalSignal = terminalPixels.getContext('2d');
+    const screen = document.createElement('canvas');
+    screen.width = terminalPixels.width;
+    screen.height = terminalPixels.height;
+    try {
+      terminalCrt = { screen, ...makeCRT(screen) };
+      canvas.dataset.crt='lemo-webgl2';
+    } catch {
+      canvas.dataset.crt='canvas-fallback';
+    }
+  }
+  const g = terminalSignal, w = terminalPixels.width, h = terminalPixels.height;
+  const camera = freefieldOpening.sampleMotion('cinema-video/moves/06', clamp((ms-650)/790));
+  const rawScale = Number(camera.transform.match(/scale\(([^)]+)\)/)[1]);
+  const scale = 1 + (rawScale-1)*.27;
+  g.setTransform(1,0,0,1,0,0);
+  g.fillStyle = '#000';
+  g.fillRect(0,0,w,h);
+  g.translate(w*.5,h*.5);
+  g.scale(scale,scale);
+  g.translate(-w*.5,-h*.5);
+  g.textAlign='left';
+  g.textBaseline='alphabetic';
+  const writing=(value,x,y,size,alpha,secondary=false)=>{
+    g.globalAlpha=alpha;
+    g.fillStyle=terminalCrt?(secondary?'#00ac00':'#ea0000'):(secondary?'#a4d4ea':'#e9bc79');
+    g.font='700 '+size+'px "Courier New",monospace';
+    g.fillText(value,x,y);
+  };
+  const a = beat(ms,s,1,150), b = beat(ms,s,2,150), q = beat(ms,s,3,440), r = beat(ms,s,4,230);
+  writing('> INTERROGAZIONE',66,188,21, .55+.30*q);
+  writing('CLAUDE',64,304,81,a);
+  writing('CODE',64,394,81,b);
+  if (ms < s.elements[4][0]) {
+    writing('È DAVVERO IL',66,494,34,q);
+    writing('MIGLIORE?',66,553,55,q);
+  } else {
+    writing('DIPENDE.',66,540,66,r,true);
+    writing('> DAL COMPITO',67,599,30,r,true);
+  }
+  // One terminal prompt branches into three project files on the answer.
+  const reveal = clamp((ms - 460) / 580);
+  const branch = clamp((ms - s.elements[4][0]) / 780);
+  const phosphor = terminalCrt ? '#00ac00' : '#a4d4ea';
+  const amber = terminalCrt ? '#ea0000' : '#e9bc79';
+  g.save();
+  g.translate(69, 706);
+  g.globalAlpha = reveal;
+  g.strokeStyle = amber;
+  g.lineWidth = 3;
+  g.strokeRect(0, -16, 53, 34);
+  g.beginPath(); g.moveTo(13,-6); g.lineTo(21,1); g.lineTo(13,8);
+  g.moveTo(26,8); g.lineTo(39,8); g.stroke();
+  g.strokeStyle = phosphor;
+  for (const [index, targetY] of [-30, 1, 32].entries()) {
+    const progress = clamp((branch - index * .12) / .76);
+    if (progress === 0) continue;
+    g.globalAlpha = progress;
+    const x = 53 + 269 * progress;
+    const y = targetY * progress;
+    g.beginPath();
+    g.moveTo(53,1); g.lineTo(Math.min(163,x),1); g.lineTo(x,y);
+    g.stroke();
+    g.fillStyle = phosphor;
+    g.fillRect(x - 3,y - 3,6,6);
+    if (progress === 1) {
+      g.strokeRect(322,targetY - 12,31,24);
+      g.fillRect(330,targetY - 2,14,2);
+    }
+  }
+  g.restore();
+  g.globalAlpha=1;
+  g.setTransform(1,0,0,1,0,0);
+  if (terminalCrt) {
+    terminalCrt.render(terminalPixels, Math.floor(ms/33.333), {
+      power: clamp(ms/175), scan:.21, glow:.43, noiseA:.01, flick:.0, zoom:1.04
+    });
+    ctx.drawImage(terminalCrt.screen,0,0,W,H);
+  } else {
+    ctx.save();
+    const power=clamp(ms/175);
+    const visibleHeight=Math.max(1,h*power);
+    ctx.beginPath();
+    ctx.rect(0,(h-visibleHeight)/2,w,visibleHeight);
+    ctx.clip();
+    ctx.drawImage(terminalPixels,0,0,W,H);
+    for(let y=0;y<h;y+=3)rect(0,y,w,1,'rgba(0,0,0,.18)');
+    ctx.restore();
+  }
+}
+function shot0(ms,s){
+  rect(0,0,W,H,'#0b0906');
+  drawTerminalSignal(ms,s);
+}
+
+function shot1(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.globalAlpha=a;
+  rect(58,247,324,208,'#292b24');rect(58,247,324,208,dim,true);
+  for(let i=0;i<4;i++)line(82,305+i*24,250-i*26,305+i*24,dim,4);
+  line(382,350,382+80*b,350,pale,3);
+  ctx.restore();
+  if(c){const nodes=[[115,561],[270,670],[425,561]];
+    nodes.forEach(([x,y],i)=>{const p=clamp(c*3-i);line(220,456,220+(x-220)*p,456+(y-456)*p,gold,3);if(p>.78)rect(x-38,y-28,76,56,i===1?'#a77846':'#415250')});
+    title('Dentro il progetto',758,c,41);
+  }
+  if(d)glow(270,670,110,gold,d*.58);
+}
+function shot2(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.globalAlpha=.22+.78*a;
+  for(let i=0;i<3;i++){
+    const y=410+(i-1)*100*b*(1-d)+16*i;
+    ctx.save();ctx.translate(270,y);ctx.transform(1,.05,-.37,.8,0,0);
+    rect(-165,-96,330,192,['#584936','#897257','#d0ae79'][i]);rect(-165,-96,330,192,gold,true);
+    line(-140,-60,135,-60,'#2b291f',8);
+    for(let j=0;j<3;j++)rect(-137+j*92,-30,80,70,i===2?'#594b3b':'#302a24');
+    ctx.restore();
+  }
+  ctx.restore();glow(106+330*c,425,128,gold,c*(1-d)*.85);
+  title(d>.2?'La pagina prende forma':(c>.2?'Esegui i comandi':(b>.2?'Modifica i livelli':'Una pagina web')),680,1,39);
+}
+function shot3(ms,s){
+  const b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ctx.save();ctx.translate(275,430);ctx.rotate(-.37+.24*b);
+  for(let i=-2;i<3;i++){
+    const x=i*144-((ms-s.from)*.016*c%144);
+    rect(x-66,-100,132,200,'#171810');rect(x-60,-71,120,142,['#304746','#573b32','#6f512f'][Math.abs(i)%3],false);
+    for(let j=0;j<4;j++){rect(x-57+j*30,-91,14,10,pale);rect(x-57+j*30,81,14,10,pale)}
+    ctx.beginPath();ctx.arc(x,-1,26+15*Math.sin(ms*.003+i),0,Math.PI*2);ctx.strokeStyle=pale;ctx.stroke();
+  }
+  ctx.restore();
+  if(d){ctx.globalAlpha=d;rect(69,257,402,343,gold,true);ctx.globalAlpha=1}
+  title(d>.15?'Strumenti e autorizzazioni':(c>.15?'Dagli strumenti al video':'Oltre il codice'),680,1,40);
+}
+function shot4(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  ['Ricerca','Scrittura','Grafica','Revisione'].forEach((label,i)=>{
+    const y=342+i*97;
+    const p=[b,c,c,d][i], w=(178+i*37)*a+55*p;
+    line(74,y,74+w,y,dim,13);if(p>.01)line(74,y,74+w*p,y,gold,13);
+    text(label,74,y-19,27,p>.2?pale:dim,'system-ui');
+    if(i<3)line(74+w,y,74+w-27,y+97,'#786044',1);
+  });
+  title('Quattro contributi',236,a,49);
+}
+function shot5(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  const shift=(44+Math.sin(ms*.105)*6)*a*(1-c), y=323;
+  rect(93-shift,y,354,226,'#9e543f',true);rect(93+shift,y+shift*.6,354,226,gold,true);
+  ctx.save();ctx.globalAlpha=1-d*.9;line(156,412,375,412,dim,8);line(156,447,347,447,dim,8);ctx.restore();
+  if(d){rect(109,353,149,158,'#313d3b');rect(281,353,149,158,'#57463c');}
+  line(112,604,428,604,'#4c422e',7);line(112,604,428-210*b,604,gold,7);
+  title(d>.15?'Valuta le alternative':(c>.15?'Correggere il risultato':'Errore e limiti'),678,1,42);
+}
+function shot6(ms,s){
+  const a=beat(ms,s,0), b=beat(ms,s,1), c=beat(ms,s,2), d=beat(ms,s,3);
+  const fade=1-clamp((ms-86210)/500);
+  ctx.save();ctx.globalAlpha=fade;
+  title('Il migliore in assoluto?',333,a*(1-b*.5),43);
+  ['Tempo','Costo','Qualità'].forEach((label,i)=>{
+    const x=101+i*169,p=clamp(c*2.3-i*.5);
+    glow(x,511,95,gold,p*.35);line(x,493,x,589,gold,p*3);text(label,x,639,27,p>.7?pale:dim,'Georgia','center')
+  });
+  title('Funziona per te?',749,d,46);
+  ctx.restore();
+}
+const shots=[shot0,shot1,shot2,shot3,shot4,shot5,shot6];
+function sceneAt(ms){return Math.max(0,scenes.findLastIndex(scene=>ms>=scene.from))}
+const captionLooks = [
+  {font:'"Courier New", monospace', size:25, face:'#fff2d9', focus:'#ffce78', panel:'#110e09', rule:'#ba7d37'},
+  {font:'system-ui, sans-serif', size:25, face:'#f1f9f6', focus:'#a5ead6', panel:'#112420', rule:'#4a8d80'},
+  {font:'system-ui, sans-serif', size:25, face:'#fff3df', focus:'#ffd78c', panel:'#2a1c15', rule:'#b58657'},
+  {font:'Georgia, serif', size:27, face:'#f8f0e8', focus:'#ffcca4', panel:'#2a1916', rule:'#b96f60'},
+  {font:'system-ui, sans-serif', size:25, face:'#fff7e5', focus:'#ffe89b', panel:'#2a2418', rule:'#9d844e'},
+  {font:'system-ui, sans-serif', size:25, face:'#fff1ed', focus:'#ffb9aa', panel:'#281718', rule:'#b46761'},
+  {font:'Georgia, serif', size:27, face:'#faf7ee', focus:'#fbe17f', panel:'#1d1c17', rule:'#9f8c5d'},
+];
+function captions(ms) {
+  const active = words.find(w=>w.from<=ms && ms<w.to);
+  if(!active)return;
+  const i = sceneAt(ms), scene = scenes[i];
+  const local = words.filter(w=>w.from<scene.to && w.to>scene.from);
+  const cursor = local.indexOf(active);
+  if(cursor<0)return;
+  const start=Math.floor(cursor/5)*5, group=local.slice(start,start+5);
+  const look=captionLooks[i];
+  const focus=i===0 && ms>=3590 ? '#bde9ff' : look.focus;
+  const maxWidth=W-100;
+  ctx.save();
+  const fontsize=w=>w===active ? 700 : 500;
+  const setFont=(word,size)=>{ctx.font=fontsize(word)+' '+size+'px '+look.font};
+  const width=(word,size)=>{setFont(word,size);return ctx.measureText(word.text).width};
+  // Measure all words at their emphasis weight to prevent layout shifts on the next syllable.
+  const reserve=word=>{ctx.font='700 '+look.size+'px '+look.font;return ctx.measureText(word.text).width};
+  const rows=[[]];
+  let total=0;
+  for(const word of group) {
+    const space=rows.at(-1).length?10:0;
+    const next=reserve(word);
+    if(total+space+next>maxWidth && rows.at(-1).length){rows.push([]);total=0;}
+    const list=rows.at(-1);
+    list.push(word);
+    total+=next+(list.length>1?10:0);
+  }
+  const rowHeight=look.size+8;
+  const bottom=925, top=bottom-rows.length*rowHeight-18;
+  rect(37,top,W-74,bottom-top,look.panel);
+  rect(37,top,3,bottom-top,i===0&&ms>=3590?'#5f99b7':look.rule);
+  ctx.textBaseline='alphabetic';
+  ctx.textAlign='left';
+  rows.forEach((row,n)=>{
+    const plannedWidths=row.map(reserve);
+    const planned=plannedWidths.reduce((a,b)=>a+b,0)+10*(row.length-1);
+    const factor=Math.min(1,maxWidth/planned);
+    let x=(W-planned*factor)/2;
+    for(let j=0;j<row.length;j++){
+      const word=row[j], size=look.size*factor, widthReserved=plannedWidths[j]*factor;
+      const actual=width(word,size);
+      ctx.fillStyle=word===active?focus:look.face;
+      ctx.fillText(word.text,x+(widthReserved-actual)/2,top+look.size+8+n*rowHeight);
+      x+=widthReserved+10*factor;
+    }
+  });
+  ctx.restore();
+}
+
+function show(ms){
+  const i=sceneAt(ms), scene=scenes[i];
+  base(ms,scene,i);shots[i](ms,scene);captions(ms);
+  const selected=i===Number($('scene').value);
+  if(selected){
+    const active=$('words').querySelector('[data-active]');
+    const word=words.find(w=>w.from<=ms&&w.to>=ms);
+    const item=word&&document.getElementById('w'+word.id);
+    if(active!==item){active?.removeAttribute('data-active');item?.setAttribute('data-active','');}
+  }
+  $('seek').value=ms;$('clock').textContent=time(ms)+' / 01:26.710';
+}
+const appendOption=(select,label,value)=>select.add(new Option(label,value));
+scenes.forEach((scene,i)=>appendOption($('scene'),time(scene.from)+' · '+scene.name,i));
+function updateReason(){const [ms,label,why]=scenes[Number($('scene').value)].elements[Number($('element').value)];const cue=words.find(word=>word.from===ms);$('why').textContent=time(ms)+(cue?' · W'+String(cue.id).padStart(3,'0')+' «'+cue.text+'»':'')+' · '+why;}
+function updateStoryboard(){
+  const scene=scenes[Number($('scene').value)];
+  $('element').replaceChildren();scene.elements.forEach(([ms,label],i)=>appendOption($('element'),label,i));updateReason();
+  const body=$('words');body.replaceChildren();
+  for(const w of words.filter(w=>w.from<scene.to&&w.to>scene.from)){
+    const row=body.insertRow();row.id='w'+w.id;
+    ['W'+String(w.id).padStart(3,'0'),w.text,time(w.from),time(w.to)].forEach(cell=>{row.insertCell().textContent=cell});
+  }
+}
+updateStoryboard();show(0);
+const playhead = { seconds: 0 };
+const studioTimeline = gsap.timeline({ paused: true });
+studioTimeline.to(playhead, {seconds:86.710,duration:86.710,ease:'none',onUpdate:()=>show(Math.round(playhead.seconds*1000))});
+window.__timelines = { main: studioTimeline };
+
+</script>
+<script>
+(() => {
+  const player = document.getElementById('player');
+  const button = document.getElementById('fullscreen');
+  const expanded = () => document.fullscreenElement === player || player.classList.contains('player-expanded');
+  const update = () => {
+    button.textContent = expanded() ? 'Esci da schermo intero' : 'Schermo intero';
+    button.setAttribute('aria-pressed', String(expanded()));
+  };
+  button.addEventListener('click', async () => {
+    if (document.fullscreenElement === player) await document.exitFullscreen();
+    else if (player.classList.contains('player-expanded')) player.classList.remove('player-expanded');
+    else {
+      try { await player.requestFullscreen(); }
+      catch { player.classList.add('player-expanded'); }
+    }
+    update();
+  });
+  document.addEventListener('fullscreenchange', update);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && player.classList.contains('player-expanded')) {
+      player.classList.remove('player-expanded');
+      button.focus();
+      update();
+    }
+  });
+})();
+</script>

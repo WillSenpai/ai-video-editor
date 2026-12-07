@@ -1,0 +1,72 @@
+{
+  "id": "C18",
+  "titolo": "Girandola",
+  "combinazione": "Origami × Kinetic Geometry",
+  "motore": "HyperFrames + Three.js r187 (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "fondo": "#efe6d8",
+    "corallo": "#ff6b57",
+    "crema": "#fbf4e8",
+    "blu": "#2d4cc8",
+    "ocra": "#f2b33d",
+    "verde": "#2c9c7a",
+    "pastelli": [
+      "#a9b8ee",
+      "#f6d48f",
+      "#9fd6c2"
+    ]
+  },
+  "composizione": "Girandola di carta al centro, inclinata verso la camera con luce radente; tassellazione di triangoli di carta chiara a tutto quadro; icosaedro blu in alto a sinistra, ottaedro ocra in basso a destra, tetraedri in orbita, aeroplanini che attraversano.",
+  "elementi": {
+    "principale": "girandola di 8 petali di carta a due facce con cerniere reali",
+    "secondari": [
+      "tassellazione di circa 750 triangoli incernierati",
+      "icosaedro di carta",
+      "ottaedro di carta",
+      "sei tetraedri in orbita",
+      "tre aeroplanini",
+      "linee di piega tratteggiate",
+      "perno centrale"
+    ]
+  },
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.6,
+      "cosa": "la tassellazione si ribalta dal centro verso i bordi, i petali si aprono dal quadrato piegato uno dopo l'altro"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.6,
+      "a": 3.5,
+      "cosa": "la girandola ruota piano, compaiono le pieghe tratteggiate, i solidi e i tetraedri entrano con back.out, gli aeroplanini planano"
+    },
+    {
+      "nome": "hero",
+      "da": 3.5,
+      "a": 5.0,
+      "cosa": "i petali si chiudono a cono mentre la girandola gira di tre quarti, poi si riaprono dall'altro lato; un'onda ribalta i triangoli e scopre il retro pastello"
+    },
+    {
+      "nome": "conclusione",
+      "da": 5.0,
+      "a": 7,
+      "cosa": "la carta pastello si assesta, la girandola ondeggia in rilievo"
+    }
+  ],
+  "tecniche": [
+    "pieghe come rotazioni attorno a cerniere (gruppo perno)",
+    "carta a due facce con FrontSide/BackSide",
+    "flat shading con luce radente",
+    "onda di ribaltamento radiale",
+    "linee tratteggiate di piega"
+  ],
+  "animazione_possibile": "ogni petalo, ogni triangolo, ogni solido e ogni aeroplanino ha la propria cerniera o il proprio percorso",
+  "loop": false,
+  "punteggio": {
+    "totale": 8.5,
+    "nota": "le cerniere vere rendono la carta credibile; l'onda sui triangoli scopre il retro pastello"
+  }
+}

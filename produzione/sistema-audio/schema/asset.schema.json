@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scheda asset audio v1 (fonte di verità: archivio/schede/<assetId>.json)",
+  "description": "La validazione eseguita dal codice è audiosys/registry.py:validate. Questo schema la documenta. Valori sconosciuti: 'unknown', mai false.",
+  "type": "object",
+  "required": ["schemaVersion", "assetId", "type", "title", "source", "licensing", "file", "createdAt"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "assetId": {"type": "string", "pattern": "^(sfx|music|voice|ambience|derived)-[a-z0-9-]+-[0-9a-f]{8}$"},
+    "type": {"enum": ["sfx", "music", "voice", "ambience", "derived"]},
+    "title": {"type": "string"},
+    "description": {"type": "string"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "mood": {"type": "array", "items": {"type": "string"}},
+    "functions": {"type": "array", "items": {"type": "string"}},
+    "intensity": {"enum": ["low", "medium", "high", null]},
+    "source": {
+      "type": "object",
+      "properties": {
+        "kind": {"enum": ["local", "ogsfx", "openverse", "skill-bundle", "original", "generated", "manual"]},
+        "sourceUrl": {"type": ["string", "null"]}, "pageUrl": {"type": ["string", "null"]},
+        "sourceAssetId": {"type": "string"}, "pack": {"type": "string"}, "creator": {"type": ["string", "null"]},
+        "retrievedAt": {"type": "string"}, "derivedFrom": {"type": "string"}
+      }
+    },
+    "licensing": {
+      "type": "object",
+      "required": ["license", "licenseStatus", "permissions"],
+      "properties": {
+        "license": {"type": "string", "description": "SPDX o identificatore interno (Pixabay-Content-License, original, generated-test, unknown)"},
+        "licenseUrl": {"type": ["string", "null"]},
+        "licenseStatus": {"enum": ["verified", "pending_review", "restricted", "rejected", "expired", "unknown"]},
+        "permissions": {
+          "type": "object",
+          "properties": {
+            "listen": {"$ref": "#/$defs/perm"}, "download": {"$ref": "#/$defs/perm"}, "store": {"$ref": "#/$defs/perm"},
+            "sync": {"$ref": "#/$defs/perm"}, "modify": {"$ref": "#/$defs/perm"}, "commercial": {"$ref": "#/$defs/perm"},
+            "redistribute": {"$ref": "#/$defs/perm"}, "aiTraining": {"$ref": "#/$defs/perm"}
+          }
+        },
+        "attributionRequired": {"type": ["boolean", "null"]},
+        "attributionText": {"type": ["string", "null"]},
+        "contentIdRisk": {"enum": ["unknown", "low", "medium", "high", "known_claim"]},
+        "evidence": {"type": "array", "items": {"type": "object", "properties": {"type": {"type": "string"}, "url": {"type": ["string", "null"]}, "date": {"type": "string"}, "note": {"type": "string"}}}},
+        "verifiedAt": {"type": ["string", "null"]},
+        "restrictions": {"type": "array"}
+      }
+    },
+    "file": {
+      "type": "object",
+      "required": ["sha256", "storePath", "durationSeconds"],
+      "properties": {
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "storePath": {"type": "string", "description": "relativo ad archivio/: originali/<sha[:2]>/<sha>.<ext>"},
+        "originalName": {"type": "string"}, "sizeBytes": {"type": "integer"},
+        "durationSeconds": {"type": "number", "exclusiveMinimum": 0},
+        "format": {"type": ["string", "null"]}, "codec": {"type": ["string", "null"]},
+        "sampleRate": {"type": "integer"}, "channels": {"type": "integer"}, "bitDepth": {"type": ["integer", "null"]}
+      }
+    },
+    "locations": {"type": "array", "items": {"type": "string"}, "description": "posizioni note del file (dedup)"},
+    "analysis": {"type": ["object", "null"], "description": "technical (picchi, true peak, RMS, LUFS, silenzi, clipping, SNR stimato, onset) e musical (BPM, beat, centroide, inviluppo, tonalità stimata)"},
+    "timing": {"type": ["object", "null"], "description": "perceptibleStartSeconds, transientSeconds, peakSeconds"},
+    "usage": {"type": "array"}, "ratings": {"type": "array"}, "rejectedReasons": {"type": "array"},
+    "createdAt": {"type": "string"}, "updatedAt": {"type": "string"}
+  },
+  "$defs": {"perm": {"enum": ["unknown", "allowed", "restricted", "prohibited"]}}
+}

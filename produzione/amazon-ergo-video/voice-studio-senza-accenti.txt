@@ -1,0 +1,25 @@
+[confident] [conversational] [fast-paced] Amazon ha appena creato la AI aperta più forte d'America.
+[incredulous] E invece di vendertela, te la REGALA: [matter-of-fact] la puoi scaricare gratis, adesso, da internet.
+[informative] Si chiama Ergo, scrive codice da sola, e dentro ha [slowly] 1.100 miliardi di numeri.
+[suspicious] Ma allora perché Amazon regala la sua AI più nuova, invece di fartela pagare?
+[lowers voice] [intriguing] Il motivo sta in due parole che quasi nessuno ha capito: [slowly] open weight.
+
+[friendly] [explaining] Facci caso: un'AI, dentro, è fatta solo di numeri, imparati durante l'addestramento. Si chiamano pesi.
+[slightly ironic] Di solito un'azienda se li tiene chiusi nei suoi server, e tu ci parli da fuori, come a uno sportello.
+[amazed] [speeding up] Qui invece te li danno: li scarichi, li modifichi, ci costruisci un prodotto e lo puoi pure vendere.
+[slowly] Cioè, con le altre AI ti prestano la macchina. [emphatic] Qui ti regalano il MOTORE.
+
+[rhetorical] E perché proprio «d'America»? [serious] Perché la gara vera è con la Cina: le AI aperte più forti oggi sono cinesi.
+[knowing] Tanto che nei grafici di Amazon stessa un'AI cinese, Kimi, su alcuni test batte ancora Ergo.
+
+[conspiratorial] [slower] E ora arriviamo alla parte più furba.
+[blunt] Quel motore pesa 626 gigabyte. [aside] Solo i file.
+[chuckles] Il tuo computer non riesce neanche ad accenderlo: servono server enormi.
+[questioning] E chi affitta server di mestiere? [deadpan] Amazon.
+[fast-paced] [precise] Infatti la stessa AI te la vende già accesa sul suo cloud: un dollaro ogni milione di token che le mandi, tre per ogni milione che ti risponde.
+[informative] Lo stesso giorno ha presentato anche un chip nuovo, il Trainium3SR, fatto apposta per far rispondere le AI più in fretta.
+[ironic] E se la rivendi come servizio e fatturi più di 20 milioni di dollari, devi firmare un accordo con Amazon.
+[slowly] [knowing] Cioè: il motore è GRATIS, [lower tone] la benzina la vendono LORO.
+
+[direct] [warning] Quindi la prossima volta che una big tech ti regala qualcosa, chiediti chi ti vende la benzina.
+[lighthearted] [smiling] Scrivi ERGO nei commenti e ti mando tutte le fonti.

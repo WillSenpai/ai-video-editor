@@ -1,0 +1,20 @@
+{
+  "_nota": "Profili di pulizia della voce provati con voce_lab.py. Scelta di William (ascolto cieco del 24/11/2026): V4_dfn_deciso. Valido per la sua voce e il suo microfono: rivalutare se cambiano microfono, stanza o distanza.",
+  "profiloScelto": "voce_ore_libere",
+  "profili": {
+    "voce_ore_libere": {
+      "origine": "V4_dfn_deciso",
+      "sorgente": "livello portato a -23 LUFS (guadagno lineare) prima delle elaborazioni",
+      "denoise": {"motore": "DeepFilterNet3 (ONNX, locale)", "attenuazioneMassimaDb": 100},
+      "eq": {"fangoHz": 280, "fangoDb": -4.5, "presenzaHz": 3500, "presenzaDb": 7.0, "ariaHz": 9500, "ariaDb": 3.0, "highpassHz": 80},
+      "gateTraccia": "agate soglia 0.006, rapporto 1.5, range 0.25",
+      "livellatore": {"forza": 0.95, "saliMaxDb": 14, "scendiMaxDb": 10, "finestra": "gaussiana sigma 0,4 s sul solo parlato"},
+      "gatePause": {"profonditaDb": 32, "allargamentoParlatoMs": 300},
+      "deesser": "deesser=i=0.4",
+      "compressore": "threshold -22 dB, rapporto 2:1, attacco 12 ms, rilascio 160 ms, makeup 1,5 dB",
+      "uscita": "-14 LUFS, limite di campione -1,8 dBFS",
+      "comando": "python voce_lab.py <originale> <cartella> --only V4_dfn_deciso"
+    }
+  },
+  "confrontoAscoltoCieco": {"data": "2026-11-24", "scelta": "C", "chiave": {"A": "V2_dfn", "B": "Auphonic", "C": "V4_dfn_deciso", "D": "V3_dfn_leggero", "E": "V1_ffmpeg"}}
+}

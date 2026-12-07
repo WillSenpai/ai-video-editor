@@ -1,0 +1,8 @@
+[
+  {"id":"T01","lead":210,"tail":250,"direction":"right","color":"#171a26","accent":"#ffbc80","name":"Passaggio laterale","why":"Riprende la direzione di lettura verso il confronto con la chat, dopo che le particelle sono scomparse."},
+  {"id":"T02","lead":200,"tail":240,"direction":"down","color":"#261c23","accent":"#ffbf9f","name":"Apertura verticale","why":"Introduce la pagina come una superficie che si apre, prima che il primo modulo entri in scena."},
+  {"id":"T03","lead":180,"tail":220,"direction":"diagonal","color":"#181c31","accent":"#8eadf7","name":"Taglio obliquo","why":"Segnala il cambio di prospettiva dall’esempio della pagina al confronto tra strumenti."},
+  {"id":"T04","lead":160,"tail":200,"direction":"left","color":"#162022","accent":"#86d2bb","name":"Controcampo laterale","why":"Inverte il vettore del passaggio per aprire il nuovo argomento e lascia la didascalia in primo piano."},
+  {"id":"T05","lead":170,"tail":210,"direction":"up","color":"#231b27","accent":"#e69ba9","name":"Risalita verticale","why":"Stacca dalla sequenza precedente prima che entrino gli elementi del nuovo passaggio."},
+  {"id":"T06","lead":160,"tail":260,"direction":"right","color":"#171d2c","accent":"#eec98d","name":"Passaggio alla sintesi","why":"Porta lo sguardo verso la chiusura, mantenendo leggibili i primi criteri che entrano sul taglio."}
+]

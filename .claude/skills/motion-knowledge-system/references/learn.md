@@ -1,0 +1,12 @@
+# LEARN: imparare una tecnica nuova
+
+1. **Fonte.** Elenca che cosa hai davvero: un video (analizzalo con `eyes index` + `eyes burst`/`frames`), fotogrammi, una descrizione o del codice. Se non puoi accedere a una fonte, dillo. Non scaricare né ridistribuire materiale protetto; annota titolo, canale, URL e minuti in `source_reference`.
+2. **Scomposizione visiva.** Composizione, elementi e gerarchia, posizioni iniziali e finali, durata in fotogrammi, accelerazione e decelerazione, maschere, effetti, profondità, sincronizzazione. Separa l'**osservato** (con il timestamp) dallo **stimato**.
+3. **Ricostruzione concettuale.** Descrivi il principio (interpolazione, clipping, stagger, deformazione, fisica, gerarchia, compositing), non il nome dell'effetto di After Effects.
+4. **Esiste già?** `node motion-knowledge/scripts/cerca.mjs "<principio in parole semplici>"`. Controlla anche il registro HyperFrames (`npx hyperframes catalog --query "<inglese>" --json`, locale) e le capacità native (`remotion-best-practices`, `hyperframes`). Se esiste: variante o miglioramento (IMPROVE), non una tecnica nuova.
+5. **MotionSpec.** Crea `motion-knowledge/library/techniques/<slug>/motion-spec.json` (formato in `motionspec.md`), con fotogrammi interi, unità esplicite e parametri per tutto ciò che un regista vorrebbe cambiare. I valori stimati vanno annotati in `description` o `constraints`.
+6. **Codice.** Se la spec usa solo elementi e proprietà supportati (vedi `adapters.md`), il codice esiste già: i due adapter la leggono. Se serve altro (forme, SVG, canvas, three.js), estendi `runtimes/shared/motionspec.mjs` e **entrambi** gli adapter, oppure documenta perché un motore non la supporta e marca quel motore `not_implemented`.
+7. **Casi di prova.** `tests/<nome>.params.json` per le varianti significative e `validation.checks` nella spec (stati a fotogramma 0 e finale).
+8. **Anteprime.** `node motion-knowledge/scripts/build-hyperframes.mjs`, poi `node motion-knowledge/scripts/anteprime.mjs <slug>` (e per ogni variante). Guarda `foglio.jpg` (sopra Remotion, sotto HyperFrames) e `confronto.json`.
+9. **Archiviazione.** Copia `motion-knowledge/templates/tecnica.md` in `techniques/<slug>.md` e compila le 20 sezioni. Compila i titoli «Ricerca ·» e «### TIPO» con `[[link]]`, e gli stati per motore (`qa.md`).
+10. **Indicizzazione.** `node motion-knowledge/scripts/aggiorna.mjs`. Aggiungi una domanda a `tests/recupero.json` e verifica che passi. Se non la ritrova, la tecnica non è archiviata: migliora il titolo «Ricerca ·» o le keywords.

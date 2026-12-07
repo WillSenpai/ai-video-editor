@@ -1,0 +1,1805 @@
+{
+ "transcription": [
+  {
+   "text": " Questa",
+   "offsets": {
+    "from": 0,
+    "to": 200
+   },
+   "p": 0.974
+  },
+  {
+   "text": " è",
+   "offsets": {
+    "from": 200,
+    "to": 440
+   },
+   "p": 1.0
+  },
+  {
+   "text": " una",
+   "offsets": {
+    "from": 440,
+    "to": 620
+   },
+   "p": 1.0
+  },
+  {
+   "text": " BMW",
+   "offsets": {
+    "from": 620,
+    "to": 820
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Serie",
+   "offsets": {
+    "from": 820,
+    "to": 1160
+   },
+   "p": 0.904
+  },
+  {
+   "text": " 3,",
+   "offsets": {
+    "from": 1160,
+    "to": 1440
+   },
+   "p": 1.0
+  },
+  {
+   "text": " mentre",
+   "offsets": {
+    "from": 1480,
+    "to": 1680
+   },
+   "p": 1.0
+  },
+  {
+   "text": " questa",
+   "offsets": {
+    "from": 1680,
+    "to": 2060
+   },
+   "p": 1.0
+  },
+  {
+   "text": " è",
+   "offsets": {
+    "from": 2060,
+    "to": 2400
+   },
+   "p": 1.0
+  },
+  {
+   "text": " un",
+   "offsets": {
+    "from": 2400,
+    "to": 2560
+   },
+   "p": 0.648
+  },
+  {
+   "text": " M3",
+   "offsets": {
+    "from": 2560,
+    "to": 2900
+   },
+   "p": 0.965
+  },
+  {
+   "text": " Competition.",
+   "offsets": {
+    "from": 2900,
+    "to": 3340
+   },
+   "p": 0.998
+  },
+  {
+   "text": " Da",
+   "offsets": {
+    "from": 3740,
+    "to": 4180
+   },
+   "p": 1.0
+  },
+  {
+   "text": " fuori",
+   "offsets": {
+    "from": 4180,
+    "to": 4560
+   },
+   "p": 1.0
+  },
+  {
+   "text": " sembrano",
+   "offsets": {
+    "from": 4560,
+    "to": 4960
+   },
+   "p": 1.0
+  },
+  {
+   "text": " uguali,",
+   "offsets": {
+    "from": 4960,
+    "to": 5460
+   },
+   "p": 1.0
+  },
+  {
+   "text": " eppure",
+   "offsets": {
+    "from": 5480,
+    "to": 6020
+   },
+   "p": 1.0
+  },
+  {
+   "text": " questa",
+   "offsets": {
+    "from": 6020,
+    "to": 6280
+   },
+   "p": 1.0
+  },
+  {
+   "text": " costa",
+   "offsets": {
+    "from": 6280,
+    "to": 6740
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 120",
+   "offsets": {
+    "from": 6740,
+    "to": 7100
+   },
+   "p": 0.999
+  },
+  {
+   "text": " .000",
+   "offsets": {
+    "from": 7100,
+    "to": 7520
+   },
+   "p": 0.976
+  },
+  {
+   "text": " euro.",
+   "offsets": {
+    "from": 7520,
+    "to": 7820
+   },
+   "p": 0.809
+  },
+  {
+   "text": " E",
+   "offsets": {
+    "from": 7980,
+    "to": 8460
+   },
+   "p": 0.997
+  },
+  {
+   "text": " c",
+   "offsets": {
+    "from": 8460,
+    "to": 8580
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 'è",
+   "offsets": {
+    "from": 8580,
+    "to": 8720
+   },
+   "p": 1.0
+  },
+  {
+   "text": " chi",
+   "offsets": {
+    "from": 8720,
+    "to": 8780
+   },
+   "p": 1.0
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 8780,
+    "to": 8900
+   },
+   "p": 1.0
+  },
+  {
+   "text": " compra",
+   "offsets": {
+    "from": 8900,
+    "to": 9220
+   },
+   "p": 1.0
+  },
+  {
+   "text": " anche",
+   "offsets": {
+    "from": 9220,
+    "to": 9460
+   },
+   "p": 0.734
+  },
+  {
+   "text": " se",
+   "offsets": {
+    "from": 9460,
+    "to": 9560
+   },
+   "p": 1.0
+  },
+  {
+   "text": " non",
+   "offsets": {
+    "from": 9560,
+    "to": 9700
+   },
+   "p": 1.0
+  },
+  {
+   "text": " può",
+   "offsets": {
+    "from": 9700,
+    "to": 9800
+   },
+   "p": 0.999
+  },
+  {
+   "text": " permettersela.",
+   "offsets": {
+    "from": 9800,
+    "to": 10620
+   },
+   "p": 0.994
+  },
+  {
+   "text": " Il",
+   "offsets": {
+    "from": 10720,
+    "to": 10940
+   },
+   "p": 1.0
+  },
+  {
+   "text": " motivo,",
+   "offsets": {
+    "from": 10940,
+    "to": 11380
+   },
+   "p": 1.0
+  },
+  {
+   "text": " un",
+   "offsets": {
+    "from": 11500,
+    "to": 11640
+   },
+   "p": 0.999
+  },
+  {
+   "text": " colpo",
+   "offsets": {
+    "from": 11640,
+    "to": 12040
+   },
+   "p": 1.0
+  },
+  {
+   "text": " di",
+   "offsets": {
+    "from": 12040,
+    "to": 12120
+   },
+   "p": 1.0
+  },
+  {
+   "text": " genio",
+   "offsets": {
+    "from": 12120,
+    "to": 12460
+   },
+   "p": 0.982
+  },
+  {
+   "text": " di",
+   "offsets": {
+    "from": 12460,
+    "to": 12560
+   },
+   "p": 1.0
+  },
+  {
+   "text": " BMW,",
+   "offsets": {
+    "from": 12560,
+    "to": 12820
+   },
+   "p": 1.0
+  },
+  {
+   "text": " è",
+   "offsets": {
+    "from": 13020,
+    "to": 13180
+   },
+   "p": 1.0
+  },
+  {
+   "text": " una",
+   "offsets": {
+    "from": 13180,
+    "to": 13340
+   },
+   "p": 1.0
+  },
+  {
+   "text": " trappola",
+   "offsets": {
+    "from": 13340,
+    "to": 13740
+   },
+   "p": 1.0
+  },
+  {
+   "text": " in",
+   "offsets": {
+    "from": 13740,
+    "to": 13860
+   },
+   "p": 1.0
+  },
+  {
+   "text": " cui",
+   "offsets": {
+    "from": 13860,
+    "to": 13980
+   },
+   "p": 1.0
+  },
+  {
+   "text": " caschi",
+   "offsets": {
+    "from": 13980,
+    "to": 14340
+   },
+   "p": 0.999
+  },
+  {
+   "text": " tu.",
+   "offsets": {
+    "from": 14340,
+    "to": 14480
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Primo,",
+   "offsets": {
+    "from": 14580,
+    "to": 14980
+   },
+   "p": 0.998
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 15000,
+    "to": 15200
+   },
+   "p": 1.0
+  },
+  {
+   "text": " supercar",
+   "offsets": {
+    "from": 15200,
+    "to": 15660
+   },
+   "p": 0.985
+  },
+  {
+   "text": " travestita.",
+   "offsets": {
+    "from": 15660,
+    "to": 16240
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Dentro",
+   "offsets": {
+    "from": 16600,
+    "to": 17080
+   },
+   "p": 1.0
+  },
+  {
+   "text": " c",
+   "offsets": {
+    "from": 17080,
+    "to": 17140
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 'è",
+   "offsets": {
+    "from": 17140,
+    "to": 17260
+   },
+   "p": 1.0
+  },
+  {
+   "text": " un",
+   "offsets": {
+    "from": 17260,
+    "to": 17380
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 6",
+   "offsets": {
+    "from": 17380,
+    "to": 17500
+   },
+   "p": 0.84
+  },
+  {
+   "text": " cilindri",
+   "offsets": {
+    "from": 17500,
+    "to": 17940
+   },
+   "p": 0.998
+  },
+  {
+   "text": " biturbo",
+   "offsets": {
+    "from": 17940,
+    "to": 18460
+   },
+   "p": 0.983
+  },
+  {
+   "text": " da",
+   "offsets": {
+    "from": 18460,
+    "to": 18620
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 530",
+   "offsets": {
+    "from": 18620,
+    "to": 19240
+   },
+   "p": 1.0
+  },
+  {
+   "text": " cavalli,",
+   "offsets": {
+    "from": 19240,
+    "to": 20020
+   },
+   "p": 0.932
+  },
+  {
+   "text": " da",
+   "offsets": {
+    "from": 20020,
+    "to": 20380
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 0",
+   "offsets": {
+    "from": 20380,
+    "to": 20700
+   },
+   "p": 1.0
+  },
+  {
+   "text": " a",
+   "offsets": {
+    "from": 20700,
+    "to": 20800
+   },
+   "p": 0.99
+  },
+  {
+   "text": " 100",
+   "offsets": {
+    "from": 20800,
+    "to": 21040
+   },
+   "p": 1.0
+  },
+  {
+   "text": " in",
+   "offsets": {
+    "from": 21040,
+    "to": 21260
+   },
+   "p": 0.995
+  },
+  {
+   "text": " 3",
+   "offsets": {
+    "from": 21260,
+    "to": 21400
+   },
+   "p": 0.986
+  },
+  {
+   "text": " secondi",
+   "offsets": {
+    "from": 21400,
+    "to": 21860
+   },
+   "p": 0.885
+  },
+  {
+   "text": " e",
+   "offsets": {
+    "from": 21860,
+    "to": 21860
+   },
+   "p": 1.0
+  },
+  {
+   "text": " mezzo.",
+   "offsets": {
+    "from": 21860,
+    "to": 22300
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Ha",
+   "offsets": {
+    "from": 22420,
+    "to": 22780
+   },
+   "p": 0.977
+  },
+  {
+   "text": " 4",
+   "offsets": {
+    "from": 22780,
+    "to": 23100
+   },
+   "p": 0.815
+  },
+  {
+   "text": " porte,",
+   "offsets": {
+    "from": 23100,
+    "to": 23580
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 5",
+   "offsets": {
+    "from": 23680,
+    "to": 23880
+   },
+   "p": 1.0
+  },
+  {
+   "text": " posti",
+   "offsets": {
+    "from": 23880,
+    "to": 24460
+   },
+   "p": 0.859
+  },
+  {
+   "text": " e",
+   "offsets": {
+    "from": 24460,
+    "to": 24580
+   },
+   "p": 0.999
+  },
+  {
+   "text": " il",
+   "offsets": {
+    "from": 24580,
+    "to": 24700
+   },
+   "p": 1.0
+  },
+  {
+   "text": " seggiolino",
+   "offsets": {
+    "from": 24700,
+    "to": 25120
+   },
+   "p": 0.993
+  },
+  {
+   "text": " dietro.",
+   "offsets": {
+    "from": 25120,
+    "to": 25540
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Cioè,",
+   "offsets": {
+    "from": 25660,
+    "to": 26100
+   },
+   "p": 0.978
+  },
+  {
+   "text": " BMW",
+   "offsets": {
+    "from": 26120,
+    "to": 26440
+   },
+   "p": 1.0
+  },
+  {
+   "text": " ti",
+   "offsets": {
+    "from": 26440,
+    "to": 26720
+   },
+   "p": 1.0
+  },
+  {
+   "text": " vende",
+   "offsets": {
+    "from": 26720,
+    "to": 26960
+   },
+   "p": 0.996
+  },
+  {
+   "text": " una",
+   "offsets": {
+    "from": 26960,
+    "to": 27100
+   },
+   "p": 0.999
+  },
+  {
+   "text": " supercar",
+   "offsets": {
+    "from": 27100,
+    "to": 27580
+   },
+   "p": 1.0
+  },
+  {
+   "text": " con",
+   "offsets": {
+    "from": 27580,
+    "to": 27760
+   },
+   "p": 0.997
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 27760,
+    "to": 27860
+   },
+   "p": 0.992
+  },
+  {
+   "text": " scusa",
+   "offsets": {
+    "from": 27860,
+    "to": 28080
+   },
+   "p": 0.771
+  },
+  {
+   "text": " della",
+   "offsets": {
+    "from": 28080,
+    "to": 28260
+   },
+   "p": 1.0
+  },
+  {
+   "text": " macchina",
+   "offsets": {
+    "from": 28260,
+    "to": 28600
+   },
+   "p": 1.0
+  },
+  {
+   "text": " da",
+   "offsets": {
+    "from": 28600,
+    "to": 28740
+   },
+   "p": 1.0
+  },
+  {
+   "text": " famiglia.",
+   "offsets": {
+    "from": 28740,
+    "to": 29220
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Così",
+   "offsets": {
+    "from": 29220,
+    "to": 29760
+   },
+   "p": 0.733
+  },
+  {
+   "text": " tu",
+   "offsets": {
+    "from": 29760,
+    "to": 29860
+   },
+   "p": 0.998
+  },
+  {
+   "text": " sei",
+   "offsets": {
+    "from": 29860,
+    "to": 30040
+   },
+   "p": 1.0
+  },
+  {
+   "text": " giustificato",
+   "offsets": {
+    "from": 30040,
+    "to": 30860
+   },
+   "p": 1.0
+  },
+  {
+   "text": " a",
+   "offsets": {
+    "from": 30860,
+    "to": 30940
+   },
+   "p": 0.997
+  },
+  {
+   "text": " comprarla",
+   "offsets": {
+    "from": 30940,
+    "to": 31500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " E",
+   "offsets": {
+    "from": 31500,
+    "to": 31700
+   },
+   "p": 0.29
+  },
+  {
+   "text": " questa",
+   "offsets": {
+    "from": 31700,
+    "to": 32000
+   },
+   "p": 1.0
+  },
+  {
+   "text": " cosa",
+   "offsets": {
+    "from": 32000,
+    "to": 32220
+   },
+   "p": 1.0
+  },
+  {
+   "text": " funziona",
+   "offsets": {
+    "from": 32220,
+    "to": 32760
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Nel",
+   "offsets": {
+    "from": 32760,
+    "to": 33240
+   },
+   "p": 0.96
+  },
+  {
+   "text": " 2024",
+   "offsets": {
+    "from": 33240,
+    "to": 33720
+   },
+   "p": 0.999
+  },
+  {
+   "text": " BMW",
+   "offsets": {
+    "from": 33720,
+    "to": 34440
+   },
+   "p": 0.994
+  },
+  {
+   "text": " M",
+   "offsets": {
+    "from": 34440,
+    "to": 34820
+   },
+   "p": 0.978
+  },
+  {
+   "text": " ha",
+   "offsets": {
+    "from": 34820,
+    "to": 35000
+   },
+   "p": 0.968
+  },
+  {
+   "text": " consegnato",
+   "offsets": {
+    "from": 35000,
+    "to": 35500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " oltre",
+   "offsets": {
+    "from": 35500,
+    "to": 35920
+   },
+   "p": 0.984
+  },
+  {
+   "text": " 206",
+   "offsets": {
+    "from": 35920,
+    "to": 36500
+   },
+   "p": 0.997
+  },
+  {
+   "text": " .000",
+   "offsets": {
+    "from": 36500,
+    "to": 36760
+   },
+   "p": 0.98
+  },
+  {
+   "text": " auto",
+   "offsets": {
+    "from": 36760,
+    "to": 37060
+   },
+   "p": 1.0
+  },
+  {
+   "text": " E",
+   "offsets": {
+    "from": 37060,
+    "to": 37520
+   },
+   "p": 0.999
+  },
+  {
+   "text": " ora",
+   "offsets": {
+    "from": 37520,
+    "to": 37800
+   },
+   "p": 1.0
+  },
+  {
+   "text": " arriviamo",
+   "offsets": {
+    "from": 37800,
+    "to": 38340
+   },
+   "p": 0.999
+  },
+  {
+   "text": " alla",
+   "offsets": {
+    "from": 38340,
+    "to": 38480
+   },
+   "p": 1.0
+  },
+  {
+   "text": " parte",
+   "offsets": {
+    "from": 38480,
+    "to": 38720
+   },
+   "p": 1.0
+  },
+  {
+   "text": " peggiore",
+   "offsets": {
+    "from": 38720,
+    "to": 39280
+   },
+   "p": 1.0
+  },
+  {
+   "text": " La",
+   "offsets": {
+    "from": 39280,
+    "to": 39540
+   },
+   "p": 0.917
+  },
+  {
+   "text": " rata",
+   "offsets": {
+    "from": 39540,
+    "to": 39920
+   },
+   "p": 0.979
+  },
+  {
+   "text": " In",
+   "offsets": {
+    "from": 39920,
+    "to": 40180
+   },
+   "p": 0.99
+  },
+  {
+   "text": " Italia",
+   "offsets": {
+    "from": 40180,
+    "to": 40540
+   },
+   "p": 0.999
+  },
+  {
+   "text": " 8",
+   "offsets": {
+    "from": 40540,
+    "to": 40980
+   },
+   "p": 0.956
+  },
+  {
+   "text": " auto",
+   "offsets": {
+    "from": 40980,
+    "to": 41320
+   },
+   "p": 1.0
+  },
+  {
+   "text": " su",
+   "offsets": {
+    "from": 41320,
+    "to": 41500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 10",
+   "offsets": {
+    "from": 41500,
+    "to": 41680
+   },
+   "p": 1.0
+  },
+  {
+   "text": " si",
+   "offsets": {
+    "from": 41680,
+    "to": 41920
+   },
+   "p": 0.998
+  },
+  {
+   "text": " comprano",
+   "offsets": {
+    "from": 41920,
+    "to": 42300
+   },
+   "p": 0.939
+  },
+  {
+   "text": " a",
+   "offsets": {
+    "from": 42300,
+    "to": 42380
+   },
+   "p": 0.978
+  },
+  {
+   "text": " rate",
+   "offsets": {
+    "from": 42380,
+    "to": 42680
+   },
+   "p": 0.976
+  },
+  {
+   "text": " E",
+   "offsets": {
+    "from": 42680,
+    "to": 42960
+   },
+   "p": 0.989
+  },
+  {
+   "text": " 4",
+   "offsets": {
+    "from": 42960,
+    "to": 43400
+   },
+   "p": 0.999
+  },
+  {
+   "text": " concessionari",
+   "offsets": {
+    "from": 43400,
+    "to": 44140
+   },
+   "p": 0.999
+  },
+  {
+   "text": " su",
+   "offsets": {
+    "from": 44140,
+    "to": 44280
+   },
+   "p": 0.999
+  },
+  {
+   "text": " 10",
+   "offsets": {
+    "from": 44280,
+    "to": 44480
+   },
+   "p": 1.0
+  },
+  {
+   "text": " ti",
+   "offsets": {
+    "from": 44480,
+    "to": 44700
+   },
+   "p": 0.953
+  },
+  {
+   "text": " propongono",
+   "offsets": {
+    "from": 44700,
+    "to": 45180
+   },
+   "p": 1.0
+  },
+  {
+   "text": " subito",
+   "offsets": {
+    "from": 45180,
+    "to": 45640
+   },
+   "p": 0.996
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 45640,
+    "to": 45720
+   },
+   "p": 0.962
+  },
+  {
+   "text": " maxi",
+   "offsets": {
+    "from": 45720,
+    "to": 46080
+   },
+   "p": 0.791
+  },
+  {
+   "text": " rata",
+   "offsets": {
+    "from": 46080,
+    "to": 46220
+   },
+   "p": 0.956
+  },
+  {
+   "text": " finale",
+   "offsets": {
+    "from": 46220,
+    "to": 46500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Che",
+   "offsets": {
+    "from": 46500,
+    "to": 46940
+   },
+   "p": 0.993
+  },
+  {
+   "text": " in",
+   "offsets": {
+    "from": 46940,
+    "to": 47040
+   },
+   "p": 1.0
+  },
+  {
+   "text": " media",
+   "offsets": {
+    "from": 47040,
+    "to": 47320
+   },
+   "p": 1.0
+  },
+  {
+   "text": " rappresenta",
+   "offsets": {
+    "from": 47320,
+    "to": 47900
+   },
+   "p": 1.0
+  },
+  {
+   "text": " il",
+   "offsets": {
+    "from": 47900,
+    "to": 48080
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 40",
+   "offsets": {
+    "from": 48080,
+    "to": 48260
+   },
+   "p": 1.0
+  },
+  {
+   "text": " %",
+   "offsets": {
+    "from": 48260,
+    "to": 48760
+   },
+   "p": 1.0
+  },
+  {
+   "text": " del",
+   "offsets": {
+    "from": 48760,
+    "to": 49000
+   },
+   "p": 1.0
+  },
+  {
+   "text": " prezzo",
+   "offsets": {
+    "from": 49000,
+    "to": 49420
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Facci",
+   "offsets": {
+    "from": 49420,
+    "to": 49960
+   },
+   "p": 0.999
+  },
+  {
+   "text": " caso",
+   "offsets": {
+    "from": 49960,
+    "to": 50200
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Su",
+   "offsets": {
+    "from": 50200,
+    "to": 50680
+   },
+   "p": 0.653
+  },
+  {
+   "text": " un",
+   "offsets": {
+    "from": 50680,
+    "to": 50780
+   },
+   "p": 0.997
+  },
+  {
+   "text": " M3",
+   "offsets": {
+    "from": 50780,
+    "to": 51160
+   },
+   "p": 0.999
+  },
+  {
+   "text": " sono",
+   "offsets": {
+    "from": 51160,
+    "to": 51500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 48",
+   "offsets": {
+    "from": 51500,
+    "to": 52020
+   },
+   "p": 1.0
+  },
+  {
+   "text": " .000",
+   "offsets": {
+    "from": 52020,
+    "to": 52420
+   },
+   "p": 0.998
+  },
+  {
+   "text": " euro",
+   "offsets": {
+    "from": 52420,
+    "to": 52700
+   },
+   "p": 0.972
+  },
+  {
+   "text": " Tutti",
+   "offsets": {
+    "from": 52700,
+    "to": 53180
+   },
+   "p": 0.973
+  },
+  {
+   "text": " insieme",
+   "offsets": {
+    "from": 53180,
+    "to": 53620
+   },
+   "p": 1.0
+  },
+  {
+   "text": " fra",
+   "offsets": {
+    "from": 53620,
+    "to": 53780
+   },
+   "p": 0.344
+  },
+  {
+   "text": " 3",
+   "offsets": {
+    "from": 53780,
+    "to": 54060
+   },
+   "p": 1.0
+  },
+  {
+   "text": " o",
+   "offsets": {
+    "from": 54060,
+    "to": 54280
+   },
+   "p": 1.0
+  },
+  {
+   "text": " 4",
+   "offsets": {
+    "from": 54280,
+    "to": 54480
+   },
+   "p": 1.0
+  },
+  {
+   "text": " anni",
+   "offsets": {
+    "from": 54480,
+    "to": 54960
+   },
+   "p": 1.0
+  },
+  {
+   "text": " Oggi",
+   "offsets": {
+    "from": 54960,
+    "to": 55580
+   },
+   "p": 1.0
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 55580,
+    "to": 55860
+   },
+   "p": 1.0
+  },
+  {
+   "text": " rata",
+   "offsets": {
+    "from": 55860,
+    "to": 56100
+   },
+   "p": 1.0
+  },
+  {
+   "text": " ti",
+   "offsets": {
+    "from": 56100,
+    "to": 56220
+   },
+   "p": 0.951
+  },
+  {
+   "text": " sembra",
+   "offsets": {
+    "from": 56220,
+    "to": 56500
+   },
+   "p": 1.0
+  },
+  {
+   "text": " fattibile",
+   "offsets": {
+    "from": 56500,
+    "to": 57000
+   },
+   "p": 1.0
+  },
+  {
+   "text": " ma",
+   "offsets": {
+    "from": 57000,
+    "to": 57400
+   },
+   "p": 0.603
+  },
+  {
+   "text": " poi",
+   "offsets": {
+    "from": 57400,
+    "to": 57660
+   },
+   "p": 0.998
+  },
+  {
+   "text": " arriva",
+   "offsets": {
+    "from": 57660,
+    "to": 58240
+   },
+   "p": 0.994
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 58240,
+    "to": 58320
+   },
+   "p": 0.996
+  },
+  {
+   "text": " scadenza",
+   "offsets": {
+    "from": 58320,
+    "to": 58880
+   },
+   "p": 1.0
+  },
+  {
+   "text": " quindi",
+   "offsets": {
+    "from": 58880,
+    "to": 59040
+   },
+   "p": 0.833
+  },
+  {
+   "text": " o",
+   "offsets": {
+    "from": 59040,
+    "to": 59440
+   },
+   "p": 0.846
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 59440,
+    "to": 59600
+   },
+   "p": 0.993
+  },
+  {
+   "text": " restituisci",
+   "offsets": {
+    "from": 59600,
+    "to": 60380
+   },
+   "p": 0.99
+  },
+  {
+   "text": " o",
+   "offsets": {
+    "from": 60380,
+    "to": 60780
+   },
+   "p": 0.979
+  },
+  {
+   "text": " finanzi",
+   "offsets": {
+    "from": 60780,
+    "to": 61260
+   },
+   "p": 0.993
+  },
+  {
+   "text": " il",
+   "offsets": {
+    "from": 61260,
+    "to": 61320
+   },
+   "p": 0.956
+  },
+  {
+   "text": " debito",
+   "offsets": {
+    "from": 61320,
+    "to": 61640
+   },
+   "p": 0.996
+  },
+  {
+   "text": " e",
+   "offsets": {
+    "from": 61640,
+    "to": 61680
+   },
+   "p": 0.99
+  },
+  {
+   "text": " paghi",
+   "offsets": {
+    "from": 61680,
+    "to": 62000
+   },
+   "p": 0.994
+  },
+  {
+   "text": " altri",
+   "offsets": {
+    "from": 62000,
+    "to": 62140
+   },
+   "p": 0.998
+  },
+  {
+   "text": " interessi",
+   "offsets": {
+    "from": 62140,
+    "to": 62820
+   },
+   "p": 1.0
+  },
+  {
+   "text": " cioè",
+   "offsets": {
+    "from": 62820,
+    "to": 63220
+   },
+   "p": 0.736
+  },
+  {
+   "text": " tu",
+   "offsets": {
+    "from": 63220,
+    "to": 63420
+   },
+   "p": 0.983
+  },
+  {
+   "text": " guidi",
+   "offsets": {
+    "from": 63420,
+    "to": 63860
+   },
+   "p": 0.996
+  },
+  {
+   "text": " 530",
+   "offsets": {
+    "from": 63860,
+    "to": 64380
+   },
+   "p": 0.986
+  },
+  {
+   "text": " cavalli",
+   "offsets": {
+    "from": 64380,
+    "to": 65080
+   },
+   "p": 0.982
+  },
+  {
+   "text": " col",
+   "offsets": {
+    "from": 65080,
+    "to": 65220
+   },
+   "p": 0.665
+  },
+  {
+   "text": " cappio",
+   "offsets": {
+    "from": 65220,
+    "to": 65620
+   },
+   "p": 0.99
+  },
+  {
+   "text": " al",
+   "offsets": {
+    "from": 65620,
+    "to": 65700
+   },
+   "p": 0.999
+  },
+  {
+   "text": " collo",
+   "offsets": {
+    "from": 65700,
+    "to": 66200
+   },
+   "p": 1.0
+  },
+  {
+   "text": " e",
+   "offsets": {
+    "from": 66200,
+    "to": 66400
+   },
+   "p": 0.997
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 66400,
+    "to": 66500
+   },
+   "p": 0.994
+  },
+  {
+   "text": " lascia",
+   "offsets": {
+    "from": 66500,
+    "to": 66880
+   },
+   "p": 0.711
+  },
+  {
+   "text": " sotto",
+   "offsets": {
+    "from": 66880,
+    "to": 66980
+   },
+   "p": 0.995
+  },
+  {
+   "text": " casa",
+   "offsets": {
+    "from": 66980,
+    "to": 67220
+   },
+   "p": 0.997
+  },
+  {
+   "text": " perché",
+   "offsets": {
+    "from": 67220,
+    "to": 67640
+   },
+   "p": 0.896
+  },
+  {
+   "text": " 10",
+   "offsets": {
+    "from": 67640,
+    "to": 67940
+   },
+   "p": 0.984
+  },
+  {
+   "text": " litri",
+   "offsets": {
+    "from": 67940,
+    "to": 68400
+   },
+   "p": 0.999
+  },
+  {
+   "text": " ogni",
+   "offsets": {
+    "from": 68400,
+    "to": 68540
+   },
+   "p": 0.999
+  },
+  {
+   "text": " 100",
+   "offsets": {
+    "from": 68540,
+    "to": 68780
+   },
+   "p": 0.989
+  },
+  {
+   "text": " chilometri",
+   "offsets": {
+    "from": 68780,
+    "to": 69300
+   },
+   "p": 0.73
+  },
+  {
+   "text": " non",
+   "offsets": {
+    "from": 69300,
+    "to": 69460
+   },
+   "p": 0.981
+  },
+  {
+   "text": " te",
+   "offsets": {
+    "from": 69460,
+    "to": 69580
+   },
+   "p": 0.996
+  },
+  {
+   "text": " li",
+   "offsets": {
+    "from": 69580,
+    "to": 69660
+   },
+   "p": 0.602
+  },
+  {
+   "text": " puoi",
+   "offsets": {
+    "from": 69660,
+    "to": 69840
+   },
+   "p": 0.987
+  },
+  {
+   "text": " permettere",
+   "offsets": {
+    "from": 69840,
+    "to": 70500
+   },
+   "p": 0.993
+  },
+  {
+   "text": " e",
+   "offsets": {
+    "from": 70500,
+    "to": 71100
+   },
+   "p": 0.952
+  },
+  {
+   "text": " tu",
+   "offsets": {
+    "from": 71100,
+    "to": 71320
+   },
+   "p": 1.0
+  },
+  {
+   "text": " la",
+   "offsets": {
+    "from": 71320,
+    "to": 71800
+   },
+   "p": 0.937
+  },
+  {
+   "text": " prenderesti",
+   "offsets": {
+    "from": 71800,
+    "to": 72320
+   },
+   "p": 0.987
+  },
+  {
+   "text": " a",
+   "offsets": {
+    "from": 72320,
+    "to": 72420
+   },
+   "p": 0.984
+  },
+  {
+   "text": " rate?",
+   "offsets": {
+    "from": 72420,
+    "to": 72620
+   },
+   "p": 0.993
+  },
+  {
+   "text": " scrivimelo",
+   "offsets": {
+    "from": 72800,
+    "to": 73380
+   },
+   "p": 0.975
+  },
+  {
+   "text": " nei",
+   "offsets": {
+    "from": 73380,
+    "to": 73540
+   },
+   "p": 1.0
+  },
+  {
+   "text": " commenti",
+   "offsets": {
+    "from": 73540,
+    "to": 74140
+   },
+   "p": 1.0
+  }
+ ],
+ "motore": "faster-whisper large-v3 word_timestamps"
+}

@@ -1,0 +1,11 @@
+{
+  "larghezza": 1920,
+  "altezza": 1080,
+  "fps": 60,
+  "durata_predefinita_s": 7,
+  "blender": {
+    "eseguibile": "../../strumenti/blender/blender-4.4.3-windows-x64/blender.exe",
+    "profilo": "veloce"
+  },
+  "codifica": { "crf": 16, "preset": "slow", "pix_fmt": "yuv420p" }
+}

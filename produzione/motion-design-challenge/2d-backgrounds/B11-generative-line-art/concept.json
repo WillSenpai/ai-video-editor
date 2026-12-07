@@ -1,0 +1,69 @@
+{
+  "id": "B11",
+  "titolo": "Generative Line Art",
+  "motore": "HyperFrames, canvas 2D (scena.mjs)",
+  "durata_s": 7,
+  "palette": {
+    "fondo": "#0c1020",
+    "caldi": [
+      "#ffcf7a",
+      "#ff8a5c",
+      "#ff5f8f"
+    ],
+    "freddi": [
+      "#5fe0d0",
+      "#5aa8ff",
+      "#a98bff"
+    ]
+  },
+  "composizione": "Campo di 1.400 linee sottili in fusione additiva su blu notte, prima asimmetrico (flusso), poi simmetrico (mandala a 16 settori speculari).",
+  "fasi": [
+    {
+      "nome": "introduzione",
+      "da": 0,
+      "a": 1.8,
+      "cosa": "le linee si disegnano da semi sparsi (trim progressivo sfalsato)"
+    },
+    {
+      "nome": "sviluppo",
+      "da": 1.4,
+      "a": 3.3,
+      "cosa": "il campo di rumore evolve, due famiglie (calde e fredde) si intrecciano in versi opposti, compare un vortice attorno al centro"
+    },
+    {
+      "nome": "hero",
+      "da": 3.3,
+      "a": 4.3,
+      "cosa": "il flusso ruota, si contrae e si dissolve mentre emerge il mandala: le linee piegate nel settore fondamentale vengono replicate 32 volte"
+    },
+    {
+      "nome": "conclusione",
+      "da": 4.3,
+      "a": 7,
+      "cosa": "il mandala respira e si torce lentamente in una spirale, il campo continua a evolvere dentro la simmetria"
+    }
+  ],
+  "tecniche": [
+    "campo di flusso da rumore di valore 3D seminato",
+    "integrazione delle linee (tracciati procedurali)",
+    "trim progressivo",
+    "fusione additiva (lighter)",
+    "caleidoscopio vero: piegatura continua nel settore fondamentale + 16 rotazioni × specchio con clip",
+    "espressioni: tutto è funzione di t"
+  ],
+  "loop": false,
+  "punteggio": {
+    "totale": 8.2,
+    "criteri": {
+      "estetica": 9,
+      "complessita": 8,
+      "fluidita": 8,
+      "originalita": 8,
+      "composizione": 8,
+      "timing": 8,
+      "transizioni": 8,
+      "pulizia": 8
+    },
+    "nota": "Campo di flusso e mandala a 32 copie, ricco e originale."
+  }
+}

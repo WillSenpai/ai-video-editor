@@ -1,0 +1,37 @@
+{
+ "tenuti": [
+  [
+   3.35,
+   35.0,
+   0.0
+  ],
+  [
+   35.37,
+   42.0,
+   31.65
+  ],
+  [
+   43.66,
+   44.02,
+   38.272
+  ]
+ ],
+ "report": {
+  "durataOriginale": 44.16,
+  "durataMontata": 38.624,
+  "risparmiati": 5.536,
+  "pauseAccorciate": 2,
+  "ripetizioniTolte": [],
+  "ripetizioniVoluteTenute": [],
+  "sogliaSilenzioDb": -44.9,
+  "pausaMax": 0.18,
+  "sogliaRelativaDb": 28.0,
+  "pausaTenuta": 0.1,
+  "controllo": {
+   "pauseResidue": [],
+   "ripetizioniResidue": [],
+   "ok": true
+  },
+  "trascrizioneMontata": "..\\iphone-rate-video\\voce\\aggiunta-montata.json"
+ }
+}
