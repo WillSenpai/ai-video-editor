@@ -80,6 +80,15 @@ def voice_chain(proc: dict) -> str:
 
 def build_graph(plan: dict, archive=None) -> tuple[list[str], str, dict]:
     """Restituisce (argomenti di input, filter_complex, mappa delle uscite)."""
+    from . import politica, registry
+    pol = politica.politica()
+    for c in plan.get("sfx", []):
+        # politica di William (07/12/2026): un effetto fuori dal suo pacchetto blocca il mix
+        if not c.get("assetId"):
+            raise ValueError(f"effetto senza assetId ({c.get('path')}): solo effetti dell'archivio, pacchetto di William")
+        fuori = politica.fuori_pacchetto(registry.get(c["assetId"], archive), pol)
+        if fuori:
+            raise ValueError(f"{c['assetId']}: {fuori}")
     dur = float(plan["durationSeconds"])
     args, chains, n = [], [], 0
     fmt = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"

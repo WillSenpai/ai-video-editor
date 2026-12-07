@@ -35,11 +35,26 @@ def synth_click(path: Path, lead: float = 0.05, dur: float = 0.4, freq: float = 
 
 
 class Base(unittest.TestCase):
+    solo_pacchetto = False   # i test storici usano suoni sintetici senza pacchetto
+
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(prefix="audiosys-test-"))
         self.arch = self.tmp / "archivio"
+        # politica e registro di apprendimento temporanei: quelli reali non vengono toccati
+        pol = core.read_json(core.CONFIG / "politica-audio.json")
+        pol["soloPacchetto"]["attivo"] = self.solo_pacchetto
+        pol["soloPacchetto"]["pack"] = "pacchetto-test"
+        core.write_json(self.tmp / "politica.json", pol)
+        self._env = {k: os.environ.get(k) for k in ("AUDIOSYS_POLITICA", "AUDIOSYS_APPRENDIMENTO")}
+        os.environ["AUDIOSYS_POLITICA"] = str(self.tmp / "politica.json")
+        os.environ["AUDIOSYS_APPRENDIMENTO"] = str(self.tmp / "apprendimento")
 
     def tearDown(self):
+        for k, v in self._env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
         for p in self.tmp.rglob("*"):
             try:
                 p.chmod(stat.S_IWRITE | stat.S_IREAD)
@@ -353,6 +368,95 @@ class TestMixPipeline(Base):
             x, _ = sf.read(out / "stem_music.wav")
             levels[carve] = 20 * np.log10(np.sqrt(np.mean(np.square(x[48000:-48000]))))
         self.assertAlmostEqual(levels[0] - levels[5], 5, delta=0.6)
+
+
+class TestPoliticaPacchetto(Base):
+    """Solo il pacchetto di William (07/12/2026); meme e armi con criterio di tono."""
+    solo_pacchetto = True
+
+    def setUp(self):
+        super().setUp()
+        pk = {"kind": "local", "pack": "pacchetto-test"}
+        self.mio = self.add("whoosh mio", tags=["whoosh"], intensity="low", source=pk)["assetId"]
+        self.altro = self.add("whoosh altrui", tags=["whoosh"], intensity="low", seed=3,
+                              source={"kind": "local", "pack": "kenney"})["assetId"]
+        self.meme = self.add("meme risata", tags=["meme"], functions=["meme"], intensity="medium", seed=5, dur=1.5,
+                             source=pk)["assetId"]
+        self.arma = self.add("impact sparo", tags=["impact"], functions=["weapon"], intensity="high", seed=9, dur=1.5,
+                             source=pk)["assetId"]
+
+    def test_ricerca_solo_pacchetto(self):
+        ids = [r["assetId"] for r in search.search_local("whoosh", type="sfx", archive=self.arch)]
+        self.assertIn(self.mio, ids)
+        self.assertNotIn(self.altro, ids)
+
+    def test_pin_fuori_pacchetto_bloccato(self):
+        with self.assertRaises(ValueError):
+            timeline.plan(scene([ev(1, 1000)]), fps=30, archive=self.arch, pins={"E1": self.altro})
+
+    def test_mix_fuori_pacchetto_bloccato(self):
+        with self.assertRaises(ValueError):
+            mix.build_graph({"durationSeconds": 2, "sfx": [{"assetId": self.altro, "startSample": 0}]}, self.arch)
+
+    def test_meme_solo_ironico_su_battuta(self):
+        e = {"id": "E1", "cue": "C", "eventType": "battuta", "target": "t", "start_ms": 1000, "end_ms": 1300}
+        p = timeline.plan(scene([e]), fps=30, archive=self.arch)                  # tono informativo
+        self.assertEqual(p["cues"][0]["audioRole"], "silence")
+        sc = scene([e]); sc["tono"] = "ironico"
+        p = timeline.plan(sc, fps=30, archive=self.arch)
+        self.assertEqual(p["cues"][0].get("assetId"), self.meme)
+        sc["tono"] = "scuola"
+        with self.assertRaises(ValueError):
+            timeline.plan(sc, fps=30, archive=self.arch, pins={"E1": self.meme})
+
+    def test_arma_una_per_video(self):
+        sc = scene([{"id": f"E{i}", "cue": "C", "eventType": "colpo_di_scena", "target": "t", "start_ms": ms,
+                     "end_ms": ms + 300} for i, ms in ((1, 1000), (2, 9000))])
+        sc["tono"] = "cinematografico"
+        p = timeline.plan(sc, fps=30, archive=self.arch, pins={"E1": self.arma})
+        self.assertEqual(p["cues"][0]["assetId"], self.arma)
+        with self.assertRaises(ValueError):
+            timeline.plan(sc, fps=30, archive=self.arch, pins={"E1": self.arma, "E2": self.arma})
+
+
+class TestApprendimento(Base):
+    def test_alt_nasce_al_secondo_progetto_e_sale_di_livello(self):
+        from audiosys import apprendimento as A
+        r = A.registra_errore(progetto="p1", categoria="suoni", sotto="volume-copre-voce", descrizione="whoosh sopra «gratis»", data="2026-12-01")
+        self.assertIsNone(r["alt"])
+        r = A.registra_errore(progetto="p2", categoria="suoni", sotto="volume-copre-voce", descrizione="hit sopra il prezzo", data="2026-12-02")
+        self.assertEqual(r["alt"]["livello"], 1)
+        r = A.registra_errore(progetto="p3", categoria="suoni", sotto="volume-copre-voce", descrizione="di nuovo", data="2026-12-03")
+        self.assertEqual(r["alt"]["livello"], 2)
+        with self.assertRaises(ValueError):
+            A.registra_errore(progetto="p1", categoria="suoni", sotto="inventata", descrizione="x")
+
+    def test_alt_scatta_sul_piano_e_va_ragionato(self):
+        from audiosys import apprendimento as A
+        A.registra_errore(progetto="p1", categoria="suoni", sotto="volume-copre-voce", descrizione="x", crea_alt=True)
+        self.add("whoosh uno", tags=["whoosh"], intensity="low")
+        p = timeline.plan(scene([ev(1, 2000)]), fps=30, archive=self.arch, voice_windows=[[1.5, 3.0]], progetto="p9")
+        # -18 dB + (-6 dB sopra la voce) = -24 dB: sotto la soglia del trigger (-18), nessun alt
+        self.assertEqual(p["alt"], [])
+        cue = dict(p["cues"][0], gainDb=-12)
+        self.assertEqual(A.alt_scattati({"cues": [cue]})[0]["alt"], "A01")
+        A.segna_alt_scattati("p9", A.alt_scattati({"cues": [cue]}))
+        self.assertEqual(A.chiudi_progetto("p9")["altSenzaRagionamento"], ["A01"])
+        with self.assertRaises(ValueError):
+            A.ragiona(progetto="p9", alt="A01", decisione="mantenuto", motivo="ok")       # motivo troppo corto
+        A.ragiona(progetto="p9", alt="A01", decisione="corretto", motivo="abbassato a -24 dB, la parola resta chiara")
+        self.assertEqual(A.chiudi_progetto("p9")["altSenzaRagionamento"], [])
+
+    def test_storico_esclude_e_premia(self):
+        from audiosys import apprendimento as A
+        a = self.add("whoosh uno", tags=["whoosh"], intensity="low")["assetId"]
+        b = self.add("whoosh due", tags=["whoosh"], intensity="low", seed=4)["assetId"]
+        A.esito_suono(asset=a, esito="bocciato", progetto="p1", evento="text_enter")
+        ids = [r["assetId"] for r in search.search_local("whoosh", type="sfx", archive=self.arch, evento="text_enter")]
+        self.assertEqual(ids, [b])
+        self.assertIn(a, [r["assetId"] for r in search.search_local("whoosh", type="sfx", archive=self.arch, evento="fast_zoom")])
+        A.esito_suono(asset=b, esito="mai", progetto="p1")
+        self.assertNotIn(b, [r["assetId"] for r in search.search_local("whoosh", type="sfx", archive=self.arch)])
 
 
 if __name__ == "__main__":

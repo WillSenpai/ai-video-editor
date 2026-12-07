@@ -1,0 +1,37 @@
+{
+  "_nota": "Politica degli effetti sonori decisa da William il 07/12/2026. Letta da audiosys/politica.py: ricerca, piano dei cue e mix la applicano. Cambiarla solo su sua indicazione.",
+  "soloPacchetto": {
+    "attivo": true,
+    "pack": "1000+UR.FASTEDITOR SFX",
+    "decisione": "William, 07/12/2026: per audio e suoni si usa esclusivamente il suo pacchetto. Gli altri 48 effetti (Kenney, media-use/Pixabay, prove) sono stati eliminati dall'archivio; elenco in archivio/eliminati-2026-12-07.json."
+  },
+  "toni": {
+    "informativo": "spiega o confronta: dati, prezzi, prodotti (tono predefinito)",
+    "ironico": "battute, esagerazioni, commento leggero",
+    "cinematografico": "racconto o trailer con colpi di scena",
+    "bambini": "pubblico di bambini",
+    "scuola": "uso scolastico",
+    "delicato": "temi seri, sofferenza, salute, lutti"
+  },
+  "tonoPredefinito": "informativo",
+  "suoniSpeciali": {
+    "_nota": "Meme e armi sono nel pacchetto e si possono usare, ma solo con questo criterio (proposto il 07/12/2026, approvato da William con «Procedi»). Uso a mano: si fissano con --pins, il criterio vale lo stesso.",
+    "meme": {
+      "funzioni": ["meme"],
+      "toni": ["ironico"],
+      "eventi": ["battuta"],
+      "minGapSeconds": 20,
+      "maxPerVideo": null,
+      "perche": "solo su una battuta della voce (battuta finale, esagerazione, «cioè…») in un video ironico; mai su dati, prezzi o spiegazioni"
+    },
+    "armi": {
+      "funzioni": ["weapon"],
+      "toni": ["ironico", "cinematografico"],
+      "eventi": ["colpo_di_scena", "cifra_forte"],
+      "minGapSeconds": null,
+      "maxPerVideo": 1,
+      "perche": "punteggiatura forte (una cifra che «spara», un colpo di scena), mai per descrivere violenza"
+    },
+    "toniVietati": ["bambini", "scuola", "delicato"]
+  }
+}

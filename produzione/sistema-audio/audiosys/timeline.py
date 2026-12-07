@@ -84,18 +84,23 @@ def _incompatible(card: dict, rule: dict, dens: dict) -> str | None:
 
 
 def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_preview", archive=None,
-         pins: dict | None = None, disabled: tuple = ()) -> dict:
+         pins: dict | None = None, disabled: tuple = (), progetto: str | None = None) -> dict:
     """Dalla scheda di scena (controllo-motion/scena.schema.json) alla lista di cue audio.
 
     pins: {visualEventId: assetId} forza un asset (correzione manuale senza rifare la produzione).
     disabled: id di eventi visivi da lasciare in silenzio (cue off).
+    Tono del video: scene_card["tono"] (config/politica-audio.json), decide se meme e armi sono ammessi.
+    progetto: se indicato, gli alt scattati vengono annotati nel registro del progetto (apprendimento).
     """
-    from . import registry
+    from . import apprendimento, politica, registry
     from .search import search_local
     fps = parse_fps(fps)
     R = rules()
     dens = R["densita"]
     pins = pins or {}
+    pol = politica.politica()
+    tono = politica.tono_valido(scene_card.get("tono") or pol["tonoPredefinito"], pol)
+    speciali_usati: list[tuple[str, float]] = []
     visual = []
     for sc in scene_card["scenes"]:
         for ev in sc.get("events", []):
@@ -132,9 +137,15 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
             continue
         if ev["id"] in pins:
             card = registry.get(pins[ev["id"]], archive)
+            fuori = politica.fuori_pacchetto(card, pol)
+            if fuori:
+                raise ValueError(f"{ev['id']}: {card['assetId']} {fuori}")
+            spec = politica.motivo_speciale(card, tono=tono, evento=etype, usati=speciali_usati, t=tf, pol=pol)
+            if spec:
+                raise ValueError(f"{ev['id']}: {card['assetId']} non ammesso: {spec}")
             chosen, why = card, ["asset fissato manualmente"]
         else:
-            cands = search_local(rule["query"], type="sfx", usage=usage, limit=12, archive=archive)
+            cands = search_local(rule["query"], type="sfx", usage=usage, limit=12, archive=archive, evento=etype)
             cands = [c for c in cands if c["usageCheck"]["ok"]]
             chosen = why = None
             scartati = []
@@ -143,7 +154,8 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
                     scartati.append(f"{c['assetId']}: ripetuto entro {dens['repeatWindowSeconds']} s")
                     continue
                 card = registry.get(c["assetId"], archive)
-                motivo = _incompatible(card, rule, dens)
+                motivo = _incompatible(card, rule, dens) or politica.motivo_speciale(
+                    card, tono=tono, evento=etype, usati=speciali_usati, t=tf, pol=pol)
                 if motivo:
                     scartati.append(f"{c['assetId']}: {motivo}")
                     continue
@@ -168,11 +180,19 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
                      "voiceSafe": rule.get("voiceSafe", True), "overSpeech": speech, "why": why, "warning": warn})
         last_by_asset[chosen["assetId"]] = tf
         placed_times.append(tf)
+        kind = politica.tipo_speciale(chosen, pol)
+        if kind:
+            speciali_usati.append((kind, tf))
     sfx = [c for c in cues if c["audioRole"] == "sfx"]
-    return {"planVersion": PLAN_VERSION, "fps": f"{fps.numerator}/{fps.denominator}", "sampleRate": core.SR,
-            "revision": scene_card.get("revision"), "cues": cues,
-            "summary": {"visualEvents": len(visual), "sfx": len(sfx), "silences": len(cues) - len(sfx),
-                        "distinctAssets": len({c["assetId"] for c in sfx})}, "createdAt": core.now_iso()}
+    out = {"planVersion": PLAN_VERSION, "fps": f"{fps.numerator}/{fps.denominator}", "sampleRate": core.SR,
+           "revision": scene_card.get("revision"), "tono": tono, "cues": cues,
+           "summary": {"visualEvents": len(visual), "sfx": len(sfx), "silences": len(cues) - len(sfx),
+                       "distinctAssets": len({c["assetId"] for c in sfx})}, "createdAt": core.now_iso()}
+    # alt: segnali che fermano il lavoro finché non si ragiona (audio.cmd ragiona), non divieti
+    out["alt"] = apprendimento.alt_scattati(out)
+    if progetto and out["alt"]:
+        apprendimento.segna_alt_scattati(progetto, out["alt"])
+    return out
 
 
 def validate_plan(p: dict) -> list[str]:

@@ -1,0 +1,65 @@
+{
+  "_nota": "Categorie del registro errori audio (William, 07/12/2026). Per ogni sottocategoria: cosa vuol dire, le domande che un alt fa porre, e un eventuale trigger che il piano dei cue sa riconoscere da solo. Nuove sottocategorie si aggiungono qui.",
+  "regoleFerree": [
+    "Voce: nessuna pausa oltre 0,18 s (respiri compresi) tranne le [PAUSA x] del copione; nessuna ripetizione (voce_montaggio.py blocca).",
+    "Voce: parte al fotogramma 0; caption e animazioni sui tempi della voce montata.",
+    "Render: -14 ± 1 LUFS e non oltre -1 dBTP (verifica-render.mjs blocca).",
+    "Timeline HyperFrames: voce, musica ed effetti su tracce separate, mai un master unico.",
+    "Effetti: solo il pacchetto UR.FASTEDITOR di William (politica-audio.json, il mix blocca).",
+    "Niente render, neanche di prova, senza l'ok di William."
+  ],
+  "categorie": {
+    "voce": {
+      "titolo": "Audio registrati da William",
+      "sottocategorie": {
+        "pause": {"descrizione": "pause tagliate quando erano volute, o rimaste troppo lunghe",
+                  "domande": ["Il copione ha [PAUSA x] dove serve silenzio?", "Le domande al pubblico hanno il loro tempo?"]},
+        "ripetizioni": {"descrizione": "ripetizioni rimaste nella voce, o ripetizioni volute tagliate",
+                        "domande": ["Ho confrontato la trascrizione di ogni blocco di parlato con il copione?", "Le ripetizioni scritte nel copione sono protette con --copione?"]},
+        "parole-tagliate": {"descrizione": "un taglio ha lasciato una parola monca o una sillaba",
+                            "domande": ["Ho ascoltato ogni punto di taglio, non solo letto la trascrizione?", "Il taglio cade nel silenzio tra due parole e non dentro una parola legata?"]},
+        "respiri-rumore": {"descrizione": "respiri, click o rumori rimasti o tagliati male",
+                           "domande": ["La soglia di voce_montaggio è adatta a questa registrazione (respiri a -35/-40 dB)?"]},
+        "volume-loudness": {"descrizione": "voce troppo alta o bassa, squilibrio tra registrazioni, loudness fuori misura",
+                            "domande": ["I volumi vengono dalle misure (audio-livelli.mjs) e non a occhio?", "La voce è mono messa in stereo (+3 dB)?"]},
+        "sincronia": {"descrizione": "caption, animazioni o effetti fuori tempo rispetto alla voce",
+                      "domande": ["I tempi vengono dalla voce montata e non dalla registrazione intera?", "Le prime parole sono state controllate a orecchio (whisper sbaglia dopo un silenzio iniziale)?"]},
+        "trattamento": {"descrizione": "denoise, compressione o equalizzazione che peggiorano la voce",
+                        "domande": ["Ho usato il profilo scelto da William (voce_ore_libere, V4) e confrontato con l'originale?"]},
+        "testo-letto": {"descrizione": "nella voce c'è qualcosa che non doveva essere letto (tag, note) o manca una frase",
+                        "domande": ["La trascrizione completa corrisponde al copione, tag esclusi?"]}
+      }
+    },
+    "suoni": {
+      "titolo": "Effetti sonori",
+      "sottocategorie": {
+        "scelta-stile": {"descrizione": "suono sbagliato o fuori stile per il momento",
+                         "domande": ["Il suono descrive davvero il movimento visivo (whoosh per uno spostamento, hit per un impatto)?", "William ha già bocciato questo suono o un suo simile?"]},
+        "troppi": {"descrizione": "troppi effetti, il video diventa rumoroso",
+                   "domande": ["Questo momento ha bisogno di un suono o il silenzio funziona meglio?", "Quanti effetti ci sono nei 10 s intorno?"],
+                   "trigger": {"tipo": "densita", "perDieciSecondi": 4}},
+        "volume-copre-voce": {"descrizione": "effetto troppo forte o sopra una parola importante",
+                              "domande": ["L'effetto cade su una parola chiave della voce?", "Si capisce ancora la voce con l'effetto acceso?"],
+                              "trigger": {"tipo": "sopraVoce", "gainMinDb": -18}},
+        "fuori-tempo": {"descrizione": "effetto in anticipo o in ritardo sul movimento",
+                        "domande": ["Il punto di sync è il colpo (transiente) o il picco, non l'inizio del file?", "Ho controllato il fotogramma con un'anteprima?"]},
+        "ripetizione-suono": {"descrizione": "lo stesso suono sentito troppe volte",
+                              "domande": ["Questo suono è già nel video? Ci sono varianti nel pacchetto?"]},
+        "coda-tagliata": {"descrizione": "il suono si interrompe di colpo o si accavalla male con il successivo",
+                          "domande": ["La coda finisce prima del taglio di scena o ha una dissolvenza?"]},
+        "fuori-contesto": {"descrizione": "meme o armi usati nel momento o nel video sbagliato",
+                           "domande": ["Il tono del video e il momento consentono un meme o un'arma (politica-audio.json)?", "Lo farebbe ridere o lo infastidirebbe?"],
+                           "trigger": {"tipo": "speciale"}},
+        "intensita-durata": {"descrizione": "effetto troppo lungo o troppo forte per un movimento leggero",
+                             "domande": ["Durata e intensità del suono sono proporzionate al movimento?"]},
+        "fonte-non-ammessa": {"descrizione": "suono che non viene dal pacchetto di William",
+                              "domande": ["Il suono che sto copiando nel progetto viene dall'archivio, pacchetto UR.FASTEDITOR?"]}
+      }
+    }
+  },
+  "altSoglie": {
+    "_nota": "Un errore diventa un alt quando la stessa sottocategoria compare in almeno progettiPerAlt progetti diversi, oppure subito se William lo chiede (--alt). Ogni errore della stessa sottocategoria trovato dopo la nascita dell'alt ne alza il livello (1 promemoria, 2 attenzione, 3 massima attenzione).",
+    "progettiPerAlt": 2,
+    "livelloMassimo": 3
+  }
+}

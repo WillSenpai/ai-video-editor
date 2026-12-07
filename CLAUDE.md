@@ -14,6 +14,11 @@ Valgono anche `AGENTS.md` (produzione video, approvazione prima di ogni render) 
 - Il mix di riferimento (`audio-plan.json`, FFmpeg) resta lo strumento per misurare loudness e true peak e per gli stem; la timeline HyperFrames usa gli stem separati.
 - Dopo ogni render lancia `node verifica-render.mjs` (in `ore-libere-hf`, incluso in `npm run render`): errore fuori da -14 ± 1 LUFS o sopra -1 dBTP. I volumi si calcolano in `build.mjs` dalle misure (`audio-livelli.mjs`); una voce mono in stereo misura +3 dB. Lo stesso script tiene in `renders/` solo le ultime due versioni delle prove (`prova-vX.Y[-web].mp4`): nomina sempre così i render di prova.
 
+## Suoni ed errori audio (regola di William, 07/12/2026)
+- **Effetti sonori: solo il pacchetto UR.FASTEDITOR di William** (`produzione/sistema-audio/config/politica-audio.json`). Niente altre fonti; se nessun suono del pacchetto va bene, silenzio. Meme e armi solo con il criterio di tono (skill `audio-production`).
+- **Prima** di lavorare sull'audio di un progetto: `produzione\sistema-audio\audio.cmd lezioni --progetto <nome>` (regole, alt, errori recenti). Un **alt** non è un divieto: ferma il lavoro finché non si ragiona e si registra la decisione con `audio.cmd ragiona`.
+- **Ogni** errore su voce registrata o suoni (commento di William, controllo automatico o trovato da te) va registrato subito con `audio.cmd errore`, per categoria e sottocategoria; a fine progetto `audio.cmd chiudi-progetto`.
+
 ## Voce: niente pause e niente ripetizioni (regola ferrea di William, 25/11/2026)
 - Ogni registrazione di voce passa da `produzione/sistema-audio/voce_montaggio.py` prima del montaggio video: accorcia a 0,10 s ogni pausa più lunga di 0,18 s (silenzi, respiri ed esitazioni fino a 28 dB sotto il parlato) e toglie la prima copia di ogni sequenza di 1-4 parole ripetuta subito dopo.
 - Il programma rimisura il file montato e lo ritrascrive: se resta anche una pausa o una ripetizione esce con errore.

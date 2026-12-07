@@ -90,10 +90,14 @@ def score(parsed: dict, hay: str, duration: float | None, intensity: str | None)
 
 
 def search_local(query: str, *, type: str | None = None, usage: str | None = None, limit: int = 10,
-                 archive=None) -> list[dict]:
-    from . import registry
+                 archive=None, evento: str | None = None) -> list[dict]:
+    """Effetti: solo quelli ammessi dalla politica (pacchetto di William); lo storico degli esiti sposta il
+    punteggio ed esclude i suoni «mai» o bocciati su questo tipo di evento."""
+    from . import apprendimento, politica, registry
     from .licensing import verify_license
     parsed = parse_query(query)
+    pol = politica.politica()
+    storico = apprendimento._leggi("storico-suoni.json", {})
     con = registry.connect(archive)
     sql, args = "SELECT card FROM assets", []
     if type:
@@ -103,11 +107,26 @@ def search_local(query: str, *, type: str | None = None, usage: str | None = Non
     res = []
     for (raw,) in con.execute(sql, args):
         card = json.loads(raw)
+        if politica.fuori_pacchetto(card, pol):
+            continue
         sc, why = score(parsed, registry.search_text(card), card["file"]["durationSeconds"], card.get("intensity"))
+        if sc <= 0:
+            continue
+        kind = politica.tipo_speciale(card, pol)
+        if kind and not ({"meme", "arma", "armi", "sparo", "pistola", "weapon"} & set(query.lower().split())):
+            sc -= 3          # meme e armi solo se chiesti: la politica di tono decide poi nel piano
+            why = why + [f"penalità: {kind} non richiesto"]
+        delta, motivo, escluso = apprendimento.giudizio_storico(card["assetId"], evento, storico)
+        if escluso:
+            continue
+        if delta:
+            sc += delta
+            why = why + [motivo]
         if sc <= 0:
             continue
         lic = verify_license(card, usage) if usage else None
         res.append({"origin": "local", "assetId": card["assetId"], "title": card["title"], "score": round(sc, 2),
+                    "speciale": politica.tipo_speciale(card, pol),
                     "why": why, "durationSeconds": card["file"]["durationSeconds"],
                     "license": card["licensing"]["license"], "licenseStatus": card["licensing"]["licenseStatus"],
                     "usageCheck": lic})

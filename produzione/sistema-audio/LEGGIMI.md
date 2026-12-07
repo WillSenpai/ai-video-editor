@@ -1,6 +1,14 @@
 # Sistema Intelligente di Produzione Audio — guida operativa
 
-Stato al 23/11/2026. Il codice è in `audiosys/`, la CLI unica è `audio.cmd` (Windows) e i test si lanciano con `audio-test.cmd`. Quanto è stato verificato e quanto resta aperto è riportato in `report-conclusivo.md`.
+Stato al 07/12/2026. Il codice è in `audiosys/`, la CLI unica è `audio.cmd` (Windows) e i test si lanciano con `audio-test.cmd`. Quanto è stato verificato fino al 23/11 è riportato in `report-conclusivo.md`.
+
+## Regole in vigore (07/12/2026)
+
+- **Effetti solo dal pacchetto UR.FASTEDITOR di William** (`config/politica-audio.json`). Ricerca e piano dei cue vedono solo quello, il mix si blocca con un altro suono. I 48 effetti di altre fonti sono stati eliminati (`archivio/eliminati-2026-12-07.json`); l'archivio contiene 897 effetti del pacchetto più voci e musiche di prova. Le sezioni su Open Game SFX Index e Openverse qui sotto restano solo come documentazione: per gli effetti non si usano più.
+- **Tono del video** nella scheda di scena (`"tono"`): decide se meme e armi del pacchetto sono ammessi (criterio in `politica-audio.json`).
+- **Schedatura**: `schedatura.py` misura ogni effetto (forma, intensità, attacco, coda, brillantezza) e aggiunge etichette dal nome; la cartella del pacchetto conta più della forma. La cartella «230 mixed sound effcts» vale come meme.
+- **Timeline HyperFrames**: voce, musica ed effetti su tracce separate (CLAUDE.md); il `master.wav` di questo sistema serve a misurare loudness e picchi, non come traccia del video.
+- **Apprendimento**: registro degli errori per categoria (voce registrata, suoni), alt da ragionare, storico dei singoli suoni. Vedi la sezione «Apprendimento» in fondo.
 
 ## Architettura
 
@@ -20,7 +28,7 @@ Fonti ─► Connettori (sources.py) ─► Registro (registry.py) ◄─► Ric
                           report-tecnico.json (QC misurato sul file) · crediti (recommend.credits)
                                                  │
                                                  ▼   dopo l'approvazione di William
-                          Remotion <Audio src=master.wav> / mux FFmpeg per HyperFrames
+                          HyperFrames: stem su tracce separate (voce, musica, effetti); master.wav solo per le misure
 ```
 
 | Modulo del master prompt | Dove |
@@ -115,7 +123,7 @@ Per i pacchetti dell'OGSFX la prova primaria (la pagina Kenney) si registra in `
 | Componente | Compiti |
 |---|---|
 | FFmpeg | Unico motore di mix e di normalizzazione |
-| Remotion / HyperFrames | Riproducono o affiancano `master.wav`, senza normalizzarlo di nuovo |
+| HyperFrames | Usa gli stem su tracce separate, con volumi e fade sul clip; niente Remotion dal 27/11/2026 |
 | Real SFX (`audio-pipeline`) | Resta disponibile per la critica dei cue. Il suo mix è alternativo a questo: decisione di William |
 
 ### Voce
@@ -136,3 +144,23 @@ Opzioni ricavate dal corso Envato (`report-corso-envato.md`), tutte spente di de
 | `checksum diverso dall'indice` | Il download viene scartato. Ripetere più tardi o segnalarlo al manutentore dell'indice |
 | `report-tecnico.json` con `automaticPass: false` | Leggere `checks`. Non alzare il master per compensare: correggere il rapporto fra i bus |
 | Unicode nella console | `$env:PYTHONIOENCODING="utf-8"` |
+
+## Apprendimento (07/12/2026)
+
+Ogni errore audio viene registrato e il sistema lo usa nei progetti successivi. I dati sono in `apprendimento/`.
+
+| Comando | Quando |
+|---|---|
+| `audio.cmd lezioni --progetto X` | Prima di lavorare sull'audio: regole ferree, alt attivi con le domande, errori recenti, suoni esclusi |
+| `audio.cmd errore --progetto X --categoria voce\|suoni --sotto <sotto> --descrizione "…"` | Subito, per ogni errore: commento di William, controllo automatico o errore trovato da sé. `--alt` crea subito l'alt |
+| `audio.cmd suono <assetId> approvato\|bocciato\|mai --progetto X [--evento tipo]` | Esito di un singolo effetto |
+| `audio.cmd plan … --progetto X` | Il piano segnala gli alt che scattano sui cue |
+| `audio.cmd ragiona --progetto X --alt A0x --decisione corretto\|mantenuto --motivo "…"` | Risposta a un alt scattato |
+| `audio.cmd chiudi-progetto X` | Fine progetto: conteggi, alt non ragionati, confronto con i progetti precedenti |
+| `audio.cmd andamento` | Errori per progetto nel tempo |
+
+- **Categorie** (`config/categorie-errori.json`): voce (pause, ripetizioni, parole-tagliate, respiri-rumore, volume-loudness, sincronia, trattamento, testo-letto) e suoni (scelta-stile, troppi, volume-copre-voce, fuori-tempo, ripetizione-suono, coda-tagliata, fuori-contesto, intensita-durata, fonte-non-ammessa). Ogni sottocategoria ha le domande che il suo alt farà porre.
+- **Alt**: nasce quando la stessa sottocategoria sbaglia in 2 progetti (o subito con `--alt`). Non blocca: ferma il lavoro finché non si ragiona e si scrive la decisione. Se l'errore si ripete con l'alt attivo, il livello sale (1 promemoria, 2 attenzione, 3 massima attenzione). Alcuni alt hanno un trigger che il piano dei cue riconosce da solo (effetto forte sopra la voce, troppi effetti in 10 s, meme o armi).
+- **Storico dei suoni**: approvato fa salire un suono nella ricerca, bocciato su un tipo di evento lo esclude da quell'evento, «mai» lo esclude ovunque.
+- **Regole ferree**: restano blocchi veri solo quelle di William (voce senza pause e ripetizioni, loudness, solo il suo pacchetto, niente render senza ok). Sono elencate in `config/categorie-errori.json` e mostrate da `lezioni`.
+- Il registro è partito con 12 errori già documentati (`apprendimento/semina-2026-12-07.py`), da cui sono nati due alt: A01 ripetizioni nella voce, A02 suoni fuori dal pacchetto.

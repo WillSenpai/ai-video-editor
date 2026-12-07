@@ -40,6 +40,9 @@
     "light_flash": {"query": "digitale breve", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
     "transition_cut": {"query": null, "priority": 1, "motivo": "il taglio netto spesso funziona meglio in silenzio"},
     "section_change": {"query": "impact cinematografico", "intensity": "medium", "gainDb": -14, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "preRiser": true, "evitareQuando": "il video è calmo o documentaristico"},
-    "slow_fade": {"query": null, "priority": 0, "motivo": "fade lento: nessun effetto"}
+    "slow_fade": {"query": null, "priority": 0, "motivo": "fade lento: nessun effetto"},
+    "battuta": {"query": "meme", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "durataPrevistaSeconds": 2.0, "evitareQuando": "il video non è ironico o la battuta è già chiara dalla voce", "nota": "meme solo con tono ironico (politica-audio.json)"},
+    "colpo_di_scena": {"query": "impact cinematografico", "intensity": "high", "gainDb": -13, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "durataPrevistaSeconds": 2.0, "nota": "può usare un'arma come punteggiatura (una per video, tono ironico o cinematografico)"},
+    "cifra_forte": {"query": "impact breve", "intensity": "medium", "gainDb": -15, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "nota": "una cifra che «spara»: impatto, o un'arma se il tono lo consente"}
   }
 }

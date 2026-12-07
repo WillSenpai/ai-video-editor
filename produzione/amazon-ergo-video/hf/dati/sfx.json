@@ -55,46 +55,6 @@
   "license": "owned-by-william",
   "source": "1000+UR.FASTEDITOR SFX"
  },
- "max003": {
-  "assetId": "sfx-maximize-003-df16f25d",
-  "file": "assets/sfx/max003.ogg",
-  "dur": 0.212,
-  "peak": -0.78,
-  "license": "verified",
-  "source": "interface-sounds"
- },
- "min003": {
-  "assetId": "sfx-minimize-003-400e1041",
-  "file": "assets/sfx/min003.ogg",
-  "dur": 0.212,
-  "peak": -1,
-  "license": "verified",
-  "source": "interface-sounds"
- },
- "max006": {
-  "assetId": "sfx-maximize-006-f050b3bb",
-  "file": "assets/sfx/max006.ogg",
-  "dur": 0.38,
-  "peak": -0.93,
-  "license": "verified",
-  "source": "interface-sounds"
- },
- "min001": {
-  "assetId": "sfx-minimize-001-8481912b",
-  "file": "assets/sfx/min001.ogg",
-  "dur": 0.258,
-  "peak": -0.92,
-  "license": "verified",
-  "source": "interface-sounds"
- },
- "sel003": {
-  "assetId": "sfx-select-003-9a612fd2",
-  "file": "assets/sfx/sel003.ogg",
-  "dur": 0.383,
-  "peak": -0.83,
-  "license": "verified",
-  "source": "interface-sounds"
- },
  "revriser": {
   "assetId": "sfx-reverse-riser-01-cb7cb8a7",
   "file": "assets/sfx/revriser.wav",
@@ -144,12 +104,14 @@
   "source": "1000+UR.FASTEDITOR SFX"
  },
  "glass002": {
-  "assetId": "sfx-glass-002-08e972c7",
-  "file": "assets/sfx/glass002.ogg",
-  "dur": 0.125,
-  "peak": -0.99,
-  "license": "verified",
-  "source": "interface-sounds"
+  "assetId": "sfx-button-03-50621cad",
+  "file": "assets/sfx/glass002.wav",
+  "dur": 2.0,
+  "peak": -1.0,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Button_03",
+  "sostituisce": "sfx-glass-002-08e972c7 (fuori pacchetto, 07/12/2026)"
  },
  "bells": {
   "assetId": "sfx-right-bells-31acb1f2",
@@ -184,12 +146,14 @@
   "source": "1000+UR.FASTEDITOR SFX"
  },
  "confirm003": {
-  "assetId": "sfx-confirmation-003-3091bf0b",
-  "file": "assets/sfx/confirm003.ogg",
-  "dur": 0.322,
-  "peak": -1.03,
-  "license": "verified",
-  "source": "interface-sounds"
+  "assetId": "sfx-button-04-384d0e76",
+  "file": "assets/sfx/confirm003.wav",
+  "dur": 2.0,
+  "peak": -2.51,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Button_04",
+  "sostituisce": "sfx-confirmation-003-3091bf0b (fuori pacchetto, 07/12/2026)"
  },
  "ticchettio": {
   "assetId": "sfx-dragon-studio-clock-ticking-down-376897-2099679b",
@@ -224,12 +188,14 @@
   "source": "1000+UR.FASTEDITOR SFX"
  },
  "switch16": {
-  "assetId": "sfx-switch16-d2e9dd4f",
+  "assetId": "sfx-digital-click-3-5fc058b2",
   "file": "assets/sfx/switch16.wav",
-  "dur": 0.356,
-  "peak": 0,
-  "license": "CC0-1.0",
-  "source": "ui-audio"
+  "dur": 0.456,
+  "peak": -2.27,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Digital Click - 3",
+  "sostituisce": "sfx-switch16-d2e9dd4f (fuori pacchetto, 07/12/2026)"
  },
  "sorpresapop": {
   "assetId": "sfx-surprise-pop-4b504019",
@@ -239,61 +205,45 @@
   "license": "owned-by-william",
   "source": "1000+UR.FASTEDITOR SFX"
  },
- "ping": {
-  "assetId": "sfx-ping-c54d088f",
-  "file": "assets/sfx/ping.wav",
-  "dur": 1.32,
-  "peak": -4.5,
-  "license": "Pixabay-Content-License",
-  "source": "media-use"
- },
  "sparkle": {
-  "assetId": "sfx-sparkle-a66b2829",
+  "assetId": "sfx-bells-03-12a8f9ee",
   "file": "assets/sfx/sparkle.wav",
-  "dur": 1.802,
-  "peak": 0,
-  "license": "Pixabay-Content-License",
-  "source": "media-use"
+  "dur": 2.302,
+  "peak": -8.35,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Bells 03",
+  "sostituisce": "sfx-sparkle-a66b2829 (fuori pacchetto, 07/12/2026)"
  },
  "tick001": {
-  "assetId": "ogsfx-interface-sounds_tick_001",
-  "file": "assets/sfx/tick001.ogg",
-  "dur": 0.023,
-  "peak": -0.8,
-  "license": "CC0-1.0",
-  "source": "Kenney Interface Sounds (open-game-sfx-index)"
+  "assetId": "sfx-click-09-c87f0acf",
+  "file": "assets/sfx/tick001.wav",
+  "dur": 0.5,
+  "peak": -1.0,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Click_09",
+  "sostituisce": "ogsfx-interface-sounds_tick_001 (fuori pacchetto, 07/12/2026)"
  },
  "tick002": {
-  "assetId": "ogsfx-interface-sounds_tick_002",
-  "file": "assets/sfx/tick002.ogg",
-  "dur": 0.023,
-  "peak": -1.2,
-  "license": "CC0-1.0",
-  "source": "Kenney Interface Sounds (open-game-sfx-index)"
+  "assetId": "sfx-click-11-5fa5bf37",
+  "file": "assets/sfx/tick002.wav",
+  "dur": 0.5,
+  "peak": -1.0,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Click_11",
+  "sostituisce": "ogsfx-interface-sounds_tick_002 (fuori pacchetto, 07/12/2026)"
  },
  "tick004": {
-  "assetId": "ogsfx-interface-sounds_tick_004",
-  "file": "assets/sfx/tick004.ogg",
-  "dur": 0.055,
-  "peak": -0.9,
-  "license": "CC0-1.0",
-  "source": "Kenney Interface Sounds (open-game-sfx-index)"
- },
- "coincluster3": {
-  "assetId": "ogsfx-oga-512-retro_coin_cluster3",
-  "file": "assets/sfx/coincluster3.wav",
-  "dur": 0.469,
-  "peak": -6,
-  "license": "CC0-1.0",
-  "source": "Juhani Junkala, The Essential Retro Video Game Sound Effects Collection (OpenGameArt, CC0)"
- },
- "chipshandle5": {
-  "assetId": "ogsfx-casino-audio_chips-handle-5",
-  "file": "assets/sfx/chipshandle5.ogg",
-  "dur": 0.834,
-  "peak": -0.5,
-  "license": "CC0-1.0",
-  "source": "Kenney Casino Audio (open-game-sfx-index)"
+  "assetId": "sfx-click-08-5d8bcccd",
+  "file": "assets/sfx/tick004.wav",
+  "dur": 0.5,
+  "peak": -1.0,
+  "license": "owned-by-william",
+  "source": "1000+UR.FASTEDITOR SFX",
+  "title": "Click_08",
+  "sostituisce": "ogsfx-interface-sounds_tick_004 (fuori pacchetto, 07/12/2026)"
  },
  "whoosh-corto-1": {
   "assetId": "sfx-1-whoosh-swoosh-short-11f697de",

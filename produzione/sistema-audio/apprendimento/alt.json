@@ -1,0 +1,71 @@
+[
+  {
+    "id": "A01",
+    "categoria": "voce",
+    "sottocategoria": "ripetizioni",
+    "quandoScatta": "ripetizioni rimaste nella voce, o ripetizioni volute tagliate",
+    "domande": [
+      "Ho confrontato la trascrizione di ogni blocco di parlato con il copione?",
+      "Le ripetizioni scritte nel copione sono protette con --copione?"
+    ],
+    "trigger": null,
+    "livello": 1,
+    "creato": "2026-12-02",
+    "aggiornato": "2026-12-02",
+    "motivoNascita": "errore in 2 progetti: elmer, iphone-rate",
+    "precedenti": [
+      {
+        "id": "E004",
+        "progetto": "elmer",
+        "data": "2026-12-01",
+        "descrizione": "voce_montaggio tagliava anche le ripetizioni volute del testo («fermi fermi», «tranne Elmer»)",
+        "correzione": "voce_montaggio.py --copione: le ripetizioni scritte nel copione restano"
+      },
+      {
+        "id": "E007",
+        "progetto": "iphone-rate",
+        "data": "2026-12-02",
+        "descrizione": "due ripetizioni fuse da whisper in una sola («sono cento… sono 150 euro», «il sito mi propone» ×2): voce_montaggio non le ha viste",
+        "correzione": "dividere la voce nei blocchi di parlato (pause ≥60 ms), trascriverli uno per uno (-mc 0) e confrontarli con il copione"
+      }
+    ],
+    "ragionamenti": {
+      "corretto": 0,
+      "mantenuto": 0
+    }
+  },
+  {
+    "id": "A02",
+    "categoria": "suoni",
+    "sottocategoria": "fonte-non-ammessa",
+    "quandoScatta": "suono che non viene dal pacchetto di William",
+    "domande": [
+      "Il suono che sto copiando nel progetto viene dall'archivio, pacchetto UR.FASTEDITOR?"
+    ],
+    "trigger": null,
+    "livello": 1,
+    "creato": "2026-12-07",
+    "aggiornato": "2026-12-07",
+    "motivoNascita": "errore in 2 progetti: amazon-ergo, sistema-audio-prova",
+    "precedenti": [
+      {
+        "id": "E011",
+        "progetto": "sistema-audio-prova",
+        "data": "2026-11-23",
+        "descrizione": "libreria di effetti generata con AI (wyzowl/sfx-kit) proposta come fonte",
+        "correzione": "esclusa: solo suoni fatti da persone; dal 07/12 solo il pacchetto di William"
+      },
+      {
+        "id": "E012",
+        "progetto": "amazon-ergo",
+        "data": "2026-12-07",
+        "descrizione": "10 effetti di interfaccia Kenney e media-use (Pixabay) nel progetto, fuori dal pacchetto di William",
+        "correzione": "sostituiti con suoni del pacchetto UR.FASTEDITOR; i 48 effetti estranei eliminati dall'archivio"
+      }
+    ],
+    "ragionamenti": {
+      "corretto": 0,
+      "mantenuto": 0
+    }
+  }
+]
