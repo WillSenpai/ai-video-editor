@@ -3,7 +3,29 @@
   "soloPacchetto": {
     "attivo": true,
     "pack": "1000+UR.FASTEDITOR SFX",
-    "decisione": "William, 07/12/2026: per audio e suoni si usa esclusivamente il suo pacchetto. Gli altri 48 effetti (Kenney, media-use/Pixabay, prove) sono stati eliminati dall'archivio; elenco in archivio/eliminati-2026-12-07.json."
+    "decisione": "William, 07/12/2026: per audio e suoni si usa esclusivamente il suo pacchetto. Gli altri 48 effetti (Kenney, media-use/Pixabay, prove) sono stati eliminati dall'archivio; elenco in archivio/eliminati-2026-12-07.json.",
+    "altreFonti": [
+      {
+        "pack": "Scelti da William (YouTube)",
+        "ruoli": [
+          "accento",
+          "digitazione",
+          "contatore",
+          "attesa",
+          "passaggio"
+        ],
+        "decisione": "William, 08/12/2026: per mouse click, typing, contatore dei numeri, riser metallici e whoosh cinematici si usano soltanto i suoni dei 7 video YouTube che ha indicato; per gli altri ruoli restano i suoni del pacchetto già scelti. Eventuali sostituzioni le indicherà lui.",
+        "video": {
+          "i0DON3AjhW4": "mouse click",
+          "fVblvdRT76E": "mouse click",
+          "OJhWtBBJw10": "typing",
+          "IJ5dQ-T7fvA": "contatore",
+          "nIOKVvFZgnI": "contatore",
+          "IZGT_cQLVLY": "riser metallico",
+          "Hj7-pltIVng": "whoosh cinematici"
+        }
+      }
+    ]
   },
   "toni": {
     "informativo": "spiega o confronta: dati, prezzi, prodotti (tono predefinito)",
@@ -17,21 +39,39 @@
   "suoniSpeciali": {
     "_nota": "Meme e armi sono nel pacchetto e si possono usare, ma solo con questo criterio (proposto il 07/12/2026, approvato da William con «Procedi»). Uso a mano: si fissano con --pins, il criterio vale lo stesso.",
     "meme": {
-      "funzioni": ["meme"],
-      "toni": ["ironico"],
-      "eventi": ["battuta"],
+      "funzioni": [
+        "meme"
+      ],
+      "toni": [
+        "ironico"
+      ],
+      "eventi": [
+        "battuta"
+      ],
       "minGapSeconds": 20,
       "maxPerVideo": null,
       "perche": "solo su una battuta della voce (battuta finale, esagerazione, «cioè…») in un video ironico; mai su dati, prezzi o spiegazioni"
     },
     "armi": {
-      "funzioni": ["weapon"],
-      "toni": ["ironico", "cinematografico"],
-      "eventi": ["colpo_di_scena", "cifra_forte"],
+      "funzioni": [
+        "weapon"
+      ],
+      "toni": [
+        "ironico",
+        "cinematografico"
+      ],
+      "eventi": [
+        "colpo_di_scena",
+        "cifra_forte"
+      ],
       "minGapSeconds": null,
       "maxPerVideo": 1,
       "perche": "punteggiatura forte (una cifra che «spara», un colpo di scena), mai per descrivere violenza"
     },
-    "toniVietati": ["bambini", "scuola", "delicato"]
+    "toniVietati": [
+      "bambini",
+      "scuola",
+      "delicato"
+    ]
   }
 }

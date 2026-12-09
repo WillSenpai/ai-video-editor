@@ -5,7 +5,7 @@ description: Genera, revisiona o confronta copioni video originali e relative in
 
 # Copywriting e interpretazione vocale
 
-Usa questa skill per un copione video, la sua lettura o l'analisi delle tecniche comunicative di un riferimento. L'obiettivo è sviluppare la voce di William attraverso prove, senza riprodurre formule distintive o conclusioni non verificate di altri autori. La narrazione predefinita è registrata da William. Non generare una voce sintetica senza una sua richiesta esplicita.
+Usa questa skill per un copione video, la sua lettura o l'analisi delle tecniche comunicative di un riferimento. L'obiettivo è sviluppare la voce di William attraverso prove, senza riprodurre formule distintive o conclusioni non verificate di altri autori. La voce dei video, dal 09/12/2026, la genera Claude con Voice Studio (profilo «Voce Video», `produzione/sistema-audio/voce_studio.py`, numeri sempre in lettere) e William dà il verdetto all'ascolto; il profilo `will` e le voci a pagamento solo su sua richiesta. Flusso completo: `produzione/studio-video/WORKFLOW.md`.
 
 ## Flusso comune
 

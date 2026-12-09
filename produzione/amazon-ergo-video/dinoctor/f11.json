@@ -1,0 +1,4 @@
+[{"name":"set_text","arguments":{"scene":0,"shot":4,"op":"change","id":"text-mxer1880-16378","size":0.6,"y":40}},
+ {"name":"set_camera","arguments":{"scene":0,"shot":4,"move":"drift","strength":20,"wiggle":0.15}},
+ {"name":"save_project","arguments":{}},
+ {"name":"look_at_shot","arguments":{"scene":0,"shot":4,"seconds":2.0,"width":270},"img":"y05","quiet":true}]

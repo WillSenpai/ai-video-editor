@@ -65,7 +65,117 @@
     ],
     "ragionamenti": {
       "corretto": 0,
+      "mantenuto": 1
+    }
+  },
+  {
+    "id": "A03",
+    "categoria": "suoni",
+    "sottocategoria": "gancio-debole",
+    "quandoScatta": "pochi effetti o effetti troppo bassi nei primi secondi: chi scorre non viene trattenuto (William 08/12/2026)",
+    "domande": [
+      "La scheda audio ha la zona gancio (scene_card.gancio) fino al primo colpo forte?",
+      "Nei primi 4 s c'è un suono su ogni momento visivo e sulle parole chiave?",
+      "Il primo suono parte al fotogramma 0?"
+    ],
+    "trigger": {
+      "tipo": "gancio",
+      "secondi": 4,
+      "minimo": 6
+    },
+    "livello": 1,
+    "creato": "2026-12-08",
+    "aggiornato": "2026-12-08",
+    "motivoNascita": "richiesto da William",
+    "precedenti": [
+      {
+        "id": "E013",
+        "progetto": "amazon-ergo-video",
+        "data": "2026-12-08",
+        "descrizione": "intro: pochi effetti nei primi 4 s, lo spettatore può scorrere; i primi 4 secondi devono essere fondamentali",
+        "correzione": "zona gancio nel pianificatore (scene_card.gancio: fino a «regala», 0,12 s tra due, +3 dB, fuori dal conteggio dei 10 s); sub drop al fotogramma 0, riser, colpo su «forte», swoosh, sparkle e sub drop su «regala» fissati dal pacchetto"
+      }
+    ],
+    "ragionamenti": {
+      "corretto": 1,
+      "mantenuto": 3
+    }
+  },
+  {
+    "id": "A04",
+    "categoria": "voce",
+    "sottocategoria": "parole-tagliate",
+    "quandoScatta": "un taglio ha lasciato una parola monca o una sillaba",
+    "domande": [
+      "Ho ascoltato ogni punto di taglio, non solo letto la trascrizione?",
+      "Il taglio cade nel silenzio tra due parole e non dentro una parola legata?"
+    ],
+    "trigger": null,
+    "livello": 1,
+    "creato": "2026-12-08",
+    "aggiornato": "2026-12-08",
+    "motivoNascita": "errore in 2 progetti: iphone-rate, tredicesima-natale",
+    "precedenti": [
+      {
+        "id": "E008",
+        "progetto": "iphone-rate",
+        "data": "2026-12-02",
+        "descrizione": "il taglio del secondo «SmartLine» lasciava un «…ne» monco a 1:13",
+        "correzione": "taglio spostato a 83,285 s, dopo la parola legata"
+      },
+      {
+        "id": "E015",
+        "progetto": "tredicesima-natale",
+        "data": "2026-12-08",
+        "descrizione": "William: «al minuto 1:28 la parola 'Friday' viene tagliata alla fine». La coda di «Friday» finiva di netto (-24 dB → silenzio digitale) al punto di incollaggio del ritocco3.",
+        "correzione": "ripristinata la coda di 0,136 s dalla ripresa intera (correlazione), dissolvenza di 35 ms prima di «Il»; durata invariata, voce_montaggio ok"
+      }
+    ],
+    "ragionamenti": {
+      "corretto": 0,
       "mantenuto": 0
     }
+  },
+  {
+    "id": "A05",
+    "categoria": "voce",
+    "sottocategoria": "testo-letto",
+    "quandoScatta": "nella voce c'è qualcosa che non doveva essere letto (tag, note) o manca una frase",
+    "domande": [
+      "La trascrizione completa corrisponde al copione, tag esclusi?"
+    ],
+    "trigger": null,
+    "livello": 2,
+    "creato": "2026-12-09",
+    "aggiornato": "2026-12-09",
+    "motivoNascita": "errore in 2 progetti: amazon-ergo, trump-bitcoin",
+    "precedenti": [
+      {
+        "id": "E006",
+        "progetto": "amazon-ergo",
+        "data": "2026-12-02",
+        "descrizione": "la voce di Voice Studio ha letto il tag «[precise]» («Et precise», 8,06-9,07 s)",
+        "correzione": "tagliato; controllare sempre la trascrizione completa contro il copione"
+      },
+      {
+        "id": "E017",
+        "progetto": "trump-bitcoin",
+        "data": "2026-12-09",
+        "descrizione": "falsi errori nel controllo parole: whisper scrive 40% in cifre e Jr. per Junior",
+        "correzione": "parole_sentite converte le percentuali e Jr; i blocchi invariati vengono ricontrollati sulla trascrizione salvata"
+      },
+      {
+        "id": "E018",
+        "progetto": "trump-bitcoin",
+        "data": "2026-12-09",
+        "descrizione": "DEBITO in maiuscolo letto con l'accento sbagliato (debìto)",
+        "correzione": "debito in minuscolo, rifatto solo il blocco 3 a 24 bit"
+      }
+    ],
+    "ragionamenti": {
+      "corretto": 0,
+      "mantenuto": 0
+    },
+    "nota": "errore ripetuto il 2026-12-09 (trump-bitcoin) nonostante l'alt: livello alzato"
   }
 ]

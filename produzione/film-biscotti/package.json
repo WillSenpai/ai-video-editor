@@ -1,0 +1,10 @@
+{
+  "name": "film-pasta-frolla",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npx --yes hyperframes@0.9.86 preview",
+    "check": "npx --yes hyperframes@0.9.86 check"
+  }
+}

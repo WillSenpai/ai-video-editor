@@ -1,0 +1,744 @@
+{
+  "sfx-cinematic-sub-drop-04-91084ce8": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "scene_reveal",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": true,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "glitch",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:passaggio",
+        "esito": "mai",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-sound-design-sweeper-shimmer-sparkle-air-bee0aa54": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "scene_reveal",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-quick-riser-7-d77cb26a": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "scale_up",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:attesa",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:attesa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-solid-hit-one-d332c84d": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "emphasis",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:impatto",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:impatto",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-swoosh-low-7965eb28": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "text_enter",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:passaggio",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-whoosh-delay-sparkle-blastwavefx-18828-7c6b32f0": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "light_flash",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-digital-click-8-3f19b38c": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "ui_click",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      }
+    ]
+  },
+  "sfx-digital-click-7-88927760": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "ui_click",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-page-9-whoosh-swish-sounds-5-bff9f226": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "scale_up",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-digital-click-1-7e47859a": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "glitch",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-digital-click-3-5fc058b2": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "light_flash",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      }
+    ]
+  },
+  "sfx-cinematic-sub-drop-02-f7f0101a": {
+    "approvato": 1,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "amazon-ergo-video",
+        "eventType": "emphasis",
+        "esito": "approvato",
+        "nota": "gancio dell'intro, William 08/12: «Così è perfetto»"
+      }
+    ]
+  },
+  "sfx-6-whoosh-swoosh-short-8ed88b68": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:passaggio",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-apple-pay-success-sound-effect-0ac18926": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:cifra",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:cifra",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:cifra",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-bubble-pop-293342-1118f13c": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:comparsa",
+        "esito": "bocciato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:comparsa",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:comparsa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-cash-register-1-8cc11f85": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:cifra",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-click-06-a3c58b99": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      }
+    ]
+  },
+  "sfx-click-15-57b9ca81": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      }
+    ]
+  },
+  "sfx-continue-hit-222df3c1": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:impatto",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:impatto",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:impatto",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-floraphonic-ui-pop-up-5-197889-eb83c360": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:comparsa",
+        "esito": "bocciato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:comparsa",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:comparsa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-multi-pop-6-188170-02bbe678": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:comparsa",
+        "esito": "bocciato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:comparsa",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:comparsa",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-reverse-riser-01-cb7cb8a7": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:attesa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-t1-5ff4f64f": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:glitch",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-t9-4f834a60": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:glitch",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:glitch",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-whip-whoosh-fast-01-d6e1642f": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:cinematografico:passaggio",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-1-whoosh-swoosh-8608d949": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:passaggio",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-click-14-3ad14acf": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:accento",
+        "esito": "bocciato",
+        "nota": "i click non mi piacciono, vorrei quelli dei mouse"
+      }
+    ]
+  },
+  "sfx-flare-63ae8924": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:attesa",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:attesa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-flare-two-2de7cc40": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:attesa",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-freesound-community-cash-register-purcha-f5b8e6e1": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:cifra",
+        "esito": "approvato",
+        "nota": null
+      },
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:cifra",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-t3-0072b22f": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:glitch",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-t5-92578ed3": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:glitch",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-whoosh-swish-sounds-4-8139d717": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:informativo:passaggio",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-foley-branch-swing-whoosh-01-bad55d00": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:passaggio",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-foley-wood-rod-whoosh-01-21dba6dd": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:passaggio",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-it-s-time-3ff191bc": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:impatto",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-metal-gear-alert-sound-effect-2ad2ca82": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:battuta",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-page-5-whoosh-swish-sounds-857a8d1e": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:passaggio",
+        "esito": "bocciato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-stupid-gag-02-7c601937": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:battuta",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-surprise-pop-4b504019": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:battuta",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  },
+  "sfx-t2-acf0328a": {
+    "approvato": 0,
+    "bocciato": 0,
+    "mai": false,
+    "contesti": [
+      {
+        "data": "2026-12-08",
+        "progetto": "tavolozza",
+        "eventType": "tavolozza:ironico:glitch",
+        "esito": "approvato",
+        "nota": null
+      }
+    ]
+  }
+}

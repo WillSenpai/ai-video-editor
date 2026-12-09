@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio video</title>
+<meta name="claude:search" content="Pagina di produzione video da telefono: si scrive l'idea di un video, si legge e approva lo script e si rivedono i fotogrammi chiave con la voce prima dell'esportazione. Ogni video è una scheda con tre fasi e un registro di note. Somiglia a un foglio di produzione o a un ciak digitale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: strumento di lavoro, asciutto, da usare col pollice.
+   IDEA: il ciak / foglio di produzione: ogni video ha la sua lavagnetta con fase e versione.
+   PICTURE: la striscia a ciak in testa e la fila delle tre fasi come tacche del ciak.
+   COLOUR and TYPE: inchiostro quasi nero, bianco, un solo arancio segnale (accento dei video); Space Grotesk + Inter.
+   LAYOUT: una colonna da telefono, massimo 760px; elenco video, poi scheda con fasi a schede. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#121212);--card:light-dark(#fff,#1c1c1c);--ink:light-dark(#141414,#efefef);--mute:light-dark(#5d5d5d,#a4a4a4);--line:light-dark(#dcdcd8,#333);--acc:#e2581f;--ok:light-dark(#1d7a46,#5bd18e);--warn:light-dark(#a33a0d,#ff9b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:24px}h3{font-size:18px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 64px}
+.ciak{height:22px;background:repeating-linear-gradient(-45deg,var(--ink) 0 22px,var(--bg) 22px 44px);border-bottom:3px solid var(--ink)}
+header{padding:22px 0 10px;display:flex;gap:12px;align-items:end;justify-content:space-between;flex-wrap:wrap}
+.sub{color:var(--mute);font-size:14px;margin:4px 0 0}
+button,.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+button.pri{background:var(--ink);color:var(--bg)}button.acc{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.list{display:grid;gap:10px;margin-top:14px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-align:left;width:100%;border-left:6px solid var(--ink)}
+.item b{font:700 18px "Space Grotesk",sans-serif}.item small{color:var(--mute);grid-column:1}
+.fase{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--ink);color:var(--bg);white-space:nowrap;grid-row:1/3;grid-column:2}
+.fase.tuo{background:var(--acc);color:#fff}
+.tacche{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 0;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.tacche button{border:0;border-radius:0;border-right:2px solid var(--ink);background:var(--card);padding:10px 6px;font-size:15px}
+.tacche button:last-child{border-right:0}.tacche button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tacche button .pt{display:block;font-size:12px;font-weight:400;opacity:.8}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}label span{font-weight:400;color:var(--mute)}
+input,textarea,select{width:100%;font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.copione{white-space:pre-wrap;font-size:18px;line-height:1.7;margin:0}
+.fonti a{color:var(--acc);overflow-wrap:anywhere}
+.frames{display:grid;gap:14px;margin-top:14px}
+.frame{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.frame img{display:block;width:100%;max-height:70vh;object-fit:contain;background:#000}
+.frame .meta{padding:12px 14px}.frame .t{font-weight:700;color:var(--acc);white-space:nowrap}
+.frame textarea{min-height:64px;margin-top:8px}
+.nota{border-left:4px solid var(--line);padding:6px 0 6px 12px;margin:10px 0}
+.nota.nuova{border-color:var(--acc)}.nota.fatta{border-color:var(--ok)}.nota small{color:var(--mute)}
+.nota .risp{margin-top:4px;color:var(--ok)}
+.stato{font-weight:600}.stato.ok{color:var(--ok)}.stato.mod{color:var(--warn)}
+.vuoto{color:var(--mute);padding:18px 0}
+.avviso{background:var(--acc);color:#fff;padding:10px 14px;border-radius:10px;margin-top:12px;display:none}
+audio{width:100%;margin-top:8px}
+.indietro{border:0;background:none;padding:10px 0;color:var(--mute);min-height:44px}
+@media (prefers-reduced-motion:no-preference){.item{transition:transform .15s}.item:active{transform:scale(.98)}}
+</style>
+</head>
+<body>
+<div class="ciak" aria-hidden="true"></div>
+<main class="wrap">
+  <div id="avviso" class="avviso" role="status"></div>
+  <section id="vElenco">
+    <header>
+      <div><h1>Studio video</h1><p class="sub">Idea, script, revisione. Tu decidi, io produco.</p></div>
+      <button class="acc" id="bNuova">Nuova idea</button>
+    </header>
+    <div id="elenco" class="list"><p class="vuoto">Carico i video…</p></div>
+  </section>
+  <section id="vProgetto" hidden>
+    <button class="indietro" id="bIndietro">← Tutti i video</button>
+    <h1 id="pTitolo"></h1>
+    <p class="sub" id="pSub"></p>
+    <div class="tacche" role="tablist">
+      <button role="tab" data-tab="idea" aria-selected="true">Idea<span class="pt" id="ptIdea"></span></button>
+      <button role="tab" data-tab="script">Script<span class="pt" id="ptScript"></span></button>
+      <button role="tab" data-tab="revisione">Revisione<span class="pt" id="ptRev"></span></button>
+    </div>
+
+    <div id="tabIdea" class="box">
+      <form id="fIdea">
+        <label for="iTitolo">Titolo di lavoro</label><input id="iTitolo" required maxlength="80" placeholder="iPhone a rate: chi ci guadagna">
+        <label for="iTesto">L'idea <span>(cosa deve capire o sentire chi guarda)</span></label><textarea id="iTesto" required rows="5"></textarea>
+        <label for="iPubblico">Pubblico</label><input id="iPubblico" placeholder="ragazzi 18-30 che comprano a rate">
+        <label for="iDurata">Durata</label>
+        <select id="iDurata"><option>30 s</option><option>45 s</option><option selected>60 s</option><option>90 s</option><option>2 min</option><option>più lungo</option></select>
+        <label for="iTono">Tono</label><input id="iTono" placeholder="ironico, documentario, urgente…">
+        <label for="iFonti">Fonti e link <span>(uno per riga)</span></label><textarea id="iFonti" rows="3"></textarea>
+        <label for="iStile">Riferimenti di stile <span>(video, reel, creator)</span></label><textarea id="iStile" rows="2"></textarea>
+        <label for="iNote">Altro <span>(cose da evitare, scadenze)</span></label><textarea id="iNote" rows="2"></textarea>
+        <div class="row"><button class="pri" type="submit" id="bIdea">Invia l'idea</button></div>
+      </form>
+    </div>
+
+    <div id="tabScript" class="box" hidden>
+      <div id="sVuoto" class="vuoto">Lo script arriva qui quando l'ho scritto.</div>
+      <div id="sPieno" hidden>
+        <p class="sub" id="sMeta"></p>
+        <p class="stato" id="sStato"></p>
+        <h3 style="margin-top:14px">Testo esatto per Voice Studio</h3>
+        <p class="sub">È ciò che invio, carattere per carattere: accenti normali dell'italiano e MAIUSCOLO per l'enfasi. Una riga vuota separa le generazioni.</p>
+        <p class="copione" id="sTesto"></p>
+        <div id="sEditBox" hidden>
+          <label for="sEdit">Modifica il testo <span>(lo invio a Voice Studio così com'è)</span></label>
+          <textarea id="sEdit" class="copione" style="min-height:60vh"></textarea>
+          <p class="sub" id="sEditInfo"></p>
+          <div class="row"><button class="acc" id="bSSalva">Salva il testo</button><button id="bSAnnulla">Annulla</button></div>
+        </div>
+        <div class="row" id="sEditRow"><button id="bSModifica">Modifica il testo</button></div>
+        <div id="sFontiBox" hidden><h3 style="margin-top:18px">Fonti</h3><ul class="fonti" id="sFonti"></ul></div>
+        <label for="sNota">Correzioni <span>(scrivi la frase e cosa cambiare)</span></label><textarea id="sNota"></textarea>
+        <div class="row"><button class="acc" id="bSOk">Approva lo script</button><button id="bSMod">Chiedi modifiche</button></div>
+      </div>
+    </div>
+
+    <div id="tabRev" class="box" hidden>
+      <div id="rVuoto" class="vuoto">I fotogrammi chiave e la voce arrivano qui quando il video è montato.</div>
+      <div id="rPieno" hidden>
+        <p class="sub" id="rMeta"></p>
+        <p class="stato" id="rStato"></p>
+        <div id="rVideoBox" hidden><h3 style="margin-top:12px">Video intero</h3><video id="rVideo" controls playsinline preload="metadata" style="width:100%;max-height:80vh;border-radius:12px;background:#000"></video></div>
+        <div id="rVoceBox" hidden><h3 style="margin-top:12px">Audio</h3><audio id="rVoce" controls preload="none"></audio></div>
+        <div id="rFrames" class="frames"></div>
+        <label for="rNota">Nota generale</label><textarea id="rNota"></textarea>
+        <div class="row"><button class="acc" id="bROk">Approva: esporta</button><button id="bRMod">Servono modifiche</button></div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h3>Note</h3>
+      <div id="note"><p class="vuoto">Nessuna nota.</p></div>
+    </div>
+  </section>
+</main>
+<script>
+{
+const $ = id => document.getElementById(id);
+const FASI = {idea:'Idea inviata',script:'Script da leggere',voce:'Voce in lavorazione',montaggio:'Montaggio',revisione:'Da rivedere',export:'Export',pubblicato:'Pubblicato'};
+const TUO = {script:1,revisione:1};
+let db = null, progetti = [], corrente = null, unNote = null, tab = 'idea', modificando = false;
+
+function avviso(t){const a=$('avviso');a.textContent=t;a.style.display=t?'block':'none'}
+function el(tag, props={}, kids=[]){const e=document.createElement(tag);for(const k in props){if(k==='text')e.textContent=props[k];else if(k==='cls')e.className=props[k];else e.setAttribute(k,props[k])}for(const c of kids)e.append(c);return e}
+function data(ms){if(!ms)return'';const d=new Date(ms);return d.toLocaleDateString('it-IT',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}
+function slug(t){const b=t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'video';const d=new Date();return b+'-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')}
+function media(p){return typeof p==='string'&&/^v\/[A-Za-z0-9._\/-]+$/.test(p)?p:null}
+
+function disegnaElenco(){
+  const box=$('elenco');box.replaceChildren();
+  if(!progetti.length){box.append(el('p',{cls:'vuoto',text:'Ancora nessun video. Tocca «Nuova idea».'}));return}
+  for(const s of progetti){const p=s.data();
+    const f=el('span',{cls:'fase'+(TUO[p.fase]?' tuo':''),text:FASI[p.fase]||p.fase||''});
+    const b=el('button',{cls:'item'},[el('b',{text:p.titolo||s.id}),f,el('small',{text:'Aggiornato '+data(p.aggiornato||p.creato)})]);
+    b.onclick=()=>{location.hash=s.id};box.append(b)}
+}
+function riempiIdea(p){const i=p.idea||{};$('iTitolo').value=p.titolo||'';$('iTesto').value=i.testo||'';$('iPubblico').value=i.pubblico||'';$('iDurata').value=i.durata||'60 s';$('iTono').value=i.tono||'';$('iFonti').value=i.fonti||'';$('iStile').value=i.stile||'';$('iNote').value=i.note||'';$('bIdea').textContent=p.idea?'Aggiorna l\'idea':'Invia l\'idea'}
+function statoTxt(s){return s==='approvato'?['Approvato','ok']:s==='modifiche'?['Modifiche chieste: ci lavoro','mod']:['Da leggere','']}
+
+function disegnaProgetto(){
+  const s=progetti.find(x=>x.id===corrente);
+  const nuovo=!s;const p=s?s.data():{};
+  $('pTitolo').textContent=nuovo?'Nuova idea':(p.titolo||corrente);
+  $('pSub').textContent=nuovo?'Compila e invia: ricevo l\'idea e preparo lo script.':(FASI[p.fase]||'')+' · creato '+data(p.creato);
+  if(document.activeElement?.closest?.('#fIdea')==null)riempiIdea(p);
+  const sc=p.script, rv=p.revisione;
+  $('ptIdea').textContent=p.idea?'inviata':'da scrivere';
+  $('ptScript').textContent=sc?('v'+(sc.versione||1)+' · '+statoTxt(sc.stato)[0].toLowerCase()):'—';
+  $('ptRev').textContent=rv?('v'+(rv.versione||1)+' · '+statoTxt(rv.stato)[0].toLowerCase()):'—';
+  // script
+  $('sVuoto').hidden=!!sc;$('sPieno').hidden=!sc;
+  if(sc){$('sMeta').textContent='Versione '+(sc.versione||1)+(sc.durata_stimata?' · circa '+sc.durata_stimata:'')+(sc.parole?' · '+sc.parole+' parole':'');
+    const [t,c]=statoTxt(sc.stato);$('sStato').textContent=t;$('sStato').className='stato '+c;$('sTesto').textContent=sc.testo||'';$('sTesto').hidden=modificando;$('sEditBox').hidden=!modificando;$('sEditRow').hidden=modificando;
+    const fo=Array.isArray(sc.fonti)?sc.fonti:[];$('sFontiBox').hidden=!fo.length;$('sFonti').replaceChildren(...fo.map(f=>{const li=el('li');const u=String(f.url||'');if(/^https:\/\//.test(u))li.append(el('a',{href:u,text:f.titolo||u,target:'_blank',rel:'noopener'}));else li.textContent=f.titolo||u;return li}));
+    $('bSOk').disabled=sc.stato==='approvato'}
+  // revisione
+  $('rVuoto').hidden=!!rv;$('rPieno').hidden=!rv;
+  if(rv){$('rMeta').textContent='Versione '+(rv.versione||1)+(rv.durata?' · '+rv.durata:'');
+    const [t,c]=statoTxt(rv.stato);$('rStato').textContent=rv.stato==='approvato'?'Approvato: procedo con l\'export':t;$('rStato').className='stato '+c;
+    const vd=media(rv.video);$('rVideoBox').hidden=!vd;if(vd&&$('rVideo').getAttribute('src')!==vd)$('rVideo').setAttribute('src',vd);
+    const v=media(rv.voce);$('rVoceBox').hidden=!v;if(v&&$('rVoce').getAttribute('src')!==v)$('rVoce').setAttribute('src',v);
+    const box=$('rFrames');const att=document.activeElement?.closest?.('.frame');
+    if(!att){box.replaceChildren();
+      for(const f of (Array.isArray(rv.fotogrammi)?rv.fotogrammi:[])){
+        const im=media(f.img);const ta=el('textarea',{placeholder:'Nota su questo fotogramma (facoltativa)','aria-label':'Nota fotogramma '+(f.t||'')});
+        const bt=el('button',{text:'Invia nota'});bt.onclick=()=>inviaNota('revisione',(f.id||'')+' @ '+(f.t||''),ta,bt);
+        const meta=el('div',{cls:'meta'},[el('div',{},[el('span',{cls:'t',text:(f.t||'')+'  '}),el('b',{text:f.scena||''})]),el('div',{text:f.didascalia||''}),ta,el('div',{cls:'row'},[bt])]);
+        box.append(el('article',{cls:'frame'},[...(im?[el('img',{src:im,alt:f.scena||'fotogramma',loading:'lazy'})]:[]),meta]))}}
+    $('bROk').disabled=rv.stato==='approvato'}
+}
+function mostra(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(!h){$('vElenco').hidden=false;$('vProgetto').hidden=true;corrente=null;if(unNote){unNote();unNote=null}disegnaElenco();return}
+  $('vElenco').hidden=true;$('vProgetto').hidden=false;
+  if(corrente!==h){corrente=h;modificando=false;avviso('');const s=progetti.find(x=>x.id===h);const p=s?s.data():{};
+    scegliTab(p.fase==='revisione'||p.fase==='export'?'revisione':p.script?'script':'idea');ascoltaNote()}
+  disegnaProgetto();window.scrollTo(0,0)
+}
+function scegliTab(t){tab=t;for(const b of document.querySelectorAll('[data-tab]'))b.setAttribute('aria-selected',b.dataset.tab===t);$('tabIdea').hidden=t!=='idea';$('tabScript').hidden=t!=='script';$('tabRev').hidden=t!=='revisione'}
+function ascoltaNote(){
+  if(unNote){unNote();unNote=null}const box=$('note');box.replaceChildren(el('p',{cls:'vuoto',text:'Nessuna nota.'}));
+  if(!db||corrente==='nuovo')return;
+  unNote=db.collection('note').where('progetto','==',corrente).orderBy('creato','desc').limit(100).onSnapshot(q=>{
+    box.replaceChildren();if(q.empty){box.append(el('p',{cls:'vuoto',text:'Nessuna nota.'}));return}
+    for(const d of q.docs){const n=d.data();const kids=[el('small',{text:(n.fase||'')+(n.rif?' · '+n.rif:'')+' · '+data(n.creato)+(n.stato==='fatta'?' · fatta':' · da fare')}),el('div',{text:n.testo||''})];
+      if(n.risposta)kids.push(el('div',{cls:'risp',text:'→ '+n.risposta}));box.append(el('div',{cls:'nota '+(n.stato==='fatta'?'fatta':'nuova')},kids))}
+  },e=>box.replaceChildren(el('p',{cls:'vuoto',text:'Note non raggiungibili ('+e.code+').'})))
+}
+async function aggiungiNota(fase,rif,testo){await db.collection('note').add({progetto:corrente,fase,rif:rif||'',testo,creato:Date.now(),stato:'nuova',risposta:''})}
+async function inviaNota(fase,rif,ta,bt){const t=ta.value.trim();if(!t||!db)return;bt.disabled=true;try{await aggiungiNota(fase,rif,t);ta.value='';avviso('Nota inviata.')}catch(e){avviso('Nota non salvata: '+(e.code||e))}bt.disabled=false}
+async function segna(campo,stato,ta,fase){
+  if(!db||!corrente)return;const testo=ta.value.trim();
+  if(stato==='modifiche'&&!testo){avviso('Scrivi cosa cambiare.');ta.focus();return}
+  const cur=(progetti.find(x=>x.id===corrente)||{data:()=>({})}).data()[campo]||{};const up={aggiornato:Date.now()};up[campo]={...cur,stato,nota_william:testo,deciso:Date.now()};if(fase)up.fase=fase;
+  try{await db.doc('progetti/'+corrente).update(up);if(testo)await aggiungiNota(campo,stato==='approvato'?'approvazione':'modifiche',testo);ta.value='';avviso(stato==='approvato'?'Approvato. Me ne occupo io.':'Richiesta inviata.')}catch(e){avviso('Non salvato: '+(e.code||e))}
+}
+$('fIdea').onsubmit=async ev=>{ev.preventDefault();if(!db){avviso('Il salvataggio non è disponibile in questa vista.');return}
+  const titolo=$('iTitolo').value.trim();const idea={testo:$('iTesto').value.trim(),pubblico:$('iPubblico').value.trim(),durata:$('iDurata').value,tono:$('iTono').value.trim(),fonti:$('iFonti').value.trim(),stile:$('iStile').value.trim(),note:$('iNote').value.trim()};
+  $('bIdea').disabled=true;
+  try{if(corrente==='nuovo'||!progetti.find(x=>x.id===corrente)){let id=slug(titolo);if(progetti.some(x=>x.id===id))id+='-'+Date.now().toString(36).slice(-4);
+      await db.doc('progetti/'+id).set({titolo,idea,fase:'idea',creato:Date.now(),aggiornato:Date.now()});avviso('Idea inviata. Preparo lo script.');location.hash=id}
+    else{await db.doc('progetti/'+corrente).update({titolo,idea,aggiornato:Date.now()});avviso('Idea aggiornata.')}}
+  catch(e){avviso('Non salvato: '+(e.code||e))}$('bIdea').disabled=false};
+$('bNuova').onclick=()=>{location.hash='nuovo'};
+$('bIndietro').onclick=()=>{location.hash=''};
+for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>scegliTab(b.dataset.tab);
+function infoTesto(){const t=$('sEdit').value;const w=(t.match(/[\p{L}\p{N}']+/gu)||[]).length;const pr=[];if(/\d/.test(t))pr.push('ci sono cifre: scrivi i numeri in lettere');if(/[\[\]]/.test(t))pr.push('togli le parole tra parentesi quadre');
+  $('sEditInfo').textContent=w+' parole · circa '+Math.round(w/194*60)+' s'+(pr.length?' · '+pr.join(', '):'');return pr}
+$('sEdit').oninput=infoTesto;
+$('bSModifica').onclick=()=>{const sc=((progetti.find(x=>x.id===corrente)||{data:()=>({})}).data().script)||{};modificando=true;$('sEdit').value=sc.testo||'';infoTesto();disegnaProgetto();$('sEdit').focus()};
+$('bSAnnulla').onclick=()=>{modificando=false;disegnaProgetto()};
+$('bSSalva').onclick=async()=>{if(!db||!corrente)return;const t=$('sEdit').value.replace(/\r/g,'').trim();if(!t){avviso('Il testo è vuoto.');return}
+  if(infoTesto().length){avviso('Da sistemare prima di salvare: '+infoTesto().join(', ')+'.');return}
+  const sc=((progetti.find(x=>x.id===corrente)||{data:()=>({})}).data().script)||{};if(t===(sc.testo||'').trim()){modificando=false;disegnaProgetto();return}
+  const w=(t.match(/[\p{L}\p{N}']+/gu)||[]).length;const v=(sc.versione||1)+1;$('bSSalva').disabled=true;
+  try{await db.doc('progetti/'+corrente).update({aggiornato:Date.now(),script:{...sc,testo:t,versione:v,parole:w,durata_stimata:Math.round(w/194*60)+' s',modificato_da:'William',modificato:Date.now()}});
+    await aggiungiNota('script','testo modificato','Ho modificato io il testo (versione '+v+').');modificando=false;avviso('Testo salvato (versione '+v+').');disegnaProgetto()}
+  catch(e){avviso('Non salvato: '+(e.code||e))}$('bSSalva').disabled=false};
+$('bSOk').onclick=()=>segna('script','approvato',$('sNota'),'voce');
+$('bSMod').onclick=()=>segna('script','modifiche',$('sNota'));
+$('bROk').onclick=()=>segna('revisione','approvato',$('rNota'),'export');
+$('bRMod').onclick=()=>segna('revisione','modifiche',$('rNota'));
+window.addEventListener('hashchange',mostra);
+mostra();
+const timer=setTimeout(()=>{if(!progetti.length)$('elenco').replaceChildren(el('p',{cls:'vuoto',text:'I dati non sono ancora raggiungibili. Riprova tra poco.'}))},10000);
+claude.use('db').then(d=>{db=d;if(!db){clearTimeout(timer);$('elenco').replaceChildren(el('p',{cls:'vuoto',text:'Accedi a claude.ai per vedere e salvare i video.'}));return}
+  db.collection('progetti').orderBy('aggiornato','desc').limit(200).onSnapshot(q=>{if(!q.metadata.fromCache)clearTimeout(timer);progetti=q.docs;if(corrente)disegnaProgetto();else disegnaElenco()},
+    e=>{clearTimeout(timer);$('elenco').replaceChildren(el('p',{cls:'vuoto',text:'Dati non raggiungibili ('+e.code+').'}))});
+  if(corrente)ascoltaNote()});
+}
+</script>
+</body>
+</html>

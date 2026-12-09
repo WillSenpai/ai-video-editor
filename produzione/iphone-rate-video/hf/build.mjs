@@ -353,13 +353,17 @@ const audioHTML = [], CREDITI_MUSICA = [];
   audioHTML.push(`      <audio id="voce" class="clip" src="assets/audio/voce.wav" data-start="0" data-duration="${INS.a}" data-track-index="70" data-volume="${VOCE_VOL}" data-timeline-label="voce di William (fino all'inserto della bilancia)"></audio>`,
     `      <audio id="voce-apple" class="clip" src="assets/audio/voce-apple.wav" data-start="${f3(INS.a + ALS.inizio)}" data-duration="${f3(ALS.durataVoce)}" data-track-index="70" data-volume="${VOCE_VOL}" data-timeline-label="voce di William: Apple lo sa benissimo (voce/aggiunta-montata.wav, +4,5 dB)"></audio>`,
     `      <audio id="voce-2" class="clip" src="assets/audio/voce.wav" data-start="${ripresa}" data-media-start="${INS.a}" data-duration="${f3(FINE_VOCE + 0.3 - ripresa)}" data-track-index="70" data-volume="${VOCE_VOL}" data-timeline-label="voce di William (dopo la bilancia)"></audio>`);
-  // Kevin MacLeod (incompetech.com), CC BY 4.0: crediti in dati/descrizione-fonti.md. [nome, file, inizio nel brano, inizio, fine, LUFS, fade-in, fade-out, titolo]
+  // Musica scelta da William il 07/12/2026 (YouTube «no copyright», scaricata con sistema-audio/scarica_musica.py): crediti in dati/descrizione-fonti.md.
+  // [nome, file, inizio nel brano, inizio, fine, LUFS, fade-in, fade-out, titolo, credito]
   const TRATTI = [
-    ['curiosa', 'Voxel-Revolution.mp3', 0, 0, T(20) + 0.4, -30, 0.05, 0.5, 'Voxel Revolution'],
-    ['indagine', 'Investigations.mp3', 0, T(20), T(31) + 0.4, -30, 0.4, 0.5, 'Investigations'],
-    ['tesa', 'Dark-Fog.mp3', 0, T(31), DUR, -30, 0.6, 1.2, 'Dark Fog'],
+    ['curiosa', 'Halloween-Cinematic-Infraction.mp3', 0, 0, T(20) + 0.4, -30, 0.05, 0.5, 'Halloween Cinematic (Infraction)',
+      'Music from #InAudio: https://inaudio.org/ · "Halloween 2024" by Infraction: https://inaudio.org/track/halloween-2024/'],
+    ['indagine', 'Creepy-Bensound.mp3', 0, T(20), T(31) + 0.4, -30, 0.4, 0.5, 'Creepy (Bensound)',
+      'Music provided by FMS-Future Music Studio · Youtube: https://youtu.be/MkCVe1mAIts · Song: Bensound - CREEPY (Bensound.com)'],
+    ['tesa', 'Dark-Fog.mp3', 0, T(31), DUR, -30, 0.6, 1.2, 'Dark Fog',
+      '"Dark Fog" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/'],
   ];
-  TRATTI.forEach(([nome, file, da, a, b, lufs, fi, fo, titolo], k) => {
+  TRATTI.forEach(([nome, file, da, a, b, lufs, fi, fo, titolo, credito], k) => {
     const out = path.join(AUD, `musica-${nome}.wav`), d = f3(b - a);
     const src = path.join(MUS, file), stamp = out + '.src';
     const chiave = JSON.stringify([da, d, lufs, fi, fo, fs.statSync(src).mtimeMs]);
@@ -372,7 +376,7 @@ const audioHTML = [], CREDITI_MUSICA = [];
       audioHTML.push(`      <audio id="musica-${nome}" class="clip" src="assets/audio/musica-${nome}.wav" data-start="${f3(a)}" data-duration="${d1}" data-track-index="${71 + k}" data-volume="1" data-fade-out="0.5" data-timeline-label="musica ${nome}: ${titolo} (fino alla bilancia, sotto le prove)"></audio>`,
         `      <audio id="musica-${nome}-2" class="clip" src="assets/audio/musica-${nome}.wav" data-start="${f3(INS.a + INS.d)}" data-media-start="${d1}" data-duration="${f3(b - INS.a - INS.d)}" data-track-index="${71 + k}" data-volume="1" data-fade-in="0.6" data-timeline-label="musica ${nome}: ${titolo} (dopo la bilancia)"></audio>`);
     } else audioHTML.push(`      <audio id="musica-${nome}" class="clip" src="assets/audio/musica-${nome}.wav" data-start="${f3(a)}" data-duration="${d}" data-track-index="${71 + k}" data-volume="1" data-timeline-label="musica ${nome}: ${titolo}"></audio>`);
-    CREDITI_MUSICA.push(`"${titolo}" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`);
+    CREDITI_MUSICA.push(credito);
   });
   const LIV = {accento: -9, normale: -14, tenue: -20};
   const SFXL = JSON.parse(fs.readFileSync(path.join(DIR, 'dati/sfx.json'), 'utf8'));

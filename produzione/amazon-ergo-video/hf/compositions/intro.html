@@ -1,444 +1,123 @@
 <template>
   <style>
     #intro { position: absolute; inset: 0; overflow: hidden; background: #080808; }
-    #intro .in-strato { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
-    #intro .in-strato img { position: absolute; left: 0; top: 0; display: block; }
-    #in-scossa, #in-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1935px; transform-origin: 0 0; }
-    #in-respiro { position: absolute; inset: 0; transform-origin: 520px 1935px; }
-    #in-alone { position: absolute; left: 0; top: 0; width:1080px;height:1935px; filter: blur(10px) brightness(1.6); mix-blend-mode: screen; }
+    #in-scossa, #in-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 2280px; transform-origin: 0 0; }
+    #in-fondo { position: absolute; left:0;top:360px;width:1080px;height:1920px; transform-origin: 540px 960px; }
+    #in-fondo-img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+    #in-pers { position: absolute; left:0;top:360px;width:1080px;height:1920px; overflow: hidden; }
+    #in-respiro { position: absolute; inset: 0; transform-origin: 540px 1920px; }
+    #in-p3d { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
     #in-buio { position: absolute; left: -200px; top: 0; width: 1480px; height: 2600px; background: linear-gradient(to bottom, rgba(8,8,8,0) 0px, rgba(8,8,8,0.97) 260px, #080808 420px); }
-    .in-led { position: absolute; width: 4px; height: 4px; border-radius: 1px; opacity: 0; }
-    #in-linee { position: absolute; left: 0; top: 0; width:1080px;height:1935px; opacity: 0; filter: drop-shadow(0 0 5px rgba(255,153,0,0.9)); }
-    #in-nebbia1, #in-nebbia2 { position: absolute; left: -260px; width: 1600px; height: 900px; opacity: 0; mix-blend-mode: screen; }
-    #in-nebbia1 { top: 700px; } #in-nebbia2 { top: 1100px; transform: scaleX(-1); }
-    #in-mano { position: absolute; left: 0; top: 0; width:1080px;height:1935px; transform-origin: 230px 1700px; }
-    #in-avb { position: absolute; left: 0; top: 0; width:1080px;height:1935px; transform-origin: 351.6px 1499.1px; }
-    #in-palmo { position: absolute; left: 212px; top: 1672px; width: 200px; height: 200px; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(circle, rgba(255,190,110,0.85) 0%, rgba(255,153,0,0.45) 30%, rgba(255,153,0,0) 70%); }
-    #in-fondo { transform-origin: 540px 967px; }
-    #in-luce { position: absolute; left: 21px; top: 832px; width: 1040px; height: 1000px; mix-blend-mode: screen;
-      background: radial-gradient(ellipse at 50% 52%, rgba(255,153,0,0.42) 0%, rgba(255,120,0,0.16) 34%, rgba(255,120,0,0) 64%); }
-    #in-alone-cubo { position: absolute; left: 211px; top: 882px; width: 660px; height: 660px; mix-blend-mode: screen;
-      background: radial-gradient(circle, rgba(255,153,0,0.35) 0%, rgba(255,153,0,0.08) 45%, rgba(255,153,0,0) 70%); }
-    #in-cubo { position: absolute; left: 201px; top: 872px; width: 680px; height: 680px; }
-    #in-onda, #in-onda2 { position: absolute; left: 341px; top: 1012px; width: 400px; height: 400px; border-radius: 50%;
+    #in-luce { position: absolute; left: -80px; top: 1136px; width: 1040px; height: 1000px; mix-blend-mode: screen;
+      background: radial-gradient(ellipse at 50% 52%, rgba(255,153,0,0.36) 0%, rgba(255,120,0,0.13) 34%, rgba(255,120,0,0) 64%); }
+    #in-alone-cubo { position: absolute; left: 110px; top: 1186px; width: 660px; height: 660px; mix-blend-mode: screen;
+      background: radial-gradient(circle, rgba(255,153,0,0.3) 0%, rgba(255,153,0,0.07) 45%, rgba(255,153,0,0) 70%); }
+    #in-cubo { position: absolute; left: 140px; top: 1204px; width: 600px; height: 600px; }
+    #in-onda, #in-onda2 { position: absolute; left: 240px; top: 1316px; width: 400px; height: 400px; border-radius: 50%;
       border: 10px solid rgba(255,153,0,0.9); box-shadow: 0 0 40px rgba(255,153,0,0.8), inset 0 0 40px rgba(255,153,0,0.5); }
     #in-onda2 { border-width: 4px; border-color: rgba(242,242,242,0.85); }
     #in-impulso { position: absolute; left: 0; top: 0; width: 900px; height: 1920px; mix-blend-mode: screen;
       background: linear-gradient(90deg, rgba(255,153,0,0) 0%, rgba(255,153,0,0.16) 40%, rgba(255,190,90,0.38) 50%, rgba(255,153,0,0.16) 60%, rgba(255,153,0,0) 100%); }
-    #in-lampo { position: absolute; inset: 0; mix-blend-mode: screen; background: radial-gradient(circle at 50% 45%, rgba(255,214,150,0.9), rgba(255,153,0,0.35) 45%, rgba(255,153,0,0) 75%); }
+    #in-lampo { position: absolute; inset: 0; mix-blend-mode: screen; background: radial-gradient(circle at 41% 62%, rgba(255,214,150,0.9), rgba(255,153,0,0.35) 45%, rgba(255,153,0,0) 75%); }
+    #in-carta { position: absolute; inset: 0; overflow: hidden; mix-blend-mode: soft-light; opacity: 0.55; }
+    #in-carta-img { position: absolute; left: 0; top: 0; width: 1200px; height: 2040px; display: block; }
     #in-stacco { position: absolute; inset: 0; background: #f4f1ec; }
-    #in-fondale { position: absolute; left: 0; top: 1620px; width: 1080px; height: 420px; background: linear-gradient(to bottom, rgba(8,8,8,0), #080808 70%); }
+    #in-luce, #in-alone-cubo, #in-onda, #in-onda2, #in-lampo, #in-stacco, #in-impulso { opacity: 0; }   /* stato iniziale nel CSS: il tl.set a 0 non si vede al fotogramma 0 */
   </style>
   <div id="intro" data-composition-id="intro" data-width="1080" data-height="1920">
     <div id="in-scossa"><div id="in-cam">
-      <div id="in-fondo" class="in-strato" style="width:1080px;height:1935px">
-        <img id="in-fondo-img" src="assets/intro/sfondo.png" alt="" style="width:1080px;height:1935px;opacity:0">
-        <i id="in-led0" class="in-led" style="left:975.642px;top:599.375px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led1" class="in-led" style="left:88.748px;top:1284.268px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led2" class="in-led" style="left:67.395px;top:559.486px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led3" class="in-led" style="left:1012.956px;top:806.569px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led4" class="in-led" style="left:875.068px;top:862.166px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led5" class="in-led" style="left:123.172px;top:542.15px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led6" class="in-led" style="left:942.604px;top:600.465px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led7" class="in-led" style="left:940.249px;top:1264.696px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led8" class="in-led" style="left:43.645px;top:954.084px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led9" class="in-led" style="left:28.761px;top:1153.289px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led10" class="in-led" style="left:159.955px;top:1050.058px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led11" class="in-led" style="left:108.161px;top:1062.364px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led12" class="in-led" style="left:902.002px;top:678.381px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led13" class="in-led" style="left:111.388px;top:519.725px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led14" class="in-led" style="left:73.025px;top:587.435px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led15" class="in-led" style="left:75.915px;top:1244.114px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led16" class="in-led" style="left:159.343px;top:889.646px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led17" class="in-led" style="left:885.676px;top:553.828px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led18" class="in-led" style="left:974.674px;top:1013.798px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led19" class="in-led" style="left:74.28px;top:562.753px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led20" class="in-led" style="left:118.062px;top:903.236px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led21" class="in-led" style="left:139.666px;top:591.132px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led22" class="in-led" style="left:124.44px;top:824.868px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led23" class="in-led" style="left:85.652px;top:1206.694px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led24" class="in-led" style="left:1004.883px;top:578.853px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led25" class="in-led" style="left:124.312px;top:1258.658px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led26" class="in-led" style="left:849.274px;top:549.238px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led27" class="in-led" style="left:880.278px;top:1183.872px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led28" class="in-led" style="left:46.393px;top:607.975px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led29" class="in-led" style="left:900.408px;top:1092.166px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led30" class="in-led" style="left:68.222px;top:1184.8px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led31" class="in-led" style="left:161.539px;top:768.19px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led32" class="in-led" style="left:996.58px;top:1299.824px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led33" class="in-led" style="left:981.41px;top:700.766px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led34" class="in-led" style="left:163.393px;top:1050.423px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led35" class="in-led" style="left:40.471px;top:599.406px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led36" class="in-led" style="left:81.794px;top:1185.554px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led37" class="in-led" style="left:1011.489px;top:782.334px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led38" class="in-led" style="left:36.127px;top:675.073px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led39" class="in-led" style="left:908.28px;top:1212.434px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led40" class="in-led" style="left:899.209px;top:1065.345px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led41" class="in-led" style="left:935.852px;top:998.161px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led42" class="in-led" style="left:156.028px;top:951.562px;background:#ff9900;box-shadow:0 0 8px #ff9900"></i><i id="in-led43" class="in-led" style="left:29.878px;top:856.958px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led44" class="in-led" style="left:924.307px;top:1288.107px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i><i id="in-led45" class="in-led" style="left:68.79px;top:1180.285px;background:#f2f2f2;box-shadow:0 0 8px #f2f2f2"></i>
-        <svg id="in-linee" viewBox="0 0 1080 1935"><path d="M 20 1180 L 120 1180 L 120 980 L 190 980 L 190 760" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/><path d="M 60 1300 L 60 1100 L 160 1100 L 160 640" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/><path d="M 1060 1250 L 950 1250 L 950 1010 L 880 1010 L 880 700" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/><path d="M 1010 1330 L 1010 1140 L 905 1140 L 905 860 L 860 860" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/><path d="M 230 1290 L 300 1290 L 300 1210" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/><path d="M 840 1300 L 780 1300 L 780 1215" fill="none" stroke="#ff9900" stroke-width="2.4" stroke-dasharray="900"/></svg>
-        <img id="in-nebbia1" src="assets/intro/nebbia.png" alt="">
-        <img id="in-nebbia2" src="assets/intro/nebbia.png" alt="">
+      <div id="in-fondo">
+        <img id="in-fondo-img" src="assets/intro/sfondo-3d.png" alt="" style="opacity:0">
       </div>
-      <div id="in-pers" class="in-strato" style="width:1080px;height:1935px"><div id="in-respiro">
-        <img id="in-alone" src="assets/intro/bordo-busto.png" alt="">
-        <img id="in-retro" src="assets/intro/retro.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1935px">
-        <img id="in-pers-img" src="assets/intro/busto.png" alt="" style="width:1080px;height:1935px">
-        <div id="in-avb"><img id="in-avb-img" src="assets/intro/avambraccio.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1935px"><div id="in-palmo"></div></div>
+      <div id="in-pers"><div id="in-respiro">
+        <video id="in-p3d" class="clip" src="assets/intro/personaggio3d.webm" muted playsinline data-start="0" data-duration="6.3" data-track-index="1" data-timeline-label="personaggio 3D (Blender): posa A, gesto, posa B"></video>
         <div id="in-buio"></div>
       </div></div>
       <div id="in-luce"></div>
-      <div id="in-mano"><img id="in-mano-img" src="assets/intro/mano.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1935px"></div>
       <div id="in-alone-cubo"></div>
       <video id="in-cubo" class="clip" src="assets/intro/cubo.webm" muted playsinline data-start="3.6" data-duration="2.7" data-track-index="2" data-timeline-label="cubo ERGO (Blender)"></video>
       <div id="in-onda"></div><div id="in-onda2"></div>
     </div></div>
-    <div id="in-fondale"></div>
     <div id="in-impulso"></div>
     <div id="in-lampo"></div>
+    <div id="in-carta"><img id="in-carta-img" src="assets/intro/carta.png" alt=""></div>
     <div id="in-stacco"></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.set('#in-palmo', {"opacity":0}, 0);
-    tl.set('#in-alone', {"opacity":0}, 0);
-    tl.set('#in-mano', {"opacity":0}, 0);
-    tl.set('#in-luce', {"opacity":0}, 0);
-    tl.set('#in-alone-cubo', {"opacity":0}, 0);
-    tl.set('#in-onda', {"opacity":0}, 0);
-    tl.set('#in-onda2', {"opacity":0}, 0);
-    tl.set('#in-lampo', {"opacity":0}, 0);
-    tl.set('#in-stacco', {"opacity":0}, 0);
-    tl.set('#in-impulso', {"opacity":0}, 0);
-    tl.set('#in-cam', {"x":32,"y":-56,"scale":0.94}, 0);
-    tl.fromTo('#in-cam', {"x":32,"y":-56,"scale":0.94}, {...{"x":30,"y":-70,"scale":0.945}, duration: 0.8, ease: 'sine.inOut', immediateRender: false}, 0);
-    tl.fromTo('#in-cam', {"x":30,"y":-70,"scale":0.945}, {...{"x":-6,"y":-280,"scale":0.99}, duration: 1.8, ease: 'power2.inOut', immediateRender: false}, 0.8);
-    tl.fromTo('#in-cam', {"x":-6,"y":-280,"scale":0.99}, {...{"x":58,"y":-267,"scale":0.86}, duration: 0.55, ease: 'power2.inOut', immediateRender: false}, 2.6);
-    tl.fromTo('#in-cam', {"x":58,"y":-267,"scale":0.86}, {...{"x":50,"y":-280,"scale":0.88}, duration: 0.75, ease: 'power2.out', immediateRender: false}, 3.15);
-    tl.fromTo('#in-cam', {"x":50,"y":-280,"scale":0.88}, {...{"x":-4,"y":-360,"scale":1}, duration: 1.2, ease: 'power2.inOut', immediateRender: false}, 3.9);
-    tl.fromTo('#in-cam', {"x":-4,"y":-360,"scale":1}, {...{"x":-20,"y":-415,"scale":1.035}, duration: 0.98, ease: 'sine.inOut', immediateRender: false}, 5.1);
-    tl.fromTo('#in-cam', {"x":-20,"y":-415,"scale":1.035}, {...{"x":-758,"y":-2049,"scale":2.4}, duration: 0.22, ease: 'power3.in', immediateRender: false}, 6.08);
-    tl.set('#in-pers', {"x":0,"y":0,"scale":1}, 0);
-    tl.fromTo('#in-pers', {"x":0,"y":0,"scale":1}, {...{"x":-9.022,"y":-25.573,"scale":1.02}, duration: 0.8, ease: 'sine.in', immediateRender: false}, 0);
-    tl.fromTo('#in-pers', {"x":-9.022,"y":-25.573,"scale":1.02}, {...{"x":-203,"y":-575.4,"scale":1.45}, duration: 1.8, ease: 'power2.inOut', immediateRender: false}, 0.8);
+    tl.set('#in-cam', {"x":-54,"y":-452,"scale":1.1}, 0);
+    tl.fromTo('#in-cam', {"x":-54,"y":-452,"scale":1.1}, {...{"x":-75.6,"y":-497.2,"scale":1.14}, duration: 2.5, ease: 'sine.inOut', immediateRender: false}, 0);
+    tl.fromTo('#in-cam', {"x":-75.6,"y":-497.2,"scale":1.14}, {...{"x":0,"y":-360,"scale":1}, duration: 0.7, ease: 'power2.inOut', immediateRender: false}, 2.5);
+    tl.fromTo('#in-cam', {"x":0,"y":-360,"scale":1}, {...{"x":-13.2,"y":-409.8,"scale":1.03}, duration: 0.7, ease: 'power2.out', immediateRender: false}, 3.2);
+    tl.fromTo('#in-cam', {"x":-13.2,"y":-409.8,"scale":1.03}, {...{"x":-35.2,"y":-499.2,"scale":1.08}, duration: 1.2, ease: 'power2.inOut', immediateRender: false}, 3.9);
+    tl.fromTo('#in-cam', {"x":-35.2,"y":-499.2,"scale":1.08}, {...{"x":-52.8,"y":-568.8,"scale":1.12}, duration: 0.98, ease: 'sine.inOut', immediateRender: false}, 5.1);
+    tl.fromTo('#in-cam', {"x":-52.8,"y":-568.8,"scale":1.12}, {...{"x":-516,"y":-2678.4,"scale":2.4}, duration: 0.22, ease: 'power3.in', immediateRender: false}, 6.08);
     tl.fromTo('#in-fondo', {"x":-14,"scale":1.2}, {...{"x":10,"scale":1.2}, duration: 3, ease: 'sine.inOut', immediateRender: false}, 0);
-    tl.fromTo('#in-respiro', {scaleY: 1, rotation: -0.25}, {scaleY: 1.006, rotation: 0.3, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: 3, immediateRender: false}, 0.6);
+    tl.fromTo('#in-respiro', {scaleY: 1}, {scaleY: 1.005, duration: 1.3, ease: 'sine.inOut', yoyo: true, repeat: 1, immediateRender: false}, 0.2);
     tl.fromTo('#in-impulso', {"x":-1500,"opacity":0}, {...{"x":1300,"opacity":1}, duration: 0.75, ease: 'power2.inOut', immediateRender: false}, 0.1);
     tl.set('#in-impulso', {"opacity":0}, 0.86);
-    tl.fromTo('#in-buio', {"y":640}, {...{"y":2150}, duration: 1.7, ease: 'power2.inOut', immediateRender: false}, 0.45);
-    tl.fromTo('#in-pers-img, #in-avb-img, #in-retro', {"filter":"brightness(0.05) saturate(0.6)"}, {...{"filter":"brightness(1) saturate(1)"}, duration: 1.6, ease: 'power2.out', immediateRender: false}, 0.3);
-    tl.fromTo('#in-alone', {"opacity":0}, {...{"opacity":0.85}, duration: 0.5, ease: 'power2.out', immediateRender: false}, 0.5);
-    tl.fromTo('#in-alone', {"opacity":0.85}, {...{"opacity":0.35}, duration: 1.4, ease: 'sine.inOut', immediateRender: false}, 1);
+    tl.fromTo('#in-buio', {"y":-300}, {...{"y":2150}, duration: 1.7, ease: 'power2.inOut', immediateRender: false}, 0.45);
     tl.fromTo('#in-fondo-img', {"opacity":0,"filter":"brightness(0.3) blur(0px)"}, {...{"opacity":1,"filter":"brightness(0.55) blur(0px)"}, duration: 1.3, ease: 'sine.inOut', immediateRender: false}, 0.5);
     tl.fromTo('#in-fondo-img', {"filter":"brightness(0.55) blur(0px)"}, {...{"filter":"brightness(1) blur(0px)"}, duration: 1.2, ease: 'power2.out', immediateRender: false}, 1.8);
     tl.fromTo('#in-fondo-img', {"filter":"brightness(1) blur(0px)"}, {...{"filter":"brightness(0.8) blur(3px)"}, duration: 0.9, ease: 'sine.inOut', immediateRender: false}, 3.3);
-    tl.fromTo('#in-nebbia1', {"opacity":0,"x":-120}, {...{"opacity":0.32,"x":60}, duration: 4.7, ease: 'none', immediateRender: false}, 1.6);
-    tl.fromTo('#in-nebbia2', {"opacity":0,"x":80}, {...{"opacity":0.22,"x":-90}, duration: 4.3, ease: 'none', immediateRender: false}, 2);
-    tl.fromTo('#in-linee path', {"strokeDashoffset":900}, {...{"strokeDashoffset":0}, duration: 1, ease: 'power2.inOut', immediateRender: false}, 2);
-    tl.fromTo('#in-linee', {"opacity":0}, {...{"opacity":1}, duration: 0.2, ease: 'none', immediateRender: false}, 1.95);
-    tl.fromTo('#in-led0', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.478);
-    tl.fromTo('#in-led0', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.847);
-    tl.fromTo('#in-led0', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.978);
-    tl.fromTo('#in-led0', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.522);
-    tl.fromTo('#in-led0', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.641);
-    tl.fromTo('#in-led0', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.462);
-    tl.fromTo('#in-led0', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.614);
-    tl.fromTo('#in-led1', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.418);
-    tl.fromTo('#in-led1', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.814);
-    tl.fromTo('#in-led1', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.096);
-    tl.fromTo('#in-led1', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.306);
-    tl.fromTo('#in-led1', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.604);
-    tl.fromTo('#in-led1', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.525);
-    tl.fromTo('#in-led1', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.798);
-    tl.fromTo('#in-led2', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.892);
-    tl.fromTo('#in-led2', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.992);
-    tl.fromTo('#in-led2', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.117);
-    tl.fromTo('#in-led2', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.374);
-    tl.fromTo('#in-led2', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.571);
-    tl.fromTo('#in-led2', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.461);
-    tl.fromTo('#in-led2', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.735);
-    tl.fromTo('#in-led3', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.587);
-    tl.fromTo('#in-led3', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.757);
-    tl.fromTo('#in-led3', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.98);
-    tl.fromTo('#in-led3', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.535);
-    tl.fromTo('#in-led3', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.801);
-    tl.fromTo('#in-led3', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.621);
-    tl.fromTo('#in-led3', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.783);
-    tl.fromTo('#in-led4', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.292);
-    tl.fromTo('#in-led4', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.525);
-    tl.fromTo('#in-led4', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.768);
-    tl.fromTo('#in-led4', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.236);
-    tl.fromTo('#in-led4', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.44);
-    tl.fromTo('#in-led4', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.836);
-    tl.fromTo('#in-led4', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 2.961);
-    tl.fromTo('#in-led5', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.947);
-    tl.fromTo('#in-led5', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.818);
-    tl.fromTo('#in-led5', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.079);
-    tl.fromTo('#in-led5', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.659);
-    tl.fromTo('#in-led5', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.801);
-    tl.fromTo('#in-led5', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.88);
-    tl.fromTo('#in-led5', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.06);
-    tl.fromTo('#in-led6', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.223);
-    tl.fromTo('#in-led6', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.911);
-    tl.fromTo('#in-led6', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.171);
-    tl.fromTo('#in-led6', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.698);
-    tl.fromTo('#in-led6', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.943);
-    tl.fromTo('#in-led6', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.075);
-    tl.fromTo('#in-led6', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.218);
-    tl.fromTo('#in-led7', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.897);
-    tl.fromTo('#in-led7', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.33);
-    tl.fromTo('#in-led7', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.572);
-    tl.fromTo('#in-led7', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.455);
-    tl.fromTo('#in-led7', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.581);
-    tl.fromTo('#in-led7', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.686);
-    tl.fromTo('#in-led7', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.893);
-    tl.fromTo('#in-led8', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.2);
-    tl.fromTo('#in-led8', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.622);
-    tl.fromTo('#in-led8', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.763);
-    tl.fromTo('#in-led8', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.007);
-    tl.fromTo('#in-led8', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.213);
-    tl.fromTo('#in-led8', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.542);
-    tl.fromTo('#in-led8', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.695);
-    tl.fromTo('#in-led9', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 1.967);
-    tl.fromTo('#in-led9', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.208);
-    tl.fromTo('#in-led9', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.493);
-    tl.fromTo('#in-led9', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.91);
-    tl.fromTo('#in-led9', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.164);
-    tl.fromTo('#in-led9', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.242);
-    tl.fromTo('#in-led9', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.38);
-    tl.fromTo('#in-led10', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.48);
-    tl.fromTo('#in-led10', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.306);
-    tl.fromTo('#in-led10', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.488);
-    tl.fromTo('#in-led10', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.681);
-    tl.fromTo('#in-led10', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.94);
-    tl.fromTo('#in-led10', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.985);
-    tl.fromTo('#in-led10', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.109);
-    tl.fromTo('#in-led11', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.496);
-    tl.fromTo('#in-led11', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.221);
-    tl.fromTo('#in-led11', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.478);
-    tl.fromTo('#in-led11', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.703);
-    tl.fromTo('#in-led11', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.936);
-    tl.fromTo('#in-led11', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.767);
-    tl.fromTo('#in-led11', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.048);
-    tl.fromTo('#in-led12', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.79);
-    tl.fromTo('#in-led12', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.138);
-    tl.fromTo('#in-led12', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.299);
-    tl.fromTo('#in-led12', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.756);
-    tl.fromTo('#in-led12', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.932);
-    tl.fromTo('#in-led12', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.848);
-    tl.fromTo('#in-led12', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.95);
-    tl.fromTo('#in-led13', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.49);
-    tl.fromTo('#in-led13', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.216);
-    tl.fromTo('#in-led13', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.385);
-    tl.fromTo('#in-led13', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.268);
-    tl.fromTo('#in-led13', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.557);
-    tl.fromTo('#in-led13', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.731);
-    tl.fromTo('#in-led13', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.85);
-    tl.fromTo('#in-led14', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.582);
-    tl.fromTo('#in-led14', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.144);
-    tl.fromTo('#in-led14', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.33);
-    tl.fromTo('#in-led14', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.776);
-    tl.fromTo('#in-led14', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.913);
-    tl.fromTo('#in-led14', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.749);
-    tl.fromTo('#in-led14', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.009);
-    tl.fromTo('#in-led15', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.624);
-    tl.fromTo('#in-led15', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.36);
-    tl.fromTo('#in-led15', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.463);
-    tl.fromTo('#in-led15', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.122);
-    tl.fromTo('#in-led15', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.363);
-    tl.fromTo('#in-led15', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.892);
-    tl.fromTo('#in-led15', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.091);
-    tl.fromTo('#in-led16', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.725);
-    tl.fromTo('#in-led16', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.329);
-    tl.fromTo('#in-led16', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.526);
-    tl.fromTo('#in-led16', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.146);
-    tl.fromTo('#in-led16', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.38);
-    tl.fromTo('#in-led16', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.504);
-    tl.fromTo('#in-led16', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.65);
-    tl.fromTo('#in-led17', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.034);
-    tl.fromTo('#in-led17', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.615);
-    tl.fromTo('#in-led17', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.843);
-    tl.fromTo('#in-led17', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.536);
-    tl.fromTo('#in-led17', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 2.725);
-    tl.fromTo('#in-led17', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.603);
-    tl.fromTo('#in-led17', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.854);
-    tl.fromTo('#in-led18', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 1.912);
-    tl.fromTo('#in-led18', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.997);
-    tl.fromTo('#in-led18', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.253);
-    tl.fromTo('#in-led18', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.183);
-    tl.fromTo('#in-led18', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.314);
-    tl.fromTo('#in-led18', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.653);
-    tl.fromTo('#in-led18', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.823);
-    tl.fromTo('#in-led19', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 1.93);
-    tl.fromTo('#in-led19', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.391);
-    tl.fromTo('#in-led19', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 2.594);
-    tl.fromTo('#in-led19', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.2);
-    tl.fromTo('#in-led19', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.46);
-    tl.fromTo('#in-led19', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.243);
-    tl.fromTo('#in-led19', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.427);
-    tl.fromTo('#in-led20', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.763);
-    tl.fromTo('#in-led20', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.623);
-    tl.fromTo('#in-led20', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.74);
-    tl.fromTo('#in-led20', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.021);
-    tl.fromTo('#in-led20', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.219);
-    tl.fromTo('#in-led20', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.519);
-    tl.fromTo('#in-led20', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.641);
-    tl.fromTo('#in-led21', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.695);
-    tl.fromTo('#in-led21', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.059);
-    tl.fromTo('#in-led21', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.181);
-    tl.fromTo('#in-led21', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.384);
-    tl.fromTo('#in-led21', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.484);
-    tl.fromTo('#in-led21', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.247);
-    tl.fromTo('#in-led21', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.418);
-    tl.fromTo('#in-led22', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.926);
-    tl.fromTo('#in-led22', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.704);
-    tl.fromTo('#in-led22', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.859);
-    tl.fromTo('#in-led22', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.316);
-    tl.fromTo('#in-led22', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.504);
-    tl.fromTo('#in-led22', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.065);
-    tl.fromTo('#in-led22', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.181);
-    tl.fromTo('#in-led23', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.746);
-    tl.fromTo('#in-led23', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.51);
-    tl.fromTo('#in-led23', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.797);
-    tl.fromTo('#in-led23', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.935);
-    tl.fromTo('#in-led23', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.161);
-    tl.fromTo('#in-led23', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.143);
-    tl.fromTo('#in-led23', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.3);
-    tl.fromTo('#in-led24', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.44);
-    tl.fromTo('#in-led24', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.211);
-    tl.fromTo('#in-led24', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.443);
-    tl.fromTo('#in-led24', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.719);
-    tl.fromTo('#in-led24', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.934);
-    tl.fromTo('#in-led24', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.702);
-    tl.fromTo('#in-led24', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.999);
-    tl.fromTo('#in-led25', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.428);
-    tl.fromTo('#in-led25', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.87);
-    tl.fromTo('#in-led25', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.974);
-    tl.fromTo('#in-led25', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.562);
-    tl.fromTo('#in-led25', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.665);
-    tl.fromTo('#in-led25', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.972);
-    tl.fromTo('#in-led25', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.13);
-    tl.fromTo('#in-led26', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.662);
-    tl.fromTo('#in-led26', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.07);
-    tl.fromTo('#in-led26', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.247);
-    tl.fromTo('#in-led26', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.814);
-    tl.fromTo('#in-led26', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.113);
-    tl.fromTo('#in-led26', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.869);
-    tl.fromTo('#in-led26', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.046);
-    tl.fromTo('#in-led27', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 1.907);
-    tl.fromTo('#in-led27', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.334);
-    tl.fromTo('#in-led27', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.495);
-    tl.fromTo('#in-led27', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.702);
-    tl.fromTo('#in-led27', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.991);
-    tl.fromTo('#in-led27', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.864);
-    tl.fromTo('#in-led27', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.109);
-    tl.fromTo('#in-led28', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.048);
-    tl.fromTo('#in-led28', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.18);
-    tl.fromTo('#in-led28', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.364);
-    tl.fromTo('#in-led28', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.656);
-    tl.fromTo('#in-led28', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.911);
-    tl.fromTo('#in-led28', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.763);
-    tl.fromTo('#in-led28', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.048);
-    tl.fromTo('#in-led29', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.339);
-    tl.fromTo('#in-led29', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.795);
-    tl.fromTo('#in-led29', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.972);
-    tl.fromTo('#in-led29', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.053);
-    tl.fromTo('#in-led29', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.33);
-    tl.fromTo('#in-led29', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.859);
-    tl.fromTo('#in-led29', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.971);
-    tl.fromTo('#in-led30', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.436);
-    tl.fromTo('#in-led30', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.597);
-    tl.fromTo('#in-led30', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.739);
-    tl.fromTo('#in-led30', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.483);
-    tl.fromTo('#in-led30', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.596);
-    tl.fromTo('#in-led30', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.937);
-    tl.fromTo('#in-led30', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.193);
-    tl.fromTo('#in-led31', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.753);
-    tl.fromTo('#in-led31', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.134);
-    tl.fromTo('#in-led31', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.286);
-    tl.fromTo('#in-led31', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.331);
-    tl.fromTo('#in-led31', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.572);
-    tl.fromTo('#in-led31', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.385);
-    tl.fromTo('#in-led31', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.647);
-    tl.fromTo('#in-led32', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 1.928);
-    tl.fromTo('#in-led32', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.631);
-    tl.fromTo('#in-led32', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.919);
-    tl.fromTo('#in-led32', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.251);
-    tl.fromTo('#in-led32', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.396);
-    tl.fromTo('#in-led32', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.985);
-    tl.fromTo('#in-led32', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.255);
-    tl.fromTo('#in-led33', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.43);
-    tl.fromTo('#in-led33', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.72);
-    tl.fromTo('#in-led33', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.84);
-    tl.fromTo('#in-led33', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.602);
-    tl.fromTo('#in-led33', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.808);
-    tl.fromTo('#in-led33', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.796);
-    tl.fromTo('#in-led33', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.066);
-    tl.fromTo('#in-led34', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.564);
-    tl.fromTo('#in-led34', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.271);
-    tl.fromTo('#in-led34', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.393);
-    tl.fromTo('#in-led34', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.561);
-    tl.fromTo('#in-led34', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.716);
-    tl.fromTo('#in-led34', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.219);
-    tl.fromTo('#in-led34', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.362);
-    tl.fromTo('#in-led35', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.702);
-    tl.fromTo('#in-led35', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.01);
-    tl.fromTo('#in-led35', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.139);
-    tl.fromTo('#in-led35', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.263);
-    tl.fromTo('#in-led35', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.48);
-    tl.fromTo('#in-led35', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.398);
-    tl.fromTo('#in-led35', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.615);
-    tl.fromTo('#in-led36', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.341);
-    tl.fromTo('#in-led36', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.788);
-    tl.fromTo('#in-led36', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.988);
-    tl.fromTo('#in-led36', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.941);
-    tl.fromTo('#in-led36', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.044);
-    tl.fromTo('#in-led36', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.006);
-    tl.fromTo('#in-led36', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.183);
-    tl.fromTo('#in-led37', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.474);
-    tl.fromTo('#in-led37', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.589);
-    tl.fromTo('#in-led37', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.781);
-    tl.fromTo('#in-led37', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.99);
-    tl.fromTo('#in-led37', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.117);
-    tl.fromTo('#in-led37', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.532);
-    tl.fromTo('#in-led37', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.766);
-    tl.fromTo('#in-led38', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.028);
-    tl.fromTo('#in-led38', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.773);
-    tl.fromTo('#in-led38', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.912);
-    tl.fromTo('#in-led38', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.864);
-    tl.fromTo('#in-led38', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.054);
-    tl.fromTo('#in-led38', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.348);
-    tl.fromTo('#in-led38', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.617);
-    tl.fromTo('#in-led39', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.383);
-    tl.fromTo('#in-led39', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.011);
-    tl.fromTo('#in-led39', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.23);
-    tl.fromTo('#in-led39', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.444);
-    tl.fromTo('#in-led39', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.645);
-    tl.fromTo('#in-led39', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.124);
-    tl.fromTo('#in-led39', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.247);
-    tl.fromTo('#in-led40', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.001);
-    tl.fromTo('#in-led40', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.705);
-    tl.fromTo('#in-led40', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 2.929);
-    tl.fromTo('#in-led40', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.677);
-    tl.fromTo('#in-led40', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.86);
-    tl.fromTo('#in-led40', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 2.691);
-    tl.fromTo('#in-led40', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 2.935);
-    tl.fromTo('#in-led41', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.98);
-    tl.fromTo('#in-led41', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.581);
-    tl.fromTo('#in-led41', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.753);
-    tl.fromTo('#in-led41', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.538);
-    tl.fromTo('#in-led41', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.678);
-    tl.fromTo('#in-led41', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.704);
-    tl.fromTo('#in-led41', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.815);
-    tl.fromTo('#in-led42', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.389);
-    tl.fromTo('#in-led42', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.086);
-    tl.fromTo('#in-led42', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.317);
-    tl.fromTo('#in-led42', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 3.729);
-    tl.fromTo('#in-led42', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 3.926);
-    tl.fromTo('#in-led42', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.7);
-    tl.fromTo('#in-led42', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.94);
-    tl.fromTo('#in-led43', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.271);
-    tl.fromTo('#in-led43', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.217);
-    tl.fromTo('#in-led43', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.431);
-    tl.fromTo('#in-led43', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.463);
-    tl.fromTo('#in-led43', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.75);
-    tl.fromTo('#in-led43', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.109);
-    tl.fromTo('#in-led43', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.362);
-    tl.fromTo('#in-led44', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.376);
-    tl.fromTo('#in-led44', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.928);
-    tl.fromTo('#in-led44', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.163);
-    tl.fromTo('#in-led44', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.236);
-    tl.fromTo('#in-led44', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.466);
-    tl.fromTo('#in-led44', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 4.175);
-    tl.fromTo('#in-led44', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 4.3);
-    tl.fromTo('#in-led45', {"opacity":0}, {...{"opacity":0.9}, duration: 0.12, ease: 'none', immediateRender: false}, 2.601);
-    tl.fromTo('#in-led45', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 6.145);
-    tl.fromTo('#in-led45', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.398);
-    tl.fromTo('#in-led45', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.936);
-    tl.fromTo('#in-led45', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 6.122);
-    tl.fromTo('#in-led45', {"opacity":0.9}, {...{"opacity":0.15}, duration: 0.08, ease: 'none', immediateRender: false}, 5.633);
-    tl.fromTo('#in-led45', {"opacity":0.15}, {...{"opacity":0.9}, duration: 0.08, ease: 'none', immediateRender: false}, 5.868);
-    tl.set('#in-avb', {"rotation":0,"scaleY":1}, 0);
-    tl.fromTo('#in-avb', {"rotation":0,"scaleY":1}, {...{"rotation":6,"scaleY":1.01}, duration: 0.22, ease: 'sine.inOut', immediateRender: false}, 3);
-    tl.fromTo('#in-avb', {"rotation":6,"scaleY":1.01}, {...{"rotation":-128,"scaleY":0.55}, duration: 0.4, ease: 'none', immediateRender: false}, 3.22);
-    tl.fromTo('#in-avb-img', {"filter":"blur(0px)"}, {...{"filter":"blur(3px)"}, duration: 0.14, ease: 'power2.in', immediateRender: false}, 3.44);
-    tl.fromTo('#in-palmo', {"opacity":0,"scale":0.4}, {...{"opacity":0.95,"scale":1}, duration: 0.36, ease: 'power2.out', immediateRender: false}, 3.12);
-    tl.fromTo('#in-palmo', {"opacity":0.95}, {...{"opacity":0}, duration: 0.08, ease: 'none', immediateRender: false}, 3.46);
-    tl.set('#in-avb', {"opacity":1}, 0);
-    tl.fromTo('#in-avb', {"opacity":1}, {...{"opacity":0}, duration: 0.1, ease: 'none', immediateRender: false}, 3.52);
-    tl.set('#in-mano', {"y":70,"x":-40,"rotation":10,"scale":0.92}, 0);
-    tl.fromTo('#in-mano', {"opacity":0,"y":70,"x":-40,"rotation":10,"scale":0.92}, {...{"opacity":1,"y":-16,"x":0,"rotation":-1.5,"scale":1}, duration: 0.3, ease: 'power3.out', immediateRender: false}, 3.5);
-    tl.fromTo('#in-mano', {"y":-16,"rotation":-1.5,"opacity":1}, {...{"y":0,"rotation":0,"opacity":1}, duration: 0.34, ease: 'sine.inOut', immediateRender: false}, 3.8);
-    tl.fromTo('#in-mano-img', {"filter":"blur(6px) brightness(0.36)"}, {...{"filter":"blur(0px) brightness(0.42)"}, duration: 0.3, ease: 'power2.out', immediateRender: false}, 3.5);
-    tl.fromTo('#in-mano-img', {"filter":"blur(0px) brightness(0.42)"}, {...{"filter":"blur(0px) brightness(1)"}, duration: 0.6, ease: 'power2.inOut', immediateRender: false}, 4.45);
-    tl.fromTo('#in-luce', {"opacity":0}, {...{"opacity":0.55}, duration: 1.5, ease: 'power2.inOut', immediateRender: false}, 3.42);
-    tl.fromTo('#in-luce', {"opacity":0.55}, {...{"opacity":1}, duration: 0.06, ease: 'power4.out', immediateRender: false}, 5.12);
-    tl.fromTo('#in-luce', {"opacity":1}, {...{"opacity":0.6}, duration: 0.5, ease: 'power2.out', immediateRender: false}, 5.18);
-    tl.fromTo('#in-alone-cubo', {"opacity":0,"scale":0.5}, {...{"opacity":0.7,"scale":1}, duration: 1, ease: 'power2.out', immediateRender: false}, 4);
+    tl.fromTo('#in-luce', {"opacity":0}, {...{"opacity":0.5}, duration: 1.5, ease: 'power2.inOut', immediateRender: false}, 3.42);
+    tl.fromTo('#in-luce', {"opacity":0.5}, {...{"opacity":0.9}, duration: 0.06, ease: 'power4.out', immediateRender: false}, 5.12);
+    tl.fromTo('#in-luce', {"opacity":0.9}, {...{"opacity":0.55}, duration: 0.5, ease: 'power2.out', immediateRender: false}, 5.18);
+    tl.fromTo('#in-alone-cubo', {"opacity":0,"scale":0.5}, {...{"opacity":0.6,"scale":1}, duration: 1, ease: 'power2.out', immediateRender: false}, 4);
     tl.fromTo('#in-onda', {"scale":0.25,"opacity":0.95}, {...{"scale":3.4,"opacity":0}, duration: 0.62, ease: 'power2.out', immediateRender: false}, 5.14);
     tl.fromTo('#in-onda2', {"scale":0.2,"opacity":0.6}, {...{"scale":2.2,"opacity":0}, duration: 0.5, ease: 'power2.out', immediateRender: false}, 5.19);
-    tl.fromTo('#in-lampo', {"opacity":0}, {...{"opacity":0.5}, duration: 0.05, ease: 'power4.out', immediateRender: false}, 5.13);
-    tl.fromTo('#in-lampo', {"opacity":0.5}, {...{"opacity":0}, duration: 0.4, ease: 'power2.out', immediateRender: false}, 5.18);
+    tl.fromTo('#in-lampo', {"opacity":0}, {...{"opacity":0.45}, duration: 0.05, ease: 'power4.out', immediateRender: false}, 5.13);
+    tl.fromTo('#in-lampo', {"opacity":0.45}, {...{"opacity":0}, duration: 0.4, ease: 'power2.out', immediateRender: false}, 5.18);
     tl.to('#in-scossa', {keyframes: [{x: -11, y: 6, duration: 0.03}, {x: 9, y: -7, duration: 0.035}, {x: -7, y: 4, duration: 0.035}, {x: 5, y: -3, duration: 0.04}, {x: -2, y: 2, duration: 0.05}, {x: 0, y: 0, duration: 0.06}]}, 5.14);
     tl.fromTo('#in-stacco', {"opacity":0}, {...{"opacity":1}, duration: 0.12, ease: 'power2.in', immediateRender: false}, 6.18);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 0);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 0.133);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 0.267);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 0.4);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 0.533);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 0.667);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 0.8);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 0.933);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 1.067);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 1.2);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 1.333);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 1.467);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 1.6);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 1.733);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 1.867);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 2);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 2.133);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 2.267);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 2.4);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 2.533);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 2.667);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 2.8);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 2.933);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 3.067);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 3.2);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 3.333);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 3.467);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 3.6);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 3.733);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 3.867);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 4);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 4.133);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 4.267);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 4.4);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 4.533);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 4.667);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 4.8);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 4.933);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 5.067);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 5.2);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 5.333);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 5.467);
+    tl.set('#in-carta-img', {"x":0,"y":0}, 5.6);
+    tl.set('#in-carta-img', {"x":-60,"y":-40}, 5.733);
+    tl.set('#in-carta-img', {"x":-120,"y":0}, 5.867);
+    tl.set('#in-carta-img', {"x":0,"y":-40}, 6);
+    tl.set('#in-carta-img', {"x":-60,"y":0}, 6.133);
+    tl.set('#in-carta-img', {"x":-120,"y":-40}, 6.267);
     tl.to({}, {duration: 6.3}, 0);
     window.__timelines = window.__timelines || {};
     window.__timelines['intro'] = tl;

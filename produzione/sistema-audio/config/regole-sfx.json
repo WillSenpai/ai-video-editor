@@ -7,10 +7,18 @@
     "trasformazione": "scene_reveal",
     "transizione": "camera_transition",
     "zoom": "fast_zoom",
-    "contatore": "counter_complete",
+    "contatore": "counter_run",
     "dissolvenza": "slow_fade",
     "taglio": "transition_cut",
-    "sezione": "section_change"
+    "sezione": "section_change",
+    "digitazione": "typing"
+  },
+  "gancioPredefinito": {
+    "_nota": "William 08/12/2026, approvato all'ascolto (reel Amazon Ergo): i primi secondi tengono chi scorre. Vale per ogni video; la scheda può allungarlo fino al primo colpo forte (scene_card.gancio) o spegnerlo con gancio: {}.",
+    "fino_ms": 4000,
+    "minGapSeconds": 0.12,
+    "maxPerTenSeconds": 14,
+    "gainDb": 3
   },
   "densita": {
     "minGapSeconds": 0.6,
@@ -19,30 +27,223 @@
     "voiceOverlapExtraDb": -6,
     "maxIntensityGap": 2,
     "maxDurationRatio": 3,
-    "durataPrevistaPerIntensita": {"low": 0.6, "medium": 1.0, "high": 2.0}
+    "durataPrevistaPerIntensita": {
+      "low": 0.6,
+      "medium": 1.0,
+      "high": 2.0
+    }
   },
   "eventi": {
-    "text_enter": {"query": "whoosh morbido breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "testo lento in dissolvenza o ingressi ravvicinati (<0,6 s)", "alternative": ["click morbido", "nessun effetto"]},
-    "text_exit": {"query": null, "priority": 1, "motivo": "le uscite di testo raramente meritano un suono: silenzio di default"},
-    "emphasis": {"query": "pop leggero breve", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true, "evitareQuando": "l'enfasi cade su una parola già accentuata dalla voce", "alternative": ["nessun effetto"]},
-    "scale_up": {"query": "whoosh breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
-    "fast_zoom": {"query": "whoosh breve", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
-    "whip_pan": {"query": "whoosh", "intensity": "medium", "gainDb": -15, "syncPoint": "peak", "priority": 2, "voiceSafe": true},
-    "camera_transition": {"query": "whoosh cinematic", "intensity": "medium", "gainDb": -14, "syncPoint": "peak", "priority": 3, "voiceSafe": true, "durataPrevistaSeconds": 2.0, "alternative": ["riser + impact se cambio di sezione importante"]},
-    "ui_click": {"query": "click interfaccia", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "più di 3 click in 2 secondi"},
-    "notification": {"query": "notifica breve", "intensity": "low", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
-    "counter_complete": {"query": "pop leggero breve", "intensity": "low", "gainDb": -17, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "evitareQuando": "tick a ogni numero: usare solo la fine del conteggio"},
-    "scene_reveal": {"query": "impact non aggressivo", "intensity": "low", "gainDb": -16, "syncPoint": "transient", "priority": 3, "voiceSafe": true},
-    "glitch": {"query": "glitch digitale breve", "intensity": "medium", "gainDb": -18, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
-    "cinematic_impact": {"query": "impact cinematografico", "intensity": "high", "gainDb": -12, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "evitareQuando": "sotto una frase della voce"},
-    "object_appear": {"query": "pop leggero", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
-    "collision": {"query": "impact breve", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true},
-    "light_flash": {"query": "digitale breve", "intensity": "low", "gainDb": -20, "syncPoint": "transient", "priority": 1, "voiceSafe": true},
-    "transition_cut": {"query": null, "priority": 1, "motivo": "il taglio netto spesso funziona meglio in silenzio"},
-    "section_change": {"query": "impact cinematografico", "intensity": "medium", "gainDb": -14, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "preRiser": true, "evitareQuando": "il video è calmo o documentaristico"},
-    "slow_fade": {"query": null, "priority": 0, "motivo": "fade lento: nessun effetto"},
-    "battuta": {"query": "meme", "intensity": "medium", "gainDb": -16, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "durataPrevistaSeconds": 2.0, "evitareQuando": "il video non è ironico o la battuta è già chiara dalla voce", "nota": "meme solo con tono ironico (politica-audio.json)"},
-    "colpo_di_scena": {"query": "impact cinematografico", "intensity": "high", "gainDb": -13, "syncPoint": "transient", "priority": 3, "voiceSafe": false, "durataPrevistaSeconds": 2.0, "nota": "può usare un'arma come punteggiatura (una per video, tono ironico o cinematografico)"},
-    "cifra_forte": {"query": "impact breve", "intensity": "medium", "gainDb": -15, "syncPoint": "transient", "priority": 2, "voiceSafe": true, "nota": "una cifra che «spara»: impatto, o un'arma se il tono lo consente"}
+    "text_enter": {
+      "query": "whoosh morbido breve",
+      "intensity": "low",
+      "gainDb": -18,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "evitareQuando": "testo lento in dissolvenza o ingressi ravvicinati (<0,6 s)",
+      "alternative": [
+        "click morbido",
+        "nessun effetto"
+      ]
+    },
+    "text_exit": {
+      "query": null,
+      "priority": 1,
+      "motivo": "le uscite di testo raramente meritano un suono: silenzio di default"
+    },
+    "emphasis": {
+      "query": "pop leggero breve",
+      "intensity": "low",
+      "gainDb": -20,
+      "syncPoint": "transient",
+      "priority": 1,
+      "voiceSafe": true,
+      "evitareQuando": "l'enfasi cade su una parola già accentuata dalla voce",
+      "alternative": [
+        "nessun effetto"
+      ]
+    },
+    "scale_up": {
+      "query": "whoosh breve",
+      "intensity": "low",
+      "gainDb": -18,
+      "syncPoint": "transient",
+      "priority": 1,
+      "voiceSafe": true
+    },
+    "fast_zoom": {
+      "query": "whoosh breve",
+      "intensity": "medium",
+      "gainDb": -16,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true
+    },
+    "whip_pan": {
+      "query": "whoosh",
+      "intensity": "medium",
+      "gainDb": -15,
+      "syncPoint": "peak",
+      "priority": 2,
+      "voiceSafe": true
+    },
+    "camera_transition": {
+      "query": "whoosh cinematic",
+      "intensity": "medium",
+      "gainDb": -14,
+      "syncPoint": "peak",
+      "priority": 3,
+      "voiceSafe": true,
+      "durataPrevistaSeconds": 2.0,
+      "alternative": [
+        "riser + impact se cambio di sezione importante"
+      ]
+    },
+    "ui_click": {
+      "query": "click interfaccia",
+      "intensity": "low",
+      "gainDb": -18,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "evitareQuando": "più di 3 click in 2 secondi"
+    },
+    "notification": {
+      "query": "notifica breve",
+      "intensity": "low",
+      "gainDb": -18,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true
+    },
+    "counter_complete": {
+      "query": "pop leggero breve",
+      "intensity": "low",
+      "gainDb": -17,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "evitareQuando": "tick a ogni numero: usare solo la fine del conteggio"
+    },
+    "scene_reveal": {
+      "query": "impact non aggressivo",
+      "intensity": "low",
+      "gainDb": -16,
+      "syncPoint": "transient",
+      "priority": 3,
+      "voiceSafe": true
+    },
+    "glitch": {
+      "query": "glitch digitale breve",
+      "intensity": "medium",
+      "gainDb": -18,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true
+    },
+    "cinematic_impact": {
+      "query": "impact cinematografico",
+      "intensity": "high",
+      "gainDb": -12,
+      "syncPoint": "transient",
+      "priority": 3,
+      "voiceSafe": false,
+      "evitareQuando": "sotto una frase della voce"
+    },
+    "object_appear": {
+      "query": "pop leggero",
+      "intensity": "low",
+      "gainDb": -20,
+      "syncPoint": "transient",
+      "priority": 1,
+      "voiceSafe": true
+    },
+    "collision": {
+      "query": "impact breve",
+      "intensity": "medium",
+      "gainDb": -16,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true
+    },
+    "light_flash": {
+      "query": "digitale breve",
+      "intensity": "low",
+      "gainDb": -20,
+      "syncPoint": "transient",
+      "priority": 1,
+      "voiceSafe": true
+    },
+    "transition_cut": {
+      "query": null,
+      "priority": 1,
+      "motivo": "il taglio netto spesso funziona meglio in silenzio"
+    },
+    "section_change": {
+      "query": "impact cinematografico",
+      "intensity": "medium",
+      "gainDb": -14,
+      "syncPoint": "transient",
+      "priority": 3,
+      "voiceSafe": false,
+      "preRiser": true,
+      "evitareQuando": "il video è calmo o documentaristico"
+    },
+    "slow_fade": {
+      "query": null,
+      "priority": 0,
+      "motivo": "fade lento: nessun effetto"
+    },
+    "battuta": {
+      "query": "meme",
+      "intensity": "medium",
+      "gainDb": -16,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "durataPrevistaSeconds": 2.0,
+      "evitareQuando": "il video non è ironico o la battuta è già chiara dalla voce",
+      "nota": "meme solo con tono ironico (politica-audio.json)"
+    },
+    "colpo_di_scena": {
+      "query": "impact cinematografico",
+      "intensity": "high",
+      "gainDb": -13,
+      "syncPoint": "transient",
+      "priority": 3,
+      "voiceSafe": false,
+      "durataPrevistaSeconds": 2.0,
+      "nota": "può usare un'arma come punteggiatura (una per video, tono ironico o cinematografico)"
+    },
+    "cifra_forte": {
+      "query": "impact breve",
+      "intensity": "medium",
+      "gainDb": -15,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "nota": "una cifra che «spara»: impatto, o un'arma se il tono lo consente"
+    },
+    "counter_run": {
+      "query": "contatore numeri",
+      "intensity": "low",
+      "gainDb": -20,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "durataDaEvento": true,
+      "nota": "numeri che scorrono (William 08/12/2026): il suono dura quanto il conteggio, tagliato con dissolvenza; si preferisce un contatore lungo almeno quanto l'animazione"
+    },
+    "typing": {
+      "query": "typing tastiera",
+      "intensity": "low",
+      "gainDb": -21,
+      "syncPoint": "transient",
+      "priority": 2,
+      "voiceSafe": true,
+      "durataDaEvento": true,
+      "nota": "testo battuto a macchina (William 08/12/2026): dura quanto la scrittura del testo"
+    }
   }
 }

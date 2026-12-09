@@ -1,0 +1,175 @@
+{
+ "style": "docu",
+ "categories": {
+  "characters": {
+   "count": 3,
+   "some": [
+    "dc-figure",
+    "upload",
+    "upload"
+   ]
+  },
+  "objects": {
+   "count": 5,
+   "some": [
+    "dc-photo",
+    "dc-logo",
+    "dc-news",
+    "dc-frame",
+    "dc-screen"
+   ]
+  },
+  "places": {
+   "count": 18,
+   "some": [
+    "dc-forest",
+    "dc-sky",
+    "dc-office",
+    "dc-desk",
+    "dc-studio",
+    "dc-citynight"
+   ]
+  },
+  "cameras": {
+   "count": 144,
+   "some": [
+    "push-in",
+    "pull-back",
+    "crash-zoom",
+    "dolly-zoom",
+    "dutch-tilt",
+    "crane-up"
+   ]
+  },
+  "actions": {
+   "count": 40,
+   "some": [
+    "walkin",
+    "walkout",
+    "float",
+    "tremble",
+    "popin",
+    "popout"
+   ]
+  },
+  "emotions": {
+   "count": 3,
+   "some": [
+    "neutral",
+    "happy",
+    "sad"
+   ]
+  },
+  "text_presets": {
+   "count": 160,
+   "some": [
+    "dc-bold",
+    "dc-behind",
+    "dc-bar",
+    "dc-keybar",
+    "dc-tag",
+    "dc-type"
+   ]
+  },
+  "text_animations": {
+   "count": 25,
+   "some": [
+    "pop",
+    "slam",
+    "type",
+    "fade",
+    "slide",
+    "drop"
+   ]
+  },
+  "transitions": {
+   "count": 188,
+   "some": [
+    "cut",
+    "through-window",
+    "falling-away",
+    "whip-blur",
+    "zoom-split",
+    "iris-glow"
+   ]
+  },
+  "lights": {
+   "count": 13,
+   "some": [
+    "dc-plain",
+    "dc-cold",
+    "dc-amber",
+    "dc-teal",
+    "dc-red",
+    "dc-mono"
+   ]
+  },
+  "looks": {
+   "count": 28,
+   "some": [
+    "grain",
+    "noise",
+    "vignette",
+    "hold",
+    "curve",
+    "warp"
+   ]
+  },
+  "elements": {
+   "count": 189,
+   "some": [
+    "clouds",
+    "smoke",
+    "fog",
+    "dust",
+    "rain",
+    "snow"
+   ]
+  },
+  "samples": {
+   "count": 114,
+   "some": [
+    "dc-hook-sample",
+    "dc-hook-open",
+    "dc-hook-ink",
+    "dc-hook-secret",
+    "dc-sample",
+    "dc-coldopen"
+   ]
+  },
+  "presets": {
+   "count": 146,
+   "some": [
+    "dc-hook-words",
+    "dc-hook-caps",
+    "dc-hook-slant",
+    "dc-word-in-word",
+    "dc-over-word",
+    "dc-gold-words"
+   ]
+  },
+  "worlds": {
+   "count": 23,
+   "some": [
+    "dw-paper-yellow",
+    "dw-dark-cinema",
+    "dw-neon",
+    "dw-blue-board",
+    "dw-cream-disc",
+    "dw-gold"
+   ]
+  },
+  "sound_effects": {
+   "count": 24,
+   "some": [
+    "echo",
+    "slapback",
+    "room",
+    "hall",
+    "cave",
+    "stadium"
+   ]
+  }
+ },
+ "note": "Ask again with category (and search) to get the ids, names and notes. Empty categories mean this style doesn't offer them."
+}

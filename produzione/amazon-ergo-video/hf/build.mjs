@@ -48,6 +48,10 @@ const CAP = righe.map((r, gi) => {
     g.start = i === 0 ? 0 : f3(Math.min(Math.max(ultimaPrec + 0.08, prima - 0.5), Math.max(0, prima - 0.12)));
   });
 }
+// CTA tolta (William, 08/12/2026): il reel finisce su «chiediti chi ti vende la benzina». La voce si taglia nella pausa
+// prima di «Scrivi» (silenzio misurato 96,78-96,84 s), 0,08 s prima della prima parola della CTA.
+const N_FRASI = 57, TAGLIO_VOCE = f3(CAP[N_FRASI].words[0].start - 0.08);
+CAP.splice(N_FRASI);
 const FINE_VOCE = CAP.at(-1).words.at(-1).end;
 const DUR = f3(FINE_VOCE + 1.6);
 CAP.forEach((g, i) => { g.end = i + 1 < CAP.length ? CAP[i + 1].start : f3(DUR - 0.3); });
@@ -62,6 +66,19 @@ fs.writeFileSync(path.join(DIR, 'dati/caption.json'), JSON.stringify(CAP, null, 
 // ---------------------------------------------------------------- strumenti di regia (come nel reel iPhone)
 const regia = [], grafiche = [];
 let tg = 20;
+// grafiche 3D di Blender (../grafiche3d): PNG → video negli asset, rifatti solo se il render è più nuovo
+{
+  const G3 = path.resolve(DIR, '../grafiche3d'), A3 = path.join(DIR, 'assets/grafiche3d'), ff = (args) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args]);
+  const nuovo = (da, a) => !fs.existsSync(a) || fs.statSync(a).mtimeMs < fs.statSync(da).mtimeMs;
+  fs.mkdirSync(A3, {recursive: true});
+  const ultimo = (cart) => path.join(G3, cart, fs.readdirSync(path.join(G3, cart)).filter((f) => /^f\d{4}\.png$/.test(f)).sort().at(-1));
+  const r1 = ultimo('rete'), rete = path.join(A3, 'rete.mp4');
+  if (nuovo(r1, rete)) ff(['-framerate', '30', '-i', path.join(G3, 'rete', 'f%04d.png'), '-c:v', 'libx264', '-crf', '14', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', rete]);
+  const c1 = ultimo('chip'), chip = path.join(A3, 'chip.webm'), fine = path.join(A3, 'chip-fine.png');
+  if (nuovo(c1, chip)) ff(['-framerate', '30', '-i', path.join(G3, 'chip', 'f%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '0', '-crf', '20', '-row-mt', '1', '-auto-alt-ref', '0', chip]);
+  if (nuovo(c1, fine)) fs.copyFileSync(c1, fine);
+}
+const RETE3D_FINE = 30.86;   // fine del render della rete 3D (grafiche3d/rete-ai.py, FINE_T)
 const G = (id, a, b, html, cls = '', stile = '') => grafiche.push(`      <div id="${id}" class="clip g ${cls}" data-start="${f3(a)}" data-duration="${f3(b - a)}" data-track-index="${tg++}" data-timeline-label="${id}"${stile ? ` style="${stile}"` : ''}>${html}</div>`);
 let SCURI = [];
 const suScuro = (t) => SCURI.some(([a, b]) => t >= a - 0.01 && t < b);
@@ -120,7 +137,7 @@ const {PAGINA, leggi, inquadra} = creaPagine({G, regia, f3, W, C, DIR, SORGENTE:
 const PH = leggi('hf-ergo').parole, PL = leggi('hf-licenza').parole, PA = leggi('amazon-ergo').parole;
 
 // ================================================================ SCENE
-SCURI = [[0, INTRO_FINE], [T(7), T(13)], [T(27), T(30)], [T(33), T(34)], [T(39), T(41)], [T(54), T(57)]];
+SCURI = [[0, INTRO_FINE], [T(7), T(13)], [T(13), T(17) + 0.25], [T(27), T(30)], [T(33), T(34)], [T(39), T(41)], [T(43), T(45)], [T(54), DUR]];
 
 // ---- 0-2 «Amazon ha appena creato la AI aperta più forte d'America… te la regala»: intro cinematografica
 // (sotto-composizione compositions/intro.html generata da intro.mjs: personaggio rivelato dalla luce, braccio, cubo ERGO di Blender)
@@ -158,28 +175,22 @@ regia.push(`tl.fromTo('#ow2', {opacity: 0, y: 80, scale: 1.3}, {opacity: 1, y: 0
 POP('#ow-sub', TW(12, 1) + 0.35);
 // ---- 13-16 «una AI è fatta solo di numeri… si chiamano pesi»: la rete di numeri
 SFONDO('f-rete', T(13), T(20), C.carta);
-const STRATI = [[200, [600, 800, 1000, 1200]], [540, [500, 700, 900, 1100, 1300]], [880, [700, 900, 1100]]];
-const NODI = STRATI.flatMap(([x, ys], s) => ys.map((y, k) => ({x, y, s, k})));
-const ARCHI = [];
-for (let s = 0; s < 2; s++) for (const p of NODI.filter((n) => n.s === s)) for (const q of NODI.filter((n) => n.s === s + 1)) ARCHI.push([p, q, (rnd() * 2 - 1).toFixed(2)]);
-G('rete', T(13), T(20), `<div id="rete-in" class="rete-in"><svg class="svg" viewBox="0 0 ${W} ${H}">` +
-  ARCHI.map(([p, q], i) => { const l = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y)); return `<path class="arco" id="ar${i}" d="M ${p.x} ${p.y} L ${q.x} ${q.y}" stroke="${C.grigio}" stroke-width="4" fill="none" stroke-dasharray="${l}"/>`; }).join('') +
-  NODI.map((n, i) => `<circle id="nd${i}" cx="${n.x}" cy="${n.y}" r="30" fill="${C.inchiostro}"/>`).join('') + `</svg>` +
-  ARCHI.filter((_, i) => i % 3 === 0).map(([p, q, v], i) => `<span id="ps${i}" class="peso" data-layout-ignore style="left:${f3((p.x + q.x) / 2 - 50)}px;top:${f3((p.y + q.y) / 2 - 24)}px">${v}</span>`).join('') +
-  `</div><div id="pesi-tag" class="pesi-tag">PESI</div>`, 'pieno-trasp');
-NODI.forEach((_, i) => POP(`#nd${i}`, T(13) + 0.05 + i * 0.03));
-DISEGNA('#rete .arco', T(13) + 0.35, 0.8);
-ARCHI.filter((_, i) => i % 3 === 0).forEach((_, i) => regia.push(`tl.fromTo('#ps${i}', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, ${f3(TP(14, 'numeri') - 0.1 + i * 0.04)});`));
-regia.push(`tl.to('#rete .peso', {backgroundColor: '${C.accento}', color: '#fff', duration: 0.2, stagger: 0.02}, ${f3(TP(16, 'pesi') - 0.1)});`);
+// rete neurale 3D di Blender (grafiche3d/rete-ai.py, William 07/12: «motion graphics migliore e nuova in stile AI»): nodi e archi
+// che nascono dal basso, impulsi che salgono, i pesi sugli archi che cambiano durante «l'addestramento» e si accendono su «pesi»
+G('f-rete-nero', T(13), T(17) + 0.5, '', 'fondo', 'background-color:#0c0c0f');   // stesso nero del render: la rete ridotta all'88% non mostra bordi
+regia.push(`tl.to('#f-rete-nero', {opacity: 0, duration: 0.35, ease: 'power2.inOut'}, ${f3(T(17) + 0.1)});`);
+grafiche.push(`      <video id="rete3d" class="clip" src="assets/grafiche3d/rete.mp4" muted playsinline data-start="${f3(T(13))}" data-duration="${f3(RETE3D_FINE - T(13))}" data-track-index="${tg++}" data-timeline-label="rete neurale 3D (Blender)"></video>`);
+G('rete', T(13), T(17) + 0.15, `<div id="pesi-tag" class="pesi-tag">PESI</div>`, 'pieno-trasp');
 POP('#pesi-tag', TP(16, 'pesi') - 0.05, true);
-regia.push(`tl.to('#pesi-tag', {opacity: 0, duration: 0.2}, ${f3(T(17) - 0.1)});`);
+regia.push(`tl.set('#rete3d', {scale: 0.88, y: -170}, ${f3(T(13))});`);   // rete più in alto: le caption stanno sotto gli ultimi nodi
+regia.push(`tl.to('#pesi-tag', {opacity: 0, duration: 0.15}, ${f3(T(17) - 0.05)});`);
 // ---- 17-20 «se li tiene chiusi nei suoi server, e tu ci parli da fuori, come a uno sportello»
-regia.push(`tl.to('#rete-in', {scale: 0.34, x: 0, y: -120, duration: 0.55, ease: 'power3.inOut'}, ${f3(T(17))});`);
+regia.push(`tl.to('#rete3d', {scale: 0.34, y: -120, borderRadius: 88, duration: 0.55, ease: 'power3.inOut'}, ${f3(T(17))});`);   // la rete diventa il corpo del server (400×640)
 G('server', T(17), T(20), `<div id="srv" class="srv"><i></i><i></i><i></i><i></i><div id="srv-porta" class="srv-porta"></div><div id="sportello" class="sportello"></div></div>` +
   `<div id="tu" class="tu">TU</div><div id="bolla1" class="bolla">Mi scrivi una funzione?</div><div id="bolla2" class="bolla r">Ecco qui ✓</div><div class="srv-e">SERVER DELL'AZIENDA</div>`, 'pieno-trasp');
 regia.push(`tl.fromTo('#srv', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(1.6)'}, ${f3(TP(18, 'chiusi') - 0.15)});`);
 regia.push(`tl.fromTo('#server .srv-e', {opacity: 0}, {opacity: 1, duration: 0.3}, ${f3(TP(18, 'server'))});`);
-regia.push(`tl.set('#rete-in', {opacity: 0}, ${f3(TP(18, 'chiusi') + 0.25)});`);
+regia.push(`tl.to('#rete3d', {opacity: 0, duration: 0.1}, ${f3(TP(18, 'chiusi') + 0.15)});`);
 EMOJI('e-lucchetto', 'lucchetto', TP(18, 'chiusi') + 0.2, T(20), {x: 780, y: 600, size: 170});
 POP('#tu', TP(19, 'tu') - 0.05); POP('#bolla1', TP(19, 'parli'));
 regia.push(`tl.fromTo('#sportello', {scaleY: 0}, {scaleY: 1, duration: 0.2, ease: 'power3.out'}, ${f3(TP(19, 'sportello') - 0.1)});`);
@@ -193,21 +204,22 @@ regia.push(`tl.fromTo('#pk', {y: -500, opacity: 0, rotation: -12}, {y: 0, opacit
 EMOJI('e-pc', 'pc', TP(21, 'scarichi'), T(23), {x: 870, y: 420, size: 190});
 EMOJI('e-sacco', 'sacco', TP(23, 'vendere') - 0.05, T(24), {x: 870, y: 420, size: 200});
 // ---- 25-27 «con le altre AI ti prestano la macchina. Qui ti regalano il motore»
+// il «motore» è un chip AI 3D di Blender (grafiche3d/chip-ai.py, William 07/12: «icona AI tangibile, in 3D»): video con trasparenza
+// di 2 s (cade 0-0,6 s, la scritta AI si accende a 1,48 s), poi resta fermo sull'ultimo fotogramma come immagine
+const CHIP = (id, a, b, x, y, lato = 520) => {
+  const st = `left:${x}px;top:${y}px;width:${lato}px;height:${lato}px`;
+  grafiche.push(`      <video id="${id}" class="clip chip3d" src="assets/grafiche3d/chip.webm" muted playsinline style="${st}" data-start="${f3(a)}" data-duration="${f3(Math.min(2.0, b - a))}" data-track-index="${tg++}" data-timeline-label="chip AI 3D (Blender)"></video>`);
+  if (b - a > 2.0) G(id + '-fermo', a + 2.0, b, `<img class="chip3d" src="assets/grafiche3d/chip-fine.png" style="${st}" alt="">`, 'pieno-trasp');
+};
 SFONDO('f-motore', T(24), T(27), C.carta);
-const MOTORE = (id, x, y, s, colore) => `<svg id="${id}" class="motore" viewBox="0 0 400 300" style="left:${x}px;top:${y}px;width:${400 * s}px;height:${300 * s}px">` +
-  `<g fill="none" stroke="${colore}" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">` +
-  `<path class="m-l" d="M60 110 L60 230 L320 230 L320 110 Z" stroke-dasharray="760"/><path class="m-l" d="M90 110 L90 60 L290 60 L290 110" stroke-dasharray="460"/>` +
-  `<path class="m-l" d="M130 60 L130 30 L250 30 L250 60" stroke-dasharray="300"/><path class="m-l" d="M320 140 L370 140 L370 200 L320 200" stroke-dasharray="160"/>` +
-  `<path class="m-l" d="M60 150 L20 150 L20 200 L60 200" stroke-dasharray="130"/><path class="m-l" d="M120 150 L120 190 M180 150 L180 190 M240 150 L240 190" stroke-dasharray="160"/>` +
-  `<path class="m-l" d="M100 230 L100 270 M280 230 L280 270" stroke-dasharray="90"/></g></svg>`;
 G('auto-motore', T(24), T(27), `<div class="meta sx"><div class="meta-e">LE ALTRE AI</div><div id="presta" class="meta-t">TI PRESTANO<br>LA MACCHINA</div></div>` +
-  `<div class="meta dx"><div class="meta-e" style="color:${C.accento}">ERGO</div>${MOTORE('mot1', 80, 420, 0.95, C.accento)}<div id="regala" class="meta-t" style="color:${C.accento}">TI REGALANO<br>IL MOTORE</div></div>`, 'pieno-trasp');
+  `<div class="meta dx"><div class="meta-e" style="color:${C.accento}">ERGO</div><div id="regala" class="meta-t" style="color:${C.accento}">TI REGALANO<br>IL MOTORE</div></div>`, 'pieno-trasp');
 regia.push(`tl.fromTo('#auto-motore .sx', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: 0.35}, ${f3(T(24))});`);
 EMOJI('e-auto', 'auto', TP(25, 'macchina') - 0.15, T(27), {x: 270, y: 470, size: 230});
 EMOJI('e-chiave', 'chiave', TP(25, 'prestano') - 0.05, TP(25, 'macchina') + 0.3, {x: 270, y: 470, size: 200});
 POP('#presta', TP(25, 'prestano'));
 regia.push(`tl.fromTo('#auto-motore .dx', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: 0.35}, ${f3(T(26) - 0.05)});`);
-DISEGNA('#mot1 .m-l', T(26), Math.max(0.5, TP(26, 'motore') - T(26)));
+CHIP('chip1', T(26), T(27), 550, 330);   // il chip cade sul lato ERGO e si accende su «motore» (1,48 s dopo T(26))
 POP('#regala', TP(26, 'motore') - 0.05, true);
 // ---- 28-30 capitolo nero: «E perché proprio d'America? La gara vera è con la Cina»
 SFONDO('f-nero2', T(27), T(30), C.nero, true);
@@ -252,11 +264,66 @@ KINETICI.add(40);
 EMOJI('e-soldi', 'soldi', TW(40, 0) + 0.2, T(41), {x: 540, y: 1080, size: 240});
 // ---- 42-46 la pagina vera: Ergo su Amazon Bedrock a 1 $ e 3 $ per milione di token
 SFONDO('f-pg2', T(41), T(45), C.carta);
-PAGINA({id: 'pg2', a: T(41), b: T(45), nome: 'hf-ergo', sito: 'huggingface.co · scheda del modello',
+const PG2 = PAGINA({id: 'pg2', a: T(41), b: T(45), nome: 'hf-ergo', sito: 'huggingface.co · scheda del modello',
   cam: [[T(41), ...inquadra([PH.titolo, PH.params])], [TP(42, 'accesa') - 0.1, ...inquadra([PH.bedrock, PH.output], 1.5), 0.6]],
-  evid: [[TP(42, 'cloud'), PH.bedrock, 'giallo'], [TP(44, 'tre'), PH.output, 'giallo']]});
-G('prezzi', T(43), T(45), `<div id="pz1" class="pz" style="top:1080px"><b style="color:${C.soldi}">1 $</b><span>OGNI MILIONE DI TOKEN CHE MANDI</span></div><div id="pz3" class="pz" style="top:1080px;left:560px"><b style="color:${C.soldi}">3 $</b><span>OGNI MILIONE CHE TI RISPONDE</span></div>`, 'pieno-trasp');
-POP('#pz1', TP(43, 'dollaro') - 0.05); POP('#pz3', TP(44, 'tre') - 0.05);
+  evid: [[TP(42, 'cloud'), PH.bedrock, 'giallo']]});
+// Il prezzo si stacca dalla pagina vera e diventa un flusso TU -> cubo di Ergo, con le barre 1:3 (prova approvata da William, 08/12/2026).
+// I ritagli sono pezzi della cattura a 4x (assets/prezzi/ritaglio-*.png): partono esattamente dalla loro riga sullo schermo.
+{
+  const tD = TP(43, 'dollaro'), tT = TP(44, 'tre'), a = T(43), b = T(45);
+  const KP = 1620 / 1720, PADP = [16, 24], SCP = 1.25;   // misura dei ritagli come nella prova: immagine 4x ridotta a 0,942
+  const RIT = [{id: 'px-r1', src: 'assets/prezzi/ritaglio-1.png', css: [31, 3014], w: 754 * KP, h: 112 * KP},
+    {id: 'px-r3', src: 'assets/prezzi/ritaglio-3.png', css: [140, 3045], w: 794 * KP, h: 112 * KP}];
+  // posizione sullo schermo del punto della pagina, con la deriva lenta di PAGINA (scala 1 -> 1,025 attorno a 540, 540)
+  const suSchermo = (t, pt) => { const [x, y] = PG2.aSchermo(t, pt), d = 1 + 0.025 * (t - T(41)) / (T(45) - T(41)); const k = (PG2.aSchermo(t, [pt[0] + 100, pt[1]])[0] - x) / 100; return [540 + (x - 540) * d, 540 + (y - 540) * d, k * d]; };
+  const ritHTML = RIT.map((r) => `<div id="${r.id}" class="px-rit"><img src="${r.src}" alt="" style="width:${f3(r.w)}px;height:${f3(r.h)}px"><i class="px-sott"></i></div>`).join('');
+  const IN = ['un', 'dol', 'laro', 'ogni', 'mil', 'ione', 'di', 'token'], OUT = ['tre', 'per', 'ogni', 'mil', 'ione', 'che', 'ti', 'ris', 'pon', 'de'];
+  G('prezzi', a, b, `<div id="px-velo" class="px-velo"></div>${ritHTML}<div id="px-schema" class="px-schema">` +
+    `<svg id="px-tu" class="px-tu" viewBox="0 0 170 170"><circle cx="85" cy="85" r="80" fill="none" stroke="${C.avorio}" stroke-width="6"/><circle cx="85" cy="66" r="26" fill="${C.avorio}"/><path d="M38 136 Q85 84 132 136" fill="${C.avorio}"/></svg>` +
+    `<img id="px-ergo" class="px-ergo" src="assets/prezzi/cubo-ergo.png" alt="Ergo"><div class="px-eti" style="left:130px">TU</div><div class="px-eti" style="left:780px">AMAZON</div><div id="px-corsia" class="px-corsia"></div>` +
+    `<div id="px-in">${IN.map((t, i) => `<div id="px-gi${i}" class="px-g" data-layout-allow-occlusion style="top:612px;background:${C.avorio}">${t}</div>`).join('')}</div>` +
+    `<div id="px-out">${OUT.map((t, i) => `<div id="px-go${i}" class="px-g" data-layout-allow-occlusion style="top:${i % 2 ? 724 : 676}px;background:${C.soldi}">${t}</div>`).join('')}</div>` +
+    `<div id="px-b1-riga" class="px-riga" style="top:880px"><span>CHE LE MANDI</span><div class="px-pista"><b id="px-b1" style="width:273px;background:${C.avorio}"></b></div><div id="px-v1" class="px-val">1 $</div></div>` +
+    `<div id="px-b3-riga" class="px-riga" style="top:1080px"><span>CHE TI RISPONDE</span><div class="px-pista"><b id="px-b3" style="width:820px;background:${C.soldi}"></b><i class="px-tacca" style="left:271px"></i><i class="px-tacca" style="left:544px"></i></div><div id="px-v3" class="px-val" style="color:${C.soldi}"><span id="px-n3">1</span> $</div></div></div>`, 'pieno-trasp');
+  // la pagina si attenua sotto le caption (che diventano chiare: T(43)-T(45) è in SCURI)
+  regia.push(`tl.fromTo('#px-velo', {opacity: 0}, {opacity: 0.8, duration: 0.45, ease: 'power2.out'}, ${f3(a)});`,
+    `tl.fromTo('#pg2-drift', {filter: 'blur(0px)'}, {filter: 'blur(7px)', duration: 0.6, ease: 'power2.out', immediateRender: false}, ${f3(a)});`,
+    `tl.to('#pg2 .pg-sito', {opacity: 0, duration: 0.25}, ${f3(a)});`);
+  // ritagli: compaiono sopra la loro riga e volano al centro in alto
+  const stacca = (r, t, yArrivo) => {
+    const [x, y, k] = suSchermo(t, r.css), sc0 = k / (4 * KP);           // scala che riproduce la dimensione sulla pagina
+    const x0 = x - PADP[1] * sc0, y0 = y - PADP[0] * sc0, larg = r.w + PADP[1] * 2;
+    regia.push(`tl.set('#${r.id}', {x: ${f3(x0)}, y: ${f3(y0)}, scale: ${f3(sc0)}, transformOrigin: '0 0', opacity: 1}, ${f3(t)});`,
+      `tl.to('#${r.id}', {x: ${f3((W - larg * SCP) / 2)}, y: ${f3(yArrivo)}, scale: ${SCP}, boxShadow: '0 30px 60px rgba(0,0,0,0.45)', duration: 0.55, ease: 'power4.out'}, ${f3(t + 0.04)});`,
+      `tl.fromTo('#${r.id} .px-sott', {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: 'power3.out'}, ${f3(t + 0.5)});`);
+  };
+  stacca(RIT[0], tD, 230);
+  regia.push(`tl.to('#px-r1', {y: 90, scale: 1.0, x: ${f3((W - (RIT[0].w + PADP[1] * 2)) / 2)}, opacity: 0.55, duration: 0.45, ease: 'power3.inOut'}, ${f3(tT - 0.05)});`);
+  stacca(RIT[1], tT, 250);
+  // schema TU -> cubo
+  regia.push(`tl.fromTo('#px-tu', {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, ${f3(tD + 0.35)});`,
+    `tl.fromTo('#px-ergo', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, ${f3(tD + 0.45)});`,
+    `tl.fromTo('#px-schema .px-eti', {opacity: 0}, {opacity: 0.75, duration: 0.3}, ${f3(tD + 0.45)});`,
+    `tl.fromTo('#px-corsia', {scaleX: 0}, {scaleX: 1, duration: 0.4, ease: 'power3.inOut'}, ${f3(tD + 0.5)});`);
+  IN.forEach((_, i) => { const t = tD + 0.75 + i * 0.19;
+    regia.push(`tl.fromTo('#px-gi${i}', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, ${f3(t)});`, `tl.to('#px-gi${i}', {opacity: 1, duration: 0.12}, ${f3(t)});`,
+      `tl.to('#px-gi${i}', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, ${f3(t + 0.88)});`); });
+  regia.push(`tl.fromTo('#px-ergo', {scale: 1}, {scale: 1.06, duration: 0.09, yoyo: true, repeat: 7, ease: 'sine.inOut', immediateRender: false}, ${f3(tD + 1.7)});`,
+    `tl.fromTo('#px-b1-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, ${f3(tD + 0.9)});`,
+    `tl.fromTo('#px-b1', {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: 'power2.out'}, ${f3(tD + 1.1)});`,
+    `tl.fromTo('#px-v1', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.25, ease: 'back.out(2)'}, ${f3(tD + 1.7)});`,
+    `tl.to('#px-in', {opacity: 0.3, duration: 0.3}, ${f3(tT)});`);
+  OUT.forEach((_, i) => { const t = tT + 0.1 + i * 0.1;
+    regia.push(`tl.fromTo('#px-go${i}', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, ${f3(t)});`, `tl.to('#px-go${i}', {opacity: 1, duration: 0.08}, ${f3(t)});`,
+      `tl.to('#px-go${i}', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, ${f3(t + 0.5)});`); });
+  regia.push(`tl.fromTo('#px-tu', {scale: 1}, {scale: 1.06, duration: 0.08, yoyo: true, repeat: 9, ease: 'sine.inOut', immediateRender: false}, ${f3(tT + 0.6)});`,
+    `tl.fromTo('#px-b3-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, ${f3(tT + 0.15)});`,
+    `tl.fromTo('#px-b3', {scaleX: 0}, {scaleX: 1, duration: 1.0, ease: 'power2.inOut'}, ${f3(tT + 0.3)});`,
+    `(() => { const o = {v: 0}; tl.fromTo(o, {v: 0}, {v: 3, duration: 1.0, ease: 'power2.inOut', onUpdate: () => { document.getElementById('px-n3').textContent = Math.max(1, Math.floor(o.v + 0.02)); }}, ${f3(tT + 0.3)}); })();`,
+    `tl.fromTo('#px-v3', {opacity: 0}, {opacity: 1, duration: 0.15}, ${f3(tT + 0.35)});`,
+    `tl.fromTo('#px-v3', {scale: 1.6, rotation: -8}, {scale: 1, rotation: 0, duration: 0.28, ease: 'back.out(3)', immediateRender: false}, ${f3(tT + 1.3)});`);
+  SCOSSA('#px-schema', tT + 1.32);
+}
 // ---- 47-50 il chip nuovo: Trainium3SR, per far rispondere le AI più in fretta
 SFONDO('f-chip', T(45), T(49), C.carta);
 G('chip', T(45), T(49), `<div id="chip-c" class="chip-c">${[...Array(10)].map((_, i) => `<i style="left:${40 + i * 52}px;top:-34px"></i><i style="left:${40 + i * 52}px;bottom:-34px"></i><i class="v" style="top:${40 + i * 52}px;left:-34px"></i><i class="v" style="top:${40 + i * 52}px;right:-34px"></i>`).join('')}<b>TRAINIUM<br>3SR</b><span>AWS</span></div>` +
@@ -273,7 +340,8 @@ PAGINA({id: 'pg3', a: T(49), b: T(52), nome: 'hf-licenza', sito: 'huggingface.co
   evid: [[TP(49, 'servizio'), PL.maas, 'giallo'], [TP(50, '20'), PL.soglia, 'rosso']]});
 // ---- 54-55 «il motore è gratis, la benzina la vendono loro»
 SFONDO('f-benzina', T(52), T(54), C.carta);
-G('benzina', T(52), T(54), `<div class="meta sx">${MOTORE('mot2', 20, 330, 1.05, C.accento)}<div id="m-gratis" class="cartello" style="background:${C.verde}">GRATIS</div></div>` +
+CHIP('chip2', T(52), T(54), -30, 220);
+G('benzina', T(52), T(54), `<div class="meta sx"><div id="m-gratis" class="cartello" style="background:${C.verde}">GRATIS</div></div>` +
   `<div class="meta dx"><svg id="pompa" class="pompa" viewBox="0 0 300 460"><g fill="none" stroke="${C.inchiostro}" stroke-width="14" stroke-linejoin="round"><rect x="40" y="40" width="160" height="380" rx="20" fill="${C.soldi}"/><rect x="70" y="80" width="100" height="80" rx="8" fill="#fff"/><path d="M200 150 L250 170 L250 330 Q250 370 220 360"/></g></svg>` +
   `<div class="contatore"><span id="pompa-n">0,00</span> $</div><div id="m-loro" class="cartello" style="background:${C.soldi}">LORO</div></div>`, 'pieno-trasp');
 regia.push(`tl.fromTo('#benzina .sx', {opacity: 0, x: -80}, {opacity: 1, x: 0, duration: 0.35, ease: 'power3.out'}, ${f3(T(52))});`);
@@ -283,28 +351,30 @@ CONTA('#pompa-n', T(53), 0, 999.99, {dec: 2, durata: f3(T(54) - T(53)), ease: 'p
 POP('#m-loro', TP(53, 'loro') - 0.05, true);
 EMOJI('e-ali', 'ali', TP(53, 'benzina'), T(54), {x: 820, y: 300, size: 190});
 // ---- 56-58 capitolo nero: «chiediti chi ti vende la benzina»
-SFONDO('f-nero5', T(54), T(57), C.nero, true);
-TITOLO('t-chi', T(54) + 0.05, T(57), 'CHI TI VENDE<br>LA BENZINA?', {colore: C.avorio, top: 560, size: 100});
+SFONDO('f-nero5', T(54), DUR, C.nero, true);
+TITOLO('t-chi', T(54) + 0.05, DUR, 'CHI TI VENDE<br>LA BENZINA?', {colore: C.avorio, top: 560, size: 100});
 regia.push(`tl.to('#t-chi .titolo', {color: '${C.soldi}', duration: 0.15}, ${f3(TP(56, 'benzina') - 0.05)});`);
-EMOJI('e-occhi', 'occhi', TP(56, 'chiediti') - 0.1, T(57), {x: 540, y: 1000, size: 210});
-// ---- 59-60 «Scrivi ERGO nei commenti»
-SFONDO('f-fine', T(57), DUR, C.carta);
-G('commento', T(57), DUR, `<div class="comm"><div class="comm-av"></div><div class="comm-box"><span id="comm-t" class="comm-t">ERGO</span><i class="comm-cur"></i></div><div id="comm-inv" class="comm-inv">➤</div></div><div class="comm-e">SCRIVI NEI COMMENTI</div>`, 'pieno-trasp');
-entra('#commento .comm', T(57));
-regia.push(`tl.fromTo('#comm-t', {clipPath: 'inset(0 100% 0 0)'}, {clipPath: 'inset(0 0% 0 0)', duration: 0.5, ease: 'steps(4)'}, ${f3(TP(57, 'ergo') - 0.1)});`);
-POP('#comm-inv', TP(58, 'mando'), true);
+EMOJI('e-occhi', 'occhi', TP(56, 'chiediti') - 0.1, DUR, {x: 540, y: 1000, size: 210});
 
 // scuro sotto le caption e vignettatura solo sui capitoli neri
 regia.push(`tl.set(['#scrim', '#vignetta'], {opacity: 0}, 0);`);
-for (const [a, b] of SCURI) regia.push(`tl.set(['#scrim', '#vignetta'], {opacity: 1}, ${f3(a)});`, `tl.set(['#scrim', '#vignetta'], {opacity: 0}, ${f3(b)});`);
+for (const [a, b] of SCURI.filter(([a]) => a > 0)) regia.push(`tl.set(['#scrim', '#vignetta'], {opacity: 1}, ${f3(a)});`, `tl.set(['#scrim', '#vignetta'], {opacity: 0}, ${f3(b)});`);
 
 // ---------------------------------------------------------------- caption: frase in fantasma, parole che atterrano, evidenziatore
 const capHTML = [];
+const CAP_INTRO_TOP = 720;
 CAP.forEach((g, gi) => {
   if (KINETICI.has(gi)) return;
   const chiaro = !suScuro(g.start), testo = chiaro ? C.inchiostro : C.avorio;
   const size = g.testo.length <= 20 ? 56 : g.testo.length <= 34 ? 50 : 46;
-  capHTML.push(`      <div id="${g.id}" class="clip cap" data-start="${g.start}" data-duration="${f3(g.end - g.start)}" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:${size}px"${chiaro ? ' data-chiaro' : ''}><div class="ci">${g.words.map((w, j) => `<span id="${g.id}w${j}" class="cw"><span id="${g.id}h${j}" class="hl"></span><span id="${g.id}t${j}" class="tx" style="color:${w.k ? (chiaro ? C.pill : C.giallo) : testo}">${w.t}</span></span>`).join('')}</div></div>`);
+  // intro 3D (William 07/12): mano e cubo stanno all'altezza delle caption, che salgono sul petto (fra cravatta e cubo);
+  // una caption che continua dopo lo stacco torna al suo posto quando parte la scena del download
+  const inIntro = g.start < INTRO_FINE - 0.01, suPetto = inIntro ? `;top:${CAP_INTRO_TOP}px` : '';
+  if (inIntro && g.end > INTRO_FINE) regia.push(`tl.set('#${g.id}', {top: 1390}, ${f3(INTRO_FINE)});`);
+  capHTML.push(`      <div id="${g.id}" class="clip cap" data-start="${g.start}" data-duration="${f3(g.end - g.start)}" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:${size}px${suPetto}"${chiaro ? ' data-chiaro' : ''}><div class="ci">${g.words.map((w, j) => `<span id="${g.id}w${j}" class="cw"><span id="${g.id}h${j}" class="hl"></span><span id="${g.id}t${j}" class="tx" style="color:${w.k ? (chiaro ? C.pill : C.giallo) : testo}">${w.t}</span></span>`).join('')}</div></div>`);
+  const colore = (w, ch) => w.k ? (ch ? C.pill : C.giallo) : (ch ? C.inchiostro : C.avorio);
+  const cambio = suScuro(g.start) !== suScuro(g.end - 0.02) ? [INTRO_FINE, ...SCURI.flat()].find((t) => t > g.start && t < g.end) ?? null : null;
+  if (cambio !== null) regia.push(`tl.set('#${g.id} .tx', {textShadow: '${!suScuro(cambio) ? 'none' : '0 3px 0 rgba(0,0,0,0.35), 0 10px 26px rgba(0,0,0,0.55)'}'}, ${f3(cambio)});`);
   g.words.forEach((w, j) => {
     const Wd = `#${g.id}w${j}`, ws = Math.max(g.start, w.start - 0.04);
     const ultima = j + 1 === g.words.length, we = ultima ? Math.max(ws + 0.17, g.end - 0.18) : Math.max(ws + 0.17, g.words[j + 1].start - 0.04);
@@ -315,7 +385,9 @@ CAP.forEach((g, gi) => {
       `tl.to('#${g.id}h${j}', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, ${f3(ws)});`,
       `tl.to('#${g.id}t${j}', {color: '#ffffff', duration: 0.1, ease: 'none'}, ${f3(ws)});`,
       `tl.to('#${g.id}h${j}', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, ${f3(we)});`,
-      `tl.to('#${g.id}t${j}', {color: '${w.k ? (chiaro ? C.pill : C.giallo) : testo}', duration: 0.1, ease: 'none'}, ${f3(we + 0.06)});`);
+      `tl.to('#${g.id}t${j}', {color: '${colore(w, !suScuro(we + 0.06))}', duration: 0.1, ease: 'none'}, ${f3(we + 0.06)});`);
+    // il fondo cambia a metà frase (stacco dell'intro): le parole già dette prendono il colore del fondo nuovo
+    if (cambio !== null && (we + 0.16 <= cambio || ws >= cambio)) regia.push(`tl.set('#${g.id}t${j}', {color: '${colore(w, !suScuro(cambio))}'}, ${f3(cambio)});`);
     if (w.k && esceA - ws > 0.4) regia.push(`tl.to('${Wd}', {scale: 1, duration: ${f3(Math.min(0.22, esceA - ws - 0.28))}, ease: 'power2.out'}, ${f3(ws + 0.28)});`);
     if (g.end < DUR - 0.35) regia.push(`tl.to('${Wd}', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, ${f3(g.end - 0.18 + j * 0.02)});`);
   });
@@ -326,16 +398,21 @@ CAP.forEach((g, gi) => {
 const audioHTML = [], CREDITI_MUSICA = [];
 let nEff = 0, nCorsie = 0;
 {
-  const MUS = path.resolve(DIR, '../../iphone-rate-video/audio/musica'), AUD = path.join(DIR, 'assets/audio');
+  const MUS = path.resolve(DIR, '../audio/musica'), AUD = path.join(DIR, 'assets/audio');
   const VOCE_VOL = +(process.env.VOCE_VOL || 0.95);
-  audioHTML.push(`      <audio id="voce" class="clip" src="assets/audio/voce.wav" data-start="0" data-duration="${f3(Math.min(DUR, FINE_VOCE + 0.3))}" data-track-index="70" data-volume="${VOCE_VOL}" data-timeline-label="voce (../voice/voce-montata.wav, +3,8 dB)"></audio>`);
-  // Kevin MacLeod (incompetech.com), CC BY 4.0. [nome, file, inizio nel brano, inizio, fine, LUFS, fade-in, fade-out, titolo]
+  audioHTML.push(`      <audio id="voce" class="clip" src="assets/audio/voce.wav" data-start="0" data-duration="${f3(Math.min(DUR, TAGLIO_VOCE))}" data-fade-out="0.04" data-track-index="70" data-volume="${VOCE_VOL}" data-timeline-label="voce (../voice/voce-montata.wav, +3,8 dB)"></audio>`);
+  // musica scelta da William l'08/12/2026 col metodo nuovo (proposte-musica.md, scaricata con sistema-audio/scarica_musica.py in ../audio/musica)
+  // [nome, file, inizio nel brano, inizio, fine, LUFS, fade-in, fade-out, titolo, credito]
   const TRATTI = [
-    ['curiosa', 'Voxel-Revolution.mp3', 0, INTRO_FINE - 0.15, T(13) + 0.4, -30, 0.3, 0.5, 'Voxel Revolution'],   // l'intro ha solo sound design
-    ['indagine', 'Investigations.mp3', 0, T(13), T(33) + 0.4, -30, 0.4, 0.5, 'Investigations'],
-    ['tesa', 'Dark-Fog.mp3', 0, T(33), DUR, -30, 0.6, 1.2, 'Dark Fog'],
+    ['curiosa', 'No-Copyright-Electronic-Cinematic-Trailer-Background-Music-Solaris-by-.mp3', 0, INTRO_FINE - 0.15, T(13) + 0.4, -30, 0.3, 0.5, 'Solaris (ArcticFoxMusic)',
+      'Music: Solaris by ArcticFoxMusic · https://youtu.be/9xAc9MUCUBc'],
+    // Grieg: il crescendo del brano (60-100 s) arriva nel pieno sulla «gara» con la Cina (45,7 s del reel)
+    ['indagine', 'Hall-of-the-Mountain-King.mp3', 62, T(13), T(33) + 0.4, -30, 0.4, 0.6, 'In the Hall of the Mountain King (Kevin MacLeod)',
+      '"Hall of the Mountain King" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/'],
+    ['tesa', 'Moonlight-Sonata-Beethoven.mp3', 0, T(33), DUR, -30, 0.6, 1.2, 'Moonlight Sonata (Beethoven, YouTube Audio Library)',
+      'Music: Moonlight Sonata - Beethoven (YouTube Audio Library) https://youtu.be/q91NKLjxXyg'],
   ];
-  TRATTI.forEach(([nome, file, da, a, b, lufs, fi, fo, titolo], k) => {
+  TRATTI.forEach(([nome, file, da, a, b, lufs, fi, fo, titolo, credito], k) => {
     const out = path.join(AUD, `musica-${nome}.wav`), d = f3(b - a), src = path.join(MUS, file), stamp = out + '.src';
     const chiave = JSON.stringify([da, d, lufs, fi, fo, fs.statSync(src).mtimeMs]);
     if (!fs.existsSync(out) || !fs.existsSync(stamp) || fs.readFileSync(stamp, 'utf8') !== chiave) {
@@ -343,9 +420,12 @@ let nEff = 0, nCorsie = 0;
       fs.writeFileSync(stamp, chiave);
     }
     audioHTML.push(`      <audio id="musica-${nome}" class="clip" src="assets/audio/musica-${nome}.wav" data-start="${f3(a)}" data-duration="${d}" data-track-index="${71 + k}" data-volume="1" data-timeline-label="musica ${nome}: ${titolo}"></audio>`);
-    CREDITI_MUSICA.push(`"${titolo}" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`);
+    CREDITI_MUSICA.push(credito);
   });
   const LIV = {accento: -9, normale: -14, tenue: -20};
+  // i gainDb del planner sono tarati su una voce grezza a circa -25 LUFS (prova e2e del sistema audio, voce -25,3 LUFS);
+  // la voce montata qui misura -17,2 LUFS: +8 dB agli effetti mantengono lo stesso rapporto voce/effetti del sistema
+  const SFX_GAIN = 10 ** ((process.env.SFX_DB != null ? +process.env.SFX_DB : 8) / 20);
   const SFXL = JSON.parse(fs.readFileSync(path.join(DIR, 'dati/sfx.json'), 'utf8'));
   const ticks = (t0, n, durata, nota) => [...Array(n)].map((_, i) => [['tick001', 'tick002', 'tick004'][i % 3], t0 + durata * (1 - Math.sqrt(1 - (i + 1) / n)), 'tenue', null, `${nota} ${i + 1}`]);
   const Wh = ['whoosh-corto-1', 'whoosh-corto-4', 'whoosh-corto-8'], SW = ['swoosh-1', 'swoosh-2', 'swoosh-7'];
@@ -359,13 +439,13 @@ let nEff = 0, nCorsie = 0;
     arriva(T(6), 'numeri'), ...ticks(TP(6, '1.100') - 0.1, 14, 1.1, 'parametri'), ['pop-bolla', TP(6, '1.100') + 0.9, 'tenue', null, 'testa che esplode'],
     ['whoosh-profondo', T(7) - 0.3, 'accento', 1.8, 'stacco al nero'], ['popup', T(7) + 0.1, 'tenue', null, 'pensa'],
     ['swish-veloce', T(10) - 0.1, 'normale', null, 'due parole'], ['colpo', TW(12, 0) - 0.05, 'normale', 1.0, 'OPEN'], ['colpo', TW(12, 1) - 0.05, 'accento', 1.2, 'WEIGHT'],
-    taglio(T(13), 'la rete', 'normale'), ...[...Array(6)].map((_, i) => ['pop-bolla', T(13) + 0.05 + i * 0.1, 'tenue', null, `nodo ${i + 1}`]), arriva(T(13) + 0.35, 'si disegnano gli archi'),
+    taglio(T(13), 'la rete', 'normale'), ...[...Array(5)].map((_, i) => ['pop-bolla', T(13) + 0.1 + i * 0.22, 'tenue', null, `strato ${i + 1}`]), arriva(T(13) + 0.35, 'si disegnano gli archi'),
     ['sparkle', TP(14, 'numeri') - 0.1, 'tenue', 1.0, 'i numeri sugli archi'], ['colpo', TP(16, 'pesi') - 0.05, 'normale', 1.0, 'PESI'],
     arriva(T(17), 'la rete entra nel server', 'normale'), ['hud01', TP(18, 'chiusi') - 0.15, 'normale', null, 'server chiuso'], ['click02', TP(18, 'chiusi') + 0.2, 'normale', null, 'lucchetto'],
     ['popup', TP(19, 'parli'), 'tenue', null, 'domanda'], ['switch16', TP(19, 'sportello') - 0.1, 'normale', null, 'sportello'], ['notif', TP(19, 'sportello') + 0.25, 'tenue', null, 'risposta'],
     taglio(T(20), 'i pesi arrivano'), ['colpo', TP(20, 'danno') + 0.3, 'normale', 0.8, 'pacchetto'],
     ...[TP(21, 'scarichi'), TP(21, 'modifichi'), TP(22, 'costruisci')].map((t, i) => ['confirm003', t - 0.06, 'tenue', null, `voce ${i + 1}`]), ['cassa', TP(23, 'vendere') - 0.06, 'normale', null, 'lo vendi'],
-    taglio(T(24), 'macchina e motore'), ['click02', TP(25, 'prestano'), 'tenue', null, 'chiavi'], arriva(T(26), 'si disegna il motore', 'normale'), ['colpo', TP(26, 'motore') - 0.05, 'accento', 1.2, 'IL MOTORE'],
+    taglio(T(24), 'macchina e motore'), ['click02', TP(25, 'prestano'), 'tenue', null, 'chiavi'], arriva(T(26) - 0.1, 'il chip cade', 'normale'), ['click02', T(26) + 0.38, 'tenue', null, 'il chip atterra'], ['colpo', TP(26, 'motore') - 0.05, 'accento', 1.2, 'IL MOTORE'],
     ['whoosh-profondo', T(27) - 0.3, 'accento', 1.8, 'stacco al nero'], ['riser', TP(28, 'gara'), 'tenue', 1.4, 'la gara'], ['colpo', TP(29, 'cinesi') - 0.05, 'normale', 1.2, 'Cina in testa'],
     taglio(T(30), 'la pagina di Amazon'), arriva(TP(31, 'kimi') - 0.8, 'la camera sulla tabella', 'normale'), ['swish-veloce', TP(31, 'kimi') - 0.1, 'normale', null, 'Kimi'], ['pop-bolla', TP(32, 'ergo') - 0.1, 'normale', null, 'Ergo secondo'],
     ['whoosh-profondo', T(33) - 0.3, 'accento', 1.8, 'stacco al nero'], ['popup', TP(33, 'furba') - 0.15, 'normale', null, 'faccia furba'],
@@ -378,18 +458,82 @@ let nEff = 0, nCorsie = 0;
     taglio(T(49), 'la licenza'), arriva(TP(49, 'servizio') - 0.8, 'la camera sulla soglia', 'normale'), ['colpo', TP(50, '20') - 0.05, 'normale', 1.2, '20 milioni'],
     taglio(T(52), 'motore e benzina'), ['colpo', TP(52, 'gratis') - 0.05, 'normale', 1.0, 'GRATIS'], arriva(T(53) - 0.05, 'la pompa'), ['ticchettio', T(53), 'tenue', f3(T(54) - T(53)), 'il contatore della pompa'], ['cassa', TP(53, 'loro') - 0.05, 'accento', null, 'LORO'],
     ['whoosh-profondo', T(54) - 0.3, 'accento', 1.8, 'stacco al nero'], ['swish-veloce', T(54) - 0.05, 'normale', null, 'chi ti vende la benzina'],
-    taglio(T(57), 'il commento'), ['typing', TP(57, 'ergo') - 0.1, 'normale', 0.6, 'scrive ERGO'], ['notif', TP(58, 'mando'), 'normale', null, 'inviato'],
   ];
-  const corsie = [];
-  EFF.sort((x, y) => x[1] - y[1]).forEach(([k, t, liv, dmax, nota], i) => {
-    const s = SFXL[k]; if (!s) throw new Error('effetto sconosciuto ' + k);
-    const dur = f3(Math.min(s.dur, dmax ?? s.dur, DUR - t));
+  // ---- NUOVO METODO (William 07/12/2026): la lista qui sopra descrive solo i MOMENTI visivi. Ogni momento diventa un evento
+  // semantico (eventType di sistema-audio/config/regole-sfx.json) in dati/scheda-audio.json; `audio.cmd plan` sceglie i suoni
+  // dal pacchetto UR.FASTEDITOR con densità, voce e tono; qui si monta il piano, un <audio> per cue su corsie separate.
+  const tipo = ([k, , liv, , nota]) => {
+    if (/stacco al nero/.test(nota)) return 'section_change';
+    if (/camera|dentro il cubo/.test(nota)) return 'camera_transition';
+    if (/^(tick|ticchettio)/.test(k)) return 'counter_complete';
+    if (k === 'cassa' || /€|\$|milioni|GB|gigabyte/.test(nota)) return 'cifra_forte';
+    if (k === 'subdrop02' || (k === 'colpo' && liv === 'accento')) return 'cinematic_impact';
+    if (k === 'colpo') return 'emphasis';
+    if (/^whoosh-corto/.test(k)) return 'transition_cut';
+    if (/^swoosh/.test(k)) return 'text_enter';
+    if (/^whoosh-cine/.test(k)) return 'camera_transition';
+    if (k === 'whip') return 'whip_pan';
+    if (k === 'swish-veloce') return 'fast_zoom';
+    if (/^(riser|revriser)$/.test(k)) return 'scale_up';
+    if (/^hud/.test(k)) return 'glitch';
+    if (k === 'sparkle') return 'light_flash';
+    if (k === 'glass002') return 'collision';
+    if (/atterra/.test(nota)) return 'collision';
+    if (k === 'notif') return 'notification';
+    if (/^(pop-bolla|popup)$/.test(k)) return 'object_appear';
+    if (/^(typing|click02|switch16|select02|confirm003)$/.test(k)) return 'ui_click';
+    if (/^(rumble|windy)$/.test(k)) return 'scene_reveal';
+    return 'text_enter';
+  };
+  // i contatori hanno un solo evento, all'arrivo (niente tick a ogni numero)
+  const EVENTI = [], visti = new Set();
+  EFF.sort((x, y) => x[1] - y[1]).forEach((e) => {
+    const nota = e[4].replace(/ \d+$/, ''), et = tipo(e);
+    if (et === 'counter_complete') { const chiave = 'c:' + nota; const ult = EFF.filter((x) => x[4].replace(/ \d+$/, '') === nota).at(-1); if (visti.has(chiave)) return; visti.add(chiave); EVENTI.push([et, ult[1] + (ult[3] || 0) * (e[0] === 'ticchettio' ? 1 : 0), nota]); return; }
+    EVENTI.push([et, e[1], e[4], e[5]]);
+  });
+  const scheda = {revision: 'amazon-ergo-v0.6-audio', width: W, height: H, tono: 'informativo',
+    gancio: {fino_ms: Math.round(INTRO.GANCIO_FINE * 1000), minGapSeconds: 0.12, maxPerTenSeconds: 14, gainDb: 3},   // William 08/12: i primi secondi tengono chi scorre
+    scenes: [{id: 'S1', start_ms: 0, end_ms: Math.round(DUR * 1000), objective: 'reel Amazon Ergo', composition: 'reel 9:16', family: 'reel', acceptance: 'suoni del pacchetto sotto la voce',
+      events: EVENTI.sort((a, b) => a[1] - b[1]).map(([eventType, t, nota], i) => ({id: 'E' + String(i + 1).padStart(3, '0'), eventType, target: nota, start_ms: Math.max(0, Math.round(t * 1000)), end_ms: Math.max(0, Math.round(t * 1000)) + 300}))}]};
+  // finestre di parlato dalle parole della voce montata (unite se distano meno di 0,25 s)
+  const fin = [];
+  CAP.flatMap((g) => g.words).forEach((w) => { if (fin.length && w.start - fin.at(-1)[1] < 0.25) fin.at(-1)[1] = Math.max(fin.at(-1)[1], w.end); else fin.push([w.start, w.end]); });
+  const SCH = path.join(DIR, 'dati/scheda-audio.json'), FIN_V = path.join(DIR, 'dati/finestre-voce.json'), PIANO = path.join(DIR, 'dati/piano-sfx.json');
+  const schedaTxt = JSON.stringify(scheda, null, 1), finTxt = JSON.stringify(fin.map(([a, b]) => [f3(a), f3(b)]));
+  const cambiata = !fs.existsSync(SCH) || fs.readFileSync(SCH, 'utf8') !== schedaTxt || !fs.existsSync(FIN_V) || fs.readFileSync(FIN_V, 'utf8') !== finTxt;
+  fs.writeFileSync(SCH, schedaTxt); fs.writeFileSync(FIN_V, finTxt);
+  const SA = path.resolve(DIR, '../../sistema-audio');
+  const PINS_MANO = path.join(DIR, 'dati/pins-sfx.json');   // correzioni manuali {eventId: assetId}, solo pacchetto (facoltativo)
+  const PINS = path.join(DIR, 'dati/pins-auto.json');       // + suoni fissati nella lista (6° campo, per nota: gli id cambiano se si aggiungono eventi)
+  const pinNota = {}; EVENTI.forEach(([, , nota, asset]) => { if (asset) pinNota[nota] = asset; });
+  const pinsTot = {...Object.fromEntries(scheda.scenes[0].events.filter((e) => pinNota[e.target]).map((e) => [e.id, pinNota[e.target]])),
+    ...(fs.existsSync(PINS_MANO) ? JSON.parse(fs.readFileSync(PINS_MANO, 'utf8')) : {})};
+  const pinsTxt = JSON.stringify(pinsTot, null, 1), pinsCambiati = !fs.existsSync(PINS) || fs.readFileSync(PINS, 'utf8') !== pinsTxt;
+  fs.writeFileSync(PINS, pinsTxt);
+  if (cambiata || pinsCambiati || !fs.existsSync(PIANO) || process.env.RIPIANIFICA) {
+    const arg = [path.join(SA, 'audio.py'), 'plan', SCH, '--fps', String(FPS), '--voice-windows', FIN_V, '--progetto', 'amazon-ergo-video', '--out', PIANO];
+    if (fs.existsSync(PINS)) arg.push('--pins', PINS);
+    execFileSync(path.join(process.env.APPDATA, 'uv/python/cpython-3.11-windows-x86_64-none/python.exe'), arg, {stdio: ['ignore', 'ignore', 'inherit'], env: {...process.env, PYTHONIOENCODING: 'utf-8'}});   // come audio.cmd, senza cmd /c (spazi nel percorso)
+  }
+  const piano = JSON.parse(fs.readFileSync(PIANO, 'utf8'));
+  const corsie = [], AS = path.join(DIR, 'assets/sfx'), usati = {};
+  const nomeEv = Object.fromEntries(scheda.scenes[0].events.map((e) => [e.id, e.target]));
+  piano.cues.filter((c) => c.audioRole === 'sfx').forEach((c, i) => {
+    const card = JSON.parse(fs.readFileSync(path.join(SA, 'archivio/schede', c.assetId + '.json'), 'utf8'));
+    const file = c.assetId + '.' + card.file.format, dst = path.join(AS, file);
+    if (!fs.existsSync(dst)) fs.copyFileSync(path.join(SA, 'archivio', card.file.storePath), dst);
+    usati[c.assetId] = {file: 'assets/sfx/' + file, titolo: card.title, license: 'owned-by-william', source: '1000+UR.FASTEDITOR SFX'};
+    const t = c.startSample / 48000, dur = f3(Math.min(card.file.durationSeconds, 2.5, DUR - t));
     let lane = corsie.findIndex((fine) => fine <= t); if (lane < 0) { corsie.push(0); lane = corsie.length - 1; }
     corsie[lane] = t + dur;
-    const vol = Math.min(1, 10 ** ((LIV[liv] - (s.peak ?? -3)) / 20));
-    audioHTML.push(`      <audio id="sfx${String(i).padStart(3, '0')}-${k}" class="clip" src="assets/sfx/${path.basename(s.file)}" data-start="${f3(Math.max(0, t))}" data-duration="${dur}" data-track-index="${74 + lane}" data-volume="${vol.toFixed(3)}"${dmax ? ' data-fade-out="0.25"' : ''} data-timeline-label="${nota}"></audio>`);
+    const vol = Math.min(1, 10 ** (c.gainDb / 20) * SFX_GAIN);
+    audioHTML.push(`      <audio id="sfx${String(i).padStart(3, '0')}" class="clip" src="assets/sfx/${file}" data-start="${f3(t)}" data-duration="${dur}" data-track-index="${74 + lane}" data-volume="${vol.toFixed(3)}"${card.file.durationSeconds > 2.5 ? ' data-fade-out="0.3"' : ''} data-timeline-label="${c.eventType}: ${nomeEv[c.visualEventId]} · ${card.title}"></audio>`);
   });
-  nEff = EFF.length; nCorsie = corsie.length;
+  fs.writeFileSync(path.join(DIR, 'dati/sfx-usati.json'), JSON.stringify(usati, null, 1));
+  const EFF_PIANO = piano.cues.filter((c) => c.audioRole === 'sfx');
+  nEff = EFF_PIANO.length; nCorsie = corsie.length;
+  if (piano.alt?.length) console.log('ALT scattati nel piano audio:', JSON.stringify(piano.alt));
 }
 
 // ---------------------------------------------------------------- pagina
@@ -452,9 +596,8 @@ ${[...new Set(LOTTIE)].map((n) => `    <script src="assets/emoji/${n}.js"></scri
       .ow span { display: block; opacity: 0; } #ow2 { color: ${C.accento}; }
       .ow-sub { position: absolute; left: 0; top: 1000px; width: ${W}px; text-align: center; font-size: 56px; letter-spacing: 0.12em; color: ${C.grigio}; }
       /* rete di pesi */
-      .rete-in { position: absolute; inset: 0; transform-origin: 50% 47%; }
       .peso { position: absolute; width: 100px; text-align: center; padding: 4px 0; border-radius: 10px; background: #fff; color: ${C.inchiostro}; font: 700 30px 'Courier New', monospace; box-shadow: 0 6px 14px rgba(20,20,20,0.12); opacity: 0; }
-      .pesi-tag { position: absolute; left: 0; top: 300px; width: ${W}px; text-align: center; font-size: 150px; color: ${C.accento}; opacity: 0; }
+      .pesi-tag { position: absolute; left: 0; top: 300px; width: ${W}px; text-align: center; font-size: 150px; color: #fff; text-shadow: 0 0 40px ${C.accento}, 0 0 90px ${C.accento}; opacity: 0; }
       /* server e sportello */
       .srv { position: absolute; left: 340px; top: 520px; width: 400px; height: 640px; border-radius: 30px; background: ${C.inchiostro}; padding: 40px 36px; display: flex; flex-direction: column; gap: 22px; opacity: 0; }
       .srv > i { display: block; height: 70px; border-radius: 12px; background: #262a33; border-left: 14px solid #3a8f5a; }
@@ -475,6 +618,8 @@ ${[...new Set(LOTTIE)].map((n) => `    <script src="assets/emoji/${n}.js"></scri
       .meta-e { position: absolute; left: 0; top: 320px; width: 540px; text-align: center; font-size: 40px; letter-spacing: 0.08em; color: ${C.grigio}; }
       .meta-t { position: absolute; left: 0; top: 800px; width: 540px; text-align: center; font-size: 60px; line-height: 1.05; color: ${C.inchiostro}; opacity: 0; }
       .motore { position: absolute; overflow: visible; }
+      .chip3d { position: absolute; }
+      #rete3d { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; transform-origin: 50% 47%; object-fit: cover; }
       .cartello { position: absolute; left: 110px; top: 820px; width: 320px; padding: 18px 0; border-radius: 20px; color: #fff; font-size: 64px; text-align: center; opacity: 0; }
       .pompa { position: absolute; left: 130px; top: 280px; width: 290px; height: 440px; }
       .contatore { position: absolute; left: 70px; top: 740px; width: 400px; text-align: center; font-size: 64px; color: ${C.inchiostro}; }
@@ -494,8 +639,22 @@ ${[...new Set(LOTTIE)].map((n) => `    <script src="assets/emoji/${n}.js"></scri
       .rack i { display: block; height: 86px; border-radius: 8px; background: #262a33; border-left: 10px solid #3a8f5a; }
       .rack-e { position: absolute; left: 0; top: 1230px; width: ${W}px; text-align: center; font-size: 70px; color: ${C.inchiostro}; opacity: 0; }
       /* prezzi */
-      .pz { position: absolute; left: 70px; width: 450px; padding: 24px 20px; border-radius: 26px; background: ${C.inchiostro}; color: ${C.avorio}; text-align: center; z-index: 8; opacity: 0; }
-      .pz b { display: block; font-size: 96px; font-weight: 400; } .pz span { font-size: 26px; letter-spacing: 0.04em; }
+      .px-velo { position: absolute; inset: 0; background: ${C.nero}; opacity: 0; }
+      .px-rit { position: absolute; left: 0; top: 0; padding: 16px 24px; border-radius: 18px; background: #fff; opacity: 0; z-index: 5; }
+      .px-rit img { display: block; }
+      .px-sott { position: absolute; left: 24px; bottom: 10px; width: 64px; height: 9px; border-radius: 5px; background: ${C.soldi}; transform-origin: 0 50%; transform: scaleX(0); }
+      .px-schema { position: absolute; left: 0; top: 0; width: ${W}px; height: 1360px; z-index: 6; }
+      .px-tu { position: absolute; left: 130px; top: 580px; width: 170px; height: 170px; opacity: 0; }
+      .px-ergo { position: absolute; left: 745px; top: 545px; width: 240px; height: 240px; opacity: 0; }
+      .px-eti { position: absolute; top: 765px; width: 170px; text-align: center; font: 700 30px Arial, sans-serif; color: ${C.avorio}; opacity: 0; }
+      .px-corsia { position: absolute; left: 320px; top: 664px; width: 440px; height: 3px; background: repeating-linear-gradient(90deg, rgba(245,239,230,0.35) 0 14px, transparent 14px 26px); transform-origin: 0 50%; transform: scaleX(0); }
+      .px-g { position: absolute; left: 0; padding: 6px 14px; border-radius: 20px; font: 700 30px Arial, sans-serif; color: ${C.inchiostro}; opacity: 0; white-space: nowrap; }
+      .px-riga { position: absolute; left: 130px; width: 820px; opacity: 0; }
+      .px-riga > span { display: block; font-size: 42px; color: ${C.avorio}; margin-bottom: 14px; }
+      .px-pista { position: relative; height: 40px; border-radius: 12px; background: rgba(245,239,230,0.12); }
+      .px-pista b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 12px; transform-origin: 0 50%; transform: scaleX(0); }
+      .px-tacca { position: absolute; top: -8px; bottom: -8px; width: 4px; background: ${C.nero}; z-index: 2; }
+      .px-val { position: absolute; right: 0; top: -12px; font-size: 62px; color: ${C.avorio}; opacity: 0; transform-origin: 100% 50%; }
       /* chip */
       .chip-c { position: absolute; left: 270px; top: 440px; width: 540px; height: 540px; border-radius: 40px; background: linear-gradient(145deg, #1d2230, #0d1017); border: 6px solid ${C.accento}; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; }
       .chip-c i { position: absolute; width: 22px; height: 34px; border-radius: 6px; background: ${C.grigio}; } .chip-c i.v { width: 34px; height: 22px; }

@@ -1,0 +1,242 @@
+[
+ {
+  "shot": 1,
+  "frasi": [
+   0,
+   2
+  ],
+  "da": 0.0,
+  "a": 5.62,
+  "secondi": 5.62,
+  "testo": "Amazon ha appena creato la AI aperta più forte d'America e invece di vendertela, te la regala.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s01.wav"
+ },
+ {
+  "shot": 2,
+  "frasi": [
+   3,
+   4
+  ],
+  "da": 5.62,
+  "a": 8.52,
+  "secondi": 2.9,
+  "testo": "La puoi scaricare gratis, adesso, da internet.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s02.wav"
+ },
+ {
+  "shot": 3,
+  "frasi": [
+   5,
+   6
+  ],
+  "da": 8.52,
+  "a": 13.76,
+  "secondi": 5.24,
+  "testo": "Si chiama Ergo, scrive codice da sola e dentro ha 1.100 miliardi di numeri.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s03.wav"
+ },
+ {
+  "shot": 4,
+  "frasi": [
+   7,
+   10
+  ],
+  "da": 13.76,
+  "a": 19.68,
+  "secondi": 5.92,
+  "testo": "Ma allora perché Amazon regala la sua AI più nuova invece di fartela pagare? Il motivo sta in due parole",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s04.wav"
+ },
+ {
+  "shot": 5,
+  "frasi": [
+   11,
+   12
+  ],
+  "da": 19.68,
+  "a": 22.07,
+  "secondi": 2.39,
+  "testo": "che quasi nessuno ha capito: open weight.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s05.wav"
+ },
+ {
+  "shot": 6,
+  "frasi": [
+   13,
+   16
+  ],
+  "da": 22.07,
+  "a": 29.04,
+  "secondi": 6.97,
+  "testo": "Facci caso: una AI, dentro, è fatta solo di numeri, imparati durante l'addestramento, e questi numeri si chiamano pesi.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s06.wav"
+ },
+ {
+  "shot": 7,
+  "frasi": [
+   17,
+   19
+  ],
+  "da": 29.04,
+  "a": 33.98,
+  "secondi": 4.94,
+  "testo": "Di solito un'azienda se li tiene chiusi nei suoi server e tu ci parli da fuori, come a uno sportello.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s07.wav"
+ },
+ {
+  "shot": 8,
+  "frasi": [
+   20,
+   23
+  ],
+  "da": 33.98,
+  "a": 39.18,
+  "secondi": 5.2,
+  "testo": "Qui invece te li danno: li scarichi, li modifichi, ci costruisci un prodotto e lo puoi pure vendere.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s08.wav"
+ },
+ {
+  "shot": 9,
+  "frasi": [
+   24,
+   26
+  ],
+  "da": 39.18,
+  "a": 43.45,
+  "secondi": 4.27,
+  "testo": "Cioè, con le altre AI ti prestano la macchina. Qui ti regalano il motore.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s09.wav"
+ },
+ {
+  "shot": 10,
+  "frasi": [
+   27,
+   28
+  ],
+  "da": 43.45,
+  "a": 47.11,
+  "secondi": 3.66,
+  "testo": "E perché proprio d'America? Perché la gara vera è con la Cina:",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s10.wav"
+ },
+ {
+  "shot": 11,
+  "frasi": [
+   29,
+   32
+  ],
+  "da": 47.11,
+  "a": 55.22,
+  "secondi": 8.11,
+  "testo": "le AI aperte più forti oggi sono cinesi, tanto che nei grafici di Amazon stessa una AI cinese, Kimi, su alcuni test batte ancora Ergo.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s11.wav"
+ },
+ {
+  "shot": 12,
+  "frasi": [
+   33,
+   33
+  ],
+  "da": 55.22,
+  "a": 57.72,
+  "secondi": 2.5,
+  "testo": "E ora arriviamo alla parte più furba.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s12.wav"
+ },
+ {
+  "shot": 13,
+  "frasi": [
+   34,
+   38
+  ],
+  "da": 57.72,
+  "a": 65.41,
+  "secondi": 7.69,
+  "testo": "Quel motore pesa 626 gigabyte. Solo i file. Il tuo computer non riesce neanche ad accenderlo: servono server enormi.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s13.wav"
+ },
+ {
+  "shot": 14,
+  "frasi": [
+   39,
+   40
+  ],
+  "da": 65.41,
+  "a": 68.02,
+  "secondi": 2.61,
+  "testo": "E chi affitta server di mestiere? Amazon.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s14.wav"
+ },
+ {
+  "shot": 15,
+  "frasi": [
+   41,
+   42
+  ],
+  "da": 68.02,
+  "a": 71.52,
+  "secondi": 3.5,
+  "testo": "Infatti la stessa AI te la vende già accesa sul suo cloud:",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s15.wav"
+ },
+ {
+  "shot": 16,
+  "frasi": [
+   43,
+   44
+  ],
+  "da": 71.52,
+  "a": 75.82,
+  "secondi": 4.3,
+  "testo": "un dollaro ogni milione di token che le mandi, tre per ogni milione che ti risponde.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s16.wav"
+ },
+ {
+  "shot": 17,
+  "frasi": [
+   45,
+   48
+  ],
+  "da": 75.82,
+  "a": 82.11,
+  "secondi": 6.29,
+  "testo": "Lo stesso giorno ha presentato anche un chip nuovo, il Trainium 3SR, fatto apposta per far rispondere le AI più in fretta.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s17.wav"
+ },
+ {
+  "shot": 18,
+  "frasi": [
+   49,
+   51
+  ],
+  "da": 82.11,
+  "a": 87.55,
+  "secondi": 5.44,
+  "testo": "E se la rivendi come servizio e fatturi più di 20 milioni di dollari, devi firmare un accordo con Amazon.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s18.wav"
+ },
+ {
+  "shot": 19,
+  "frasi": [
+   52,
+   53
+  ],
+  "da": 87.55,
+  "a": 91.3,
+  "secondi": 3.75,
+  "testo": "Cioè: il motore è gratis, la benzina la vendono loro.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s19.wav"
+ },
+ {
+  "shot": 20,
+  "frasi": [
+   54,
+   56
+  ],
+  "da": 91.3,
+  "a": 96.82,
+  "secondi": 5.52,
+  "testo": "Quindi la prossima volta che una big tech ti regala qualcosa, chiediti chi ti vende la benzina.",
+  "file": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\voce\\s20.wav"
+ }
+]

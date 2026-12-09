@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #10131a; font-family: 'Archivo Black', sans-serif; }
+      #fondo { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 38%, rgba(247,147,26,0.20) 0%, transparent 62%), #10131a; }
+      #griglia { position: absolute; inset: 0; background-image: linear-gradient(rgba(246,241,231,0.05) 2px, transparent 2px), linear-gradient(90deg, rgba(246,241,231,0.05) 2px, transparent 2px); background-size: 80px 80px; }
+      #pupazzo { position: absolute; left: 0; top: 0; z-index: 5; }
+      .btc { position: absolute; border-radius: 50%; box-shadow: 0 0 0 7px #c46f0a, 0 16px 26px rgba(0,0,0,0.45); background: #f7931a; z-index: 8; }
+      .btc img { display: block; width: 100%; height: 100%; }
+      #timbro { position: absolute; left: 110px; top: 250px; z-index: 12; padding: 18px 40px; border: 12px solid #e0393e; border-radius: 22px; color: #e0393e; font-size: 150px; line-height: 1; transform-origin: 50% 50%; background: rgba(16,19,26,0.35); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="4" data-width="1080" data-height="1920" data-fps="30">
+      <div id="fondo" class="clip" data-start="0" data-duration="4" data-track-index="0"></div>
+      <div id="griglia" class="clip" data-start="0" data-duration="4" data-track-index="1"></div>
+      <canvas id="pupazzo" class="clip" width="1080" height="1920" data-start="0" data-duration="4" data-track-index="2" data-layout-allow-overflow></canvas>
+      <div id="pila" class="clip" data-start="0" data-duration="4" data-track-index="3" style="position:absolute;inset:0;z-index:8">
+        <div id="m0" class="btc" style="left:660px;top:1360px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m1" class="btc" style="left:820px;top:1360px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m2" class="btc" style="left:740px;top:1225px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m3" class="btc" style="left:580px;top:1225px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m4" class="btc" style="left:660px;top:1090px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+      </div>
+      <div id="timbro" class="clip" data-start="2.3" data-duration="1.7" data-track-index="4">−20%</div>
+    </div>
+    <script>
+      // ── Trump a ritaglio animato con perni (puppet pin) ──────────────────────────────
+      // Il ritaglio è una griglia di triangoli: ogni vertice segue i perni (testa sul collo,
+      // spalle, busto) con pesi morbidi, come il Puppet Pin di After Effects. La posa è una
+      // funzione del solo tempo t: il canvas si ridisegna a ogni hf-seek.
+      const IMG_W = 908, IMG_H = 989;              // assets/trump-corpo.png e trump-testa.png (stesse coordinate)
+      const POS = {x: 70, y: 520};                  // angolo dell'immagine nella scena
+      const COLLO = {x: 424, y: 560};               // perno della testa: base del collo
+      const SPALLA_S = {x: 130, y: 600}, SPALLA_D = {x: 760, y: 600};
+      const BASE = {x: 454, y: IMG_H};              // perno del busto (bordo in basso)
+      const COL = 22, RIG = 24;
+
+      const lim = (v, a, b) => Math.min(b, Math.max(a, v));
+      const liscio = (a, b, v) => { const t = lim((v - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+      const E = {
+        lin: (u) => u,
+        io: (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2),
+        out: (u) => 1 - Math.pow(1 - u, 3),
+        back: (u) => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); },
+      };
+      // traccia a chiavi: [[t, valore, ease verso questa chiave], ...]
+      const traccia = (k) => (t) => {
+        if (t <= k[0][0]) return k[0][1];
+        for (let i = 1; i < k.length; i++) if (t <= k[i][0]) {
+          const [t0, v0] = k[i - 1], [t1, v1, e] = k[i];
+          return v0 + (v1 - v0) * E[e || 'io']((t - t0) / (t1 - t0));
+        }
+        return k[k.length - 1][1];
+      };
+      // Pose: entra (0-0,45), fiero (0,45-2,3), crollo sul timbro (2,3-4)
+      const P = {
+        entraY: traccia([[0, 900], [0.45, 0, 'back']]),
+        entraR: traccia([[0, -0.12], [0.45, 0, 'back']]),
+        testaR: traccia([[0.35, 0], [0.75, -0.05], [1.15, 0.045], [1.6, -0.05], [2.05, 0.035], [2.3, -0.02], [2.5, 0.05, 'out'], [4, 0.055]]),
+        testaY: traccia([[0.35, 0], [0.75, -8], [1.15, 3], [1.6, -8], [2.05, -2], [2.3, -6], [2.5, 7, 'out'], [4, 8]]),
+        spalle: traccia([[0.6, 0], [0.85, -42, 'out'], [1.15, 0], [1.45, -38, 'out'], [1.75, 0], [2.3, -10], [2.55, 38, 'out'], [4, 44]]),
+        schiaccia: traccia([[2.3, 0], [2.42, 0.06, 'out'], [2.62, 0.025], [4, 0.03]]),
+      };
+      const respiro = (t) => 0.008 * Math.sin(t * 2.6);
+      const tremito = (t) => (t > 2.6 ? 1.6 * Math.sin(t * 47) : 0);
+
+      function posa(t) {
+        return {ey: P.entraY(t), er: P.entraR(t), hr: P.testaR(t), hy: P.testaY(t) + tremito(t), sh: P.spalle(t), sq: P.schiaccia(t) - respiro(t)};
+      }
+      // deformazione di un vertice dell'immagine (coordinate dell'immagine)
+      function deforma(x, y, p) {
+        // busto: schiacciamento verso la base, compensato in larghezza
+        let X = BASE.x + (x - BASE.x) * (1 + p.sq * 0.6), Y = BASE.y + (y - BASE.y) * (1 - p.sq);
+        // spalle: campane morbide attorno alle due spalle; collo e testa ne seguono una parte
+        const g = (c) => Math.exp(-((x - c.x) ** 2 + (y - c.y) ** 2) / (2 * 230 * 230));
+        Y += p.sh * Math.max(g(SPALLA_S), g(SPALLA_D), g(COLLO));
+        return [X, Y];
+      }
+
+      const cv = document.getElementById('pupazzo'), out = cv.getContext('2d');
+      // la sagoma si deforma su un canvas fuori scena, poi va in scena con l'ombra da carta (una sola volta)
+      const MARG = 160, off = document.createElement('canvas'); off.width = IMG_W + 2 * MARG; off.height = IMG_H + MARG;
+      const ctx = off.getContext('2d');
+      const img = new Image(), testa = new Image();
+      const carica = Promise.all([[img, 'assets/trump-corpo.png'], [testa, 'assets/trump-testa.png']].map(([el, src]) => new Promise((ok) => { el.onload = ok; el.onerror = ok; el.src = src; })));
+      // vertici a riposo
+      const V0 = [];
+      for (let r = 0; r <= RIG; r++) for (let c = 0; c <= COL; c++) V0.push([c / COL * IMG_W, r / RIG * IMG_H]);
+
+      function triangolo(s, d) {
+        // allarga il triangolo di destinazione di 0,8 px per nascondere le cuciture
+        const cx = (d[0][0] + d[1][0] + d[2][0]) / 3, cy = (d[0][1] + d[1][1] + d[2][1]) / 3;
+        const D = d.map(([x, y]) => { const l = Math.hypot(x - cx, y - cy) || 1; return [x + (x - cx) / l * 0.8, y + (y - cy) / l * 0.8]; });
+        const [[x0, y0], [x1, y1], [x2, y2]] = s, [[u0, v0], [u1, v1], [u2, v2]] = d;
+        const det = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0);
+        if (Math.abs(det) < 1e-6) return;
+        const a = ((u1 - u0) * (y2 - y0) - (u2 - u0) * (y1 - y0)) / det;
+        const b = ((v1 - v0) * (y2 - y0) - (v2 - v0) * (y1 - y0)) / det;
+        const c = ((u2 - u0) * (x1 - x0) - (u1 - u0) * (x2 - x0)) / det;
+        const dd = ((v2 - v0) * (x1 - x0) - (v1 - v0) * (x2 - x0)) / det;
+        const e = u0 - a * x0 - c * y0, f = v0 - b * x0 - dd * y0;
+        const sx = Math.max(0, Math.floor(Math.min(x0, x1, x2)) - 2), sy = Math.max(0, Math.floor(Math.min(y0, y1, y2)) - 2);
+        const sw = Math.min(IMG_W, Math.ceil(Math.max(x0, x1, x2)) + 2) - sx, sh = Math.min(IMG_H, Math.ceil(Math.max(y0, y1, y2)) + 2) - sy;
+        ctx.save();
+        ctx.beginPath(); ctx.moveTo(D[0][0], D[0][1]); ctx.lineTo(D[1][0], D[1][1]); ctx.lineTo(D[2][0], D[2][1]); ctx.closePath(); ctx.clip();
+        ctx.transform(a, b, c, dd, e, f);
+        ctx.drawImage(img, sx, sy, sw, sh, sx, sy, sw, sh);
+        ctx.restore();
+      }
+
+      function disegna(t) {
+        const p = posa(t);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, off.width, off.height);
+        ctx.translate(MARG, MARG);
+        const V = V0.map(([x, y]) => deforma(x, y, p));
+        for (let r = 0; r < RIG; r++) for (let c = 0; c < COL; c++) {
+          const i = r * (COL + 1) + c, j = i + 1, k = i + COL + 1, l = k + 1;
+          triangolo([V0[i], V0[j], V0[k]], [V[i], V[j], V[k]]);
+          triangolo([V0[j], V0[l], V0[k]], [V[j], V[l], V[k]]);
+        }
+        // testa: pezzo rigido che ruota sulla base del collo, attaccato al busto deformato
+        const [nx, ny] = deforma(COLLO.x, COLLO.y, p);
+        ctx.save(); ctx.translate(nx, ny + p.hy); ctx.rotate(p.hr); ctx.translate(-COLLO.x, -COLLO.y);
+        ctx.drawImage(testa, 0, 0); ctx.restore();
+        out.setTransform(1, 0, 0, 1, 0, 0);
+        out.clearRect(0, 0, cv.width, cv.height);
+        // entrata: sale dal basso e si raddrizza attorno alla base
+        out.translate(POS.x + BASE.x, POS.y + BASE.y + p.ey); out.rotate(p.er); out.translate(-BASE.x - MARG, -BASE.y - MARG);
+        out.shadowColor = 'rgba(0,0,0,0.55)'; out.shadowBlur = 36; out.shadowOffsetX = 12; out.shadowOffsetY = 24;
+        out.drawImage(off, 0, 0);
+      }
+
+      // protocollo hf-seek: ridisegna solo dal tempo; buildReady attende l'immagine
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+      let ultimo = null, coda = Promise.resolve();
+      window.__hf.buildReady.pupazzo = carica.then(() => disegna(0));
+      const vai = (t) => (coda = coda.then(() => carica).then(() => { const q = lim(t, 0, 4); if (q !== ultimo) { ultimo = q; disegna(q); } }));
+      window.addEventListener('hf-seek', (e) => { const pr = vai(e.detail.time); if (e.detail.waitUntil) e.detail.waitUntil(pr); });
+      vai(0);
+
+      // ── timeline GSAP: monete e timbro ────────────────────────────────────────────
+      const tl = gsap.timeline({ paused: true });
+      tl.eventCallback('onUpdate', () => vai(tl.time()));
+      ['#m0', '#m1', '#m3', '#m2', '#m4'].forEach((m, i) => {
+        tl.fromTo(m, {y: -1500, rotation: -40 + i * 25}, {y: 0, rotation: 0, duration: 0.5, ease: 'bounce.out'}, 0.5 + i * 0.22);
+      });
+      tl.fromTo('#timbro', {scale: 2.6, rotation: -2, opacity: 0}, {scale: 1, rotation: -8, opacity: 1, duration: 0.16, ease: 'power4.in'}, 2.3);
+      tl.fromTo('#root', {x: 0, y: 0}, {keyframes: [{x: -14, y: 8, duration: 0.04}, {x: 10, y: -6, duration: 0.04}, {x: -6, y: 4, duration: 0.04}, {x: 0, y: 0, duration: 0.05}]}, 2.46);
+      // le monete in cima scivolano giù col crollo
+      tl.to('#m4', {x: 340, y: 760, rotation: 160, duration: 0.6, ease: 'power2.in'}, 2.55);
+      tl.to('#m2', {x: 300, y: 820, rotation: 120, duration: 0.6, ease: 'power2.in'}, 2.7);
+      tl.set({}, {}, 4);
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+    </script>
+  </body>
+</html>

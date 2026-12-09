@@ -76,6 +76,8 @@ def _incompatible(card: dict, rule: dict, dens: dict) -> str | None:
     if want in INTENSITY_ORDER and have in INTENSITY_ORDER:
         if abs(INTENSITY_ORDER[want] - INTENSITY_ORDER[have]) >= dens["maxIntensityGap"]:
             return f"intensità {have} contro {want} richiesta"
+    if rule.get("durataDaEvento"):
+        return None                       # si taglia alla durata dell'evento (contatore, typing)
     exp = _expected_duration(rule, dens)
     dur = card["file"]["durationSeconds"]
     if dur > exp * dens["maxDurationRatio"]:
@@ -84,13 +86,15 @@ def _incompatible(card: dict, rule: dict, dens: dict) -> str | None:
 
 
 def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_preview", archive=None,
-         pins: dict | None = None, disabled: tuple = (), progetto: str | None = None) -> dict:
+         pins: dict | None = None, disabled: tuple = (), progetto: str | None = None, tavolozza: dict | None = None) -> dict:
     """Dalla scheda di scena (controllo-motion/scena.schema.json) alla lista di cue audio.
 
     pins: {visualEventId: assetId} forza un asset (correzione manuale senza rifare la produzione).
     disabled: id di eventi visivi da lasciare in silenzio (cue off).
     Tono del video: scene_card["tono"] (config/politica-audio.json), decide se meme e armi sono ammessi.
     progetto: se indicato, gli alt scattati vengono annotati nel registro del progetto (apprendimento).
+    tavolozza: (audiosys.tavolozza.crea) se indicata, ogni evento pesca solo dai suoni del suo ruolo, a rotazione;
+    un ruolo assente dalla tavolozza diventa silenzio (meglio del suono di un'altra famiglia).
     """
     from . import apprendimento, politica, registry
     from .search import search_local
@@ -109,6 +113,13 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
     cues, log = [], []
     last_by_asset: dict[str, float] = {}
     placed_times: list[float] = []
+    # GANCIO (William 08/12/2026: «i primi secondi sono fondamentali, chi scorre se ne va»): nella zona iniziale
+    # scene_card["gancio"] = {"fino_ms", "minGapSeconds", "maxPerTenSeconds", "gainDb"} la densità è più permissiva
+    # e il volume più alto; i suoni del gancio non contano per la densità dei secondi successivi.
+    gancio = scene_card["gancio"] if "gancio" in scene_card else R.get("gancioPredefinito", {})
+    gancio = {k: v for k, v in (gancio or {}).items() if not k.startswith("_")}
+    fino_gancio = gancio.get("fino_ms", 0) / 1000
+    placed_gancio: list[float] = []
     for scene_id, ev in visual:
         etype = ev.get("eventType") or R["mappaTecniche"].get(ev.get("technique", ""), "text_enter")
         rule = R["eventi"].get(etype, {"query": None, "priority": 0, "motivo": "tipo evento sconosciuto"})
@@ -124,11 +135,15 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
             continue
         tf = float(t)
         prio = rule.get("priority", 1)
-        recent = [p for p in placed_times if tf - p < 10]
-        if placed_times and tf - placed_times[-1] < dens["minGapSeconds"] and prio < 3:
-            cues.append({**base, "audioRole": "silence", "reason": f"densità: a meno di {dens['minGapSeconds']} s dal cue precedente"})
+        nel_gancio = tf < fino_gancio
+        posti = placed_gancio if nel_gancio else placed_times
+        min_gap = gancio.get("minGapSeconds", dens["minGapSeconds"]) if nel_gancio else dens["minGapSeconds"]
+        max_10 = gancio.get("maxPerTenSeconds", dens["maxPerTenSeconds"]) if nel_gancio else dens["maxPerTenSeconds"]
+        recent = [p for p in posti if tf - p < 10]
+        if posti and tf - posti[-1] < min_gap and prio < 3:
+            cues.append({**base, "audioRole": "silence", "reason": f"densità: a meno di {min_gap} s dal cue precedente"})
             continue
-        if len(recent) >= dens["maxPerTenSeconds"] and prio < 3:
+        if len(recent) >= max_10 and prio < 3:
             cues.append({**base, "audioRole": "silence", "reason": "densità: troppi effetti nei 10 s precedenti"})
             continue
         speech = _overlaps(tf, 0.3, voice_windows)
@@ -145,7 +160,22 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
                 raise ValueError(f"{ev['id']}: {card['assetId']} non ammesso: {spec}")
             chosen, why = card, ["asset fissato manualmente"]
         else:
-            cands = search_local(rule["query"], type="sfx", usage=usage, limit=12, archive=archive, evento=etype)
+            if tavolozza is not None:
+                from . import tavolozza as tv
+                from .licensing import verify_license
+                ruolo, ids = tv.candidati(tavolozza, etype)
+                if not ids:
+                    cues.append({**base, "audioRole": "silence",
+                                 "reason": f"nessun ruolo della tavolozza per «{etype}»" if not ruolo else f"ruolo «{ruolo}» vuoto nella tavolozza"})
+                    continue
+                ids = sorted(ids, key=lambda a: last_by_asset.get(a, -1e9))      # a rotazione: il meno usato prima
+                if rule.get("durataDaEvento") and ev.get("end_ms"):
+                    serve = (ev["end_ms"] - ev["start_ms"]) / 1000      # prima i suoni che coprono tutto l'evento
+                    ids = sorted(ids, key=lambda a: registry.get(a, archive)["file"]["durationSeconds"] < serve)
+                cands = [{"assetId": a, "why": [f"tavolozza: {ruolo}"],
+                          "usageCheck": verify_license(registry.get(a, archive), usage)} for a in ids]
+            else:
+                cands = search_local(rule["query"], type="sfx", usage=usage, limit=12, archive=archive, evento=etype)
             cands = [c for c in cands if c["usageCheck"]["ok"]]
             chosen = why = None
             scartati = []
@@ -169,23 +199,30 @@ def plan(scene_card: dict, *, fps, voice_windows=(), usage: str = "review_previe
                 continue
         sync = rule.get("syncPoint", "transient")
         offset = (chosen.get("timing") or {}).get(f"{sync}Seconds") or 0.0
-        gain = rule.get("gainDb", -18) + (dens["voiceOverlapExtraDb"] if speech else 0)
+        gain = rule.get("gainDb", -18) + (dens["voiceOverlapExtraDb"] if speech else 0) + (gancio.get("gainDb", 0) if nel_gancio else 0)
         start_sample = frame_to_sample(frame, fps) - seconds_to_sample(offset)
         warn = None
         if start_sample < 0:
             warn, start_sample = "offset oltre l'inizio: anticipo troncato", 0
-        cues.append({**base, "assetId": chosen["assetId"], "intensity": rule.get("intensity"), "priority": prio,
+        taglio = {}
+        if rule.get("durataDaEvento") and ev.get("end_ms"):
+            L = (ev["end_ms"] - ev["start_ms"]) / 1000 + offset + 0.05
+            if chosen["file"]["durationSeconds"] > L:
+                taglio = {"lengthSeconds": round(L, 4), "fadeOutSeconds": round(min(0.12, L / 4), 4)}
+        cues.append({**base, **taglio, "assetId": chosen["assetId"], "intensity": rule.get("intensity"), "priority": prio,
                      "syncPoint": sync, "syncOffsetSeconds": offset, "startSample": start_sample,
                      "durationSeconds": chosen["file"]["durationSeconds"], "gainDb": gain,
-                     "voiceSafe": rule.get("voiceSafe", True), "overSpeech": speech, "why": why, "warning": warn})
+                     "voiceSafe": rule.get("voiceSafe", True), "overSpeech": speech, "why": why, "warning": warn,
+                     **({"gancio": True} if nel_gancio else {})})
         last_by_asset[chosen["assetId"]] = tf
-        placed_times.append(tf)
+        posti.append(tf)
         kind = politica.tipo_speciale(chosen, pol)
         if kind:
             speciali_usati.append((kind, tf))
     sfx = [c for c in cues if c["audioRole"] == "sfx"]
     out = {"planVersion": PLAN_VERSION, "fps": f"{fps.numerator}/{fps.denominator}", "sampleRate": core.SR,
            "revision": scene_card.get("revision"), "tono": tono, "cues": cues,
+           **({"tavolozza": {k: [x["assetId"] for x in v] for k, v in tavolozza["ruoli"].items()}} if tavolozza else {}),
            "summary": {"visualEvents": len(visual), "sfx": len(sfx), "silences": len(cues) - len(sfx),
                        "distinctAssets": len({c["assetId"] for c in sfx})}, "createdAt": core.now_iso()}
     # alt: segnali che fermano il lavoro finché non si ragiona (audio.cmd ragiona), non divieti

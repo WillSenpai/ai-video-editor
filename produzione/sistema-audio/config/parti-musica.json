@@ -1,0 +1,89 @@
+{
+  "nota": "Dove cambia il brano e come si sceglie il brano di ogni parte (PIANO-MUSICA.md punto 4, 08/12/2026). Le regole le corregge da solo audiosys/apprendimento.py (passo massimo 10% per progetto, storico annullabile con audio.py regole-musica --annulla P00x).",
+  "regole": {
+    "sogliaCambio": {
+      "valore": 1.0,
+      "min": 0.3,
+      "max": 2.5,
+      "descrizione": "punteggio minimo di un confine tra frasi per cambiare brano"
+    },
+    "parteMinS": {
+      "valore": 15,
+      "min": 8,
+      "max": 30,
+      "descrizione": "durata minima di una parte (un brano)"
+    },
+    "parteMaxS": {
+      "valore": 45,
+      "min": 30,
+      "max": 90,
+      "descrizione": "una parte più lunga viene spezzata nel suo punto migliore (gancio, ripartenza, inizio di una spinta) anche sotto la soglia: l'attenzione va ripresa"
+    },
+    "secondiPerParte": {
+      "valore": 30,
+      "min": 20,
+      "max": 60,
+      "descrizione": "al massimo una parte ogni N secondi di video"
+    },
+    "partiMassime": {
+      "valore": 4,
+      "min": 2,
+      "max": 6,
+      "descrizione": "tetto assoluto di parti per video"
+    },
+    "fineLiberaS": {
+      "valore": 8,
+      "min": 0,
+      "max": 15,
+      "descrizione": "niente cambi negli ultimi N secondi"
+    },
+    "distanzaMomentiS": {
+      "valore": 4,
+      "min": 0,
+      "max": 8,
+      "descrizione": "niente cambi a meno di N s da una spinta o dal climax (salvo coincidere con il suo inizio)"
+    },
+    "pausaSeccaS": {
+      "valore": 0.8,
+      "min": 0.4,
+      "max": 2.0,
+      "descrizione": "pausa da cui il brano vecchio si ferma secco invece di sfumare"
+    }
+  },
+  "pesi": {
+    "semantica": 1.0,
+    "pausa": 0.6,
+    "ripartenza": 0.4,
+    "gancio": 0.5,
+    "finestraS": 12
+  },
+  "ganci": [
+    "ma",
+    "però",
+    "pero",
+    "ecco",
+    "facci caso",
+    "cioè",
+    "e invece",
+    "invece",
+    "adesso",
+    "ora",
+    "quindi",
+    "allora",
+    "il problema",
+    "la verità",
+    "sai",
+    "attenzione",
+    "perché"
+  ],
+  "scelta": {
+    "simMaxPrecedente": 0.93,
+    "pesoEnergia": 0.03,
+    "pesoCrescendo": 0.03,
+    "pesoStorico": 0.02,
+    "penalitaRecente": 0.05,
+    "progettiRecenti": 3,
+    "dissolvenzaS": 0.4
+  },
+  "storico": []
+}

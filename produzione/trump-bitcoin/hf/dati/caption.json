@@ -1,0 +1,3480 @@
+[
+ {
+  "id": "c0",
+  "testo": "La società di Trump ha speso",
+  "words": [
+   {
+    "t": "La",
+    "k": false,
+    "start": 0.01,
+    "end": 0.11
+   },
+   {
+    "t": "società",
+    "k": false,
+    "start": 0.11,
+    "end": 0.54
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 0.54,
+    "end": 0.62
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 0.62,
+    "end": 0.95
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 0.95,
+    "end": 1.02
+   },
+   {
+    "t": "speso",
+    "k": false,
+    "start": 1.02,
+    "end": 1.3
+   }
+  ],
+  "start": 0,
+  "end": 1.18
+ },
+ {
+  "id": "c1",
+  "testo": "due miliardi e mezzo di dollari in bitcoin",
+  "words": [
+   {
+    "t": "due",
+    "k": true,
+    "start": 1.3,
+    "end": 1.47
+   },
+   {
+    "t": "miliardi",
+    "k": true,
+    "start": 1.47,
+    "end": 1.92
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 1.92,
+    "end": 1.97
+   },
+   {
+    "t": "mezzo",
+    "k": false,
+    "start": 1.97,
+    "end": 2.25
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 2.25,
+    "end": 2.36
+   },
+   {
+    "t": "dollari",
+    "k": false,
+    "start": 2.36,
+    "end": 2.76
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 2.76,
+    "end": 2.87
+   },
+   {
+    "t": "bitcoin",
+    "k": true,
+    "start": 2.87,
+    "end": 3.71
+   }
+  ],
+  "start": 1.18,
+  "end": 3.59
+ },
+ {
+  "id": "c2",
+  "testo": "e oggi buona parte di questi ultimi",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 3.71,
+    "end": 3.74
+   },
+   {
+    "t": "oggi",
+    "k": false,
+    "start": 3.74,
+    "end": 4.09
+   },
+   {
+    "t": "buona",
+    "k": false,
+    "start": 4.09,
+    "end": 4.58
+   },
+   {
+    "t": "parte",
+    "k": false,
+    "start": 4.58,
+    "end": 4.84
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 4.84,
+    "end": 4.94
+   },
+   {
+    "t": "questi",
+    "k": false,
+    "start": 4.94,
+    "end": 5.25
+   },
+   {
+    "t": "ultimi",
+    "k": false,
+    "start": 5.25,
+    "end": 5.55
+   }
+  ],
+  "start": 3.59,
+  "end": 5.43
+ },
+ {
+  "id": "c3",
+  "testo": "appartiene a chi le ha prestato i soldi.",
+  "words": [
+   {
+    "t": "appartiene",
+    "k": false,
+    "start": 5.55,
+    "end": 6.05
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 6.05,
+    "end": 6.1
+   },
+   {
+    "t": "chi",
+    "k": false,
+    "start": 6.1,
+    "end": 6.25
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 6.25,
+    "end": 6.35
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 6.35,
+    "end": 6.45
+   },
+   {
+    "t": "prestato",
+    "k": true,
+    "start": 6.45,
+    "end": 6.86
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 6.86,
+    "end": 6.91
+   },
+   {
+    "t": "soldi.",
+    "k": false,
+    "start": 6.91,
+    "end": 7.42
+   }
+  ],
+  "start": 5.43,
+  "end": 7.44
+ },
+ {
+  "id": "c4",
+  "testo": "Per fare una breve introduzione,",
+  "words": [
+   {
+    "t": "Per",
+    "k": false,
+    "start": 7.56,
+    "end": 7.59
+   },
+   {
+    "t": "fare",
+    "k": false,
+    "start": 7.59,
+    "end": 7.82
+   },
+   {
+    "t": "una",
+    "k": false,
+    "start": 7.82,
+    "end": 7.99
+   },
+   {
+    "t": "breve",
+    "k": false,
+    "start": 7.99,
+    "end": 8.28
+   },
+   {
+    "t": "introduzione,",
+    "k": false,
+    "start": 8.28,
+    "end": 9.09
+   }
+  ],
+  "start": 7.44,
+  "end": 8.97
+ },
+ {
+  "id": "c5",
+  "testo": "Trump Media possiede Truth Social,",
+  "words": [
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 9.09,
+    "end": 9.38
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 9.38,
+    "end": 9.67
+   },
+   {
+    "t": "possiede",
+    "k": false,
+    "start": 9.67,
+    "end": 10.12
+   },
+   {
+    "t": "Truth",
+    "k": true,
+    "start": 10.12,
+    "end": 10.41
+   },
+   {
+    "t": "Social,",
+    "k": true,
+    "start": 10.41,
+    "end": 10.87
+   }
+  ],
+  "start": 8.97,
+  "end": 10.75
+ },
+ {
+  "id": "c6",
+  "testo": "ovvero il social di Donald Trump,",
+  "words": [
+   {
+    "t": "ovvero",
+    "k": false,
+    "start": 10.87,
+    "end": 11.3
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 11.3,
+    "end": 11.32
+   },
+   {
+    "t": "social",
+    "k": false,
+    "start": 11.32,
+    "end": 11.67
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 11.67,
+    "end": 11.9
+   },
+   {
+    "t": "Donald",
+    "k": false,
+    "start": 11.9,
+    "end": 12.27
+   },
+   {
+    "t": "Trump,",
+    "k": false,
+    "start": 12.27,
+    "end": 12.69
+   }
+  ],
+  "start": 10.75,
+  "end": 12.57
+ },
+ {
+  "id": "c7",
+  "testo": "che ha circa il 40% della società.",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 12.69,
+    "end": 12.87
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 12.87,
+    "end": 13.05
+   },
+   {
+    "t": "circa",
+    "k": false,
+    "start": 13.05,
+    "end": 13.29
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 13.29,
+    "end": 13.41
+   },
+   {
+    "t": "40%",
+    "k": true,
+    "start": 13.41,
+    "end": 13.84
+   },
+   {
+    "t": "della",
+    "k": false,
+    "start": 13.84,
+    "end": 14.14
+   },
+   {
+    "t": "società.",
+    "k": false,
+    "start": 14.14,
+    "end": 14.8
+   }
+  ],
+  "start": 12.57,
+  "end": 14.68
+ },
+ {
+  "id": "c8",
+  "testo": "A metà del 2025 decide",
+  "words": [
+   {
+    "t": "A",
+    "k": false,
+    "start": 14.8,
+    "end": 14.86
+   },
+   {
+    "t": "metà",
+    "k": false,
+    "start": 14.86,
+    "end": 15.14
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 15.14,
+    "end": 15.34
+   },
+   {
+    "t": "2025",
+    "k": true,
+    "start": 15.34,
+    "end": 16.12
+   },
+   {
+    "t": "decide",
+    "k": false,
+    "start": 16.12,
+    "end": 16.52
+   }
+  ],
+  "start": 14.68,
+  "end": 16.4
+ },
+ {
+  "id": "c9",
+  "testo": "di riempirsi di bitcoin,",
+  "words": [
+   {
+    "t": "di",
+    "k": false,
+    "start": 16.52,
+    "end": 16.65
+   },
+   {
+    "t": "riempirsi",
+    "k": false,
+    "start": 16.65,
+    "end": 17.23
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 17.23,
+    "end": 17.36
+   },
+   {
+    "t": "bitcoin,",
+    "k": true,
+    "start": 17.36,
+    "end": 17.97
+   }
+  ],
+  "start": 16.4,
+  "end": 17.85
+ },
+ {
+  "id": "c10",
+  "testo": "quando un bitcoin costa più di 100.000 dollari.",
+  "words": [
+   {
+    "t": "quando",
+    "k": false,
+    "start": 17.97,
+    "end": 18.36
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 18.36,
+    "end": 18.54
+   },
+   {
+    "t": "bitcoin",
+    "k": false,
+    "start": 18.54,
+    "end": 19.05
+   },
+   {
+    "t": "costa",
+    "k": false,
+    "start": 19.05,
+    "end": 19.28
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 19.28,
+    "end": 19.48
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 19.48,
+    "end": 19.72
+   },
+   {
+    "t": "100.000",
+    "k": true,
+    "start": 19.72,
+    "end": 20.2
+   },
+   {
+    "t": "dollari.",
+    "k": false,
+    "start": 20.2,
+    "end": 20.62
+   }
+  ],
+  "start": 17.85,
+  "end": 20.64
+ },
+ {
+  "id": "c11",
+  "testo": "In questa situazione Donald Trump Jr.,",
+  "words": [
+   {
+    "t": "In",
+    "k": false,
+    "start": 20.76,
+    "end": 20.77
+   },
+   {
+    "t": "questa",
+    "k": false,
+    "start": 20.77,
+    "end": 21.05
+   },
+   {
+    "t": "situazione",
+    "k": false,
+    "start": 21.05,
+    "end": 21.6
+   },
+   {
+    "t": "Donald",
+    "k": false,
+    "start": 21.6,
+    "end": 21.91
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 21.91,
+    "end": 22.17
+   },
+   {
+    "t": "Jr.,",
+    "k": false,
+    "start": 22.17,
+    "end": 22.55
+   }
+  ],
+  "start": 20.64,
+  "end": 22.43
+ },
+ {
+  "id": "c12",
+  "testo": "che siede nel consiglio di amministrazione,",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 22.55,
+    "end": 22.71
+   },
+   {
+    "t": "siede",
+    "k": false,
+    "start": 22.71,
+    "end": 22.97
+   },
+   {
+    "t": "nel",
+    "k": false,
+    "start": 22.97,
+    "end": 23.13
+   },
+   {
+    "t": "consiglio",
+    "k": false,
+    "start": 23.13,
+    "end": 23.61
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 23.61,
+    "end": 23.72
+   },
+   {
+    "t": "amministrazione,",
+    "k": false,
+    "start": 23.72,
+    "end": 24.74
+   }
+  ],
+  "start": 22.43,
+  "end": 24.62
+ },
+ {
+  "id": "c13",
+  "testo": "in quei giorni diceva:",
+  "words": [
+   {
+    "t": "in",
+    "k": false,
+    "start": 24.74,
+    "end": 24.98
+   },
+   {
+    "t": "quei",
+    "k": false,
+    "start": 24.98,
+    "end": 25.16
+   },
+   {
+    "t": "giorni",
+    "k": false,
+    "start": 25.16,
+    "end": 25.44
+   },
+   {
+    "t": "diceva:",
+    "k": false,
+    "start": 25.44,
+    "end": 25.93
+   }
+  ],
+  "start": 24.62,
+  "end": 25.81
+ },
+ {
+  "id": "c14",
+  "testo": "sarà fantastico, restate dentro, tenete duro.",
+  "words": [
+   {
+    "t": "sarà",
+    "k": true,
+    "start": 25.93,
+    "end": 26.13
+   },
+   {
+    "t": "fantastico,",
+    "k": true,
+    "start": 26.13,
+    "end": 26.84
+   },
+   {
+    "t": "restate",
+    "k": false,
+    "start": 26.84,
+    "end": 27.26
+   },
+   {
+    "t": "dentro,",
+    "k": false,
+    "start": 27.26,
+    "end": 27.74
+   },
+   {
+    "t": "tenete",
+    "k": false,
+    "start": 27.74,
+    "end": 28.1
+   },
+   {
+    "t": "duro.",
+    "k": false,
+    "start": 28.1,
+    "end": 28.46
+   }
+  ],
+  "start": 25.81,
+  "end": 28.4
+ },
+ {
+  "id": "c15",
+  "testo": "I soldi per comprarli arrivarono in due modi:",
+  "words": [
+   {
+    "t": "I",
+    "k": false,
+    "start": 28.52,
+    "end": 28.72
+   },
+   {
+    "t": "soldi",
+    "k": false,
+    "start": 28.72,
+    "end": 28.88
+   },
+   {
+    "t": "per",
+    "k": false,
+    "start": 28.88,
+    "end": 29.06
+   },
+   {
+    "t": "comprarli",
+    "k": false,
+    "start": 29.06,
+    "end": 29.64
+   },
+   {
+    "t": "arrivarono",
+    "k": false,
+    "start": 29.65,
+    "end": 30.25
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 30.25,
+    "end": 30.37
+   },
+   {
+    "t": "due",
+    "k": false,
+    "start": 30.37,
+    "end": 30.59
+   },
+   {
+    "t": "modi:",
+    "k": false,
+    "start": 30.59,
+    "end": 30.92
+   }
+  ],
+  "start": 28.4,
+  "end": 30.8
+ },
+ {
+  "id": "c16",
+  "testo": "un miliardo e mezzo da nuove azioni",
+  "words": [
+   {
+    "t": "un",
+    "k": false,
+    "start": 30.92,
+    "end": 31.03
+   },
+   {
+    "t": "miliardo",
+    "k": false,
+    "start": 31.03,
+    "end": 31.51
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 31.51,
+    "end": 31.57
+   },
+   {
+    "t": "mezzo",
+    "k": false,
+    "start": 31.57,
+    "end": 31.87
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 31.87,
+    "end": 31.99
+   },
+   {
+    "t": "nuove",
+    "k": false,
+    "start": 31.99,
+    "end": 32.29
+   },
+   {
+    "t": "azioni",
+    "k": true,
+    "start": 32.29,
+    "end": 32.82
+   }
+  ],
+  "start": 30.8,
+  "end": 32.7
+ },
+ {
+  "id": "c17",
+  "testo": "e un altro miliardo",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 32.82,
+    "end": 32.86
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 32.86,
+    "end": 32.95
+   },
+   {
+    "t": "altro",
+    "k": false,
+    "start": 32.95,
+    "end": 33.38
+   },
+   {
+    "t": "miliardo",
+    "k": false,
+    "start": 33.38,
+    "end": 33.89
+   }
+  ],
+  "start": 32.7,
+  "end": 33.77
+ },
+ {
+  "id": "c18",
+  "testo": "da obbligazioni convertibili,",
+  "words": [
+   {
+    "t": "da",
+    "k": false,
+    "start": 33.89,
+    "end": 34.06
+   },
+   {
+    "t": "obbligazioni",
+    "k": true,
+    "start": 34.06,
+    "end": 34.71
+   },
+   {
+    "t": "convertibili,",
+    "k": true,
+    "start": 34.71,
+    "end": 35.48
+   }
+  ],
+  "start": 33.77,
+  "end": 35.36
+ },
+ {
+  "id": "c19",
+  "testo": "cioè un prestito che gli investitori",
+  "words": [
+   {
+    "t": "cioè",
+    "k": false,
+    "start": 35.48,
+    "end": 35.7
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 35.7,
+    "end": 35.81
+   },
+   {
+    "t": "prestito",
+    "k": false,
+    "start": 35.81,
+    "end": 36.25
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 36.25,
+    "end": 36.41
+   },
+   {
+    "t": "gli",
+    "k": false,
+    "start": 36.41,
+    "end": 36.57
+   },
+   {
+    "t": "investitori",
+    "k": false,
+    "start": 36.57,
+    "end": 37.17
+   }
+  ],
+  "start": 35.36,
+  "end": 37.05
+ },
+ {
+  "id": "c20",
+  "testo": "possono trasformare in azioni",
+  "words": [
+   {
+    "t": "possono",
+    "k": false,
+    "start": 37.17,
+    "end": 37.56
+   },
+   {
+    "t": "trasformare",
+    "k": false,
+    "start": 37.56,
+    "end": 38.16
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 38.16,
+    "end": 38.38
+   },
+   {
+    "t": "azioni",
+    "k": false,
+    "start": 38.38,
+    "end": 38.72
+   }
+  ],
+  "start": 37.05,
+  "end": 38.6
+ },
+ {
+  "id": "c21",
+  "testo": "se il titolo sale abbastanza.",
+  "words": [
+   {
+    "t": "se",
+    "k": false,
+    "start": 38.72,
+    "end": 38.83
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 38.83,
+    "end": 38.94
+   },
+   {
+    "t": "titolo",
+    "k": false,
+    "start": 38.94,
+    "end": 39.33
+   },
+   {
+    "t": "sale",
+    "k": true,
+    "start": 39.33,
+    "end": 39.53
+   },
+   {
+    "t": "abbastanza.",
+    "k": false,
+    "start": 39.53,
+    "end": 40.3
+   }
+  ],
+  "start": 38.6,
+  "end": 40.18
+ },
+ {
+  "id": "c22",
+  "testo": "Se invece il titolo scende,",
+  "words": [
+   {
+    "t": "Se",
+    "k": false,
+    "start": 40.3,
+    "end": 40.41
+   },
+   {
+    "t": "invece",
+    "k": false,
+    "start": 40.41,
+    "end": 40.74
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 40.74,
+    "end": 40.85
+   },
+   {
+    "t": "titolo",
+    "k": false,
+    "start": 40.85,
+    "end": 41.17
+   },
+   {
+    "t": "scende,",
+    "k": true,
+    "start": 41.17,
+    "end": 41.61
+   }
+  ],
+  "start": 40.18,
+  "end": 41.49
+ },
+ {
+  "id": "c23",
+  "testo": "a fine novembre possono",
+  "words": [
+   {
+    "t": "a",
+    "k": false,
+    "start": 41.61,
+    "end": 41.66
+   },
+   {
+    "t": "fine",
+    "k": false,
+    "start": 41.66,
+    "end": 41.88
+   },
+   {
+    "t": "novembre",
+    "k": false,
+    "start": 41.88,
+    "end": 42.32
+   },
+   {
+    "t": "possono",
+    "k": false,
+    "start": 42.32,
+    "end": 42.7
+   }
+  ],
+  "start": 41.49,
+  "end": 42.58
+ },
+ {
+  "id": "c24",
+  "testo": "chiedere indietro i loro soldi.",
+  "words": [
+   {
+    "t": "chiedere",
+    "k": false,
+    "start": 42.7,
+    "end": 43.13
+   },
+   {
+    "t": "indietro",
+    "k": false,
+    "start": 43.13,
+    "end": 43.56
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 43.56,
+    "end": 43.61
+   },
+   {
+    "t": "loro",
+    "k": false,
+    "start": 43.61,
+    "end": 43.83
+   },
+   {
+    "t": "soldi.",
+    "k": false,
+    "start": 43.83,
+    "end": 44.36
+   }
+  ],
+  "start": 42.58,
+  "end": 44.32
+ },
+ {
+  "id": "c25",
+  "testo": "Dopo l'acquisto il titolo resta",
+  "words": [
+   {
+    "t": "Dopo",
+    "k": false,
+    "start": 44.44,
+    "end": 44.56
+   },
+   {
+    "t": "l'acquisto",
+    "k": false,
+    "start": 44.56,
+    "end": 45.16
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 45.16,
+    "end": 45.28
+   },
+   {
+    "t": "titolo",
+    "k": false,
+    "start": 45.28,
+    "end": 45.59
+   },
+   {
+    "t": "resta",
+    "k": false,
+    "start": 45.59,
+    "end": 45.81
+   }
+  ],
+  "start": 44.32,
+  "end": 45.69
+ },
+ {
+  "id": "c26",
+  "testo": "molto sotto quella soglia,",
+  "words": [
+   {
+    "t": "molto",
+    "k": false,
+    "start": 45.81,
+    "end": 46.06
+   },
+   {
+    "t": "sotto",
+    "k": true,
+    "start": 46.06,
+    "end": 46.31
+   },
+   {
+    "t": "quella",
+    "k": false,
+    "start": 46.31,
+    "end": 46.61
+   },
+   {
+    "t": "soglia,",
+    "k": false,
+    "start": 46.61,
+    "end": 47.01
+   }
+  ],
+  "start": 45.69,
+  "end": 46.89
+ },
+ {
+  "id": "c27",
+  "testo": "e gli obbligazionisti, giustamente direi,",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 47.01,
+    "end": 47.06
+   },
+   {
+    "t": "gli",
+    "k": false,
+    "start": 47.06,
+    "end": 47.21
+   },
+   {
+    "t": "obbligazionisti,",
+    "k": false,
+    "start": 47.21,
+    "end": 48.18
+   },
+   {
+    "t": "giustamente",
+    "k": false,
+    "start": 48.18,
+    "end": 48.84
+   },
+   {
+    "t": "direi,",
+    "k": false,
+    "start": 48.84,
+    "end": 49.19
+   }
+  ],
+  "start": 46.89,
+  "end": 49.07
+ },
+ {
+  "id": "c28",
+  "testo": "chiedono il rimborso.",
+  "words": [
+   {
+    "t": "chiedono",
+    "k": false,
+    "start": 49.19,
+    "end": 49.59
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 49.59,
+    "end": 49.69
+   },
+   {
+    "t": "rimborso.",
+    "k": true,
+    "start": 49.69,
+    "end": 50.3
+   }
+  ],
+  "start": 49.07,
+  "end": 50.26
+ },
+ {
+  "id": "c29",
+  "testo": "Per pagarli Trump Media usa la cassa,",
+  "words": [
+   {
+    "t": "Per",
+    "k": false,
+    "start": 50.38,
+    "end": 50.48
+   },
+   {
+    "t": "pagarli",
+    "k": false,
+    "start": 50.48,
+    "end": 51.03
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 51.03,
+    "end": 51.34
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 51.34,
+    "end": 51.66
+   },
+   {
+    "t": "usa",
+    "k": false,
+    "start": 51.66,
+    "end": 51.83
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 51.83,
+    "end": 51.95
+   },
+   {
+    "t": "cassa,",
+    "k": true,
+    "start": 51.95,
+    "end": 52.37
+   }
+  ],
+  "start": 50.26,
+  "end": 52.25
+ },
+ {
+  "id": "c30",
+  "testo": "vende una parte delle criptovalute",
+  "words": [
+   {
+    "t": "vende",
+    "k": false,
+    "start": 52.37,
+    "end": 52.67
+   },
+   {
+    "t": "una",
+    "k": false,
+    "start": 52.67,
+    "end": 52.85
+   },
+   {
+    "t": "parte",
+    "k": false,
+    "start": 52.85,
+    "end": 53.16
+   },
+   {
+    "t": "delle",
+    "k": false,
+    "start": 53.16,
+    "end": 53.47
+   },
+   {
+    "t": "criptovalute",
+    "k": false,
+    "start": 53.47,
+    "end": 54.19
+   }
+  ],
+  "start": 52.25,
+  "end": 54.07
+ },
+ {
+  "id": "c31",
+  "testo": "e prende un nuovo debito da 450 milioni",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 54.19,
+    "end": 54.25
+   },
+   {
+    "t": "prende",
+    "k": false,
+    "start": 54.25,
+    "end": 54.63
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 54.63,
+    "end": 54.84
+   },
+   {
+    "t": "nuovo",
+    "k": false,
+    "start": 54.84,
+    "end": 55
+   },
+   {
+    "t": "debito",
+    "k": true,
+    "start": 55,
+    "end": 55.4
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 55.4,
+    "end": 55.54
+   },
+   {
+    "t": "450",
+    "k": true,
+    "start": 55.54,
+    "end": 56.15
+   },
+   {
+    "t": "milioni",
+    "k": false,
+    "start": 56.15,
+    "end": 56.59
+   }
+  ],
+  "start": 54.07,
+  "end": 56.47
+ },
+ {
+  "id": "c32",
+  "testo": "da due piattaforme del settore.",
+  "words": [
+   {
+    "t": "da",
+    "k": false,
+    "start": 56.59,
+    "end": 56.72
+   },
+   {
+    "t": "due",
+    "k": false,
+    "start": 56.72,
+    "end": 56.92
+   },
+   {
+    "t": "piattaforme",
+    "k": false,
+    "start": 56.92,
+    "end": 57.64
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 57.64,
+    "end": 57.84
+   },
+   {
+    "t": "settore.",
+    "k": false,
+    "start": 57.84,
+    "end": 58.58
+   }
+  ],
+  "start": 56.47,
+  "end": 58.61
+ },
+ {
+  "id": "c33",
+  "testo": "E in garanzia ci mette proprio i suoi bitcoin.",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 58.73,
+    "end": 58.77
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 58.77,
+    "end": 58.87
+   },
+   {
+    "t": "garanzia",
+    "k": true,
+    "start": 58.87,
+    "end": 59.29
+   },
+   {
+    "t": "ci",
+    "k": false,
+    "start": 59.29,
+    "end": 59.39
+   },
+   {
+    "t": "mette",
+    "k": false,
+    "start": 59.39,
+    "end": 59.67
+   },
+   {
+    "t": "proprio",
+    "k": false,
+    "start": 59.67,
+    "end": 60.03
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 60.03,
+    "end": 60.08
+   },
+   {
+    "t": "suoi",
+    "k": false,
+    "start": 60.08,
+    "end": 60.28
+   },
+   {
+    "t": "bitcoin.",
+    "k": true,
+    "start": 60.28,
+    "end": 60.9
+   }
+  ],
+  "start": 58.61,
+  "end": 60.96
+ },
+ {
+  "id": "c34",
+  "testo": "Da quando annuncia il prestito,",
+  "words": [
+   {
+    "t": "Da",
+    "k": false,
+    "start": 61.08,
+    "end": 61.09
+   },
+   {
+    "t": "quando",
+    "k": false,
+    "start": 61.09,
+    "end": 61.42
+   },
+   {
+    "t": "annuncia",
+    "k": false,
+    "start": 61.42,
+    "end": 61.92
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 61.92,
+    "end": 62.03
+   },
+   {
+    "t": "prestito,",
+    "k": false,
+    "start": 62.03,
+    "end": 62.65
+   }
+  ],
+  "start": 60.96,
+  "end": 62.53
+ },
+ {
+  "id": "c35",
+  "testo": "il bitcoin perde un altro 20%.",
+  "words": [
+   {
+    "t": "il",
+    "k": false,
+    "start": 62.65,
+    "end": 62.77
+   },
+   {
+    "t": "bitcoin",
+    "k": false,
+    "start": 62.77,
+    "end": 63.22
+   },
+   {
+    "t": "perde",
+    "k": false,
+    "start": 63.22,
+    "end": 63.54
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 63.54,
+    "end": 63.66
+   },
+   {
+    "t": "altro",
+    "k": false,
+    "start": 63.66,
+    "end": 63.98
+   },
+   {
+    "t": "20%.",
+    "k": true,
+    "start": 63.98,
+    "end": 64.7
+   }
+  ],
+  "start": 62.53,
+  "end": 64.58
+ },
+ {
+  "id": "c36",
+  "testo": "Se la garanzia vale meno,",
+  "words": [
+   {
+    "t": "Se",
+    "k": false,
+    "start": 64.7,
+    "end": 64.8
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 64.8,
+    "end": 64.9
+   },
+   {
+    "t": "garanzia",
+    "k": false,
+    "start": 64.9,
+    "end": 65.32
+   },
+   {
+    "t": "vale",
+    "k": false,
+    "start": 65.32,
+    "end": 65.54
+   },
+   {
+    "t": "meno,",
+    "k": false,
+    "start": 65.54,
+    "end": 65.85
+   }
+  ],
+  "start": 64.58,
+  "end": 65.73
+ },
+ {
+  "id": "c37",
+  "testo": "chi ha prestato i soldi",
+  "words": [
+   {
+    "t": "chi",
+    "k": false,
+    "start": 65.85,
+    "end": 66
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 66,
+    "end": 66.1
+   },
+   {
+    "t": "prestato",
+    "k": false,
+    "start": 66.1,
+    "end": 66.52
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 66.52,
+    "end": 66.57
+   },
+   {
+    "t": "soldi",
+    "k": false,
+    "start": 66.57,
+    "end": 66.83
+   }
+  ],
+  "start": 65.73,
+  "end": 66.71
+ },
+ {
+  "id": "c38",
+  "testo": "chiede di aggiungerne altra.",
+  "words": [
+   {
+    "t": "chiede",
+    "k": false,
+    "start": 66.83,
+    "end": 67.14
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 67.14,
+    "end": 67.24
+   },
+   {
+    "t": "aggiungerne",
+    "k": false,
+    "start": 67.24,
+    "end": 67.82
+   },
+   {
+    "t": "altra.",
+    "k": false,
+    "start": 67.82,
+    "end": 68.34
+   }
+  ],
+  "start": 66.71,
+  "end": 68.4
+ },
+ {
+  "id": "c39",
+  "testo": "Si chiama richiesta di margine,",
+  "words": [
+   {
+    "t": "Si",
+    "k": false,
+    "start": 68.52,
+    "end": 68.53
+   },
+   {
+    "t": "chiama",
+    "k": false,
+    "start": 68.53,
+    "end": 68.74
+   },
+   {
+    "t": "richiesta",
+    "k": true,
+    "start": 68.74,
+    "end": 69.21
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 69.21,
+    "end": 69.31
+   },
+   {
+    "t": "margine,",
+    "k": true,
+    "start": 69.31,
+    "end": 69.76
+   }
+  ],
+  "start": 68.4,
+  "end": 69.64
+ },
+ {
+  "id": "c40",
+  "testo": "e a Trump Media ne arriva più di una.",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 69.76,
+    "end": 69.81
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 69.81,
+    "end": 69.86
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 69.86,
+    "end": 70.12
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 70.12,
+    "end": 70.38
+   },
+   {
+    "t": "ne",
+    "k": false,
+    "start": 70.38,
+    "end": 70.49
+   },
+   {
+    "t": "arriva",
+    "k": false,
+    "start": 70.49,
+    "end": 70.79
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 70.79,
+    "end": 70.94
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 70.94,
+    "end": 71.04
+   },
+   {
+    "t": "una.",
+    "k": false,
+    "start": 71.04,
+    "end": 71.48
+   }
+  ],
+  "start": 69.64,
+  "end": 71.5
+ },
+ {
+  "id": "c41",
+  "testo": "Secondo la società di analisi Arkham,",
+  "words": [
+   {
+    "t": "Secondo",
+    "k": false,
+    "start": 71.62,
+    "end": 71.92
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 71.92,
+    "end": 72.04
+   },
+   {
+    "t": "società",
+    "k": false,
+    "start": 72.04,
+    "end": 72.48
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 72.48,
+    "end": 72.6
+   },
+   {
+    "t": "analisi",
+    "k": false,
+    "start": 72.6,
+    "end": 73.04
+   },
+   {
+    "t": "Arkham,",
+    "k": true,
+    "start": 73.04,
+    "end": 73.54
+   }
+  ],
+  "start": 71.5,
+  "end": 73.42
+ },
+ {
+  "id": "c42",
+  "testo": "tra il 3 e il 5 dicembre",
+  "words": [
+   {
+    "t": "tra",
+    "k": false,
+    "start": 73.54,
+    "end": 73.73
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 73.73,
+    "end": 73.85
+   },
+   {
+    "t": "3",
+    "k": false,
+    "start": 73.85,
+    "end": 74.04
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 74.04,
+    "end": 74.1
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 74.1,
+    "end": 74.22
+   },
+   {
+    "t": "5",
+    "k": false,
+    "start": 74.22,
+    "end": 74.41
+   },
+   {
+    "t": "dicembre",
+    "k": false,
+    "start": 74.41,
+    "end": 75.12
+   }
+  ],
+  "start": 73.42,
+  "end": 75
+ },
+ {
+  "id": "c43",
+  "testo": "un portafoglio collegato a Trump Media",
+  "words": [
+   {
+    "t": "un",
+    "k": false,
+    "start": 75.12,
+    "end": 75.36
+   },
+   {
+    "t": "portafoglio",
+    "k": false,
+    "start": 75.36,
+    "end": 76
+   },
+   {
+    "t": "collegato",
+    "k": false,
+    "start": 76,
+    "end": 76.46
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 76.46,
+    "end": 76.52
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 76.52,
+    "end": 76.84
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 76.84,
+    "end": 77.16
+   }
+  ],
+  "start": 75,
+  "end": 77.04
+ },
+ {
+  "id": "c44",
+  "testo": "spedisce più di 1.700 bitcoin.",
+  "words": [
+   {
+    "t": "spedisce",
+    "k": false,
+    "start": 77.16,
+    "end": 77.68
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 77.68,
+    "end": 77.87
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 77.87,
+    "end": 78
+   },
+   {
+    "t": "1.700",
+    "k": true,
+    "start": 78,
+    "end": 78.78
+   },
+   {
+    "t": "bitcoin.",
+    "k": false,
+    "start": 78.78,
+    "end": 79.46
+   }
+  ],
+  "start": 77.04,
+  "end": 79.35
+ },
+ {
+  "id": "c45",
+  "testo": "Il 7 dicembre il portafoglio che,",
+  "words": [
+   {
+    "t": "Il",
+    "k": false,
+    "start": 79.47,
+    "end": 79.58
+   },
+   {
+    "t": "7",
+    "k": false,
+    "start": 79.58,
+    "end": 79.76
+   },
+   {
+    "t": "dicembre",
+    "k": false,
+    "start": 79.76,
+    "end": 80.24
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 80.24,
+    "end": 80.41
+   },
+   {
+    "t": "portafoglio",
+    "k": false,
+    "start": 80.41,
+    "end": 81.03
+   },
+   {
+    "t": "che,",
+    "k": false,
+    "start": 81.03,
+    "end": 81.33
+   }
+  ],
+  "start": 79.35,
+  "end": 81.21
+ },
+ {
+  "id": "c46",
+  "testo": "secondo gli analisti, fa da garanzia,",
+  "words": [
+   {
+    "t": "secondo",
+    "k": false,
+    "start": 81.33,
+    "end": 81.77
+   },
+   {
+    "t": "gli",
+    "k": false,
+    "start": 81.77,
+    "end": 81.95
+   },
+   {
+    "t": "analisti,",
+    "k": false,
+    "start": 81.95,
+    "end": 82.57
+   },
+   {
+    "t": "fa",
+    "k": false,
+    "start": 82.57,
+    "end": 82.69
+   },
+   {
+    "t": "da",
+    "k": false,
+    "start": 82.69,
+    "end": 82.81
+   },
+   {
+    "t": "garanzia,",
+    "k": false,
+    "start": 82.81,
+    "end": 83.41
+   }
+  ],
+  "start": 81.21,
+  "end": 83.29
+ },
+ {
+  "id": "c47",
+  "testo": "ne contiene 6.434,",
+  "words": [
+   {
+    "t": "ne",
+    "k": false,
+    "start": 83.41,
+    "end": 83.53
+   },
+   {
+    "t": "contiene",
+    "k": false,
+    "start": 83.53,
+    "end": 84.2
+   },
+   {
+    "t": "6.434,",
+    "k": true,
+    "start": 84.2,
+    "end": 85.64
+   }
+  ],
+  "start": 83.29,
+  "end": 85.72
+ },
+ {
+  "id": "c48",
+  "testo": "poco più del 40% di quelli",
+  "words": [
+   {
+    "t": "poco",
+    "k": false,
+    "start": 86.14,
+    "end": 86.14
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 86.14,
+    "end": 86.15
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 86.15,
+    "end": 86.31
+   },
+   {
+    "t": "40%",
+    "k": true,
+    "start": 86.31,
+    "end": 86.77
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 86.77,
+    "end": 86.9
+   },
+   {
+    "t": "quelli",
+    "k": false,
+    "start": 86.9,
+    "end": 87.3
+   }
+  ],
+  "start": 85.72,
+  "end": 87.18
+ },
+ {
+  "id": "c49",
+  "testo": "che la società aveva in bilancio a settembre.",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 87.3,
+    "end": 87.5
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 87.5,
+    "end": 87.63
+   },
+   {
+    "t": "società",
+    "k": false,
+    "start": 87.63,
+    "end": 88.09
+   },
+   {
+    "t": "aveva",
+    "k": false,
+    "start": 88.09,
+    "end": 88.42
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 88.42,
+    "end": 88.55
+   },
+   {
+    "t": "bilancio",
+    "k": false,
+    "start": 88.55,
+    "end": 89.08
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 89.08,
+    "end": 89.14
+   },
+   {
+    "t": "settembre.",
+    "k": false,
+    "start": 89.14,
+    "end": 90.08
+   }
+  ],
+  "start": 87.18,
+  "end": 90.12
+ },
+ {
+  "id": "c50",
+  "testo": "Per contratto adesso sono della piattaforma",
+  "words": [
+   {
+    "t": "Per",
+    "k": false,
+    "start": 90.24,
+    "end": 90.25
+   },
+   {
+    "t": "contratto",
+    "k": false,
+    "start": 90.25,
+    "end": 90.7
+   },
+   {
+    "t": "adesso",
+    "k": false,
+    "start": 90.7,
+    "end": 91.01
+   },
+   {
+    "t": "sono",
+    "k": false,
+    "start": 91.01,
+    "end": 91.22
+   },
+   {
+    "t": "della",
+    "k": false,
+    "start": 91.22,
+    "end": 91.48
+   },
+   {
+    "t": "piattaforma",
+    "k": false,
+    "start": 91.48,
+    "end": 92.05
+   }
+  ],
+  "start": 90.12,
+  "end": 91.93
+ },
+ {
+  "id": "c51",
+  "testo": "che le ha prestato 200 milioni.",
+  "words": [
+   {
+    "t": "che",
+    "k": false,
+    "start": 92.05,
+    "end": 92.21
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 92.21,
+    "end": 92.3
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 92.3,
+    "end": 92.4
+   },
+   {
+    "t": "prestato",
+    "k": false,
+    "start": 92.4,
+    "end": 92.81
+   },
+   {
+    "t": "200",
+    "k": true,
+    "start": 92.81,
+    "end": 93.28
+   },
+   {
+    "t": "milioni.",
+    "k": false,
+    "start": 93.28,
+    "end": 93.9
+   }
+  ],
+  "start": 91.93,
+  "end": 93.94
+ },
+ {
+  "id": "c52",
+  "testo": "Facci caso ai numeri.",
+  "words": [
+   {
+    "t": "Facci",
+    "k": true,
+    "start": 94.06,
+    "end": 94.2
+   },
+   {
+    "t": "caso",
+    "k": false,
+    "start": 94.2,
+    "end": 94.45
+   },
+   {
+    "t": "ai",
+    "k": false,
+    "start": 94.45,
+    "end": 94.6
+   },
+   {
+    "t": "numeri.",
+    "k": false,
+    "start": 94.6,
+    "end": 95.16
+   }
+  ],
+  "start": 93.94,
+  "end": 95.12
+ },
+ {
+  "id": "c53",
+  "testo": "Gli interessi su quei prestiti",
+  "words": [
+   {
+    "t": "Gli",
+    "k": false,
+    "start": 95.24,
+    "end": 95.32
+   },
+   {
+    "t": "interessi",
+    "k": false,
+    "start": 95.32,
+    "end": 95.81
+   },
+   {
+    "t": "su",
+    "k": false,
+    "start": 95.81,
+    "end": 95.92
+   },
+   {
+    "t": "quei",
+    "k": false,
+    "start": 95.92,
+    "end": 96.19
+   },
+   {
+    "t": "prestiti",
+    "k": false,
+    "start": 96.19,
+    "end": 96.56
+   }
+  ],
+  "start": 95.12,
+  "end": 96.44
+ },
+ {
+  "id": "c54",
+  "testo": "costano circa 30 milioni di dollari l'anno.",
+  "words": [
+   {
+    "t": "costano",
+    "k": false,
+    "start": 96.56,
+    "end": 96.94
+   },
+   {
+    "t": "circa",
+    "k": false,
+    "start": 96.94,
+    "end": 97.21
+   },
+   {
+    "t": "30",
+    "k": true,
+    "start": 97.21,
+    "end": 97.54
+   },
+   {
+    "t": "milioni",
+    "k": false,
+    "start": 97.54,
+    "end": 97.92
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 97.92,
+    "end": 98.03
+   },
+   {
+    "t": "dollari",
+    "k": false,
+    "start": 98.03,
+    "end": 98.42
+   },
+   {
+    "t": "l'anno.",
+    "k": false,
+    "start": 98.42,
+    "end": 99
+   }
+  ],
+  "start": 96.44,
+  "end": 99.08
+ },
+ {
+  "id": "c55",
+  "testo": "Nei primi nove mesi dell'anno",
+  "words": [
+   {
+    "t": "Nei",
+    "k": false,
+    "start": 99.28,
+    "end": 99.29
+   },
+   {
+    "t": "primi",
+    "k": false,
+    "start": 99.29,
+    "end": 99.49
+   },
+   {
+    "t": "nove",
+    "k": false,
+    "start": 99.49,
+    "end": 99.74
+   },
+   {
+    "t": "mesi",
+    "k": false,
+    "start": 99.74,
+    "end": 99.98
+   },
+   {
+    "t": "dell'anno",
+    "k": false,
+    "start": 99.98,
+    "end": 100.56
+   }
+  ],
+  "start": 99.08,
+  "end": 100.44
+ },
+ {
+  "id": "c56",
+  "testo": "l'intera società ha incassato",
+  "words": [
+   {
+    "t": "l'intera",
+    "k": false,
+    "start": 100.56,
+    "end": 101.03
+   },
+   {
+    "t": "società",
+    "k": false,
+    "start": 101.03,
+    "end": 101.46
+   },
+   {
+    "t": "ha",
+    "k": false,
+    "start": 101.46,
+    "end": 101.58
+   },
+   {
+    "t": "incassato",
+    "k": false,
+    "start": 101.58,
+    "end": 102.12
+   }
+  ],
+  "start": 100.44,
+  "end": 102
+ },
+ {
+  "id": "c57",
+  "testo": "5 milioni e mezzo.",
+  "words": [
+   {
+    "t": "5",
+    "k": true,
+    "start": 102.12,
+    "end": 102.3
+   },
+   {
+    "t": "milioni",
+    "k": false,
+    "start": 102.3,
+    "end": 102.73
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 102.73,
+    "end": 102.79
+   },
+   {
+    "t": "mezzo.",
+    "k": false,
+    "start": 102.79,
+    "end": 103.4
+   }
+  ],
+  "start": 102,
+  "end": 103.29
+ },
+ {
+  "id": "c58",
+  "testo": "A questo ritmo, per pagare un anno di interessi",
+  "words": [
+   {
+    "t": "A",
+    "k": false,
+    "start": 103.41,
+    "end": 103.46
+   },
+   {
+    "t": "questo",
+    "k": false,
+    "start": 103.46,
+    "end": 103.81
+   },
+   {
+    "t": "ritmo,",
+    "k": false,
+    "start": 103.81,
+    "end": 104.24
+   },
+   {
+    "t": "per",
+    "k": false,
+    "start": 104.24,
+    "end": 104.37
+   },
+   {
+    "t": "pagare",
+    "k": false,
+    "start": 104.37,
+    "end": 104.71
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 104.71,
+    "end": 104.82
+   },
+   {
+    "t": "anno",
+    "k": false,
+    "start": 104.82,
+    "end": 105.05
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 105.05,
+    "end": 105.16
+   },
+   {
+    "t": "interessi",
+    "k": false,
+    "start": 105.16,
+    "end": 105.68
+   }
+  ],
+  "start": 103.29,
+  "end": 105.56
+ },
+ {
+  "id": "c59",
+  "testo": "servono più di 4 anni di ricavi.",
+  "words": [
+   {
+    "t": "servono",
+    "k": false,
+    "start": 105.68,
+    "end": 106.08
+   },
+   {
+    "t": "più",
+    "k": false,
+    "start": 106.08,
+    "end": 106.25
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 106.25,
+    "end": 106.36
+   },
+   {
+    "t": "4",
+    "k": true,
+    "start": 106.36,
+    "end": 106.58
+   },
+   {
+    "t": "anni",
+    "k": false,
+    "start": 106.58,
+    "end": 106.76
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 106.76,
+    "end": 106.87
+   },
+   {
+    "t": "ricavi.",
+    "k": true,
+    "start": 106.87,
+    "end": 107.58
+   }
+  ],
+  "start": 105.56,
+  "end": 107.6
+ },
+ {
+  "id": "c60",
+  "testo": "Intanto Trump Media prova un po' di tutto.",
+  "words": [
+   {
+    "t": "Intanto",
+    "k": false,
+    "start": 107.72,
+    "end": 108.18
+   },
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 108.18,
+    "end": 108.51
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 108.51,
+    "end": 108.87
+   },
+   {
+    "t": "prova",
+    "k": false,
+    "start": 108.87,
+    "end": 109.17
+   },
+   {
+    "t": "un",
+    "k": false,
+    "start": 109.17,
+    "end": 109.3
+   },
+   {
+    "t": "po'",
+    "k": false,
+    "start": 109.3,
+    "end": 109.49
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 109.49,
+    "end": 109.62
+   },
+   {
+    "t": "tutto.",
+    "k": false,
+    "start": 109.62,
+    "end": 110.22
+   }
+  ],
+  "start": 107.6,
+  "end": 110.28
+ },
+ {
+  "id": "c61",
+  "testo": "Un fondo sul bitcoin",
+  "words": [
+   {
+    "t": "Un",
+    "k": false,
+    "start": 110.4,
+    "end": 110.41
+   },
+   {
+    "t": "fondo",
+    "k": false,
+    "start": 110.41,
+    "end": 110.74
+   },
+   {
+    "t": "sul",
+    "k": false,
+    "start": 110.74,
+    "end": 110.94
+   },
+   {
+    "t": "bitcoin",
+    "k": false,
+    "start": 110.94,
+    "end": 111.55
+   }
+  ],
+  "start": 110.28,
+  "end": 111.43
+ },
+ {
+  "id": "c62",
+  "testo": "con il marchio Truth Social,",
+  "words": [
+   {
+    "t": "con",
+    "k": false,
+    "start": 111.55,
+    "end": 111.68
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 111.68,
+    "end": 111.81
+   },
+   {
+    "t": "marchio",
+    "k": false,
+    "start": 111.81,
+    "end": 112.31
+   },
+   {
+    "t": "Truth",
+    "k": false,
+    "start": 112.31,
+    "end": 112.67
+   },
+   {
+    "t": "Social,",
+    "k": false,
+    "start": 112.67,
+    "end": 113.24
+   }
+  ],
+  "start": 111.43,
+  "end": 113.12
+ },
+ {
+  "id": "c63",
+  "testo": "lanciato e poi ritirato a maggio.",
+  "words": [
+   {
+    "t": "lanciato",
+    "k": false,
+    "start": 113.24,
+    "end": 113.81
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 113.81,
+    "end": 113.88
+   },
+   {
+    "t": "poi",
+    "k": false,
+    "start": 113.88,
+    "end": 114.14
+   },
+   {
+    "t": "ritirato",
+    "k": true,
+    "start": 114.14,
+    "end": 114.67
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 114.67,
+    "end": 114.74
+   },
+   {
+    "t": "maggio.",
+    "k": false,
+    "start": 114.74,
+    "end": 115.5
+   }
+  ],
+  "start": 113.12,
+  "end": 115.54
+ },
+ {
+  "id": "c64",
+  "testo": "Un servizio che fa pagare ai trader",
+  "words": [
+   {
+    "t": "Un",
+    "k": false,
+    "start": 115.66,
+    "end": 115.67
+   },
+   {
+    "t": "servizio",
+    "k": false,
+    "start": 115.67,
+    "end": 116.11
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 116.11,
+    "end": 116.29
+   },
+   {
+    "t": "fa",
+    "k": false,
+    "start": 116.29,
+    "end": 116.41
+   },
+   {
+    "t": "pagare",
+    "k": false,
+    "start": 116.41,
+    "end": 116.81
+   },
+   {
+    "t": "ai",
+    "k": false,
+    "start": 116.81,
+    "end": 116.89
+   },
+   {
+    "t": "trader",
+    "k": false,
+    "start": 116.89,
+    "end": 117.26
+   }
+  ],
+  "start": 115.54,
+  "end": 117.14
+ },
+ {
+  "id": "c65",
+  "testo": "fino a 100 mila dollari al mese",
+  "words": [
+   {
+    "t": "fino",
+    "k": false,
+    "start": 117.26,
+    "end": 117.51
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 117.51,
+    "end": 117.57
+   },
+   {
+    "t": "100",
+    "k": true,
+    "start": 117.57,
+    "end": 118.13
+   },
+   {
+    "t": "mila",
+    "k": false,
+    "start": 118.13,
+    "end": 118.37
+   },
+   {
+    "t": "dollari",
+    "k": false,
+    "start": 118.37,
+    "end": 118.84
+   },
+   {
+    "t": "al",
+    "k": false,
+    "start": 118.84,
+    "end": 118.92
+   },
+   {
+    "t": "mese",
+    "k": false,
+    "start": 118.92,
+    "end": 119.4
+   }
+  ],
+  "start": 117.14,
+  "end": 119.28
+ },
+ {
+  "id": "c66",
+  "testo": "per leggere i post del presidente",
+  "words": [
+   {
+    "t": "per",
+    "k": false,
+    "start": 119.4,
+    "end": 119.48
+   },
+   {
+    "t": "leggere",
+    "k": false,
+    "start": 119.48,
+    "end": 119.95
+   },
+   {
+    "t": "i",
+    "k": false,
+    "start": 119.95,
+    "end": 120.01
+   },
+   {
+    "t": "post",
+    "k": false,
+    "start": 120.01,
+    "end": 120.32
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 120.32,
+    "end": 120.46
+   },
+   {
+    "t": "presidente",
+    "k": false,
+    "start": 120.46,
+    "end": 120.94
+   }
+  ],
+  "start": 119.28,
+  "end": 120.82
+ },
+ {
+  "id": "c67",
+  "testo": "prima degli altri.",
+  "words": [
+   {
+    "t": "prima",
+    "k": false,
+    "start": 120.94,
+    "end": 121.18
+   },
+   {
+    "t": "degli",
+    "k": false,
+    "start": 121.18,
+    "end": 121.47
+   },
+   {
+    "t": "altri.",
+    "k": false,
+    "start": 121.47,
+    "end": 121.82
+   }
+  ],
+  "start": 120.82,
+  "end": 121.86
+ },
+ {
+  "id": "c68",
+  "testo": "E a giorni dovrebbe fondersi",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 121.98,
+    "end": 121.98
+   },
+   {
+    "t": "a",
+    "k": false,
+    "start": 121.98,
+    "end": 121.99
+   },
+   {
+    "t": "giorni",
+    "k": false,
+    "start": 121.99,
+    "end": 122.32
+   },
+   {
+    "t": "dovrebbe",
+    "k": false,
+    "start": 122.32,
+    "end": 122.82
+   },
+   {
+    "t": "fondersi",
+    "k": false,
+    "start": 122.82,
+    "end": 123.29
+   }
+  ],
+  "start": 121.86,
+  "end": 123.17
+ },
+ {
+  "id": "c69",
+  "testo": "con una start-up che vuole produrre energia",
+  "words": [
+   {
+    "t": "con",
+    "k": false,
+    "start": 123.29,
+    "end": 123.47
+   },
+   {
+    "t": "una",
+    "k": false,
+    "start": 123.47,
+    "end": 123.65
+   },
+   {
+    "t": "start-up",
+    "k": false,
+    "start": 123.65,
+    "end": 124.14
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 124.14,
+    "end": 124.32
+   },
+   {
+    "t": "vuole",
+    "k": false,
+    "start": 124.32,
+    "end": 124.62
+   },
+   {
+    "t": "produrre",
+    "k": false,
+    "start": 124.62,
+    "end": 125.1
+   },
+   {
+    "t": "energia",
+    "k": false,
+    "start": 125.1,
+    "end": 125.54
+   }
+  ],
+  "start": 123.17,
+  "end": 125.42
+ },
+ {
+  "id": "c70",
+  "testo": "con la fusione nucleare.",
+  "words": [
+   {
+    "t": "con",
+    "k": false,
+    "start": 125.54,
+    "end": 125.72
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 125.72,
+    "end": 125.84
+   },
+   {
+    "t": "fusione",
+    "k": true,
+    "start": 125.84,
+    "end": 126.4
+   },
+   {
+    "t": "nucleare.",
+    "k": true,
+    "start": 126.4,
+    "end": 126.9
+   }
+  ],
+  "start": 125.42,
+  "end": 126.78
+ },
+ {
+  "id": "c71",
+  "testo": "Quando è partita la scommessa su bitcoin,",
+  "words": [
+   {
+    "t": "Quando",
+    "k": false,
+    "start": 126.9,
+    "end": 127.24
+   },
+   {
+    "t": "è",
+    "k": false,
+    "start": 127.24,
+    "end": 127.28
+   },
+   {
+    "t": "partita",
+    "k": false,
+    "start": 127.28,
+    "end": 127.66
+   },
+   {
+    "t": "la",
+    "k": false,
+    "start": 127.66,
+    "end": 127.77
+   },
+   {
+    "t": "scommessa",
+    "k": false,
+    "start": 127.77,
+    "end": 128.26
+   },
+   {
+    "t": "su",
+    "k": false,
+    "start": 128.26,
+    "end": 128.37
+   },
+   {
+    "t": "bitcoin,",
+    "k": false,
+    "start": 128.37,
+    "end": 128.87
+   }
+  ],
+  "start": 126.78,
+  "end": 128.75
+ },
+ {
+  "id": "c72",
+  "testo": "Trump Media valeva in borsa",
+  "words": [
+   {
+    "t": "Trump",
+    "k": false,
+    "start": 128.87,
+    "end": 129.13
+   },
+   {
+    "t": "Media",
+    "k": false,
+    "start": 129.13,
+    "end": 129.4
+   },
+   {
+    "t": "valeva",
+    "k": false,
+    "start": 129.4,
+    "end": 129.73
+   },
+   {
+    "t": "in",
+    "k": false,
+    "start": 129.73,
+    "end": 129.84
+   },
+   {
+    "t": "borsa",
+    "k": false,
+    "start": 129.84,
+    "end": 130.12
+   }
+  ],
+  "start": 128.75,
+  "end": 130
+ },
+ {
+  "id": "c73",
+  "testo": "più di 5 miliardi.",
+  "words": [
+   {
+    "t": "più",
+    "k": false,
+    "start": 130.12,
+    "end": 130.27
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 130.27,
+    "end": 130.38
+   },
+   {
+    "t": "5",
+    "k": true,
+    "start": 130.38,
+    "end": 130.64
+   },
+   {
+    "t": "miliardi.",
+    "k": false,
+    "start": 130.64,
+    "end": 131.22
+   }
+  ],
+  "start": 130,
+  "end": 131.24
+ },
+ {
+  "id": "c74",
+  "testo": "Adesso vale meno di uno.",
+  "words": [
+   {
+    "t": "Adesso",
+    "k": false,
+    "start": 131.36,
+    "end": 131.53
+   },
+   {
+    "t": "vale",
+    "k": false,
+    "start": 131.53,
+    "end": 131.74
+   },
+   {
+    "t": "meno",
+    "k": true,
+    "start": 131.74,
+    "end": 131.95
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 131.95,
+    "end": 132.05
+   },
+   {
+    "t": "uno.",
+    "k": false,
+    "start": 132.05,
+    "end": 132.38
+   }
+  ],
+  "start": 131.24,
+  "end": 132.39
+ },
+ {
+  "id": "c75",
+  "testo": "E questa settimana il titolo",
+  "words": [
+   {
+    "t": "E",
+    "k": false,
+    "start": 132.51,
+    "end": 132.56
+   },
+   {
+    "t": "questa",
+    "k": false,
+    "start": 132.56,
+    "end": 132.93
+   },
+   {
+    "t": "settimana",
+    "k": false,
+    "start": 132.93,
+    "end": 133.47
+   },
+   {
+    "t": "il",
+    "k": false,
+    "start": 133.47,
+    "end": 133.65
+   },
+   {
+    "t": "titolo",
+    "k": false,
+    "start": 133.65,
+    "end": 133.95
+   }
+  ],
+  "start": 132.39,
+  "end": 133.83
+ },
+ {
+  "id": "c76",
+  "testo": "ha addirittura toccato",
+  "words": [
+   {
+    "t": "ha",
+    "k": false,
+    "start": 133.95,
+    "end": 134.07
+   },
+   {
+    "t": "addirittura",
+    "k": false,
+    "start": 134.07,
+    "end": 134.73
+   },
+   {
+    "t": "toccato",
+    "k": false,
+    "start": 134.73,
+    "end": 135.15
+   }
+  ],
+  "start": 133.83,
+  "end": 135.03
+ },
+ {
+  "id": "c77",
+  "testo": "il minimo storico di 3 dollari e 18.",
+  "words": [
+   {
+    "t": "il",
+    "k": false,
+    "start": 135.15,
+    "end": 135.27
+   },
+   {
+    "t": "minimo",
+    "k": true,
+    "start": 135.27,
+    "end": 135.68
+   },
+   {
+    "t": "storico",
+    "k": false,
+    "start": 135.68,
+    "end": 136.05
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 136.05,
+    "end": 136.24
+   },
+   {
+    "t": "3",
+    "k": true,
+    "start": 136.24,
+    "end": 136.35
+   },
+   {
+    "t": "dollari",
+    "k": false,
+    "start": 136.35,
+    "end": 136.77
+   },
+   {
+    "t": "e",
+    "k": false,
+    "start": 136.77,
+    "end": 136.96
+   },
+   {
+    "t": "18.",
+    "k": false,
+    "start": 136.96,
+    "end": 137.36
+   }
+  ],
+  "start": 135.03,
+  "end": 137.4
+ },
+ {
+  "id": "c78",
+  "testo": "La società risponde che",
+  "words": [
+   {
+    "t": "La",
+    "k": false,
+    "start": 137.52,
+    "end": 137.53
+   },
+   {
+    "t": "società",
+    "k": false,
+    "start": 137.53,
+    "end": 137.88
+   },
+   {
+    "t": "risponde",
+    "k": false,
+    "start": 137.88,
+    "end": 138.36
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 138.36,
+    "end": 138.52
+   }
+  ],
+  "start": 137.4,
+  "end": 138.4
+ },
+ {
+  "id": "c79",
+  "testo": "il bilancio resta solido",
+  "words": [
+   {
+    "t": "il",
+    "k": false,
+    "start": 138.52,
+    "end": 138.67
+   },
+   {
+    "t": "bilancio",
+    "k": false,
+    "start": 138.67,
+    "end": 139.1
+   },
+   {
+    "t": "resta",
+    "k": false,
+    "start": 139.1,
+    "end": 139.39
+   },
+   {
+    "t": "solido",
+    "k": true,
+    "start": 139.39,
+    "end": 139.82
+   }
+  ],
+  "start": 138.4,
+  "end": 139.7
+ },
+ {
+  "id": "c80",
+  "testo": "e che le richieste di margine se le aspettava,",
+  "words": [
+   {
+    "t": "e",
+    "k": false,
+    "start": 139.82,
+    "end": 139.87
+   },
+   {
+    "t": "che",
+    "k": false,
+    "start": 139.87,
+    "end": 140.03
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 140.03,
+    "end": 140.14
+   },
+   {
+    "t": "richieste",
+    "k": false,
+    "start": 140.14,
+    "end": 140.63
+   },
+   {
+    "t": "di",
+    "k": false,
+    "start": 140.63,
+    "end": 140.74
+   },
+   {
+    "t": "margine",
+    "k": false,
+    "start": 140.74,
+    "end": 141.22
+   },
+   {
+    "t": "se",
+    "k": false,
+    "start": 141.22,
+    "end": 141.26
+   },
+   {
+    "t": "le",
+    "k": false,
+    "start": 141.26,
+    "end": 141.38
+   },
+   {
+    "t": "aspettava,",
+    "k": false,
+    "start": 141.38,
+    "end": 141.92
+   }
+  ],
+  "start": 139.7,
+  "end": 141.8
+ },
+ {
+  "id": "c81",
+  "testo": "perché fanno parte del meccanismo del prestito.",
+  "words": [
+   {
+    "t": "perché",
+    "k": false,
+    "start": 141.92,
+    "end": 142.22
+   },
+   {
+    "t": "fanno",
+    "k": false,
+    "start": 142.22,
+    "end": 142.41
+   },
+   {
+    "t": "parte",
+    "k": false,
+    "start": 142.41,
+    "end": 142.66
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 142.66,
+    "end": 142.79
+   },
+   {
+    "t": "meccanismo",
+    "k": false,
+    "start": 142.79,
+    "end": 143.25
+   },
+   {
+    "t": "del",
+    "k": false,
+    "start": 143.25,
+    "end": 143.39
+   },
+   {
+    "t": "prestito.",
+    "k": false,
+    "start": 143.39,
+    "end": 144
+   }
+  ],
+  "start": 141.8,
+  "end": 144.06
+ },
+ {
+  "id": "c82",
+  "testo": "Restate dentro. Tenete duro.",
+  "words": [
+   {
+    "t": "Restate",
+    "k": true,
+    "start": 144.18,
+    "end": 144.35
+   },
+   {
+    "t": "dentro.",
+    "k": false,
+    "start": 144.35,
+    "end": 144.82
+   },
+   {
+    "t": "Tenete",
+    "k": true,
+    "start": 144.96,
+    "end": 145.12
+   },
+   {
+    "t": "duro.",
+    "k": false,
+    "start": 145.12,
+    "end": 145.5
+   }
+  ],
+  "start": 144.06,
+  "end": 147.3
+ }
+]

@@ -8,8 +8,8 @@
 
 ## Musica
 
-- "Voxel Revolution" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
-- "Investigations" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+- Music from #InAudio: https://inaudio.org/ · "Halloween 2024" by Infraction: https://inaudio.org/track/halloween-2024/
+- Music provided by FMS-Future Music Studio · Youtube: https://youtu.be/MkCVe1mAIts · Song: Bensound - CREEPY (Bensound.com)
 - "Dark Fog" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
 
 ## Modelli 3D

@@ -68,17 +68,20 @@ def _sotto(categoria: str, sotto: str) -> dict:
 # ------------------------------------------------------------------ errori e alt
 def registra_errore(*, progetto: str, categoria: str, sotto: str, descrizione: str, trovato_da: str = "william",
                     causa: str | None = None, correzione: str | None = None, asset: str | None = None,
-                    evento: str | None = None, data: str | None = None, crea_alt: bool = False) -> dict:
+                    evento: str | None = None, data: str | None = None, crea_alt: bool = False,
+                    contesto: dict | None = None) -> dict:
+    """contesto (musica): zEnergia, zIntonazione, deltaDb... servono a correggere da sole le regole."""
     _sotto(categoria, sotto)
     errori = _righe("errori.jsonl")
     voce = {"id": f"E{len(errori) + 1:03d}", "data": data or _oggi(), "progetto": progetto, "categoria": categoria,
             "sottocategoria": sotto, "descrizione": descrizione, "trovatoDa": trovato_da, "causa": causa,
-            "correzione": correzione, "assetId": asset, "eventType": evento}
+            "correzione": correzione, "assetId": asset, "eventType": evento, "contesto": contesto}
     _aggiungi("errori.jsonl", voce)
-    if asset and categoria == "suoni":
+    regole = correggi_da_errore(voce) if categoria == "musica" else []
+    if asset and categoria in ("suoni", "musica"):
         esito_suono(asset=asset, esito="bocciato", progetto=progetto, evento=evento, nota=descrizione, data=voce["data"])
     alt = _aggiorna_alt(voce, errori + [voce], crea_alt)
-    return {"errore": voce, "alt": alt}
+    return {"errore": voce, "alt": alt, **({"regoleCorrette": regole} if categoria == "musica" else {})}
 
 
 def _aggiorna_alt(voce: dict, errori: list[dict], forza: bool) -> dict | None:
@@ -146,8 +149,8 @@ def esito_suono(*, asset: str, esito: str, progetto: str, evento: str | None = N
     s = st.setdefault(asset, {"approvato": 0, "bocciato": 0, "mai": False, "contesti": []})
     if esito == "mai":
         s["mai"] = True
-    else:
-        s[esito] += 1
+    elif not (evento or "").startswith("tavolozza:"):
+        s[esito] += 1          # i voti della tavolozza valgono solo nel loro tono e ruolo (vedi tavolozza.giudizio)
     s["contesti"].append({"data": data or _oggi(), "progetto": progetto, "eventType": evento, "esito": esito, "nota": nota})
     core.write_json(cartella() / "storico-suoni.json", st)
     return s
@@ -182,9 +185,15 @@ def alt_scattati(piano: dict, alts: list[dict] | None = None) -> list[dict]:
             colpiti = [c["cueId"] for c in sfx if c.get("overSpeech") and c.get("gainDb", -99) > tr["gainMinDb"]]
         elif tipo == "densita":
             for c in sfx:
-                vicini = [d for d in sfx if abs(d["timeSeconds"] - c["timeSeconds"]) <= 5]
+                if c.get("gancio"):   # nella zona gancio la densità alta è voluta
+                    continue
+                vicini = [d for d in sfx if abs(d["timeSeconds"] - c["timeSeconds"]) <= 5 and not d.get("gancio")]
                 if len(vicini) > tr["perDieciSecondi"]:
                     colpiti.append(c["cueId"])
+        elif tipo == "gancio":
+            primi = [c for c in sfx if c["timeSeconds"] < tr.get("secondi", 4)]
+            if len(primi) < tr.get("minimo", 6) or not any(c["timeSeconds"] < 0.1 for c in primi):
+                colpiti = [c["cueId"] for c in primi] or ["(nessun effetto nei primi secondi)"]
         elif tipo == "speciale":
             pol = politica.politica()
             for c in sfx:
@@ -251,10 +260,14 @@ def chiudi_progetto(progetto: str, nota: str | None = None) -> dict:
               "altSenzaRagionamento": senza})
     core.write_json(cartella() / "progetti.json", prog)
     altri = [v for k, v in prog.items() if k != progetto and v.get("chiuso")]
-    media = {c: round(sum(v.get("errori", {}).get(c, 0) for v in altri) / len(altri), 1) for c in ("voce", "suoni")} if altri else None
+    media = {c: round(sum(v.get("errori", {}).get(c, 0) for v in altri) / len(altri), 1)
+             for c in ("voce", "suoni", "musica")} if altri else None
+    from . import momenti, parti
+    cambiate = [h for m in (momenti, parti) for h in m.regole_doc().get("storico", []) if h.get("progetto") == progetto]
     return {"progetto": progetto, "errori": dict(conteggio), "dettaglio": p["sottocategorie"],
             "altScattati": sorted({s["alt"] for s in p["altScattati"]}), "altSenzaRagionamento": senza,
-            "mediaProgettiPrecedenti": media}
+            "mediaProgettiPrecedenti": media,
+            "regoleMusicaCambiate": [f"{h['id']} {h['regola']}: {h['da']} → {h['a']} ({h['motivo']})" for h in cambiate]}
 
 
 def andamento() -> list[dict]:
@@ -264,5 +277,151 @@ def andamento() -> list[dict]:
     for e in _righe("errori.jsonl"):
         per[e["progetto"]][e["categoria"]] += 1
         prima[e["progetto"]] = min(prima.get(e["progetto"], e["data"]), e["data"])
-    return [{"progetto": k, "dal": prima[k], "voce": v["voce"], "suoni": v["suoni"]}
+    studio = Counter(e["progetto"] for e in _righe("errori.jsonl") if e.get("trovatoDa") == "studio")
+    return [{"progetto": k, "dal": prima[k], "voce": v["voce"], "suoni": v["suoni"], "musica": v["musica"],
+             "spinteCorretteNelloStudio": studio[k]}
             for k, v in sorted(per.items(), key=lambda kv: prima[kv[0]])]
+
+
+# ------------------------------------------------------------------ musica: regole che si correggono da sole
+PASSO_MAX = 0.10   # al massimo il 10% del valore per regola e per progetto
+
+
+def _passo(r: dict, base: float) -> float:
+    return PASSO_MAX * (abs(base) if abs(base) > 1e-9 else (r["max"] - r["min"]))
+
+
+def _insieme(nome: str):
+    from . import momenti, parti
+    return {"momenti": (momenti, "R"), "parti": (parti, "P")}[nome]
+
+
+def correggi_regola(nome: str, obiettivo: float, *, motivo: str, progetto: str, errore: str | None = None,
+                    insieme: str = "momenti") -> dict | None:
+    """Sposta la regola verso `obiettivo`: per progetto al massimo il 10% del valore che aveva all'inizio del
+    progetto, sempre dentro [min, max]. Scrive lo storico (annullabile).
+    insieme: «momenti» (volume dinamico) o «parti» (dove cambia il brano)."""
+    mod, pref = _insieme(insieme)
+    doc = mod.regole_doc()
+    r = doc["regole"][nome]
+    storico = doc.setdefault("storico", [])
+    attivi = [h for h in storico if h["regola"] == nome and h["progetto"] == progetto and not h.get("annullato")]
+    base = attivi[0]["da"] if attivi else r["valore"]
+    p = _passo(r, base)
+    lo, hi = max(r["min"], base - p), min(r["max"], base + p)
+    nuovo = round(min(hi, max(lo, obiettivo)), 3)
+    if abs(nuovo - r["valore"]) < 1e-6:
+        return None
+    voce = {"id": f"{pref}{len(storico) + 1:03d}", "data": _oggi(), "progetto": progetto, "regola": nome,
+            "da": r["valore"], "a": nuovo, "obiettivo": round(obiettivo, 3), "motivo": motivo, "errore": errore}
+    r["valore"] = nuovo
+    storico.append(voce)
+    core.write_json(mod.percorso_regole(), doc)
+    return voce
+
+
+def annulla_regola(id_: str) -> dict:
+    mod, _ = _insieme("parti" if id_.startswith("P") else "momenti")
+    doc = mod.regole_doc()
+    h = next((h for h in doc.get("storico", []) if h["id"] == id_), None)
+    if not h:
+        raise ValueError(f"modifica {id_} non trovata")
+    if h.get("annullato"):
+        raise ValueError(f"{id_} è già annullata")
+    doc["regole"][h["regola"]]["valore"] = h["da"]
+    h["annullato"] = _oggi()
+    core.write_json(mod.percorso_regole(), doc)
+    return h
+
+
+def correggi_da_errore(e: dict) -> list[dict]:
+    """Traduce un errore della categoria musica in correzioni delle regole (config/momenti-musica.json)."""
+    from . import momenti
+    regola = (_sotto("musica", e["sottocategoria"]).get("regola") or {})
+    tipo, c = regola.get("tipo"), e.get("contesto") or {}
+    r = momenti.valori()
+    out = []
+    kw = dict(progetto=e["progetto"], errore=e["id"])
+    if tipo == "soglieGiu" and c.get("zEnergia") is not None and c.get("zIntonazione") is not None:
+        # la frase avrebbe dovuto essere una spinta: le soglie scendono fino a lei
+        for nome, z in (("zEnergia", c["zEnergia"]), ("zIntonazione", c["zIntonazione"])):
+            if z < r[nome]:
+                out.append(correggi_regola(nome, z - 0.05, motivo=f"spinta mancata ({nome} della frase {z:+.2f})", **kw))
+    elif tipo == "soglieSu" and c.get("zEnergia") is not None and c.get("zIntonazione") is not None:
+        # basta alzare la soglia che richiede lo spostamento minore per escludere la frase
+        nome, z = min((("zEnergia", c["zEnergia"]), ("zIntonazione", c["zIntonazione"])), key=lambda kv: kv[1] - r[kv[0]])
+        if z >= r[nome]:
+            out.append(correggi_regola(nome, z + 0.05, motivo=f"spinta sbagliata ({nome} della frase {z:+.2f})", **kw))
+    elif tipo == "distanza":
+        delta = abs(c.get("deltaDb") or 2.0)
+        out.append(correggi_regola("distanzaVoceDb", r["distanzaVoceDb"] + regola["verso"] * delta,
+                                   motivo=f"{e['sottocategoria']} ({regola['verso'] * delta:+.1f} dB di distanza)", **kw))
+    elif tipo in ("cambioGiu", "cambioSu") and c.get("punteggio") is not None:
+        from . import parti
+        soglia = parti.valori()["sogliaCambio"]
+        x, giu = float(c["punteggio"]), tipo == "cambioGiu"
+        if (giu and x < soglia) or (not giu and x >= soglia):
+            out.append(correggi_regola("sogliaCambio", x - 0.05 if giu else x + 0.05, insieme="parti",
+                                       motivo=f"{e['sottocategoria']} (punteggio del punto {x:+.2f})", **kw))
+    elif tipo == "partiLunghe":
+        from . import parti
+        v = parti.valori()["parteMinS"]
+        out.append(correggi_regola("parteMinS", v * 1.1, insieme="parti", motivo="troppi cambi", **kw))
+    return [o for o in out if o]
+
+
+def confronta_parti(*, progetto: str, generati: list[dict], studio: list[float], candidati: list[dict] = (),
+                    tolleranza: float = 1.0, registra: bool = True) -> list[dict]:
+    """Cambi di brano generati (dati/parti-musica.json → candidati scelti) contro gli inizi dei clip di musica che
+    William ha lasciato nello Studio. Un cambio tolto è «cambio-sbagliato», uno aggiunto «cambio-mancato»."""
+    trovati = []
+    for g in generati:
+        if not any(abs(g["t"] - t) <= tolleranza for t in studio):
+            trovati.append(("cambio-sbagliato", f"cambio tolto nello Studio a {g['t']:.1f} s", {"punteggio": g["punteggio"], "t": g["t"]}))
+    for t in studio:
+        if t > tolleranza and not any(abs(g["t"] - t) <= tolleranza for g in generati):
+            vicino = min(candidati, key=lambda c: abs(c["t"] - t), default=None)
+            ctx = {"t": t}
+            if vicino and abs(vicino["t"] - t) <= 1.5:
+                ctx.update(punteggio=vicino["punteggio"], testo=vicino["testo"])
+            trovati.append(("cambio-mancato", f"cambio aggiunto nello Studio a {t:.1f} s", ctx))
+    out = []
+    for sotto, descr, ctx in trovati:
+        out.append(registra_errore(progetto=progetto, categoria="musica", sotto=sotto, descrizione=descr,
+                                   trovato_da="studio", contesto=ctx) if registra
+                   else {"sottocategoria": sotto, "descrizione": descr, "contesto": ctx})
+    return out
+
+
+def confronta_studio(*, progetto: str, generata: list[dict], modificata: list[dict], frasi: list[dict],
+                     momenti_: list[dict], soglia_db: float = 1.5, registra: bool = True) -> list[dict]:
+    """Correzioni implicite: confronta la curva generata con quella che William ha lasciato nello Studio
+    (data-automation). Le differenze diventano errori della categoria musica, trovati dallo «studio»."""
+    from . import momenti
+    import numpy as np
+    diff = lambda a, b: float(np.mean([momenti.db_a(modificata, t) - momenti.db_a(generata, t)
+                                       for t in np.linspace(a, b, 6)]))
+    trovati, scelti = [], {round(m["a"], 2) for m in momenti_}
+    d_frasi = [(f, diff(f["a"], f["b"])) for f in frasi]
+    # spostamento generale sotto la voce: distanza sbagliata
+    medio = float(np.median([d for _, d in d_frasi])) if d_frasi else 0.0
+    if abs(medio) >= soglia_db:
+        trovati.append(("troppo-alta" if medio < 0 else "troppo-bassa",
+                        f"nello Studio la musica sotto la voce è stata spostata di {medio:+.1f} dB",
+                        {"deltaDb": round(medio, 2)}))
+    for f, d in d_frasi:
+        d -= medio
+        ctx = {"zEnergia": f.get("zEnergia"), "zIntonazione": f.get("zIntonazione"), "a": f["a"], "testo": f["testo"][:80],
+               "deltaDb": round(d, 2)}
+        if round(f["a"], 2) in scelti and d <= -soglia_db:
+            trovati.append(("spinta-sbagliata", f"spinta tolta nello Studio su «{f['testo'][:50]}»", ctx))
+        elif round(f["a"], 2) not in scelti and d >= soglia_db:
+            trovati.append(("spinta-mancata", f"spinta aggiunta nello Studio su «{f['testo'][:50]}»", ctx))
+    out = []
+    for sotto, descr, ctx in trovati:
+        if registra:
+            out.append(registra_errore(progetto=progetto, categoria="musica", sotto=sotto, descrizione=descr,
+                                       trovato_da="studio", contesto=ctx))
+        else:
+            out.append({"sottocategoria": sotto, "descrizione": descr, "contesto": ctx})
+    return out

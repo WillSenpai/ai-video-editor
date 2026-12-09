@@ -1,0 +1,906 @@
+{
+ "style": "docu",
+ "elements": [
+  {
+   "id": "clouds",
+   "name": "Moving clouds",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "smoke",
+   "name": "Drifting smoke",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "fog",
+   "name": "Fog",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "dust",
+   "name": "Drifting dust",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "rain",
+   "name": "Falling rain",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "snow",
+   "name": "Falling snow",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "grass",
+   "name": "Swaying grass",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "sparks",
+   "name": "Sparks",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "leak",
+   "name": "Light leak",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "rays",
+   "name": "Sun rays",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "flicker",
+   "name": "Flickering light",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "toonfire",
+   "name": "Cartoon fire",
+   "group": "Cartoon",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "toonblast",
+   "name": "Cartoon explosion",
+   "group": "Cartoon",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "toonsmoke",
+   "name": "Cartoon smoke",
+   "group": "Cartoon",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "burn",
+   "name": "Film burn",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ink",
+   "name": "Spreading ink",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "specks",
+   "name": "Dirt specks",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "picfall",
+   "name": "Falling pictures",
+   "group": "Your picture",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "pictoss",
+   "name": "Tossed pictures",
+   "group": "Your picture",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "pictile",
+   "name": "Picture pattern",
+   "group": "Your picture",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "moneyfall",
+   "name": "Falling money",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "moneytoss",
+   "name": "Money thrown up",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "moneyswirl",
+   "name": "Money circling",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "confetti",
+   "name": "Confetti",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "paperbits",
+   "name": "Paper bits",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "leaves",
+   "name": "Falling leaves",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "petals",
+   "name": "Falling petals",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ash",
+   "name": "Falling ash",
+   "group": "Falling things",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "arrows",
+   "name": "Falling arrows",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "hands",
+   "name": "Pointing hands",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "dotted",
+   "name": "Dotted path",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ringdraw",
+   "name": "Drawn circle",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "scribble",
+   "name": "Marker scribbles",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "scratch",
+   "name": "Scratch lines",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "questions",
+   "name": "Question marks",
+   "group": "Drawn marks",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "splash",
+   "name": "Paint splash",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "splat",
+   "name": "Cartoon splat",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "shards",
+   "name": "Black shards",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "grit",
+   "name": "Grit burst",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "shock",
+   "name": "Shockwave ring",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "crack",
+   "name": "Ground crack",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "flash",
+   "name": "Light burst",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "tornbar",
+   "name": "Torn black bar",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "mist",
+   "name": "Mist layers",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "dustwall",
+   "name": "Dust storm",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "birds",
+   "name": "Birds far away",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "stars",
+   "name": "Night stars",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "moon",
+   "name": "Moon glow",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "shadowpass",
+   "name": "Shadow passing",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "stormrain",
+   "name": "Storm rain",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "blizzard",
+   "name": "Blizzard",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning",
+   "group": "Weather and land",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "embers",
+   "name": "Embers",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "neon",
+   "name": "Neon glow ring",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "eyes",
+   "name": "Glowing eyes",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "police",
+   "name": "Police lights",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "heartbeat",
+   "name": "Heartbeat glow",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "spotlight",
+   "name": "Spotlight sweep",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "flare",
+   "name": "Lens flare",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "leakrose",
+   "name": "Pink light leak",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "leakteal",
+   "name": "Teal light leak",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "oldtv",
+   "name": "Old TV lines",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "tvstatic",
+   "name": "TV static",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "halftone",
+   "name": "Halftone dots",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "lensdrops",
+   "name": "Water on the lens",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "grain",
+   "name": "Paper grain",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "corners",
+   "name": "Dark corners",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "sunburst",
+   "name": "Sunburst",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "bentgrid",
+   "name": "Bent grid",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "gradgrid",
+   "name": "Gradient grid",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "colorwash",
+   "name": "Color wash",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "cloudsky",
+   "name": "Cloud sky",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "twosplit",
+   "name": "Two color split",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "boltsplit",
+   "name": "Lightning split",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "wavesplit",
+   "name": "Wave split",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ringtunnel",
+   "name": "Ring tunnel",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "boilpaper",
+   "name": "Boiling paper",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "aurora",
+   "name": "Color curtains",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "contours",
+   "name": "Contour lines",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "gridfloor",
+   "name": "Grid floor",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "stripes",
+   "name": "Moving stripes",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "zigzag",
+   "name": "Moving zigzag",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "dotwave",
+   "name": "Dot wave",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "deepspace",
+   "name": "Deep space",
+   "group": "Backgrounds",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "crowd",
+   "name": "Crowd",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "crowdhands",
+   "name": "Crowd with phones",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "skyline",
+   "name": "Skyline",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "hills",
+   "name": "Hills",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "treeline",
+   "name": "Tree line",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "waveband",
+   "name": "Wave band",
+   "group": "Strips",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "stardust",
+   "name": "Star dust",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ashfleck",
+   "name": "Ash flecks",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "lowsmoke",
+   "name": "Low smoke",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "wisps",
+   "name": "Rising wisps",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "motes",
+   "name": "Glow motes",
+   "group": "Sky and air",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "bokehlights",
+   "name": "Bokeh lights",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "halo",
+   "name": "Round glow",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "sundisc",
+   "name": "Big disc",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "beams",
+   "name": "Light beams",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "windowlight",
+   "name": "Window light",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "lightslash",
+   "name": "Light slash",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "leakrainbow",
+   "name": "Rainbow leak",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "pulserings",
+   "name": "Pulse rings",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "planet",
+   "name": "Glowing planet",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "bulbs",
+   "name": "Bulb border",
+   "group": "Fire and light",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "billburst",
+   "name": "Bills bursting",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "fleckburst",
+   "name": "Flecks bursting",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "pageburst",
+   "name": "Pages bursting",
+   "group": "Bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "picburst",
+   "name": "Pictures bursting",
+   "group": "Your picture",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "ringpop",
+   "name": "Glow ring pop",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "crackle",
+   "name": "Electric crackle",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "smokepoof",
+   "name": "Smoke poof",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "starpop",
+   "name": "Star pop",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "spikering",
+   "name": "Spiky ring",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "shardburst",
+   "name": "Shard burst",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "splashhit",
+   "name": "Splash hit",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "beamblast",
+   "name": "Energy beam",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "chargeball",
+   "name": "Energy charge",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "twinkle",
+   "name": "Twinkle",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "firepuff",
+   "name": "Fire puff",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "smokewipe",
+   "name": "Smoke wall",
+   "group": "Anime bursts",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "scanlines",
+   "name": "Scanlines",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "boilgrain",
+   "name": "Boiling grain",
+   "group": "Film",
+   "note": "type \"moving\""
+  },
+  {
+   "id": "pb-brush-x",
+   "name": "Brush X",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". red paint cross out wrong no cancel"
+  },
+  {
+   "id": "pb-tape-x",
+   "name": "Tape X",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". masking tape cross out no taped"
+  },
+  {
+   "id": "pb-ban",
+   "name": "Red ban mark",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". prohibition no sign forbidden ring slash stop"
+  },
+  {
+   "id": "pb-marker-circle",
+   "name": "Marker circle",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". ring around circled hand drawn ellipse label note"
+  },
+  {
+   "id": "pb-marker-arrow",
+   "name": "Marker arrow",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". hand drawn curved arrow pointing label note"
+  },
+  {
+   "id": "pb-marker-underline",
+   "name": "Marker underline",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". hand drawn line under word emphasis two strokes"
+  },
+  {
+   "id": "pb-scribble",
+   "name": "Scribble out",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". cross someone out zigzag pen scrawl deleted"
+  },
+  {
+   "id": "pb-highlight",
+   "name": "Highlighter swipe",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". marker highlight line document key words paper"
+  },
+  {
+   "id": "pb-strike",
+   "name": "Struck line",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". strike through crossed words red line cancel"
+  },
+  {
+   "id": "pb-paint-stripe",
+   "name": "Paint stripe over eyes",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". red paint bar censor eyes redact face brush"
+  },
+  {
+   "id": "pb-tick",
+   "name": "Brush tick",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". check mark right correct yes green approved"
+  },
+  {
+   "id": "pb-doodle-in",
+   "name": "Arrows pointing in",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". doodle scribbled arrows inward focus surround center"
+  },
+  {
+   "id": "pb-marker-box",
+   "name": "Marker box",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". rough rectangle around word hand drawn square bracket red box"
+  },
+  {
+   "id": "pb-sticky",
+   "name": "Sticky note",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". post it note paper handwritten reminder yellow"
+  },
+  {
+   "id": "pb-tear-note",
+   "name": "Torn paper strip",
+   "group": "Placed: Marks by hand",
+   "note": "type \"placed\". ripped paper band note quote words label collage"
+  },
+  {
+   "id": "pb-stamp",
+   "name": "Rubber stamp",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". stamp slam ink approved denied rejected label seal"
+  },
+  {
+   "id": "pb-seal",
+   "name": "Round stamp",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". seal round stamp official postmark circle ink"
+  },
+  {
+   "id": "pb-icon-badge",
+   "name": "Icon badge",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". round icon circle symbol pop badge"
+  },
+  {
+   "id": "pb-icon-row",
+   "name": "Icon badges in a row",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". round icons popping one after another row stagger list"
+  },
+  {
+   "id": "pb-icon-arc",
+   "name": "Icons in an arc",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". round icons over head around person arc crown float"
+  },
+  {
+   "id": "pb-pop-digits",
+   "name": "Pop badge with digits",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". number count notification red circle pop digits counter"
+  },
+  {
+   "id": "pb-burst",
+   "name": "Star burst badge",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". starburst sticker spiky new price sale pop"
+  },
+  {
+   "id": "pb-stars",
+   "name": "Rating stars",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". five stars review score drop rating"
+  },
+  {
+   "id": "pb-ring-timer",
+   "name": "Ring timer",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". clock countdown ring number progress ticks seconds"
+  },
+  {
+   "id": "pb-step",
+   "name": "Step number",
+   "group": "Placed: Stamps and badges",
+   "note": "type \"placed\". number ring circle one two three point list reason"
+  }
+ ],
+ "elements_more": "39 more: narrow with search, or raise limit."
+}

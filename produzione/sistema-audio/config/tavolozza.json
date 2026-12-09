@@ -1,0 +1,231 @@
+{
+  "nota": "Tavolozza dei suoni di un video (William, 08/12/2026: «non stanno insieme», «suoni sbagliati»). Per ogni ruolo pochi suoni del pacchetto, scelti con CLAP sul suono pulito: adatti al ruolo, nello stile del tono e della musica, coerenti tra loro. Il piano dei cue pesca solo da qui.",
+  "ruoli": {
+    "passaggio": {
+      "testo": "a fast whoosh swoosh transition sound effect",
+      "eventi": [
+        "text_enter",
+        "scale_up",
+        "fast_zoom",
+        "whip_pan",
+        "camera_transition"
+      ],
+      "durata": [
+        0.15,
+        2.5
+      ],
+      "n": 3,
+      "parole": [
+        "whoosh",
+        "swoosh",
+        "swish",
+        "woosh",
+        "transition",
+        "swipe",
+        "swing"
+      ]
+    },
+    "comparsa": {
+      "testo": "a short soft pop sound effect for something appearing",
+      "eventi": [
+        "object_appear",
+        "emphasis",
+        "counter_complete"
+      ],
+      "durata": [
+        0.05,
+        1.2
+      ],
+      "n": 3,
+      "parole": [
+        "pop",
+        "bubble",
+        "appear",
+        "pluck",
+        "blip"
+      ],
+      "perTono": {
+        "cinematografico": {
+          "testo": "a soft short cinematic shimmer, light hit or sparkle when an element appears on screen",
+          "parole": [],
+          "nota": "William 08/12: i pop non vanno nel tono cinematografico"
+        }
+      }
+    },
+    "accento": {
+      "testo": "a single computer mouse button click, press and release",
+      "eventi": [
+        "ui_click",
+        "notification",
+        "light_flash"
+      ],
+      "durata": [
+        0.03,
+        0.8
+      ],
+      "n": 2,
+      "parole": [
+        "mouse",
+        "click 0"
+      ],
+      "nota": "William 08/12: i click del pacchetto (Clicks/Click_xx, Digital Click) non gli piacciono, vuole click di mouse. I mouse click sono ritagli della registrazione «mouse-clicks-and-scrolling» del pacchetto."
+    },
+    "impatto": {
+      "testo": "a deep cinematic boom impact hit",
+      "eventi": [
+        "cinematic_impact",
+        "collision",
+        "section_change",
+        "colpo_di_scena",
+        "scene_reveal"
+      ],
+      "durata": [
+        0.3,
+        4.5
+      ],
+      "n": 2,
+      "parole": [
+        "hit",
+        "impact",
+        "boom",
+        "punch",
+        "slam",
+        "thud",
+        "drop"
+      ]
+    },
+    "cifra": {
+      "testo": "a coin cash register cha-ching money sound",
+      "eventi": [
+        "cifra_forte"
+      ],
+      "durata": [
+        0.2,
+        3.6
+      ],
+      "n": 2,
+      "parole": [
+        "coin",
+        "cash",
+        "register",
+        "ching",
+        "kaching",
+        "money",
+        "pay"
+      ]
+    },
+    "attesa": {
+      "testo": "a tension riser build-up sound effect",
+      "eventi": [],
+      "durata": [
+        1.2,
+        8.0
+      ],
+      "n": 2,
+      "parole": [
+        "riser",
+        "rise",
+        "build",
+        "tension",
+        "swell"
+      ]
+    },
+    "glitch": {
+      "testo": "a digital glitch sound effect",
+      "eventi": [
+        "glitch"
+      ],
+      "durata": [
+        0.05,
+        1.5
+      ],
+      "n": 2,
+      "parole": [
+        "glitch",
+        "glich",
+        "gltch",
+        "error",
+        "distort"
+      ]
+    },
+    "battuta": {
+      "testo": "a funny meme comedy sound effect",
+      "eventi": [
+        "battuta"
+      ],
+      "durata": [
+        0.2,
+        4.0
+      ],
+      "n": 3,
+      "soloToni": [
+        "ironico"
+      ],
+      "speciali": true,
+      "parole": [
+        "meme",
+        "fail",
+        "gag",
+        "funny",
+        "comic",
+        "bruh"
+      ]
+    },
+    "contatore": {
+      "testo": "mechanical number counter ticking up quickly",
+      "eventi": [
+        "counter_run"
+      ],
+      "durata": [
+        0.5,
+        30
+      ],
+      "n": 3,
+      "parole": [
+        "contatore"
+      ]
+    },
+    "digitazione": {
+      "testo": "typing on a keyboard",
+      "eventi": [
+        "typing"
+      ],
+      "durata": [
+        0.5,
+        30
+      ],
+      "n": 1,
+      "parole": [
+        "typing"
+      ]
+    }
+  },
+  "stili": {
+    "informativo": "clean modern minimal interface sound effects",
+    "ironico": "funny cartoon comedy sound effects",
+    "cinematografico": "dark cinematic trailer sound effects",
+    "bambini": "cute playful soft cartoon sounds",
+    "scuola": "soft friendly simple sound effects",
+    "delicato": "soft gentle subtle quiet sound effects"
+  },
+  "pesi": {
+    "ruolo": 1.0,
+    "stile": 0.45,
+    "musica": 0.35,
+    "coerenza": 0.35,
+    "storico": 0.4,
+    "doppioneCos": 0.97,
+    "ruoloTop": 30,
+    "nome": 1.2
+  },
+  "famiglieEscluse": [
+    {
+      "parole": [
+        "/clicks/click_",
+        "digital click"
+      ],
+      "nota": "William 08/12/2026: «i click non mi piacciono perché vorrei quelli ad esempio dei mouse» (tutta la famiglia, non solo i file votati)"
+    }
+  ],
+  "_fontiRiservate": "I ruoli accento (mouse click), digitazione, contatore, attesa (riser metallico) e passaggio (whoosh cinematici) pescano solo dai suoni YouTube scelti da William l'08/12/2026: elenco in config/politica-audio.json (soloPacchetto.altreFonti)."
+}

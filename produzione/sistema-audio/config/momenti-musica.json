@@ -1,0 +1,20 @@
+{
+  "nota": "Regole del volume dinamico della musica (PIANO-MUSICA.md punto 5, 08/12/2026). Le corregge da solo audiosys/apprendimento.py: passo massimo 10% per video, sempre dentro min/max; ogni modifica nello storico, annullabile con audio.py regole-musica --annulla <id>.",
+  "regole": {
+    "zEnergia":        {"valore": 1.0,  "min": 0.4,  "max": 2.0,  "descrizione": "z-score minimo dell'energia di una frase per essere un momento di spinta"},
+    "zIntonazione":    {"valore": 1.0,  "min": 0.4,  "max": 2.0,  "descrizione": "z-score minimo dell'intonazione (F0 mediana) di una frase"},
+    "pausaCapitoloS":  {"valore": 0.9,  "min": 0.5,  "max": 2.0,  "descrizione": "pausa prima di una frase che apre un capitolo perché diventi spinta"},
+    "distanzaVoceDb":  {"valore": 18.0, "min": 12.0, "max": 26.0, "descrizione": "musica sotto la voce nella banda del parlato (1-4 kHz) mentre William parla"},
+    "respiroDb":       {"valore": 3.5,  "min": 0.0,  "max": 6.0,  "descrizione": "quanto sale la musica nelle pause tra le frasi"},
+    "pausaRespiroS":   {"valore": 0.4,  "min": 0.25, "max": 1.0,  "descrizione": "pausa minima perché la musica respiri"},
+    "spintaDb":        {"valore": 3.0,  "min": 0.0,  "max": 3.0,  "descrizione": "salita sotto la voce nei momenti di spinta (massimo +3 dB, decisione di William 08/12/2026)"},
+    "rampaSpintaS":    {"valore": 3.0,  "min": 1.0,  "max": 6.0,  "descrizione": "durata della salita prima di una spinta"},
+    "vuotoS":          {"valore": 0.7,  "min": 0.3,  "max": 1.5,  "descrizione": "durata del vuoto prima del climax"},
+    "vuotoDb":         {"valore": -14.0,"min": -40.0,"max": -4.0, "descrizione": "quanto scende la musica nel vuoto prima del climax"},
+    "senzaVoceDb":     {"valore": 9.0,  "min": 3.0,  "max": 15.0, "descrizione": "quanto sale la musica nelle parti senza voce"},
+    "senzaVoceS":      {"valore": 1.5,  "min": 0.8,  "max": 4.0,  "descrizione": "assenza di voce minima per salire come parte senza voce"},
+    "gapSpinteS":      {"valore": 20.0, "min": 8.0,  "max": 40.0, "descrizione": "distanza minima tra due momenti di spinta"},
+    "inizioLiberoS":   {"valore": 3.0,  "min": 0.0,  "max": 8.0,  "descrizione": "nessuna spinta nei primi secondi"}
+  },
+  "storico": []
+}

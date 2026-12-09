@@ -1,0 +1,549 @@
+[
+{
+"name": "music",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\musica-unica.wav",
+"name": "musica (Solaris, Grieg, Beethoven)",
+"duck": 0,
+"gain": 0
+}
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-00.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 0.0,
+"name": "00 Cinematic Sub Drop - 04"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-01.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 0.1,
+"name": "01 Flash digital tune whoosh_BLASTWAVEFX_20"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-02.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 0.48,
+"name": "02 Sound design sweeper shimmer sparkle air"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-03.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 0.515,
+"name": "03 QUICK RISER (7)"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-04.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 2.5,
+"name": "04 Solid hit one"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-05.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 2.968,
+"name": "05 Swoosh_low"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-06.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 3.315,
+"name": "06 Whoosh delay sparkle_BLASTWAVEFX_18828"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-07.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 3.945,
+"name": "07 Digital Click - 8"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-08.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 4.167,
+"name": "08 Digital Click - 7"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-09.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 4.286,
+"name": "09 Page 9 - Whoosh_ Swish Sounds_5"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-10.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 4.41,
+"name": "10 Digital Click - 1"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-11.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 4.696,
+"name": "11 Digital Click - 3"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-12.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 5.087,
+"name": "12 Cinematic Sub Drop - 02"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-13.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 5.796,
+"name": "13 Whoosh_Swoosh_Swing_Fishing_Pole_CloseFu"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-14.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 6.5,
+"name": "14 Chalk drowing 1"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-15.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 8.594,
+"name": "15 camera-click"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-16.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 10.634,
+"name": "16 Flash digital tune whoosh_BLASTWAVEFX_20"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-17.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 12.4,
+"name": "17 multi-pop-6-188170"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-18.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 17.919,
+"name": "18 Page 9 - Whoosh_ Swish Sounds_5"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-19.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 21.11,
+"name": "19 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-20.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 22.034,
+"name": "20 multi-pop-6-188170"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-21.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 22.733,
+"name": "21 Click_02"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-22.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 24.5,
+"name": "22 Flash digital tune whoosh_BLASTWAVEFX_20"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-23.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 28.6,
+"name": "23 Click_03"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-24.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 32.1,
+"name": "24 multi-pop-6-188170"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-25.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 33.111,
+"name": "25 Digital Click - 8"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-26.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 35.01,
+"name": "26 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-27.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 35.8,
+"name": "27 Digital Click - 7"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-28.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 40.063,
+"name": "28 Digital Click - 3"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-29.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 45.7,
+"name": "29 Flash digital tune whoosh_BLASTWAVEFX_20"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-30.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 48.81,
+"name": "30 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-31.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 51.445,
+"name": "31 Swoosh_low"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-32.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 52.186,
+"name": "32 Page 9 - Whoosh_ Swish Sounds_5"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-33.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 54.467,
+"name": "33 multi-pop-6-188170"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-34.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 56.866,
+"name": "34 Click_02"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-35.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 59.71,
+"name": "35 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-36.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 64.4,
+"name": "36 Click_03"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-37.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 67.4,
+"name": "37 Chalk drowing 1"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-38.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 69.545,
+"name": "38 Swoosh_low"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-39.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 71.138,
+"name": "39 Bongo Reverse Hits 10 1"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-40.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 73.918,
+"name": "40 hitmarker_2"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-41.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 76.9,
+"name": "41 Flash digital tune whoosh_BLASTWAVEFX_20"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-42.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 77.81,
+"name": "42 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-43.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 81.378,
+"name": "43 Swoosh_low"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-44.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 82.078,
+"name": "44 Page 9 - Whoosh_ Swish Sounds_5"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-45.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 84.333,
+"name": "45 Chalk drowing 1"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-46.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 88.777,
+"name": "46 floraphonic-ui-pop-up-5-197889"
+},
+"quiet": true
+},
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\dinoctor\\audio\\sfx-47.wav",
+"as": "sound",
+"sound_kind": "sfx",
+"at": 90.238,
+"name": "47 Bongo Reverse Hits 10 1"
+},
+"quiet": true
+},
+{
+"name": "sound_effects",
+"arguments": {
+"on": false
+}
+},
+{
+"name": "save_project",
+"arguments": {}
+}
+]

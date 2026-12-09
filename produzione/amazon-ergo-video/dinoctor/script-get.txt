@@ -1,0 +1,186 @@
+{
+ "title": "Amazon Ergo",
+ "voice": null,
+ "lines": [
+  {
+   "id": "line-mxeqhy1w-3051",
+   "text": "Amazon ha appena creato la AI aperta più forte d'America e invece di vendertela, te la regala.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeq4qv5-1196"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3052",
+   "text": "La puoi scaricare gratis, adesso, da internet.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeq6ghw-2354"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3053",
+   "text": "Si chiama Ergo, scrive codice da sola e dentro ha 1.100 miliardi di numeri.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3071"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3054",
+   "text": "Ma allora perché Amazon regala la sua AI più nuova invece di fartela pagare? Il motivo sta in due parole",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3072"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3055",
+   "text": "che quasi nessuno ha capito: open weight.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3073"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3056",
+   "text": "Facci caso: una AI, dentro, è fatta solo di numeri, imparati durante l'addestramento, e questi numeri si chiamano pesi.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3074"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3057",
+   "text": "Di solito un'azienda se li tiene chiusi nei suoi server e tu ci parli da fuori, come a uno sportello.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3075"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3058",
+   "text": "Qui invece te li danno: li scarichi, li modifichi, ci costruisci un prodotto e lo puoi pure vendere.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3076"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3059",
+   "text": "Cioè, con le altre AI ti prestano la macchina. Qui ti regalano il motore.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3077"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3060",
+   "text": "E perché proprio d'America? Perché la gara vera è con la Cina:",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3078"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3061",
+   "text": "le AI aperte più forti oggi sono cinesi, tanto che nei grafici di Amazon stessa una AI cinese, Kimi, su alcuni test batte ancora Ergo.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3079"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3062",
+   "text": "E ora arriviamo alla parte più furba.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3080"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3063",
+   "text": "Quel motore pesa 626 gigabyte. Solo i file. Il tuo computer non riesce neanche ad accenderlo: servono server enormi.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3081"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3064",
+   "text": "E chi affitta server di mestiere? Amazon.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3082"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3065",
+   "text": "Infatti la stessa AI te la vende già accesa sul suo cloud:",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3083"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3066",
+   "text": "un dollaro ogni milione di token che le mandi, tre per ogni milione che ti risponde.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3084"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3067",
+   "text": "Lo stesso giorno ha presentato anche un chip nuovo, il Trainium 3SR, fatto apposta per far rispondere le AI più in fretta.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3085"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3068",
+   "text": "E se la rivendi come servizio e fatturi più di 20 milioni di dollari, devi firmare un accordo con Amazon.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3086"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3069",
+   "text": "Cioè: il motore è gratis, la benzina la vendono loro.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3087"
+   ]
+  },
+  {
+   "id": "line-mxeqhy1w-3070",
+   "text": "Quindi la prossima volta che una big tech ti regala qualcosa, chiediti chi ti vende la benzina.",
+   "feeling": "calm",
+   "voice": null,
+   "shots": [
+    "shot-mxeqhy1w-3088"
+   ]
+  }
+ ]
+}

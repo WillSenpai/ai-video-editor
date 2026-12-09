@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tavolozze dei suoni</title>
+<meta name="claude:search" content="Pagina di ascolto per giudicare tavolozze di effetti sonori, divise per tono e per ruolo. Ogni suono si ascolta con un tocco e si vota sì, no o mai; per ogni tavolozza si dice se i suoni stanno insieme; i suoni nuovi hanno un'etichetta e un filtro. Somiglia a una cartella colori, ma fatta di suoni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un banco di lavoro, chiaro e rapido: ascolta, decidi, avanti.
+   IDEA: la cartella colori di un pittore, ma ogni campione è un suono.
+   PICTURE: le strisce di campioni per ruolo, ognuna con il suo colore pieno.
+   COLOUR and TYPE: bianco, nero, un colore per ruolo; Schibsted Grotesk.
+   LAYOUT: schede per tono in alto, poi una striscia per ruolo, campioni a griglia. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1112);--ink:light-dark(#111416,#eef0f1);--mute:light-dark(#5b6369,#a3abb1);--line:light-dark(#e3e6e8,#2a2f33);--card:light-dark(#f6f7f8,#181b1d);--si:#0a8f5a;--no:#d23a2a;--mai:#111416}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.intro{color:var(--mute);max-width:62ch;margin:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 4px}
+.tabs button{font:600 15px/1 inherit;padding:13px 16px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stato{font-size:14px;color:var(--mute);margin:10px 0 0}
+.testa{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:26px 0 6px}
+.testa h2{font-size:24px;margin:0}
+.ascolta{font:600 15px/1 inherit;padding:12px 16px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;min-height:44px}
+.ruolo{margin:22px 0 0;border-top:6px solid var(--c);padding-top:12px}
+.ruolo h3{font-size:17px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.ruolo h3 i{width:14px;height:14px;border-radius:4px;background:var(--c);display:inline-block}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.campione{background:var(--card);border-radius:14px;padding:12px;display:grid;grid-template-columns:52px 1fr;gap:4px 12px;align-items:center}
+.play{grid-row:span 2;width:52px;height:52px;border-radius:12px;border:0;background:var(--c);color:#fff;font-size:20px;cursor:pointer}
+.play.va{outline:3px solid var(--ink);outline-offset:2px}
+.nome{font-weight:600;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.nuovo{display:inline-block;font-size:12px;font-weight:600;background:#e08a00;color:#fff;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.filtro{font:600 14px/1 inherit;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer;min-height:44px}
+.filtro[aria-pressed=true]{background:#e08a00;border-color:#e08a00;color:#fff}
+.info{font-size:13px;color:var(--mute);line-height:1.3;overflow-wrap:anywhere}
+.voti{grid-column:1/-1;display:flex;gap:6px;margin-top:8px}
+.voti button{flex:1;font:600 14px/1 inherit;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.voti button[aria-pressed=true][data-v=approvato]{background:var(--si);border-color:var(--si);color:#fff}
+.voti button[aria-pressed=true][data-v=bocciato]{background:var(--no);border-color:var(--no);color:#fff}
+.voti button[aria-pressed=true][data-v=mai]{background:var(--mai);border-color:var(--mai);color:#fff}
+:root[data-theme=dark] .voti button[aria-pressed=true][data-v=mai]{background:#eef0f1;color:#111}
+.giudizio{margin:28px 0 0;padding:16px;border:1.5px solid var(--line);border-radius:14px}
+.giudizio h3{margin:0 0 10px;font-size:17px}
+.giudizio .voti{margin:0 0 10px}
+textarea{width:100%;min-height:76px;font:16px/1.4 inherit;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.salva{font-size:13px;color:var(--mute);min-height:1.3em;margin:6px 0 0}
+button:focus-visible,textarea:focus-visible{outline:3px solid #2b7cff;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.play{transition:transform .12s}.play:active{transform:scale(.94)}}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Tavolozze dei suoni</h1>
+  <p class="intro">Ogni tono ha la sua tavolozza: pochi suoni del tuo pacchetto per ruolo. Tocca ▶ per ascoltare, poi vota: <b>Sì</b> (va bene qui), <b>No</b> (non in questo tono e ruolo), <b>Mai</b> (da togliere ovunque). In fondo dimmi se i suoni stanno insieme. I voti si salvano da soli.</p>
+  <p class="intro">Terza versione: whoosh, mouse click, riser, contatore dei numeri e typing vengono solo dai video YouTube che hai indicato. Gli altri ruoli restano come li avevi approvati. I suoni ancora da votare hanno l'etichetta <b>Nuovo</b>.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <p class="stato" id="stato">Caricamento…</p>
+  <section id="vista"></section>
+</main>
+<script>
+{
+const COLORI={contatore:'#3d7d2a',digitazione:'#5a5f66',passaggio:'#2b7cff',comparsa:'#e0559a',accento:'#7a5cff',impatto:'#d23a2a',cifra:'#0a8f5a',attesa:'#e08a00',glitch:'#00a3b4',battuta:'#c24bd6'};
+const ESITI=[['approvato','Sì'],['bocciato','No'],['mai','Mai']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let dati=[],voti={},giudizi={},db=null,tono=null,soloNuovi=false;
+const audio=new Audio();let suona=null;
+const stato=document.getElementById('stato'),vista=document.getElementById('vista'),tabs=document.getElementById('tabs');
+
+function contaVoti(){const tot=dati.reduce((n,d)=>n+d.ruoli.reduce((m,r)=>m+r.suoni.length,0),0);const fatti=dati.reduce((n,d)=>n+d.ruoli.reduce((m,r)=>m+r.suoni.filter(s=>voti[d.tono+'__'+s.id]).length,0),0);const da=dati.reduce((n,d)=>n+d.ruoli.reduce((m,r)=>m+r.suoni.filter(s=>s.nuovo&&!voti[d.tono+'__'+s.id]).length,0),0);stato.textContent=(db?'':'Voti non salvati: database non disponibile in questa vista. ')+`${fatti} voti su ${tot} campioni · ${da} nuovi ancora da votare.`}
+
+function render(){
+  const d=dati.find(x=>x.tono===tono)||dati[0];if(!d)return;
+  tabs.innerHTML=dati.map(x=>`<button role="tab" aria-selected="${x.tono===d.tono}" data-t="${esc(x.tono)}">${esc(x.tono[0].toUpperCase()+x.tono.slice(1))}</button>`).join('');
+  const g=giudizi[d.tono]||{};
+  vista.innerHTML=`<div class="testa"><h2>${esc(d.titolo)}</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="filtro" data-filtro="1" aria-pressed="${soloNuovi}">Solo i nuovi</button><button class="ascolta" data-tutta="1">▶ Ascolta un suono per ruolo</button></div></div>`+
+  d.ruoli.filter(r=>!soloNuovi||r.suoni.some(s=>s.nuovo)).map(r=>`<div class="ruolo" style="--c:${COLORI[r.ruolo]||'#555'}"><h3><i></i>${esc(r.titolo)}</h3><div class="griglia">`+
+    r.suoni.filter(s=>!soloNuovi||s.nuovo).map(s=>{const k=d.tono+'__'+s.id,v=(voti[k]||{}).esito;return `<div class="campione" style="--c:${COLORI[r.ruolo]||'#555'}">
+      <button class="play" data-f="${esc(s.file)}" aria-label="Ascolta ${esc(s.nome)}">▶</button>
+      <div class="nome">${esc(s.nome)}${s.nuovo?'<span class="nuovo">Nuovo</span>':''}</div><div class="info">${esc(s.cartella)} · ${esc(s.durata)} s</div>
+      <div class="voti">${ESITI.map(([e,t])=>`<button data-k="${esc(k)}" data-v="${e}" data-a="${esc(s.id)}" data-r="${esc(r.ruolo)}" aria-pressed="${v===e}">${t}</button>`).join('')}</div></div>`}).join('')+`</div></div>`).join('')+
+  `<div class="giudizio"><h3>I suoni di questa tavolozza stanno insieme?</h3>
+   <div class="voti">${[['si','Sì, una famiglia'],['no','No, stonano']].map(([e,t])=>`<button data-g="${e}" aria-pressed="${g.stannoInsieme===e}" data-v="${e==='si'?'approvato':'bocciato'}">${t}</button>`).join('')}</div>
+   <textarea id="nota" placeholder="Cosa non va? Es. il pop è troppo infantile, l'impatto troppo forte…">${esc(g.nota||'')}</textarea><p class="salva" id="salva"></p></div>`;
+  contaVoti();
+}
+
+function play(btn){
+  if(suona===btn&&!audio.paused){audio.pause();btn.classList.remove('va');return}
+  document.querySelectorAll('.play.va').forEach(b=>b.classList.remove('va'));
+  audio.src=btn.dataset.f;suona=btn;btn.classList.add('va');
+  audio.play().catch(()=>{stato.textContent='Il browser ha bloccato l\'audio: tocca di nuovo ▶.'});
+}
+audio.addEventListener('ended',()=>{if(suona)suona.classList.remove('va');if(coda.length)setTimeout(()=>play(coda.shift()),350)});
+let coda=[];
+
+async function salvaVoto(k,esito,asset,ruolo){
+  const prima=voti[k];const nuovo=prima&&prima.esito===esito?null:{esito,asset,ruolo,tono,aggiornato:Date.now()};
+  if(nuovo)voti[k]=nuovo;else delete voti[k];render();
+  if(!db)return;
+  try{const ref=db.collection('voti').doc(k);nuovo?await ref.set(nuovo):await ref.delete()}
+  catch(e){stato.textContent='Voto non salvato: '+(e&&e.message||'errore');}
+}
+let timer=null;
+async function salvaGiudizio(campo,valore){
+  const g={...(giudizi[tono]||{}),[campo]:valore,aggiornato:Date.now()};giudizi[tono]=g;
+  if(campo!=='nota')render();
+  const s=document.getElementById('salva');
+  if(!db){if(s)s.textContent='Database non disponibile: nota non salvata.';return}
+  clearTimeout(timer);timer=setTimeout(async()=>{try{await db.collection('tavolozze').doc(tono).set(g);const s2=document.getElementById('salva');if(s2)s2.textContent='Salvato.'}catch(e){const s2=document.getElementById('salva');if(s2)s2.textContent='Non salvato: '+(e&&e.message||'errore')}},campo==='nota'?700:0);
+}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.t){tono=t.dataset.t;location.hash=tono;render();return}
+  if(t.dataset.filtro){soloNuovi=!soloNuovi;render();return}
+  if(t.classList.contains('play')){coda=[];play(t);return}
+  if(t.dataset.tutta){const strisce=[...document.querySelectorAll('.ruolo')].map(r=>r.querySelector('.play')).filter(Boolean);coda=strisce.slice(1);if(strisce[0])play(strisce[0]);return}
+  if(t.dataset.k){salvaVoto(t.dataset.k,t.dataset.v,t.dataset.a,t.dataset.r);return}
+  if(t.dataset.g){salvaGiudizio('stannoInsieme',t.dataset.g);return}
+});
+document.addEventListener('input',e=>{if(e.target.id==='nota')salvaGiudizio('nota',e.target.value)});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(dati.some(d=>d.tono===h)){tono=h;render()}});
+
+fetch('dati.json').then(r=>r.json()).then(j=>{dati=j;const h=location.hash.slice(1);tono=dati.some(d=>d.tono===h)?h:dati[0].tono;render()})
+  .catch(()=>{stato.textContent='Non riesco a caricare l\'elenco dei suoni.'});
+
+if(window.claude&&claude.use){
+  const limite=setTimeout(()=>{if(!db)contaVoti()},10000);
+  claude.use('db').then(x=>{
+    clearTimeout(limite);db=x;if(!db){contaVoti();return}
+    db.collection('voti').onSnapshot(s=>{voti={};s.docs.forEach(d=>{voti[d.id]=d.data()});render()},()=>contaVoti());
+    db.collection('tavolozze').onSnapshot(s=>{s.docs.forEach(d=>{giudizi[d.id]=d.data()});const n=document.getElementById('nota');if(!n||document.activeElement!==n)render()},()=>{});
+  }).catch(()=>contaVoti());
+}
+}
+</script>
+</body>
+</html>

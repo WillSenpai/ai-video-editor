@@ -1,0 +1,19 @@
+{
+  "file": "Wholesome.mp3",
+  "titolo": "Wholesome",
+  "canale": "Kevin MacLeod",
+  "canaleUrl": "https://www.youtube.com/channel/UCSZXFhRIx6b0dFX3xS8L1yQ",
+  "url": "https://www.youtube.com/watch?v=3ggAUOqhmCE",
+  "durata": 366,
+  "pubblicato": "20190726",
+  "scaricato": "2026-12-09",
+  "progetto": "film-biscotti",
+  "fonte": "YouTube (estratto audio con yt-dlp)",
+  "righeCredito": [
+    "Purchase the files here: https://incompetech.filmmusic.io/song/5050-wholesome/",
+    "site = http://incompetech.com/",
+    "https://www.patreon.com/kmacleod"
+  ],
+  "credito": "Wholesome · Kevin MacLeod · https://www.youtube.com/watch?v=3ggAUOqhmCE",
+  "uso": "hobby, non monetizzato; credito sempre in descrizione"
+}

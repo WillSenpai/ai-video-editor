@@ -63,6 +63,8 @@ def main(argv=None):
     a.add_argument("--creator")
     a.add_argument("--source-url")
     a.add_argument("--attribution")
+    a.add_argument("--evidence-url", help="prova della licenza (pagina del brano o della licenza)")
+    a.add_argument("--evidence-note")
     a.add_argument("--dry-run", action="store_true")
     a = sp.add_parser("search")
     a.add_argument("query")
@@ -100,6 +102,7 @@ def main(argv=None):
     a.add_argument("--disable", default="", help="id eventi visivi separati da virgola")
     a.add_argument("--usage", default="review_preview")
     a.add_argument("--progetto", help="annota gli alt scattati nel registro del progetto")
+    a.add_argument("--tavolozza", help="dati/tavolozza.json (audio.py tavolozza): i cue pescano solo da qui")
     a.add_argument("--out")
     a = sp.add_parser("render-mix")
     a.add_argument("audioPlan")
@@ -118,13 +121,14 @@ def main(argv=None):
     # --- apprendimento: registro errori, alt, storico dei suoni (William, 07/12/2026)
     a = sp.add_parser("lezioni", help="DA LEGGERE PRIMA di lavorare sull'audio: regole ferree, alt, errori recenti")
     a.add_argument("--progetto")
-    a.add_argument("--categoria", choices=["voce", "suoni"])
+    a.add_argument("--categoria", choices=["voce", "suoni", "musica"])
     a = sp.add_parser("errore", help="registra un errore (voce o suoni)")
     a.add_argument("--progetto", required=True)
-    a.add_argument("--categoria", required=True, choices=["voce", "suoni"])
+    a.add_argument("--categoria", required=True, choices=["voce", "suoni", "musica"])
     a.add_argument("--sotto", required=True, help="sottocategoria (config/categorie-errori.json)")
     a.add_argument("--descrizione", required=True)
-    a.add_argument("--trovato-da", default="william", choices=["william", "controllo", "claude"])
+    a.add_argument("--trovato-da", default="william", choices=["william", "controllo", "claude", "studio"])
+    a.add_argument("--contesto", help="musica: JSON con zEnergia, zIntonazione, deltaDb")
     a.add_argument("--causa")
     a.add_argument("--correzione")
     a.add_argument("--asset")
@@ -147,7 +151,130 @@ def main(argv=None):
     a.add_argument("progetto")
     a.add_argument("--nota")
     sp.add_parser("andamento", help="errori per progetto nel tempo")
+    a = sp.add_parser("musica-analizza", help="calcola le impronte CLAP dei brani (una volta sola per brano)")
+    a.add_argument("--forza", action="store_true")
+    a = sp.add_parser("simili", help="brani del catalogo che somigliano all'ascolto a un riferimento")
+    a.add_argument("riferimento", help="assetId, parte del titolo o file audio")
+    a.add_argument("-n", type=int, default=10)
+    a.add_argument("--da", type=float, help="usa solo il tratto del riferimento da questo secondo")
+    a.add_argument("--a", type=float, help="... fino a questo secondo")
+    a = sp.add_parser("cerca-musica", help="ricerca a parole (CLAP è in inglese: le parole italiane comuni vengono tradotte)")
+    a.add_argument("frase")
+    a.add_argument("-n", type=int, default=10)
+    a = sp.add_parser("regole-musica", help="regole del volume dinamico e loro storico (si correggono da sole)")
+    a.add_argument("--annulla", help="id della modifica da annullare (R001...)")
+    a = sp.add_parser("momenti", help="momenti di spinta e curva del volume della musica, dalla voce montata")
+    a.add_argument("--voce", required=True, help="voce montata (tempi del video)")
+    a.add_argument("--parole", required=True, help="JSON con le parole: lista di {t,start,end} o caption.json con words")
+    a.add_argument("--durata", type=float)
+    a.add_argument("--capitoli", default="", help="inizi dei capitoli in secondi, separati da virgola")
+    a.add_argument("--out", help="salva qui (es. dati/momenti-musica.json)")
+    a = sp.add_parser("confronta-studio", help="correzioni implicite: curva generata contro data-automation dello Studio")
+    a.add_argument("--progetto", required=True)
+    a.add_argument("--momenti", required=True, help="dati/momenti-musica.json generato")
+    a.add_argument("--html", required=True, help="index.html del progetto HyperFrames")
+    a.add_argument("--clip", required=True, help="id del clip musicale")
+    a.add_argument("--prova", action="store_true", help="mostra senza registrare")
+    a = sp.add_parser("parti", help="dove cambia il brano (cambi di argomento) e quale brano per ogni parte")
+    a.add_argument("--voce", required=True)
+    a.add_argument("--parole", required=True)
+    a.add_argument("--durata", type=float)
+    a.add_argument("--riferimento", help="brano o file di riferimento del video: se c'è sceglie anche i brani")
+    a.add_argument("--progetto")
+    a.add_argument("--momenti", help="dati/momenti-musica.json già calcolato (altrimenti lo calcola)")
+    a.add_argument("--out", help="es. dati/parti-musica.json")
+    a = sp.add_parser("confronta-parti", help="correzioni implicite: cambi di brano generati contro i clip dello Studio")
+    a.add_argument("--progetto", required=True)
+    a.add_argument("--parti", required=True, help="dati/parti-musica.json")
+    a.add_argument("--html", required=True)
+    a.add_argument("--prefisso", default="musica", help="prefisso degli id dei clip di musica")
+    a.add_argument("--prova", action="store_true")
+    a = sp.add_parser("tavolozza", help="tavolozza dei suoni del video: pochi suoni per ruolo, una famiglia sola")
+    a.add_argument("--tono", default="informativo")
+    a.add_argument("--musica", nargs="*", default=[], help="brani del video (assetId, titolo o file)")
+    a.add_argument("--escludi", nargs="*", default=[])
+    a.add_argument("--out", help="es. dati/tavolozza.json")
     args = ap.parse_args(argv)
+    if args.cmd == "tavolozza":
+        from audiosys import core as _c, tavolozza as tv
+        t = tv.crea(args.tono, args.musica, escludi=tuple(args.escludi))
+        if args.out:
+            _c.write_json(Path(args.out), t)
+        return out({"tono": t["tono"], "coesione": t["coesione"], "out": args.out,
+                    "ruoli": {k: [f"{x['nome']} ({x['durata']} s; {', '.join(x['motivi'])})" for x in v] for k, v in t["ruoli"].items()}})
+    if args.cmd in ("regole-musica", "momenti", "confronta-studio", "parti", "confronta-parti", "tavolozza"):
+        from audiosys import core
+    if args.cmd == "parti":
+        from audiosys import momenti as mo, parti as pa
+        par = core.read_json(Path(args.parole))
+        if par and isinstance(par, list) and isinstance(par[0], dict) and "words" in par[0]:
+            par = [w for c in par for w in c["words"]]
+        mom = core.read_json(Path(args.momenti)) if args.momenti else mo.trova(Path(args.voce), par, durata=args.durata)
+        durata = args.durata or mom["durata"]
+        r = pa.dividi(mom["frasi"], durata, mom["momenti"])
+        if args.riferimento:
+            r["brani"] = pa.scegli_brani(r["parti"], args.riferimento, args.progetto)
+            r["clip"] = pa.clip(r["brani"], r["parti"])
+        if args.out:
+            core.write_json(Path(args.out), r)
+        return out({"cambi": [{k: c[k] for k in ("t", "punteggio", "zSemantica", "pausa", "ripartenza", "gancio", "testo")} for c in r["cambi"]],
+                    "parti": [{"n": p["n"], "a": p["a"], "b": p["b"], "spinte": p["spinte"], "climax": p["climax"],
+                               "brani": [f"{b['punteggio']:.3f} {b['titolo'][:50]} @{b['tratto']:.0f}s · {', '.join(b['motivi'][1:])}"
+                                         for b in (r["brani"][p["n"] - 1]["brani"] if "brani" in r else [])]}
+                              for p in r["parti"]], "out": args.out})
+    if args.cmd == "confronta-parti":
+        import re as _re
+        from audiosys import apprendimento as ap_
+        gen = core.read_json(Path(args.parti))
+        src = Path(args.html).read_text(encoding="utf-8")
+        inizi = sorted(float(m) for m in _re.findall(r'<audio[^>]*id="' + _re.escape(args.prefisso) + r'[^"]*"[^>]*data-start="([\d.]+)"', src))
+        return out(ap_.confronta_parti(progetto=args.progetto, generati=gen["cambi"], studio=inizi,
+                                       candidati=gen["candidati"], registra=not args.prova))
+    if args.cmd == "regole-musica":
+        from audiosys import apprendimento as ap_, momenti as mo
+        if args.annulla:
+            return out(ap_.annulla_regola(args.annulla))
+        from audiosys import parti as pa
+        return out({"momenti": mo.regole_doc(), "parti": pa.regole_doc()})
+    if args.cmd == "momenti":
+        from audiosys import momenti as mo
+        par = core.read_json(Path(args.parole))
+        if par and isinstance(par, list) and isinstance(par[0], dict) and "words" in par[0]:
+            par = [w for c in par for w in c["words"]]
+        cap = [float(x) for x in args.capitoli.split(",") if x.strip()]
+        r = mo.trova(Path(args.voce), par, durata=args.durata, capitoli=cap)
+        r["curva"] = mo.curva(r["momenti"], par, r["durata"], r["regole"])
+        if args.out:
+            core.write_json(Path(args.out), r)
+        return out({"momenti": [{k: m[k] for k in ("tipo", "a", "b", "testo", "zEnergia", "zIntonazione", "motivo")}
+                                for m in r["momenti"]], "frasi": len(r["frasi"]), "punti": len(r["curva"]),
+                    "out": args.out})
+    if args.cmd == "confronta-studio":
+        import html as _html
+        import re as _re
+        from audiosys import apprendimento as ap_, momenti as mo
+        gen = core.read_json(Path(args.momenti))
+        src = Path(args.html).read_text(encoding="utf-8")
+        tag = _re.search(r'<audio[^>]*id="' + _re.escape(args.clip) + r'"[^>]*>', src)
+        if not tag:
+            return out({"errore": f"clip {args.clip} non trovato"})
+        attr = dict(_re.findall(r'(data-[\w-]+)="([^"]*)"', tag.group(0)))
+        if "data-automation" not in attr:
+            return out({"errore": "il clip non ha data-automation"})
+        auto = json.loads(_html.unescape(attr["data-automation"]))
+        inizio = float(attr.get("data-start", 0))
+        info = gen.get("automazione", {}).get(args.clip, {})
+        mod = mo.da_automazione(auto, inizio, info.get("guadagnoDb", 0.0))
+        return out(ap_.confronta_studio(progetto=args.progetto, generata=gen["curva"], modificata=mod,
+                                        frasi=[f for f in gen["frasi"] if f["a"] >= inizio], momenti_=gen["momenti"],
+                                        registra=not args.prova))
+    if args.cmd in ("musica-analizza", "simili", "cerca-musica"):
+        from audiosys import somiglianza as so
+        if args.cmd == "musica-analizza":
+            return out({"analizzati": so.analizza_tutti(forza=args.forza)})
+        if args.cmd == "simili":
+            return out(so.simili(args.riferimento, n=args.n, da=args.da, a=args.a))
+        return out(so.cerca_testo(args.frase, n=args.n))
     if args.cmd in ("lezioni", "errore", "suono", "ragiona", "chiudi-progetto", "andamento"):
         from audiosys import apprendimento as ap_
         if args.cmd == "lezioni":
@@ -156,7 +283,8 @@ def main(argv=None):
             return out(ap_.registra_errore(progetto=args.progetto, categoria=args.categoria, sotto=args.sotto,
                                            descrizione=args.descrizione, trovato_da=args.trovato_da, causa=args.causa,
                                            correzione=args.correzione, asset=args.asset, evento=args.evento,
-                                           data=args.data, crea_alt=args.alt))
+                                           data=args.data, crea_alt=args.alt,
+                                           contesto=json.loads(args.contesto) if args.contesto else None))
         if args.cmd == "suono":
             return out(ap_.esito_suono(asset=args.assetId, esito=args.esito, progetto=args.progetto, evento=args.evento,
                                        nota=args.nota))
@@ -175,7 +303,9 @@ def main(argv=None):
                                  tags=[t for t in args.tags.split(",") if t], mood=[m for m in args.mood.split(",") if m],
                                  intensity=args.intensity, license=args.license, license_status=args.license_status,
                                  creator=args.creator, attribution_text=args.attribution,
-                                 source={"sourceUrl": args.source_url} if args.source_url else None, dry_run=args.dry_run)
+                                 source={"sourceUrl": args.source_url} if args.source_url else None, dry_run=args.dry_run,
+                                 evidence=[{"type": "manual", "url": args.evidence_url, "date": core.now_iso()[:10],
+                                            "note": args.evidence_note}] if args.evidence_url else None)
         return out({"status": r["status"], "assetId": r["assetId"]})
     if args.cmd == "search":
         from audiosys.search import search_local
@@ -228,7 +358,8 @@ def main(argv=None):
                           voice_windows=core.read_json(Path(args.voice_windows)) if args.voice_windows else (),
                           pins=core.read_json(Path(args.pins)) if args.pins else None,
                           disabled=tuple(x for x in args.disable.split(",") if x), usage=args.usage,
-                          progetto=args.progetto)
+                          progetto=args.progetto,
+                          tavolozza=core.read_json(Path(args.tavolozza)) if getattr(args, "tavolozza", None) else None)
         errs = timeline.validate_plan(p)
         if args.out:
             core.write_json(Path(args.out), p)

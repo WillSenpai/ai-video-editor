@@ -40,6 +40,21 @@ def merge_windows(windows, gap: float) -> list[list[float]]:
     return out
 
 
+def curva_expression(punti: list[dict], guadagno_db: float = 0.0, offset: float = 0.0) -> str:
+    """Espressione FFmpeg (volume=eval=frame) da una curva [{t, db}] lineare a tratti (momenti.curva).
+    offset: secondo della curva che corrisponde a t=0 del file filtrato."""
+    if not punti:
+        return f"{10 ** (guadagno_db / 20):.6f}"
+    pts = [(p["t"] - offset, 10 ** ((p["db"] + guadagno_db) / 20)) for p in punti]
+    expr = f"{pts[-1][1]:.6f}"
+    for (t0, v0), (t1, v1) in reversed(list(zip(pts, pts[1:]))):
+        if t1 <= t0:
+            continue
+        seg = f"({v0:.6f}+({v1 - v0:.6f})*(t-({t0:.4f}))/{t1 - t0:.4f})"
+        expr = f"if(lt(t,{t1:.4f}),{seg},{expr})"
+    return f"if(lt(t,{pts[0][0]:.4f}),{pts[0][1]:.6f},{expr})"
+
+
 def duck_expression(windows, reduction_db: float, attack: float, hold: float, release: float) -> str:
     """Espressione FFmpeg per volume=eval=frame: 1 fuori dal parlato, 10^(-rid/20) dentro, rampe lineari."""
     if not windows:
@@ -155,7 +170,11 @@ def build_graph(plan: dict, archive=None) -> tuple[list[str], str, dict]:
     sfx_labels = []
     for c in plan.get("sfx", []):
         args += ["-i", str(resolve(c, archive))]
-        chains.append(f"[{n}:a]{fmt},volume={c.get('gainDb', -18)}dB,adelay=delays={int(c['startSample'])}S:all=1,{pad}[s{n}]")
+        taglio = ""
+        if c.get("lengthSeconds"):        # contatore, typing: il suono dura quanto l'evento
+            L = float(c["lengthSeconds"]); fo = float(c.get("fadeOutSeconds") or 0.08)
+            taglio = f",atrim=0:{L:.6f},asetpts=N/SR/TB,afade=t=out:st={max(0.0, L - fo):.4f}:d={fo}"
+        chains.append(f"[{n}:a]{fmt}{taglio},volume={c.get('gainDb', -18)}dB,adelay=delays={int(c['startSample'])}S:all=1,{pad}[s{n}]")
         sfx_labels.append(f"[s{n}]")
         n += 1
     if sfx_labels:

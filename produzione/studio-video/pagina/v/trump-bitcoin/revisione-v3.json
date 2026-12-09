@@ -1,0 +1,131 @@
+{
+ "revisione": {
+  "versione": 3,
+  "stato": "da-guardare",
+  "fotogrammi": [
+   {
+    "id": "f01",
+    "t": "00:02,6",
+    "scena": "Gancio",
+    "didascalia": "Le monete cadono dal primo fotogramma, la cifra conta fino a 2,5 miliardi.",
+    "img": "v/trump-bitcoin/v3-f01.jpg"
+   },
+   {
+    "id": "f02",
+    "t": "00:06,9",
+    "scena": "Gancio",
+    "didascalia": "Il lucchetto chiude la pila: i bitcoin sono di chi ha prestato i soldi.",
+    "img": "v/trump-bitcoin/v3-f02.jpg"
+   },
+   {
+    "id": "f03",
+    "t": "00:13,9",
+    "scena": "Trump Media",
+    "didascalia": "Chi possiede cosa: Truth Social e il 40% di Donald Trump. Nessun volto, solo nomi.",
+    "img": "v/trump-bitcoin/v3-f03.jpg"
+   },
+   {
+    "id": "f04",
+    "t": "00:19,8",
+    "scena": "Metà 2025",
+    "didascalia": "Calendario e prezzo di un bitcoin che conta fino a 100.000 $.",
+    "img": "v/trump-bitcoin/v3-f04.jpg"
+   },
+   {
+    "id": "f05",
+    "t": "00:27,5",
+    "scena": "La citazione",
+    "didascalia": "Targa del consigliere e la frase che compare parola per parola con la voce.",
+    "img": "v/trump-bitcoin/v3-f05.jpg"
+   },
+   {
+    "id": "f06",
+    "t": "00:39,8",
+    "scena": "Da dove arrivano i soldi",
+    "didascalia": "Barra 1,5 + 1 miliardo e il meccanismo delle obbligazioni convertibili.",
+    "img": "v/trump-bitcoin/v3-f06.jpg"
+   },
+   {
+    "id": "f07",
+    "t": "00:49,8",
+    "scena": "La soglia",
+    "didascalia": "Schema senza numeri (lo dice in alto): il titolo scende sotto la soglia, timbro RIMBORSO.",
+    "img": "v/trump-bitcoin/v3-f07.jpg"
+   },
+   {
+    "id": "f08",
+    "t": "00:56,0",
+    "scena": "Per rimborsare",
+    "didascalia": "Cassa, vendita di cripto, nuovo debito che conta fino a 450 milioni.",
+    "img": "v/trump-bitcoin/v3-f08.jpg"
+   },
+   {
+    "id": "f09",
+    "t": "01:07,5",
+    "scena": "Meno 20%",
+    "didascalia": "Il bitcoin perde il 20%, la barra della garanzia si svuota.",
+    "img": "v/trump-bitcoin/v3-f09.jpg"
+   },
+   {
+    "id": "f10",
+    "t": "01:11,2",
+    "scena": "Richieste di margine",
+    "didascalia": "Le notifiche arrivano sul telefono una dopo l'altra.",
+    "img": "v/trump-bitcoin/v3-f10.jpg"
+   },
+   {
+    "id": "f11",
+    "t": "01:28,6",
+    "scena": "Arkham",
+    "didascalia": "Schermata da terminale: 6.434 BTC, poco più del 40% di quelli di settembre.",
+    "img": "v/trump-bitcoin/v3-f11.jpg"
+   },
+   {
+    "id": "f12",
+    "t": "01:46,8",
+    "scena": "Facci caso ai numeri",
+    "didascalia": "30 milioni di interessi contro 5,5 di ricavi: più di 4 anni di ricavi.",
+    "img": "v/trump-bitcoin/v3-f12.jpg"
+   },
+   {
+    "id": "f13",
+    "t": "02:05,5",
+    "scena": "Prova un po' di tutto",
+    "didascalia": "Le tre iniziative, con il timbro RITIRATO sul fondo.",
+    "img": "v/trump-bitcoin/v3-f13.jpg"
+   },
+   {
+    "id": "f14",
+    "t": "02:12,0",
+    "scena": "Valore in borsa",
+    "didascalia": "Il cerchio da più di 5 miliardi si rimpicciolisce a meno di uno.",
+    "img": "v/trump-bitcoin/v3-f14.jpg"
+   },
+   {
+    "id": "f15",
+    "t": "02:16,8",
+    "scena": "Minimo storico",
+    "didascalia": "Il prezzo scende fino a 3,18 $.",
+    "img": "v/trump-bitcoin/v3-f15.jpg"
+   },
+   {
+    "id": "f16",
+    "t": "02:23,5",
+    "scena": "La risposta",
+    "didascalia": "Il comunicato della società, riga per riga.",
+    "img": "v/trump-bitcoin/v3-f16.jpg"
+   },
+   {
+    "id": "f17",
+    "t": "02:26,5",
+    "scena": "Finale",
+    "didascalia": "«Restate dentro. Tenete duro.» sopra la pila col lucchetto, come all'inizio.",
+    "img": "v/trump-bitcoin/v3-f17.jpg"
+   }
+  ],
+  "voce": "v/trump-bitcoin/voce-v3.mp3",
+  "durata": "145,6 s"
+ },
+ "fase": "revisione",
+ "aggiornato": 1796828103949
+}

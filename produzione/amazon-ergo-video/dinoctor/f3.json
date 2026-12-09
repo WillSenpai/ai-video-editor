@@ -1,0 +1,1184 @@
+[
+{
+"name": "upload",
+"arguments": {
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\hf\\assets\\prezzi\\cubo-ergo.png",
+"as": "media",
+"name": "cubo-ergo"
+},
+"tag": ""
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"preset": "dc-black"
+},
+"tag": "s1"
+},
+{
+"name": "upload",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\hf\\assets\\intro\\cubo.webm",
+"as": "video-front",
+"name": "cubo"
+},
+"tag": "s1"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"id": "dc-hook-words",
+"words": "e te la *REGALA",
+"x": 50,
+"y": 24
+},
+"tag": "s1",
+"as": "p0_3"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"op": "change",
+"id": "{{p0_3.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s1"
+},
+{
+"name": "set_element",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"kind": "sparks",
+"amount": 20,
+"where": "bottom",
+"color": "#FF7A1A"
+},
+"tag": "s1"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"move": "reveal"
+},
+"tag": "s1"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 0,
+"id": "flash-white"
+},
+"tag": "s1"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"id": "dw-slate"
+},
+"tag": "s2"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"id": "dc-ex-browser",
+"words": "Amazon Ergo download",
+"x": 50,
+"y": 42
+},
+"tag": "s2",
+"as": "p1_9"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"op": "change",
+"id": "{{p1_9.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s2"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"id": "dc-pill",
+"words": "GRATIS",
+"x": 50,
+"y": 70
+},
+"tag": "s2",
+"as": "p1_11"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"op": "change",
+"id": "{{p1_11.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A",
+"at": 45
+},
+"tag": "s2"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 1,
+"move": "reveal"
+},
+"tag": "s2"
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"preset": "dc-black"
+},
+"tag": "s3"
+},
+{
+"name": "set_cast",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"op": "add",
+"picture": "cubo-ergo",
+"as": "object",
+"name": "Ergo",
+"size": 1.6
+},
+"tag": "s3"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"id": "dc-heronum",
+"words": "1.100 MILIARDI",
+"x": 50,
+"y": 22
+},
+"tag": "s3",
+"as": "p2_16"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"op": "change",
+"id": "{{p2_16.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s3"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"move": "spotlight",
+"hero": "Ergo"
+},
+"tag": "s3"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 2,
+"id": "fade-black-blur"
+},
+"tag": "s3"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 3,
+"id": "dw-dark-room"
+},
+"tag": "s4"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 3,
+"id": "dc-ch-huge",
+"words": "MA ALLORA\nPERCHÉ?",
+"x": 50,
+"y": 45
+},
+"tag": "s4",
+"as": "p3_21"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 3,
+"op": "change",
+"id": "{{p3_21.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s4"
+},
+{
+"name": "set_element",
+"arguments": {
+"scene": 0,
+"shot": 3,
+"kind": "dust",
+"amount": 15
+},
+"tag": "s4"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 3,
+"move": "reveal"
+},
+"tag": "s4"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 4,
+"id": "dw-one-accent"
+},
+"tag": "s5"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 4,
+"id": "dc-giant-word",
+"words": "open\nWEIGHT",
+"x": 50,
+"y": 45
+},
+"tag": "s5",
+"as": "p4_26"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 4,
+"op": "change",
+"id": "{{p4_26.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s5"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 4,
+"move": "orbit"
+},
+"tag": "s5"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 4,
+"id": "ink-ring"
+},
+"tag": "s5"
+},
+{
+"name": "upload",
+"arguments": {
+"scene": 0,
+"shot": 5,
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\hf\\assets\\grafiche3d\\rete.mp4",
+"as": "video-background",
+"name": "rete"
+},
+"tag": "s6"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 5,
+"id": "dc-impact",
+"words": "PESI",
+"x": 50,
+"y": 30
+},
+"tag": "s6",
+"as": "p5_31"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 5,
+"op": "change",
+"id": "{{p5_31.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A",
+"at": 70
+},
+"tag": "s6"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 5,
+"move": "reveal"
+},
+"tag": "s6"
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"preset": "dc-hallway"
+},
+"tag": "s7"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"id": "dc-ex-chat",
+"words": "Mi scrivi una funzione?\nEcco qui ✓",
+"x": 50,
+"y": 40
+},
+"tag": "s7",
+"as": "p6_35"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"op": "change",
+"id": "{{p6_35.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s7"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"id": "dc-pill",
+"words": "SPORTELLO",
+"x": 50,
+"y": 68
+},
+"tag": "s7",
+"as": "p6_37"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"op": "change",
+"id": "{{p6_37.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A",
+"at": 70
+},
+"tag": "s7"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"move": "spotlight"
+},
+"tag": "s7"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 6,
+"id": "light-dissolve"
+},
+"tag": "s7"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 7,
+"id": "dw-slate"
+},
+"tag": "s8"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 7,
+"id": "dc-ex-list",
+"words": "Li scarichi\nLi modifichi\nCi costruisci un prodotto\nLo puoi vendere",
+"x": 50,
+"y": 42
+},
+"tag": "s8",
+"as": "p7_42"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 7,
+"op": "change",
+"id": "{{p7_42.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s8"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 7,
+"move": "reveal"
+},
+"tag": "s8"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 8,
+"id": "dw-orange"
+},
+"tag": "s9"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 8,
+"id": "dc-strike",
+"words": "MACCHINA\nMOTORE",
+"x": 50,
+"y": 42
+},
+"tag": "s9",
+"as": "p8_46"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 8,
+"op": "change",
+"id": "{{p8_46.text}}",
+"color": "#0B0B0E",
+"accent": "#F5EFE6"
+},
+"tag": "s9"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 8,
+"move": "orbit"
+},
+"tag": "s9"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 8,
+"id": "whip-blur"
+},
+"tag": "s9"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 9,
+"id": "dc-ex-realmap",
+"words": "United States, China",
+"x": 50,
+"y": 50,
+"options": {
+"size": "full",
+"look": "night",
+"zoom": "wide"
+}
+},
+"tag": "s10",
+"as": "p9_50"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 9,
+"op": "change",
+"id": "{{p9_50.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s10"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 9,
+"move": "reveal"
+},
+"tag": "s10"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"id": "dw-slate"
+},
+"tag": "s11"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"id": "dc-ex-bars",
+"words": "Kimi K3.1 Pro 77.9\nAmazon Ergo 74.2",
+"x": 50,
+"y": 42
+},
+"tag": "s11",
+"as": "p10_54"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"op": "change",
+"id": "{{p10_54.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s11"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"id": "dc-pill",
+"words": "DeepSWE · dati Amazon",
+"x": 50,
+"y": 72
+},
+"tag": "s11",
+"as": "p10_56"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"op": "change",
+"id": "{{p10_56.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A",
+"at": 40
+},
+"tag": "s11"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"move": "compare"
+},
+"tag": "s11"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 10,
+"id": "fade-black-blur"
+},
+"tag": "s11"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 11,
+"id": "dc-ch-spot",
+"words": "LA PARTE\nPIÙ FURBA",
+"x": 50,
+"y": 45
+},
+"tag": "s12",
+"as": "p11_60"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 11,
+"op": "change",
+"id": "{{p11_60.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s12"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 11,
+"move": "reveal"
+},
+"tag": "s12"
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"preset": "dc-office"
+},
+"tag": "s13"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"id": "dc-heronum",
+"words": "626 GB",
+"x": 50,
+"y": 30
+},
+"tag": "s13",
+"as": "p12_64"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"op": "change",
+"id": "{{p12_64.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s13"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"id": "dc-pill",
+"words": "SERVER ENORMI",
+"x": 50,
+"y": 66
+},
+"tag": "s13",
+"as": "p12_66"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"op": "change",
+"id": "{{p12_66.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A",
+"at": 75
+},
+"tag": "s13"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 12,
+"move": "reveal"
+},
+"tag": "s13"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 13,
+"id": "dw-dark-room"
+},
+"tag": "s14"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 13,
+"id": "dc-slam",
+"words": "AMAZON",
+"x": 50,
+"y": 45
+},
+"tag": "s14",
+"as": "p13_70"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 13,
+"op": "change",
+"id": "{{p13_70.text}}",
+"color": "#FF7A1A",
+"accent": "#FF7A1A"
+},
+"tag": "s14"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 13,
+"move": "orbit"
+},
+"tag": "s14"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 13,
+"id": "punch-in"
+},
+"tag": "s14"
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"preset": "dc-black"
+},
+"tag": "s15"
+},
+{
+"name": "set_cast",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"op": "add",
+"picture": "cubo-ergo",
+"as": "object",
+"name": "Ergo",
+"size": 1.3
+},
+"tag": "s15"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"id": "dc-tape",
+"words": "AMAZON BEDROCK",
+"x": 50,
+"y": 24
+},
+"tag": "s15",
+"as": "p14_76"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"op": "change",
+"id": "{{p14_76.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A"
+},
+"tag": "s15"
+},
+{
+"name": "set_element",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"kind": "motes",
+"amount": 20
+},
+"tag": "s15"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 14,
+"move": "spotlight",
+"hero": "Ergo"
+},
+"tag": "s15"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"id": "dw-slate"
+},
+"tag": "s16"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"id": "dc-ex-balance",
+"words": "Mandi 1 $\nTi risponde 3 $",
+"x": 50,
+"y": 42
+},
+"tag": "s16",
+"as": "p15_81"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"op": "change",
+"id": "{{p15_81.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s16"
+},
+{
+"name": "set_element",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"kind": "moneyfall",
+"amount": 15
+},
+"tag": "s16"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"move": "compare"
+},
+"tag": "s16"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 15,
+"id": "light-dissolve"
+},
+"tag": "s16"
+},
+{
+"name": "set_place",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"preset": "dc-black"
+},
+"tag": "s17"
+},
+{
+"name": "upload",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"path": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\amazon-ergo-video\\hf\\assets\\grafiche3d\\chip.webm",
+"as": "video-front",
+"name": "chip"
+},
+"tag": "s17"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"id": "dc-lower",
+"words": "TRAINIUM 3SR\nAWS · nuovo chip",
+"x": 50,
+"y": 80
+},
+"tag": "s17",
+"as": "p16_88"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"op": "change",
+"id": "{{p16_88.text}}",
+"color": "#F5EFE6",
+"accent": "#2F6BFF"
+},
+"tag": "s17"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"move": "reveal"
+},
+"tag": "s17"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 16,
+"id": "fade-black-blur"
+},
+"tag": "s17"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"id": "dw-newsprint"
+},
+"tag": "s18"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"id": "dc-heronum",
+"words": "20 MILIONI $",
+"x": 50,
+"y": 32
+},
+"tag": "s18",
+"as": "p17_93"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"op": "change",
+"id": "{{p17_93.text}}",
+"color": "#0B0B0E",
+"accent": "#FF7A1A"
+},
+"tag": "s18"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"id": "dc-stamp",
+"words": "ACCORDO CON AMAZON",
+"x": 50,
+"y": 62
+},
+"tag": "s18",
+"as": "p17_95"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"op": "change",
+"id": "{{p17_95.text}}",
+"color": "#FF7A1A",
+"accent": "#FF7A1A",
+"at": 60
+},
+"tag": "s18"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 17,
+"move": "reveal"
+},
+"tag": "s18"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 18,
+"id": "dw-orange"
+},
+"tag": "s19"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 18,
+"id": "dc-twotone",
+"words": "MOTORE: GRATIS\nBENZINA: LORO",
+"x": 50,
+"y": 45
+},
+"tag": "s19",
+"as": "p18_99"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 18,
+"op": "change",
+"id": "{{p18_99.text}}",
+"color": "#0B0B0E",
+"accent": "#F5EFE6"
+},
+"tag": "s19"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 18,
+"move": "orbit"
+},
+"tag": "s19"
+},
+{
+"name": "set_transition",
+"arguments": {
+"scene": 0,
+"shot": 18,
+"id": "fade-black-blur"
+},
+"tag": "s19"
+},
+{
+"name": "set_world",
+"arguments": {
+"scene": 0,
+"shot": 19,
+"id": "dw-dark-room"
+},
+"tag": "s20"
+},
+{
+"name": "add_preset",
+"arguments": {
+"scene": 0,
+"shot": 19,
+"id": "dc-giant-word",
+"words": "chi ti vende la\nBENZINA?",
+"x": 50,
+"y": 45
+},
+"tag": "s20",
+"as": "p19_104"
+},
+{
+"name": "set_text",
+"arguments": {
+"scene": 0,
+"shot": 19,
+"op": "change",
+"id": "{{p19_104.text}}",
+"color": "#F5EFE6",
+"accent": "#FF7A1A"
+},
+"tag": "s20"
+},
+{
+"name": "set_element",
+"arguments": {
+"scene": 0,
+"shot": 19,
+"kind": "embers",
+"amount": 15,
+"where": "bottom"
+},
+"tag": "s20"
+},
+{
+"name": "shot_move",
+"arguments": {
+"scene": 0,
+"shot": 19,
+"move": "reveal"
+},
+"tag": "s20"
+}
+]

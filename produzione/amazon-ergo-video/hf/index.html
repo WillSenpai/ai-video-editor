@@ -71,9 +71,8 @@
       .ow span { display: block; opacity: 0; } #ow2 { color: #2f6bff; }
       .ow-sub { position: absolute; left: 0; top: 1000px; width: 1080px; text-align: center; font-size: 56px; letter-spacing: 0.12em; color: #9a968f; }
       /* rete di pesi */
-      .rete-in { position: absolute; inset: 0; transform-origin: 50% 47%; }
       .peso { position: absolute; width: 100px; text-align: center; padding: 4px 0; border-radius: 10px; background: #fff; color: #141414; font: 700 30px 'Courier New', monospace; box-shadow: 0 6px 14px rgba(20,20,20,0.12); opacity: 0; }
-      .pesi-tag { position: absolute; left: 0; top: 300px; width: 1080px; text-align: center; font-size: 150px; color: #2f6bff; opacity: 0; }
+      .pesi-tag { position: absolute; left: 0; top: 300px; width: 1080px; text-align: center; font-size: 150px; color: #fff; text-shadow: 0 0 40px #2f6bff, 0 0 90px #2f6bff; opacity: 0; }
       /* server e sportello */
       .srv { position: absolute; left: 340px; top: 520px; width: 400px; height: 640px; border-radius: 30px; background: #141414; padding: 40px 36px; display: flex; flex-direction: column; gap: 22px; opacity: 0; }
       .srv > i { display: block; height: 70px; border-radius: 12px; background: #262a33; border-left: 14px solid #3a8f5a; }
@@ -94,6 +93,8 @@
       .meta-e { position: absolute; left: 0; top: 320px; width: 540px; text-align: center; font-size: 40px; letter-spacing: 0.08em; color: #9a968f; }
       .meta-t { position: absolute; left: 0; top: 800px; width: 540px; text-align: center; font-size: 60px; line-height: 1.05; color: #141414; opacity: 0; }
       .motore { position: absolute; overflow: visible; }
+      .chip3d { position: absolute; }
+      #rete3d { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 47%; object-fit: cover; }
       .cartello { position: absolute; left: 110px; top: 820px; width: 320px; padding: 18px 0; border-radius: 20px; color: #fff; font-size: 64px; text-align: center; opacity: 0; }
       .pompa { position: absolute; left: 130px; top: 280px; width: 290px; height: 440px; }
       .contatore { position: absolute; left: 70px; top: 740px; width: 400px; text-align: center; font-size: 64px; color: #141414; }
@@ -113,8 +114,22 @@
       .rack i { display: block; height: 86px; border-radius: 8px; background: #262a33; border-left: 10px solid #3a8f5a; }
       .rack-e { position: absolute; left: 0; top: 1230px; width: 1080px; text-align: center; font-size: 70px; color: #141414; opacity: 0; }
       /* prezzi */
-      .pz { position: absolute; left: 70px; width: 450px; padding: 24px 20px; border-radius: 26px; background: #141414; color: #f5efe6; text-align: center; z-index: 8; opacity: 0; }
-      .pz b { display: block; font-size: 96px; font-weight: 400; } .pz span { font-size: 26px; letter-spacing: 0.04em; }
+      .px-velo { position: absolute; inset: 0; background: #0b0b0e; opacity: 0; }
+      .px-rit { position: absolute; left: 0; top: 0; padding: 16px 24px; border-radius: 18px; background: #fff; opacity: 0; z-index: 5; }
+      .px-rit img { display: block; }
+      .px-sott { position: absolute; left: 24px; bottom: 10px; width: 64px; height: 9px; border-radius: 5px; background: #ff7a1a; transform-origin: 0 50%; transform: scaleX(0); }
+      .px-schema { position: absolute; left: 0; top: 0; width: 1080px; height: 1360px; z-index: 6; }
+      .px-tu { position: absolute; left: 130px; top: 580px; width: 170px; height: 170px; opacity: 0; }
+      .px-ergo { position: absolute; left: 745px; top: 545px; width: 240px; height: 240px; opacity: 0; }
+      .px-eti { position: absolute; top: 765px; width: 170px; text-align: center; font: 700 30px Arial, sans-serif; color: #f5efe6; opacity: 0; }
+      .px-corsia { position: absolute; left: 320px; top: 664px; width: 440px; height: 3px; background: repeating-linear-gradient(90deg, rgba(245,239,230,0.35) 0 14px, transparent 14px 26px); transform-origin: 0 50%; transform: scaleX(0); }
+      .px-g { position: absolute; left: 0; padding: 6px 14px; border-radius: 20px; font: 700 30px Arial, sans-serif; color: #141414; opacity: 0; white-space: nowrap; }
+      .px-riga { position: absolute; left: 130px; width: 820px; opacity: 0; }
+      .px-riga > span { display: block; font-size: 42px; color: #f5efe6; margin-bottom: 14px; }
+      .px-pista { position: relative; height: 40px; border-radius: 12px; background: rgba(245,239,230,0.12); }
+      .px-pista b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 12px; transform-origin: 0 50%; transform: scaleX(0); }
+      .px-tacca { position: absolute; top: -8px; bottom: -8px; width: 4px; background: #0b0b0e; z-index: 2; }
+      .px-val { position: absolute; right: 0; top: -12px; font-size: 62px; color: #f5efe6; opacity: 0; transform-origin: 100% 50%; }
       /* chip */
       .chip-c { position: absolute; left: 270px; top: 440px; width: 540px; height: 540px; border-radius: 40px; background: linear-gradient(145deg, #1d2230, #0d1017); border: 6px solid #2f6bff; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; }
       .chip-c i { position: absolute; width: 22px; height: 34px; border-radius: 6px; background: #9a968f; } .chip-c i.v { width: 34px; height: 22px; }
@@ -153,9 +168,9 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="101.62" data-width="1080" data-height="1920" data-fps="30">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="98.5" data-width="1080" data-height="1920" data-fps="30">
       <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0" data-duration="6.3" data-track-index="19" data-track-kind="graphics" data-width="1080" data-height="1920" data-timeline-label="intro: The Reveal + The Presentation"></div>
-      <div id="scrim" class="clip" data-start="0" data-duration="101.62" data-track-index="11" data-timeline-label="fondo delle caption"></div>
+      <div id="scrim" class="clip" data-start="0" data-duration="98.5" data-track-index="11" data-timeline-label="fondo delle caption"></div>
       <div id="f-down" class="clip g fondo" data-start="6.3" data-duration="2.11" data-track-index="20" data-timeline-label="f-down" style="background-color:#f4f1ec"></div>
       <div id="down" class="clip g pieno-trasp" data-start="6.3" data-duration="2.11" data-track-index="21" data-timeline-label="down"><div class="file-card"><div class="file-ico">{ }</div><div class="file-t"><b>Amazon-FMR/Ergo</b><span>pesi del modello · 626 GB</span></div></div><div class="dl-barra"><i id="dl-fill"></i></div><div class="dl-num"><span id="dl-n">0</span>%</div><div id="prezzo0" class="timbro0">0 €</div><div class="dl-sito">huggingface.co</div></div>
       <div id="e-gratis" class="clip g emo" data-start="6.68" data-duration="1.73" data-track-index="22" data-timeline-label="e-gratis" style="left:755px;top:225px;width:210px;height:210px"><div id="e-gratis-l" class="lot"></div></div>
@@ -172,63 +187,66 @@
       <div id="t-motivo" class="clip g blocco su-scuro" data-start="18.12" data-duration="2.94" data-track-index="33" data-timeline-label="t-motivo"><div class="titolo" style="color:#f5efe6;font-size:170px">DUE<br>PAROLE</div></div>
       <div id="open" class="clip g pieno-trasp" data-start="21.06" data-duration="0.9" data-track-index="34" data-timeline-label="open"><div class="ow"><span id="ow1">OPEN</span><span id="ow2">WEIGHT</span></div><div id="ow-sub" class="ow-sub">PESI APERTI</div></div>
       <div id="f-rete" class="clip g fondo" data-start="21.96" data-duration="11.91" data-track-index="35" data-timeline-label="f-rete" style="background-color:#f4f1ec"></div>
-      <div id="rete" class="clip g pieno-trasp" data-start="21.96" data-duration="11.91" data-track-index="36" data-timeline-label="rete"><div id="rete-in" class="rete-in"><svg class="svg" viewBox="0 0 1080 1920"><path class="arco" id="ar0" d="M 200 600 L 540 500" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar1" d="M 200 600 L 540 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar2" d="M 200 600 L 540 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar3" d="M 200 600 L 540 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="605"/><path class="arco" id="ar4" d="M 200 600 L 540 1300" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="779"/><path class="arco" id="ar5" d="M 200 800 L 540 500" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar6" d="M 200 800 L 540 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar7" d="M 200 800 L 540 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar8" d="M 200 800 L 540 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar9" d="M 200 800 L 540 1300" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="605"/><path class="arco" id="ar10" d="M 200 1000 L 540 500" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="605"/><path class="arco" id="ar11" d="M 200 1000 L 540 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar12" d="M 200 1000 L 540 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar13" d="M 200 1000 L 540 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar14" d="M 200 1000 L 540 1300" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar15" d="M 200 1200 L 540 500" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="779"/><path class="arco" id="ar16" d="M 200 1200 L 540 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="605"/><path class="arco" id="ar17" d="M 200 1200 L 540 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="454"/><path class="arco" id="ar18" d="M 200 1200 L 540 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar19" d="M 200 1200 L 540 1300" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="355"/><path class="arco" id="ar20" d="M 540 500 L 880 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><path class="arco" id="ar21" d="M 540 500 L 880 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="525"/><path class="arco" id="ar22" d="M 540 500 L 880 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="690"/><path class="arco" id="ar23" d="M 540 700 L 880 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="340"/><path class="arco" id="ar24" d="M 540 700 L 880 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><path class="arco" id="ar25" d="M 540 700 L 880 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="525"/><path class="arco" id="ar26" d="M 540 900 L 880 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><path class="arco" id="ar27" d="M 540 900 L 880 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="340"/><path class="arco" id="ar28" d="M 540 900 L 880 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><path class="arco" id="ar29" d="M 540 1100 L 880 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="525"/><path class="arco" id="ar30" d="M 540 1100 L 880 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><path class="arco" id="ar31" d="M 540 1100 L 880 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="340"/><path class="arco" id="ar32" d="M 540 1300 L 880 700" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="690"/><path class="arco" id="ar33" d="M 540 1300 L 880 900" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="525"/><path class="arco" id="ar34" d="M 540 1300 L 880 1100" stroke="#9a968f" stroke-width="4" fill="none" stroke-dasharray="395"/><circle id="nd0" cx="200" cy="600" r="30" fill="#141414"/><circle id="nd1" cx="200" cy="800" r="30" fill="#141414"/><circle id="nd2" cx="200" cy="1000" r="30" fill="#141414"/><circle id="nd3" cx="200" cy="1200" r="30" fill="#141414"/><circle id="nd4" cx="540" cy="500" r="30" fill="#141414"/><circle id="nd5" cx="540" cy="700" r="30" fill="#141414"/><circle id="nd6" cx="540" cy="900" r="30" fill="#141414"/><circle id="nd7" cx="540" cy="1100" r="30" fill="#141414"/><circle id="nd8" cx="540" cy="1300" r="30" fill="#141414"/><circle id="nd9" cx="880" cy="700" r="30" fill="#141414"/><circle id="nd10" cx="880" cy="900" r="30" fill="#141414"/><circle id="nd11" cx="880" cy="1100" r="30" fill="#141414"/></svg><span id="ps0" class="peso" data-layout-ignore style="left:320px;top:526px">0.03</span><span id="ps1" class="peso" data-layout-ignore style="left:320px;top:826px">0.54</span><span id="ps2" class="peso" data-layout-ignore style="left:320px;top:726px">-0.69</span><span id="ps3" class="peso" data-layout-ignore style="left:320px;top:1026px">-0.66</span><span id="ps4" class="peso" data-layout-ignore style="left:320px;top:926px">-0.09</span><span id="ps5" class="peso" data-layout-ignore style="left:320px;top:826px">-0.06</span><span id="ps6" class="peso" data-layout-ignore style="left:320px;top:1126px">0.46</span><span id="ps7" class="peso" data-layout-ignore style="left:660px;top:676px">0.73</span><span id="ps8" class="peso" data-layout-ignore style="left:660px;top:776px">-0.85</span><span id="ps9" class="peso" data-layout-ignore style="left:660px;top:876px">0.00</span><span id="ps10" class="peso" data-layout-ignore style="left:660px;top:976px">-0.03</span><span id="ps11" class="peso" data-layout-ignore style="left:660px;top:1076px">0.92</span></div><div id="pesi-tag" class="pesi-tag">PESI</div></div>
-      <div id="server" class="clip g pieno-trasp" data-start="28.93" data-duration="4.94" data-track-index="37" data-timeline-label="server"><div id="srv" class="srv"><i></i><i></i><i></i><i></i><div id="srv-porta" class="srv-porta"></div><div id="sportello" class="sportello"></div></div><div id="tu" class="tu">TU</div><div id="bolla1" class="bolla">Mi scrivi una funzione?</div><div id="bolla2" class="bolla r">Ecco qui ✓</div><div class="srv-e">SERVER DELL'AZIENDA</div></div>
-      <div id="e-lucchetto" class="clip g emo" data-start="30.79" data-duration="3.08" data-track-index="38" data-timeline-label="e-lucchetto" style="left:695px;top:515px;width:170px;height:170px"><div id="e-lucchetto-l" class="lot"></div></div>
-      <div id="f-dati" class="clip g fondo" data-start="33.87" data-duration="5.2" data-track-index="39" data-timeline-label="f-dati" style="background-color:#f4f1ec"></div>
-      <div id="dati" class="clip g pieno-trasp" data-start="33.87" data-duration="5.2" data-track-index="40" data-timeline-label="dati"><div class="pacchetto" id="pk"><b>PESI</b><span>1,1 T</span></div><div id="chk0" class="chk" style="top:820px"><i>✓</i>SCARICHI</div><div id="chk1" class="chk" style="top:950px"><i>✓</i>MODIFICHI</div><div id="chk2" class="chk" style="top:1080px"><i>✓</i>CI COSTRUISCI UN PRODOTTO</div><div id="chk3" class="chk" style="top:1210px"><i>✓</i>LO VENDI</div></div>
-      <div id="e-pc" class="clip g emo" data-start="35.26" data-duration="2.64" data-track-index="41" data-timeline-label="e-pc" style="left:775px;top:325px;width:190px;height:190px"><div id="e-pc-l" class="lot"></div></div>
-      <div id="e-sacco" class="clip g emo" data-start="38.57" data-duration="0.5" data-track-index="42" data-timeline-label="e-sacco" style="left:770px;top:320px;width:200px;height:200px"><div id="e-sacco-l" class="lot"></div></div>
-      <div id="f-motore" class="clip g fondo" data-start="39.07" data-duration="4.27" data-track-index="43" data-timeline-label="f-motore" style="background-color:#f4f1ec"></div>
-      <div id="auto-motore" class="clip g pieno-trasp" data-start="39.07" data-duration="4.27" data-track-index="44" data-timeline-label="auto-motore"><div class="meta sx"><div class="meta-e">LE ALTRE AI</div><div id="presta" class="meta-t">TI PRESTANO<br>LA MACCHINA</div></div><div class="meta dx"><div class="meta-e" style="color:#2f6bff">ERGO</div><svg id="mot1" class="motore" viewBox="0 0 400 300" style="left:80px;top:420px;width:380px;height:285px"><g fill="none" stroke="#2f6bff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"><path class="m-l" d="M60 110 L60 230 L320 230 L320 110 Z" stroke-dasharray="760"/><path class="m-l" d="M90 110 L90 60 L290 60 L290 110" stroke-dasharray="460"/><path class="m-l" d="M130 60 L130 30 L250 30 L250 60" stroke-dasharray="300"/><path class="m-l" d="M320 140 L370 140 L370 200 L320 200" stroke-dasharray="160"/><path class="m-l" d="M60 150 L20 150 L20 200 L60 200" stroke-dasharray="130"/><path class="m-l" d="M120 150 L120 190 M180 150 L180 190 M240 150 L240 190" stroke-dasharray="160"/><path class="m-l" d="M100 230 L100 270 M280 230 L280 270" stroke-dasharray="90"/></g></svg><div id="regala" class="meta-t" style="color:#2f6bff">TI REGALANO<br>IL MOTORE</div></div></div>
-      <div id="e-auto" class="clip g emo" data-start="40.73" data-duration="2.61" data-track-index="45" data-timeline-label="e-auto" style="left:155px;top:355px;width:230px;height:230px"><div id="e-auto-l" class="lot"></div></div>
-      <div id="e-chiave" class="clip g emo" data-start="40.26" data-duration="0.92" data-track-index="46" data-timeline-label="e-chiave" style="left:170px;top:370px;width:200px;height:200px"><div id="e-chiave-l" class="lot"></div></div>
-      <div id="f-nero2" class="clip g fondo griglia-f" data-start="43.34" data-duration="5.92" data-track-index="47" data-timeline-label="f-nero2" style="background-color:#0b0b0e"></div>
-      <div id="gara" class="clip g pieno-trasp" data-start="43.34" data-duration="5.92" data-track-index="48" data-timeline-label="gara"><div class="gara-t">AI APERTE PIÙ FORTI</div><div class="corsia" style="top:700px"><span>USA</span><div class="bar"><i id="b-usa"></i></div></div><div class="corsia" style="top:900px"><span>CINA</span><div class="bar"><i id="b-cina" style="background:#e5484d"></i></div></div><div id="gara-n" class="gara-n">OGGI IN TESTA: CINA</div></div>
-      <div id="f-pg1" class="clip g fondo" data-start="49.26" data-duration="5.85" data-track-index="49" data-timeline-label="f-pg1" style="background-color:#f4f1ec"></div>
-      <div id="pg1" class="clip g pg" data-start="49.26" data-duration="5.85" data-track-index="50" data-timeline-label="pg1" style="height:1350px"><div class="pg-fin"><div id="pg1-drift" class="pg-drift"><div id="pg1-cam" class="pg-cam"><img src="assets/pagine/amazon-ergo.png" alt="" style="width:1080px;height:35162.791px"><i id="pg1-e0-0" class="pg-evid " style="left:697.767px;top:2627.186px;width:242.047px;height:65.256px"></i><i id="pg1-e0-1" class="pg-evid " style="left:42.233px;top:2717.605px;width:972.93px;height:65.256px"></i><i id="pg1-e0-2" class="pg-evid " style="left:42.233px;top:2808.023px;width:437.953px;height:65.256px"></i><i id="pg1-e1-0" class="pg-evid rosso" style="left:79.907px;top:3270.163px;width:179.256px;height:52.698px"></i><i id="pg1-e1-1" class="pg-evid rosso" style="left:921.302px;top:3270.163px;width:78.791px;height:52.698px"></i><i id="pg1-e2-0" class="pg-evid " style="left:918.791px;top:3330.442px;width:81.302px;height:52.698px"></i></div><div id="pg1-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg1-onda" class="pg-onda"></i></div></div><div class="pg-sito">aboutamazon.com · 1 dicembre 2026</div></div>
-      <div id="e-argento" class="clip g emo" data-start="54.51" data-duration="0.6" data-track-index="51" data-timeline-label="e-argento" style="left:800px;top:1050px;width:200px;height:200px"><div id="e-argento-l" class="lot"></div></div>
-      <div id="f-nero3" class="clip g fondo griglia-f" data-start="55.11" data-duration="2.57" data-track-index="52" data-timeline-label="f-nero3" style="background-color:#0b0b0e"></div>
-      <div id="k33" class="clip g pieno-trasp" data-start="55.11" data-duration="2.57" data-track-index="53" data-timeline-label="k33"><div id="k33_0" class="kparola" style="color:#f5efe6;font-size:128px">E</div><div id="k33_1" class="kparola" style="color:#f5efe6;font-size:128px">ora</div><div id="k33_2" class="kparola" style="color:#f5efe6;font-size:128px">arriviamo</div><div id="k33_3" class="kparola" style="color:#f5efe6;font-size:128px">alla</div><div id="k33_4" class="kparola" style="color:#f5efe6;font-size:128px">parte</div><div id="k33_5" class="kparola" style="color:#f5efe6;font-size:128px">più</div><div id="k33_6" class="kparola" style="color:#ff7a1a;font-size:190px">furba.</div></div>
-      <div id="e-furbo" class="clip g emo" data-start="56.86" data-duration="0.82" data-track-index="54" data-timeline-label="e-furbo" style="left:425px;top:445px;width:230px;height:230px"><div id="e-furbo-l" class="lot"></div></div>
-      <div id="f-gb" class="clip g fondo" data-start="57.68" data-duration="7.62" data-track-index="55" data-timeline-label="f-gb" style="background-color:#f4f1ec"></div>
-      <div id="gb" class="clip g pieno-trasp" data-start="57.68" data-duration="6.46" data-track-index="56" data-timeline-label="gb"><div class="gb-riga" style="top:440px"><span>ERGO (FILE)</span><div class="gb-bar"><i id="gb-ergo" style="background:#2f6bff"></i></div><b><span id="gb-n">0</span> GB</b></div><div id="gb-r2" class="gb-riga" style="top:800px"><span>IL TUO PC (MEMORIA)</span><div class="gb-bar"><i id="gb-pc" style="background:#141414"></i></div><b>16 GB</b></div><div id="solo-file" class="tag-sotto">SOLO I FILE</div><div id="pc-ko" class="pc-ko">MEMORIA INSUFFICIENTE</div></div>
-      <div id="e-fuoco" class="clip g emo" data-start="63.48" data-duration="0.66" data-track-index="57" data-timeline-label="e-fuoco" style="left:780px;top:230px;width:200px;height:200px"><div id="e-fuoco-l" class="lot"></div></div>
-      <div id="rack" class="clip g pieno-trasp" data-start="64.14" data-duration="1.16" data-track-index="58" data-timeline-label="rack"><div id="rk0" class="rack" style="left:80px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk1" class="rack" style="left:268px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk2" class="rack" style="left:456px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk3" class="rack" style="left:644px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk4" class="rack" style="left:832px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rack-e">SERVER ENORMI</div></div>
-      <div id="f-nero4" class="clip g fondo griglia-f" data-start="65.3" data-duration="2.61" data-track-index="59" data-timeline-label="f-nero4" style="background-color:#0b0b0e"></div>
-      <div id="k39" class="clip g pieno-trasp" data-start="65.3" data-duration="1.83" data-track-index="60" data-timeline-label="k39"><div id="k39_0" class="kparola" style="color:#f5efe6;font-size:128px">E</div><div id="k39_1" class="kparola" style="color:#f5efe6;font-size:128px">chi</div><div id="k39_2" class="kparola" style="color:#f5efe6;font-size:128px">affitta</div><div id="k39_3" class="kparola" style="color:#f5efe6;font-size:128px">server</div><div id="k39_4" class="kparola" style="color:#f5efe6;font-size:128px">di</div><div id="k39_5" class="kparola" style="color:#f5efe6;font-size:128px">mestiere?</div></div>
-      <div id="t-amazon" class="clip g blocco su-scuro" data-start="67.13" data-duration="0.78" data-track-index="61" data-timeline-label="t-amazon"><div class="titolo" style="color:#ff7a1a;font-size:190px">AMAZON</div></div>
-      <div id="e-soldi" class="clip g emo" data-start="67.45" data-duration="0.46" data-track-index="62" data-timeline-label="e-soldi" style="left:420px;top:960px;width:240px;height:240px"><div id="e-soldi-l" class="lot"></div></div>
-      <div id="f-pg2" class="clip g fondo" data-start="67.91" data-duration="7.8" data-track-index="63" data-timeline-label="f-pg2" style="background-color:#f4f1ec"></div>
-      <div id="pg2" class="clip g pg" data-start="67.91" data-duration="7.8" data-track-index="64" data-timeline-label="pg2" style="height:1350px"><div class="pg-fin"><div id="pg2-drift" class="pg-drift"><div id="pg2-cam" class="pg-cam"><img src="assets/pagine/hf-ergo.png" alt="" style="width:1080px;height:23265.209px"><i id="pg2-e0-0" class="pg-evid " style="left:356.186px;top:7499.744px;width:661.488px;height:65.256px"></i><i id="pg2-e0-1" class="pg-evid " style="left:32.186px;top:7572.581px;width:528.372px;height:65.256px"></i><i id="pg2-e1-0" class="pg-evid " style="left:348.651px;top:7647.93px;width:513.302px;height:65.256px"></i></div><div id="pg2-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg2-onda" class="pg-onda"></i></div></div><div class="pg-sito">huggingface.co · scheda del modello</div></div>
-      <div id="prezzi" class="clip g pieno-trasp" data-start="71.41" data-duration="4.3" data-track-index="65" data-timeline-label="prezzi"><div id="pz1" class="pz" style="top:1080px"><b style="color:#ff7a1a">1 $</b><span>OGNI MILIONE DI TOKEN CHE MANDI</span></div><div id="pz3" class="pz" style="top:1080px;left:560px"><b style="color:#ff7a1a">3 $</b><span>OGNI MILIONE CHE TI RISPONDE</span></div></div>
-      <div id="f-chip" class="clip g fondo" data-start="75.71" data-duration="6.29" data-track-index="66" data-timeline-label="f-chip" style="background-color:#f4f1ec"></div>
-      <div id="chip" class="clip g pieno-trasp" data-start="75.71" data-duration="6.29" data-track-index="67" data-timeline-label="chip"><div id="chip-c" class="chip-c"><i style="left:40px;top:-34px"></i><i style="left:40px;bottom:-34px"></i><i class="v" style="top:40px;left:-34px"></i><i class="v" style="top:40px;right:-34px"></i><i style="left:92px;top:-34px"></i><i style="left:92px;bottom:-34px"></i><i class="v" style="top:92px;left:-34px"></i><i class="v" style="top:92px;right:-34px"></i><i style="left:144px;top:-34px"></i><i style="left:144px;bottom:-34px"></i><i class="v" style="top:144px;left:-34px"></i><i class="v" style="top:144px;right:-34px"></i><i style="left:196px;top:-34px"></i><i style="left:196px;bottom:-34px"></i><i class="v" style="top:196px;left:-34px"></i><i class="v" style="top:196px;right:-34px"></i><i style="left:248px;top:-34px"></i><i style="left:248px;bottom:-34px"></i><i class="v" style="top:248px;left:-34px"></i><i class="v" style="top:248px;right:-34px"></i><i style="left:300px;top:-34px"></i><i style="left:300px;bottom:-34px"></i><i class="v" style="top:300px;left:-34px"></i><i class="v" style="top:300px;right:-34px"></i><i style="left:352px;top:-34px"></i><i style="left:352px;bottom:-34px"></i><i class="v" style="top:352px;left:-34px"></i><i class="v" style="top:352px;right:-34px"></i><i style="left:404px;top:-34px"></i><i style="left:404px;bottom:-34px"></i><i class="v" style="top:404px;left:-34px"></i><i class="v" style="top:404px;right:-34px"></i><i style="left:456px;top:-34px"></i><i style="left:456px;bottom:-34px"></i><i class="v" style="top:456px;left:-34px"></i><i class="v" style="top:456px;right:-34px"></i><i style="left:508px;top:-34px"></i><i style="left:508px;bottom:-34px"></i><i class="v" style="top:508px;left:-34px"></i><i class="v" style="top:508px;right:-34px"></i><b>TRAINIUM<br>3SR</b><span>AWS</span></div><div class="chip-e">NUOVO CHIP · PRESENTATO IL 1/12/2026</div><div id="chip-v" class="chip-v">RISPOSTE PIÙ VELOCI</div></div>
-      <div id="e-razzo" class="clip g emo" data-start="81.51" data-duration="0.49" data-track-index="68" data-timeline-label="e-razzo" style="left:755px;top:1065px;width:210px;height:210px"><div id="e-razzo-l" class="lot"></div></div>
-      <div id="f-pg3" class="clip g fondo" data-start="82" data-duration="5.44" data-track-index="69" data-timeline-label="f-pg3" style="background-color:#f4f1ec"></div>
-      <div id="pg3" class="clip g pg" data-start="82" data-duration="5.44" data-track-index="70" data-timeline-label="pg3" style="height:1350px"><div class="pg-fin"><div id="pg3-drift" class="pg-drift"><div id="pg3-cam" class="pg-cam"><img src="assets/pagine/hf-licenza.png" alt="" style="width:1080px;height:14125.395px"><i id="pg3-e0-0" class="pg-evid " style="left:722.884px;top:3084.302px;width:199.349px;height:65.256px"></i><i id="pg3-e0-1" class="pg-evid " style="left:160.279px;top:3159.651px;width:500.744px;height:65.256px"></i><i id="pg3-e1-0" class="pg-evid rosso" style="left:444.093px;top:3305.326px;width:422.884px;height:65.256px"></i></div><div id="pg3-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg3-onda" class="pg-onda"></i></div></div><div class="pg-sito">huggingface.co · licenza di Ergo</div></div>
-      <div id="f-benzina" class="clip g fondo" data-start="87.44" data-duration="3.75" data-track-index="71" data-timeline-label="f-benzina" style="background-color:#f4f1ec"></div>
-      <div id="benzina" class="clip g pieno-trasp" data-start="87.44" data-duration="3.75" data-track-index="72" data-timeline-label="benzina"><div class="meta sx"><svg id="mot2" class="motore" viewBox="0 0 400 300" style="left:20px;top:330px;width:420px;height:315px"><g fill="none" stroke="#2f6bff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"><path class="m-l" d="M60 110 L60 230 L320 230 L320 110 Z" stroke-dasharray="760"/><path class="m-l" d="M90 110 L90 60 L290 60 L290 110" stroke-dasharray="460"/><path class="m-l" d="M130 60 L130 30 L250 30 L250 60" stroke-dasharray="300"/><path class="m-l" d="M320 140 L370 140 L370 200 L320 200" stroke-dasharray="160"/><path class="m-l" d="M60 150 L20 150 L20 200 L60 200" stroke-dasharray="130"/><path class="m-l" d="M120 150 L120 190 M180 150 L180 190 M240 150 L240 190" stroke-dasharray="160"/><path class="m-l" d="M100 230 L100 270 M280 230 L280 270" stroke-dasharray="90"/></g></svg><div id="m-gratis" class="cartello" style="background:#2f9e5a">GRATIS</div></div><div class="meta dx"><svg id="pompa" class="pompa" viewBox="0 0 300 460"><g fill="none" stroke="#141414" stroke-width="14" stroke-linejoin="round"><rect x="40" y="40" width="160" height="380" rx="20" fill="#ff7a1a"/><rect x="70" y="80" width="100" height="80" rx="8" fill="#fff"/><path d="M200 150 L250 170 L250 330 Q250 370 220 360"/></g></svg><div class="contatore"><span id="pompa-n">0,00</span> $</div><div id="m-loro" class="cartello" style="background:#ff7a1a">LORO</div></div></div>
-      <div id="e-ali" class="clip g emo" data-start="89.66" data-duration="1.53" data-track-index="73" data-timeline-label="e-ali" style="left:725px;top:205px;width:190px;height:190px"><div id="e-ali-l" class="lot"></div></div>
-      <div id="f-nero5" class="clip g fondo griglia-f" data-start="91.19" data-duration="5.59" data-track-index="74" data-timeline-label="f-nero5" style="background-color:#0b0b0e"></div>
-      <div id="t-chi" class="clip g blocco su-scuro" data-start="91.24" data-duration="5.54" data-track-index="75" data-timeline-label="t-chi"><div class="titolo" style="color:#f5efe6;font-size:100px">CHI TI VENDE<br>LA BENZINA?</div></div>
-      <div id="e-occhi" class="clip g emo" data-start="94.94" data-duration="1.84" data-track-index="76" data-timeline-label="e-occhi" style="left:435px;top:895px;width:210px;height:210px"><div id="e-occhi-l" class="lot"></div></div>
-      <div id="f-fine" class="clip g fondo" data-start="96.78" data-duration="4.84" data-track-index="77" data-timeline-label="f-fine" style="background-color:#f4f1ec"></div>
-      <div id="commento" class="clip g pieno-trasp" data-start="96.78" data-duration="4.84" data-track-index="78" data-timeline-label="commento"><div class="comm"><div class="comm-av"></div><div class="comm-box"><span id="comm-t" class="comm-t">ERGO</span><i class="comm-cur"></i></div><div id="comm-inv" class="comm-inv">➤</div></div><div class="comm-e">SCRIVI NEI COMMENTI</div></div>
-      <div id="c0" class="clip cap" data-start="0" data-duration="1.4" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c0w0" class="cw"><span id="c0h0" class="hl"></span><span id="c0t0" class="tx" style="color:#f5efe6">Amazon</span></span><span id="c0w1" class="cw"><span id="c0h1" class="hl"></span><span id="c0t1" class="tx" style="color:#f5efe6">ha</span></span><span id="c0w2" class="cw"><span id="c0h2" class="hl"></span><span id="c0t2" class="tx" style="color:#f5efe6">appena</span></span><span id="c0w3" class="cw"><span id="c0h3" class="hl"></span><span id="c0t3" class="tx" style="color:#f5efe6">creato</span></span></div></div>
-      <div id="c1" class="clip cap" data-start="1.4" data-duration="2.19" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c1w0" class="cw"><span id="c1h0" class="hl"></span><span id="c1t0" class="tx" style="color:#f5efe6">la</span></span><span id="c1w1" class="cw"><span id="c1h1" class="hl"></span><span id="c1t1" class="tx" style="color:#f5efe6">AI</span></span><span id="c1w2" class="cw"><span id="c1h2" class="hl"></span><span id="c1t2" class="tx" style="color:#f5efe6">aperta</span></span><span id="c1w3" class="cw"><span id="c1h3" class="hl"></span><span id="c1t3" class="tx" style="color:#f5efe6">più</span></span><span id="c1w4" class="cw"><span id="c1h4" class="hl"></span><span id="c1t4" class="tx" style="color:#f2c230">forte</span></span><span id="c1w5" class="cw"><span id="c1h5" class="hl"></span><span id="c1t5" class="tx" style="color:#f5efe6">d'America</span></span></div></div>
-      <div id="c2" class="clip cap" data-start="3.59" data-duration="1.99" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px"><div class="ci"><span id="c2w0" class="cw"><span id="c2h0" class="hl"></span><span id="c2t0" class="tx" style="color:#f5efe6">e</span></span><span id="c2w1" class="cw"><span id="c2h1" class="hl"></span><span id="c2t1" class="tx" style="color:#f5efe6">invece</span></span><span id="c2w2" class="cw"><span id="c2h2" class="hl"></span><span id="c2t2" class="tx" style="color:#f5efe6">di</span></span><span id="c2w3" class="cw"><span id="c2h3" class="hl"></span><span id="c2t3" class="tx" style="color:#f5efe6">vendertela,</span></span><span id="c2w4" class="cw"><span id="c2h4" class="hl"></span><span id="c2t4" class="tx" style="color:#f5efe6">te</span></span><span id="c2w5" class="cw"><span id="c2h5" class="hl"></span><span id="c2t5" class="tx" style="color:#f5efe6">la</span></span><span id="c2w6" class="cw"><span id="c2h6" class="hl"></span><span id="c2t6" class="tx" style="color:#f2c230">regala.</span></span></div></div>
-      <div id="c3" class="clip cap" data-start="5.58" data-duration="1.36" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c3w0" class="cw"><span id="c3h0" class="hl"></span><span id="c3t0" class="tx" style="color:#f5efe6">La</span></span><span id="c3w1" class="cw"><span id="c3h1" class="hl"></span><span id="c3t1" class="tx" style="color:#f5efe6">puoi</span></span><span id="c3w2" class="cw"><span id="c3h2" class="hl"></span><span id="c3t2" class="tx" style="color:#f5efe6">scaricare</span></span><span id="c3w3" class="cw"><span id="c3h3" class="hl"></span><span id="c3t3" class="tx" style="color:#f2c230">gratis,</span></span></div></div>
+      <div id="f-rete-nero" class="clip g fondo" data-start="21.96" data-duration="7.47" data-track-index="36" data-timeline-label="f-rete-nero" style="background-color:#0c0c0f"></div>
+      <video id="rete3d" class="clip" src="assets/grafiche3d/rete.mp4" muted playsinline data-start="21.96" data-duration="8.9" data-track-index="37" data-timeline-label="rete neurale 3D (Blender)"></video>
+      <div id="rete" class="clip g pieno-trasp" data-start="21.96" data-duration="7.12" data-track-index="38" data-timeline-label="rete"><div id="pesi-tag" class="pesi-tag">PESI</div></div>
+      <div id="server" class="clip g pieno-trasp" data-start="28.93" data-duration="4.94" data-track-index="39" data-timeline-label="server"><div id="srv" class="srv"><i></i><i></i><i></i><i></i><div id="srv-porta" class="srv-porta"></div><div id="sportello" class="sportello"></div></div><div id="tu" class="tu">TU</div><div id="bolla1" class="bolla">Mi scrivi una funzione?</div><div id="bolla2" class="bolla r">Ecco qui ✓</div><div class="srv-e">SERVER DELL'AZIENDA</div></div>
+      <div id="e-lucchetto" class="clip g emo" data-start="30.79" data-duration="3.08" data-track-index="40" data-timeline-label="e-lucchetto" style="left:695px;top:515px;width:170px;height:170px"><div id="e-lucchetto-l" class="lot"></div></div>
+      <div id="f-dati" class="clip g fondo" data-start="33.87" data-duration="5.2" data-track-index="41" data-timeline-label="f-dati" style="background-color:#f4f1ec"></div>
+      <div id="dati" class="clip g pieno-trasp" data-start="33.87" data-duration="5.2" data-track-index="42" data-timeline-label="dati"><div class="pacchetto" id="pk"><b>PESI</b><span>1,1 T</span></div><div id="chk0" class="chk" style="top:820px"><i>✓</i>SCARICHI</div><div id="chk1" class="chk" style="top:950px"><i>✓</i>MODIFICHI</div><div id="chk2" class="chk" style="top:1080px"><i>✓</i>CI COSTRUISCI UN PRODOTTO</div><div id="chk3" class="chk" style="top:1210px"><i>✓</i>LO VENDI</div></div>
+      <div id="e-pc" class="clip g emo" data-start="35.26" data-duration="2.64" data-track-index="43" data-timeline-label="e-pc" style="left:775px;top:325px;width:190px;height:190px"><div id="e-pc-l" class="lot"></div></div>
+      <div id="e-sacco" class="clip g emo" data-start="38.57" data-duration="0.5" data-track-index="44" data-timeline-label="e-sacco" style="left:770px;top:320px;width:200px;height:200px"><div id="e-sacco-l" class="lot"></div></div>
+      <div id="f-motore" class="clip g fondo" data-start="39.07" data-duration="4.27" data-track-index="45" data-timeline-label="f-motore" style="background-color:#f4f1ec"></div>
+      <div id="auto-motore" class="clip g pieno-trasp" data-start="39.07" data-duration="4.27" data-track-index="46" data-timeline-label="auto-motore"><div class="meta sx"><div class="meta-e">LE ALTRE AI</div><div id="presta" class="meta-t">TI PRESTANO<br>LA MACCHINA</div></div><div class="meta dx"><div class="meta-e" style="color:#2f6bff">ERGO</div><div id="regala" class="meta-t" style="color:#2f6bff">TI REGALANO<br>IL MOTORE</div></div></div>
+      <div id="e-auto" class="clip g emo" data-start="40.73" data-duration="2.61" data-track-index="47" data-timeline-label="e-auto" style="left:155px;top:355px;width:230px;height:230px"><div id="e-auto-l" class="lot"></div></div>
+      <div id="e-chiave" class="clip g emo" data-start="40.26" data-duration="0.92" data-track-index="48" data-timeline-label="e-chiave" style="left:170px;top:370px;width:200px;height:200px"><div id="e-chiave-l" class="lot"></div></div>
+      <video id="chip1" class="clip chip3d" src="assets/grafiche3d/chip.webm" muted playsinline style="left:550px;top:330px;width:520px;height:520px" data-start="41.38" data-duration="1.96" data-track-index="49" data-timeline-label="chip AI 3D (Blender)"></video>
+      <div id="f-nero2" class="clip g fondo griglia-f" data-start="43.34" data-duration="5.92" data-track-index="50" data-timeline-label="f-nero2" style="background-color:#0b0b0e"></div>
+      <div id="gara" class="clip g pieno-trasp" data-start="43.34" data-duration="5.92" data-track-index="51" data-timeline-label="gara"><div class="gara-t">AI APERTE PIÙ FORTI</div><div class="corsia" style="top:700px"><span>USA</span><div class="bar"><i id="b-usa"></i></div></div><div class="corsia" style="top:900px"><span>CINA</span><div class="bar"><i id="b-cina" style="background:#e5484d"></i></div></div><div id="gara-n" class="gara-n">OGGI IN TESTA: CINA</div></div>
+      <div id="f-pg1" class="clip g fondo" data-start="49.26" data-duration="5.85" data-track-index="52" data-timeline-label="f-pg1" style="background-color:#f4f1ec"></div>
+      <div id="pg1" class="clip g pg" data-start="49.26" data-duration="5.85" data-track-index="53" data-timeline-label="pg1" style="height:1350px"><div class="pg-fin"><div id="pg1-drift" class="pg-drift"><div id="pg1-cam" class="pg-cam"><img src="assets/pagine/amazon-ergo.png" alt="" style="width:1080px;height:35162.791px"><i id="pg1-e0-0" class="pg-evid " style="left:697.767px;top:2627.186px;width:242.047px;height:65.256px"></i><i id="pg1-e0-1" class="pg-evid " style="left:42.233px;top:2717.605px;width:972.93px;height:65.256px"></i><i id="pg1-e0-2" class="pg-evid " style="left:42.233px;top:2808.023px;width:437.953px;height:65.256px"></i><i id="pg1-e1-0" class="pg-evid rosso" style="left:79.907px;top:3270.163px;width:179.256px;height:52.698px"></i><i id="pg1-e1-1" class="pg-evid rosso" style="left:921.302px;top:3270.163px;width:78.791px;height:52.698px"></i><i id="pg1-e2-0" class="pg-evid " style="left:918.791px;top:3330.442px;width:81.302px;height:52.698px"></i></div><div id="pg1-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg1-onda" class="pg-onda"></i></div></div><div class="pg-sito">aboutamazon.com · 1 dicembre 2026</div></div>
+      <div id="e-argento" class="clip g emo" data-start="54.51" data-duration="0.6" data-track-index="54" data-timeline-label="e-argento" style="left:800px;top:1050px;width:200px;height:200px"><div id="e-argento-l" class="lot"></div></div>
+      <div id="f-nero3" class="clip g fondo griglia-f" data-start="55.11" data-duration="2.57" data-track-index="55" data-timeline-label="f-nero3" style="background-color:#0b0b0e"></div>
+      <div id="k33" class="clip g pieno-trasp" data-start="55.11" data-duration="2.57" data-track-index="56" data-timeline-label="k33"><div id="k33_0" class="kparola" style="color:#f5efe6;font-size:128px">E</div><div id="k33_1" class="kparola" style="color:#f5efe6;font-size:128px">ora</div><div id="k33_2" class="kparola" style="color:#f5efe6;font-size:128px">arriviamo</div><div id="k33_3" class="kparola" style="color:#f5efe6;font-size:128px">alla</div><div id="k33_4" class="kparola" style="color:#f5efe6;font-size:128px">parte</div><div id="k33_5" class="kparola" style="color:#f5efe6;font-size:128px">più</div><div id="k33_6" class="kparola" style="color:#ff7a1a;font-size:190px">furba.</div></div>
+      <div id="e-furbo" class="clip g emo" data-start="56.86" data-duration="0.82" data-track-index="57" data-timeline-label="e-furbo" style="left:425px;top:445px;width:230px;height:230px"><div id="e-furbo-l" class="lot"></div></div>
+      <div id="f-gb" class="clip g fondo" data-start="57.68" data-duration="7.62" data-track-index="58" data-timeline-label="f-gb" style="background-color:#f4f1ec"></div>
+      <div id="gb" class="clip g pieno-trasp" data-start="57.68" data-duration="6.46" data-track-index="59" data-timeline-label="gb"><div class="gb-riga" style="top:440px"><span>ERGO (FILE)</span><div class="gb-bar"><i id="gb-ergo" style="background:#2f6bff"></i></div><b><span id="gb-n">0</span> GB</b></div><div id="gb-r2" class="gb-riga" style="top:800px"><span>IL TUO PC (MEMORIA)</span><div class="gb-bar"><i id="gb-pc" style="background:#141414"></i></div><b>16 GB</b></div><div id="solo-file" class="tag-sotto">SOLO I FILE</div><div id="pc-ko" class="pc-ko">MEMORIA INSUFFICIENTE</div></div>
+      <div id="e-fuoco" class="clip g emo" data-start="63.48" data-duration="0.66" data-track-index="60" data-timeline-label="e-fuoco" style="left:780px;top:230px;width:200px;height:200px"><div id="e-fuoco-l" class="lot"></div></div>
+      <div id="rack" class="clip g pieno-trasp" data-start="64.14" data-duration="1.16" data-track-index="61" data-timeline-label="rack"><div id="rk0" class="rack" style="left:80px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk1" class="rack" style="left:268px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk2" class="rack" style="left:456px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk3" class="rack" style="left:644px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="rk4" class="rack" style="left:832px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rack-e">SERVER ENORMI</div></div>
+      <div id="f-nero4" class="clip g fondo griglia-f" data-start="65.3" data-duration="2.61" data-track-index="62" data-timeline-label="f-nero4" style="background-color:#0b0b0e"></div>
+      <div id="k39" class="clip g pieno-trasp" data-start="65.3" data-duration="1.83" data-track-index="63" data-timeline-label="k39"><div id="k39_0" class="kparola" style="color:#f5efe6;font-size:128px">E</div><div id="k39_1" class="kparola" style="color:#f5efe6;font-size:128px">chi</div><div id="k39_2" class="kparola" style="color:#f5efe6;font-size:128px">affitta</div><div id="k39_3" class="kparola" style="color:#f5efe6;font-size:128px">server</div><div id="k39_4" class="kparola" style="color:#f5efe6;font-size:128px">di</div><div id="k39_5" class="kparola" style="color:#f5efe6;font-size:128px">mestiere?</div></div>
+      <div id="t-amazon" class="clip g blocco su-scuro" data-start="67.13" data-duration="0.78" data-track-index="64" data-timeline-label="t-amazon"><div class="titolo" style="color:#ff7a1a;font-size:190px">AMAZON</div></div>
+      <div id="e-soldi" class="clip g emo" data-start="67.45" data-duration="0.46" data-track-index="65" data-timeline-label="e-soldi" style="left:420px;top:960px;width:240px;height:240px"><div id="e-soldi-l" class="lot"></div></div>
+      <div id="f-pg2" class="clip g fondo" data-start="67.91" data-duration="7.8" data-track-index="66" data-timeline-label="f-pg2" style="background-color:#f4f1ec"></div>
+      <div id="pg2" class="clip g pg" data-start="67.91" data-duration="7.8" data-track-index="67" data-timeline-label="pg2" style="height:1350px"><div class="pg-fin"><div id="pg2-drift" class="pg-drift"><div id="pg2-cam" class="pg-cam"><img src="assets/pagine/hf-ergo.png" alt="" style="width:1080px;height:23265.209px"><i id="pg2-e0-0" class="pg-evid " style="left:356.186px;top:7499.744px;width:661.488px;height:65.256px"></i><i id="pg2-e0-1" class="pg-evid " style="left:32.186px;top:7572.581px;width:528.372px;height:65.256px"></i></div><div id="pg2-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg2-onda" class="pg-onda"></i></div></div><div class="pg-sito">huggingface.co · scheda del modello</div></div>
+      <div id="prezzi" class="clip g pieno-trasp" data-start="71.41" data-duration="4.3" data-track-index="68" data-timeline-label="prezzi"><div id="px-velo" class="px-velo"></div><div id="px-r1" class="px-rit"><img src="assets/prezzi/ritaglio-1.png" alt="" style="width:710.163px;height:105.488px"><i class="px-sott"></i></div><div id="px-r3" class="px-rit"><img src="assets/prezzi/ritaglio-3.png" alt="" style="width:747.837px;height:105.488px"><i class="px-sott"></i></div><div id="px-schema" class="px-schema"><svg id="px-tu" class="px-tu" viewBox="0 0 170 170"><circle cx="85" cy="85" r="80" fill="none" stroke="#f5efe6" stroke-width="6"/><circle cx="85" cy="66" r="26" fill="#f5efe6"/><path d="M38 136 Q85 84 132 136" fill="#f5efe6"/></svg><img id="px-ergo" class="px-ergo" src="assets/prezzi/cubo-ergo.png" alt="Ergo"><div class="px-eti" style="left:130px">TU</div><div class="px-eti" style="left:780px">AMAZON</div><div id="px-corsia" class="px-corsia"></div><div id="px-in"><div id="px-gi0" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">un</div><div id="px-gi1" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">dol</div><div id="px-gi2" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">laro</div><div id="px-gi3" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">ogni</div><div id="px-gi4" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">mil</div><div id="px-gi5" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">ione</div><div id="px-gi6" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">di</div><div id="px-gi7" class="px-g" data-layout-allow-occlusion style="top:612px;background:#f5efe6">token</div></div><div id="px-out"><div id="px-go0" class="px-g" data-layout-allow-occlusion style="top:676px;background:#ff7a1a">tre</div><div id="px-go1" class="px-g" data-layout-allow-occlusion style="top:724px;background:#ff7a1a">per</div><div id="px-go2" class="px-g" data-layout-allow-occlusion style="top:676px;background:#ff7a1a">ogni</div><div id="px-go3" class="px-g" data-layout-allow-occlusion style="top:724px;background:#ff7a1a">mil</div><div id="px-go4" class="px-g" data-layout-allow-occlusion style="top:676px;background:#ff7a1a">ione</div><div id="px-go5" class="px-g" data-layout-allow-occlusion style="top:724px;background:#ff7a1a">che</div><div id="px-go6" class="px-g" data-layout-allow-occlusion style="top:676px;background:#ff7a1a">ti</div><div id="px-go7" class="px-g" data-layout-allow-occlusion style="top:724px;background:#ff7a1a">ris</div><div id="px-go8" class="px-g" data-layout-allow-occlusion style="top:676px;background:#ff7a1a">pon</div><div id="px-go9" class="px-g" data-layout-allow-occlusion style="top:724px;background:#ff7a1a">de</div></div><div id="px-b1-riga" class="px-riga" style="top:880px"><span>CHE LE MANDI</span><div class="px-pista"><b id="px-b1" style="width:273px;background:#f5efe6"></b></div><div id="px-v1" class="px-val">1 $</div></div><div id="px-b3-riga" class="px-riga" style="top:1080px"><span>CHE TI RISPONDE</span><div class="px-pista"><b id="px-b3" style="width:820px;background:#ff7a1a"></b><i class="px-tacca" style="left:271px"></i><i class="px-tacca" style="left:544px"></i></div><div id="px-v3" class="px-val" style="color:#ff7a1a"><span id="px-n3">1</span> $</div></div></div></div>
+      <div id="f-chip" class="clip g fondo" data-start="75.71" data-duration="6.29" data-track-index="69" data-timeline-label="f-chip" style="background-color:#f4f1ec"></div>
+      <div id="chip" class="clip g pieno-trasp" data-start="75.71" data-duration="6.29" data-track-index="70" data-timeline-label="chip"><div id="chip-c" class="chip-c"><i style="left:40px;top:-34px"></i><i style="left:40px;bottom:-34px"></i><i class="v" style="top:40px;left:-34px"></i><i class="v" style="top:40px;right:-34px"></i><i style="left:92px;top:-34px"></i><i style="left:92px;bottom:-34px"></i><i class="v" style="top:92px;left:-34px"></i><i class="v" style="top:92px;right:-34px"></i><i style="left:144px;top:-34px"></i><i style="left:144px;bottom:-34px"></i><i class="v" style="top:144px;left:-34px"></i><i class="v" style="top:144px;right:-34px"></i><i style="left:196px;top:-34px"></i><i style="left:196px;bottom:-34px"></i><i class="v" style="top:196px;left:-34px"></i><i class="v" style="top:196px;right:-34px"></i><i style="left:248px;top:-34px"></i><i style="left:248px;bottom:-34px"></i><i class="v" style="top:248px;left:-34px"></i><i class="v" style="top:248px;right:-34px"></i><i style="left:300px;top:-34px"></i><i style="left:300px;bottom:-34px"></i><i class="v" style="top:300px;left:-34px"></i><i class="v" style="top:300px;right:-34px"></i><i style="left:352px;top:-34px"></i><i style="left:352px;bottom:-34px"></i><i class="v" style="top:352px;left:-34px"></i><i class="v" style="top:352px;right:-34px"></i><i style="left:404px;top:-34px"></i><i style="left:404px;bottom:-34px"></i><i class="v" style="top:404px;left:-34px"></i><i class="v" style="top:404px;right:-34px"></i><i style="left:456px;top:-34px"></i><i style="left:456px;bottom:-34px"></i><i class="v" style="top:456px;left:-34px"></i><i class="v" style="top:456px;right:-34px"></i><i style="left:508px;top:-34px"></i><i style="left:508px;bottom:-34px"></i><i class="v" style="top:508px;left:-34px"></i><i class="v" style="top:508px;right:-34px"></i><b>TRAINIUM<br>3SR</b><span>AWS</span></div><div class="chip-e">NUOVO CHIP · PRESENTATO IL 1/12/2026</div><div id="chip-v" class="chip-v">RISPOSTE PIÙ VELOCI</div></div>
+      <div id="e-razzo" class="clip g emo" data-start="81.51" data-duration="0.49" data-track-index="71" data-timeline-label="e-razzo" style="left:755px;top:1065px;width:210px;height:210px"><div id="e-razzo-l" class="lot"></div></div>
+      <div id="f-pg3" class="clip g fondo" data-start="82" data-duration="5.44" data-track-index="72" data-timeline-label="f-pg3" style="background-color:#f4f1ec"></div>
+      <div id="pg3" class="clip g pg" data-start="82" data-duration="5.44" data-track-index="73" data-timeline-label="pg3" style="height:1350px"><div class="pg-fin"><div id="pg3-drift" class="pg-drift"><div id="pg3-cam" class="pg-cam"><img src="assets/pagine/hf-licenza.png" alt="" style="width:1080px;height:14125.395px"><i id="pg3-e0-0" class="pg-evid " style="left:722.884px;top:3084.302px;width:199.349px;height:65.256px"></i><i id="pg3-e0-1" class="pg-evid " style="left:160.279px;top:3159.651px;width:500.744px;height:65.256px"></i><i id="pg3-e1-0" class="pg-evid rosso" style="left:444.093px;top:3305.326px;width:422.884px;height:65.256px"></i></div><div id="pg3-cur" class="pg-cur"><svg viewBox="0 0 40 52" width="58" height="75"><path d="M3 3 L3 44 L14 34 L22 50 L29 47 L21 31 L36 31 Z" fill="#141414" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div><i id="pg3-onda" class="pg-onda"></i></div></div><div class="pg-sito">huggingface.co · licenza di Ergo</div></div>
+      <div id="f-benzina" class="clip g fondo" data-start="87.44" data-duration="3.75" data-track-index="74" data-timeline-label="f-benzina" style="background-color:#f4f1ec"></div>
+      <video id="chip2" class="clip chip3d" src="assets/grafiche3d/chip.webm" muted playsinline style="left:-30px;top:220px;width:520px;height:520px" data-start="87.44" data-duration="2" data-track-index="75" data-timeline-label="chip AI 3D (Blender)"></video>
+      <div id="chip2-fermo" class="clip g pieno-trasp" data-start="89.44" data-duration="1.75" data-track-index="76" data-timeline-label="chip2-fermo"><img class="chip3d" src="assets/grafiche3d/chip-fine.png" style="left:-30px;top:220px;width:520px;height:520px" alt=""></div>
+      <div id="benzina" class="clip g pieno-trasp" data-start="87.44" data-duration="3.75" data-track-index="77" data-timeline-label="benzina"><div class="meta sx"><div id="m-gratis" class="cartello" style="background:#2f9e5a">GRATIS</div></div><div class="meta dx"><svg id="pompa" class="pompa" viewBox="0 0 300 460"><g fill="none" stroke="#141414" stroke-width="14" stroke-linejoin="round"><rect x="40" y="40" width="160" height="380" rx="20" fill="#ff7a1a"/><rect x="70" y="80" width="100" height="80" rx="8" fill="#fff"/><path d="M200 150 L250 170 L250 330 Q250 370 220 360"/></g></svg><div class="contatore"><span id="pompa-n">0,00</span> $</div><div id="m-loro" class="cartello" style="background:#ff7a1a">LORO</div></div></div>
+      <div id="e-ali" class="clip g emo" data-start="89.66" data-duration="1.53" data-track-index="78" data-timeline-label="e-ali" style="left:725px;top:205px;width:190px;height:190px"><div id="e-ali-l" class="lot"></div></div>
+      <div id="f-nero5" class="clip g fondo griglia-f" data-start="91.19" data-duration="7.31" data-track-index="79" data-timeline-label="f-nero5" style="background-color:#0b0b0e"></div>
+      <div id="t-chi" class="clip g blocco su-scuro" data-start="91.24" data-duration="7.26" data-track-index="80" data-timeline-label="t-chi"><div class="titolo" style="color:#f5efe6;font-size:100px">CHI TI VENDE<br>LA BENZINA?</div></div>
+      <div id="e-occhi" class="clip g emo" data-start="94.94" data-duration="3.56" data-track-index="81" data-timeline-label="e-occhi" style="left:435px;top:895px;width:210px;height:210px"><div id="e-occhi-l" class="lot"></div></div>
+      <div id="c0" class="clip cap" data-start="0" data-duration="1.4" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px;top:720px"><div class="ci"><span id="c0w0" class="cw"><span id="c0h0" class="hl"></span><span id="c0t0" class="tx" style="color:#f5efe6">Amazon</span></span><span id="c0w1" class="cw"><span id="c0h1" class="hl"></span><span id="c0t1" class="tx" style="color:#f5efe6">ha</span></span><span id="c0w2" class="cw"><span id="c0h2" class="hl"></span><span id="c0t2" class="tx" style="color:#f5efe6">appena</span></span><span id="c0w3" class="cw"><span id="c0h3" class="hl"></span><span id="c0t3" class="tx" style="color:#f5efe6">creato</span></span></div></div>
+      <div id="c1" class="clip cap" data-start="1.4" data-duration="2.19" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px;top:720px"><div class="ci"><span id="c1w0" class="cw"><span id="c1h0" class="hl"></span><span id="c1t0" class="tx" style="color:#f5efe6">la</span></span><span id="c1w1" class="cw"><span id="c1h1" class="hl"></span><span id="c1t1" class="tx" style="color:#f5efe6">AI</span></span><span id="c1w2" class="cw"><span id="c1h2" class="hl"></span><span id="c1t2" class="tx" style="color:#f5efe6">aperta</span></span><span id="c1w3" class="cw"><span id="c1h3" class="hl"></span><span id="c1t3" class="tx" style="color:#f5efe6">più</span></span><span id="c1w4" class="cw"><span id="c1h4" class="hl"></span><span id="c1t4" class="tx" style="color:#f2c230">forte</span></span><span id="c1w5" class="cw"><span id="c1h5" class="hl"></span><span id="c1t5" class="tx" style="color:#f5efe6">d'America</span></span></div></div>
+      <div id="c2" class="clip cap" data-start="3.59" data-duration="1.99" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px;top:720px"><div class="ci"><span id="c2w0" class="cw"><span id="c2h0" class="hl"></span><span id="c2t0" class="tx" style="color:#f5efe6">e</span></span><span id="c2w1" class="cw"><span id="c2h1" class="hl"></span><span id="c2t1" class="tx" style="color:#f5efe6">invece</span></span><span id="c2w2" class="cw"><span id="c2h2" class="hl"></span><span id="c2t2" class="tx" style="color:#f5efe6">di</span></span><span id="c2w3" class="cw"><span id="c2h3" class="hl"></span><span id="c2t3" class="tx" style="color:#f5efe6">vendertela,</span></span><span id="c2w4" class="cw"><span id="c2h4" class="hl"></span><span id="c2t4" class="tx" style="color:#f5efe6">te</span></span><span id="c2w5" class="cw"><span id="c2h5" class="hl"></span><span id="c2t5" class="tx" style="color:#f5efe6">la</span></span><span id="c2w6" class="cw"><span id="c2h6" class="hl"></span><span id="c2t6" class="tx" style="color:#f2c230">regala.</span></span></div></div>
+      <div id="c3" class="clip cap" data-start="5.58" data-duration="1.36" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px;top:720px"><div class="ci"><span id="c3w0" class="cw"><span id="c3h0" class="hl"></span><span id="c3t0" class="tx" style="color:#f5efe6">La</span></span><span id="c3w1" class="cw"><span id="c3h1" class="hl"></span><span id="c3t1" class="tx" style="color:#f5efe6">puoi</span></span><span id="c3w2" class="cw"><span id="c3h2" class="hl"></span><span id="c3t2" class="tx" style="color:#f5efe6">scaricare</span></span><span id="c3w3" class="cw"><span id="c3h3" class="hl"></span><span id="c3t3" class="tx" style="color:#f2c230">gratis,</span></span></div></div>
       <div id="c4" class="clip cap" data-start="6.94" data-duration="1.47" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:56px" data-chiaro><div class="ci"><span id="c4w0" class="cw"><span id="c4h0" class="hl"></span><span id="c4t0" class="tx" style="color:#141414">adesso,</span></span><span id="c4w1" class="cw"><span id="c4h1" class="hl"></span><span id="c4t1" class="tx" style="color:#141414">da</span></span><span id="c4w2" class="cw"><span id="c4h2" class="hl"></span><span id="c4t2" class="tx" style="color:#141414">internet.</span></span></div></div>
       <div id="c5" class="clip cap" data-start="8.41" data-duration="2.33" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c5w0" class="cw"><span id="c5h0" class="hl"></span><span id="c5t0" class="tx" style="color:#141414">Si</span></span><span id="c5w1" class="cw"><span id="c5h1" class="hl"></span><span id="c5t1" class="tx" style="color:#141414">chiama</span></span><span id="c5w2" class="cw"><span id="c5h2" class="hl"></span><span id="c5t2" class="tx" style="color:#1f4fd6">Ergo,</span></span><span id="c5w3" class="cw"><span id="c5h3" class="hl"></span><span id="c5t3" class="tx" style="color:#141414">scrive</span></span><span id="c5w4" class="cw"><span id="c5h4" class="hl"></span><span id="c5t4" class="tx" style="color:#141414">codice</span></span><span id="c5w5" class="cw"><span id="c5h5" class="hl"></span><span id="c5t5" class="tx" style="color:#141414">da</span></span><span id="c5w6" class="cw"><span id="c5h6" class="hl"></span><span id="c5t6" class="tx" style="color:#141414">sola</span></span></div></div>
       <div id="c6" class="clip cap" data-start="10.74" data-duration="2.91" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c6w0" class="cw"><span id="c6h0" class="hl"></span><span id="c6t0" class="tx" style="color:#141414">e</span></span><span id="c6w1" class="cw"><span id="c6h1" class="hl"></span><span id="c6t1" class="tx" style="color:#141414">dentro</span></span><span id="c6w2" class="cw"><span id="c6h2" class="hl"></span><span id="c6t2" class="tx" style="color:#141414">ha</span></span><span id="c6w3" class="cw"><span id="c6h3" class="hl"></span><span id="c6t3" class="tx" style="color:#1f4fd6">1.100</span></span><span id="c6w4" class="cw"><span id="c6h4" class="hl"></span><span id="c6t4" class="tx" style="color:#141414">miliardi</span></span><span id="c6w5" class="cw"><span id="c6h5" class="hl"></span><span id="c6t5" class="tx" style="color:#141414">di</span></span><span id="c6w6" class="cw"><span id="c6h6" class="hl"></span><span id="c6t6" class="tx" style="color:#141414">numeri.</span></span></div></div>
       <div id="c10" class="clip cap" data-start="18.12" data-duration="1.45" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c10w0" class="cw"><span id="c10h0" class="hl"></span><span id="c10t0" class="tx" style="color:#f5efe6">Il</span></span><span id="c10w1" class="cw"><span id="c10h1" class="hl"></span><span id="c10t1" class="tx" style="color:#f5efe6">motivo</span></span><span id="c10w2" class="cw"><span id="c10h2" class="hl"></span><span id="c10t2" class="tx" style="color:#f5efe6">sta</span></span><span id="c10w3" class="cw"><span id="c10h3" class="hl"></span><span id="c10t3" class="tx" style="color:#f5efe6">in</span></span><span id="c10w4" class="cw"><span id="c10h4" class="hl"></span><span id="c10t4" class="tx" style="color:#f5efe6">due</span></span><span id="c10w5" class="cw"><span id="c10h5" class="hl"></span><span id="c10t5" class="tx" style="color:#f5efe6">parole</span></span></div></div>
       <div id="c11" class="clip cap" data-start="19.57" data-duration="1.49" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c11w0" class="cw"><span id="c11h0" class="hl"></span><span id="c11t0" class="tx" style="color:#f5efe6">che</span></span><span id="c11w1" class="cw"><span id="c11h1" class="hl"></span><span id="c11t1" class="tx" style="color:#f5efe6">quasi</span></span><span id="c11w2" class="cw"><span id="c11h2" class="hl"></span><span id="c11t2" class="tx" style="color:#f5efe6">nessuno</span></span><span id="c11w3" class="cw"><span id="c11h3" class="hl"></span><span id="c11t3" class="tx" style="color:#f5efe6">ha</span></span><span id="c11w4" class="cw"><span id="c11h4" class="hl"></span><span id="c11t4" class="tx" style="color:#f5efe6">capito:</span></span></div></div>
-      <div id="c13" class="clip cap" data-start="21.96" data-duration="1.87" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c13w0" class="cw"><span id="c13h0" class="hl"></span><span id="c13t0" class="tx" style="color:#141414">Facci</span></span><span id="c13w1" class="cw"><span id="c13h1" class="hl"></span><span id="c13t1" class="tx" style="color:#141414">caso:</span></span><span id="c13w2" class="cw"><span id="c13h2" class="hl"></span><span id="c13t2" class="tx" style="color:#141414">una</span></span><span id="c13w3" class="cw"><span id="c13h3" class="hl"></span><span id="c13t3" class="tx" style="color:#141414">AI,</span></span><span id="c13w4" class="cw"><span id="c13h4" class="hl"></span><span id="c13t4" class="tx" style="color:#141414">dentro,</span></span></div></div>
-      <div id="c14" class="clip cap" data-start="23.83" data-duration="1.17" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c14w0" class="cw"><span id="c14h0" class="hl"></span><span id="c14t0" class="tx" style="color:#141414">è</span></span><span id="c14w1" class="cw"><span id="c14h1" class="hl"></span><span id="c14t1" class="tx" style="color:#141414">fatta</span></span><span id="c14w2" class="cw"><span id="c14h2" class="hl"></span><span id="c14t2" class="tx" style="color:#141414">solo</span></span><span id="c14w3" class="cw"><span id="c14h3" class="hl"></span><span id="c14t3" class="tx" style="color:#141414">di</span></span><span id="c14w4" class="cw"><span id="c14h4" class="hl"></span><span id="c14t4" class="tx" style="color:#1f4fd6">numeri,</span></span></div></div>
-      <div id="c15" class="clip cap" data-start="25" data-duration="2.06" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c15w0" class="cw"><span id="c15h0" class="hl"></span><span id="c15t0" class="tx" style="color:#141414">imparati</span></span><span id="c15w1" class="cw"><span id="c15h1" class="hl"></span><span id="c15t1" class="tx" style="color:#141414">durante</span></span><span id="c15w2" class="cw"><span id="c15h2" class="hl"></span><span id="c15t2" class="tx" style="color:#141414">l'addestramento,</span></span></div></div>
-      <div id="c16" class="clip cap" data-start="27.06" data-duration="1.87" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c16w0" class="cw"><span id="c16h0" class="hl"></span><span id="c16t0" class="tx" style="color:#141414">e</span></span><span id="c16w1" class="cw"><span id="c16h1" class="hl"></span><span id="c16t1" class="tx" style="color:#141414">questi</span></span><span id="c16w2" class="cw"><span id="c16h2" class="hl"></span><span id="c16t2" class="tx" style="color:#141414">numeri</span></span><span id="c16w3" class="cw"><span id="c16h3" class="hl"></span><span id="c16t3" class="tx" style="color:#141414">si</span></span><span id="c16w4" class="cw"><span id="c16h4" class="hl"></span><span id="c16t4" class="tx" style="color:#141414">chiamano</span></span><span id="c16w5" class="cw"><span id="c16h5" class="hl"></span><span id="c16t5" class="tx" style="color:#1f4fd6">pesi.</span></span></div></div>
-      <div id="c17" class="clip cap" data-start="28.93" data-duration="1.54" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c17w0" class="cw"><span id="c17h0" class="hl"></span><span id="c17t0" class="tx" style="color:#141414">Di</span></span><span id="c17w1" class="cw"><span id="c17h1" class="hl"></span><span id="c17t1" class="tx" style="color:#141414">solito</span></span><span id="c17w2" class="cw"><span id="c17h2" class="hl"></span><span id="c17t2" class="tx" style="color:#141414">un'azienda</span></span><span id="c17w3" class="cw"><span id="c17h3" class="hl"></span><span id="c17t3" class="tx" style="color:#141414">se</span></span><span id="c17w4" class="cw"><span id="c17h4" class="hl"></span><span id="c17t4" class="tx" style="color:#141414">li</span></span><span id="c17w5" class="cw"><span id="c17h5" class="hl"></span><span id="c17t5" class="tx" style="color:#141414">tiene</span></span></div></div>
+      <div id="c13" class="clip cap" data-start="21.96" data-duration="1.87" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c13w0" class="cw"><span id="c13h0" class="hl"></span><span id="c13t0" class="tx" style="color:#f5efe6">Facci</span></span><span id="c13w1" class="cw"><span id="c13h1" class="hl"></span><span id="c13t1" class="tx" style="color:#f5efe6">caso:</span></span><span id="c13w2" class="cw"><span id="c13h2" class="hl"></span><span id="c13t2" class="tx" style="color:#f5efe6">una</span></span><span id="c13w3" class="cw"><span id="c13h3" class="hl"></span><span id="c13t3" class="tx" style="color:#f5efe6">AI,</span></span><span id="c13w4" class="cw"><span id="c13h4" class="hl"></span><span id="c13t4" class="tx" style="color:#f5efe6">dentro,</span></span></div></div>
+      <div id="c14" class="clip cap" data-start="23.83" data-duration="1.17" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c14w0" class="cw"><span id="c14h0" class="hl"></span><span id="c14t0" class="tx" style="color:#f5efe6">è</span></span><span id="c14w1" class="cw"><span id="c14h1" class="hl"></span><span id="c14t1" class="tx" style="color:#f5efe6">fatta</span></span><span id="c14w2" class="cw"><span id="c14h2" class="hl"></span><span id="c14t2" class="tx" style="color:#f5efe6">solo</span></span><span id="c14w3" class="cw"><span id="c14h3" class="hl"></span><span id="c14t3" class="tx" style="color:#f5efe6">di</span></span><span id="c14w4" class="cw"><span id="c14h4" class="hl"></span><span id="c14t4" class="tx" style="color:#f2c230">numeri,</span></span></div></div>
+      <div id="c15" class="clip cap" data-start="25" data-duration="2.06" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c15w0" class="cw"><span id="c15h0" class="hl"></span><span id="c15t0" class="tx" style="color:#f5efe6">imparati</span></span><span id="c15w1" class="cw"><span id="c15h1" class="hl"></span><span id="c15t1" class="tx" style="color:#f5efe6">durante</span></span><span id="c15w2" class="cw"><span id="c15h2" class="hl"></span><span id="c15t2" class="tx" style="color:#f5efe6">l'addestramento,</span></span></div></div>
+      <div id="c16" class="clip cap" data-start="27.06" data-duration="1.87" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c16w0" class="cw"><span id="c16h0" class="hl"></span><span id="c16t0" class="tx" style="color:#f5efe6">e</span></span><span id="c16w1" class="cw"><span id="c16h1" class="hl"></span><span id="c16t1" class="tx" style="color:#f5efe6">questi</span></span><span id="c16w2" class="cw"><span id="c16h2" class="hl"></span><span id="c16t2" class="tx" style="color:#f5efe6">numeri</span></span><span id="c16w3" class="cw"><span id="c16h3" class="hl"></span><span id="c16t3" class="tx" style="color:#f5efe6">si</span></span><span id="c16w4" class="cw"><span id="c16h4" class="hl"></span><span id="c16t4" class="tx" style="color:#f5efe6">chiamano</span></span><span id="c16w5" class="cw"><span id="c16h5" class="hl"></span><span id="c16t5" class="tx" style="color:#f2c230">pesi.</span></span></div></div>
+      <div id="c17" class="clip cap" data-start="28.93" data-duration="1.54" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c17w0" class="cw"><span id="c17h0" class="hl"></span><span id="c17t0" class="tx" style="color:#f5efe6">Di</span></span><span id="c17w1" class="cw"><span id="c17h1" class="hl"></span><span id="c17t1" class="tx" style="color:#f5efe6">solito</span></span><span id="c17w2" class="cw"><span id="c17h2" class="hl"></span><span id="c17t2" class="tx" style="color:#f5efe6">un'azienda</span></span><span id="c17w3" class="cw"><span id="c17h3" class="hl"></span><span id="c17t3" class="tx" style="color:#f5efe6">se</span></span><span id="c17w4" class="cw"><span id="c17h4" class="hl"></span><span id="c17t4" class="tx" style="color:#f5efe6">li</span></span><span id="c17w5" class="cw"><span id="c17h5" class="hl"></span><span id="c17t5" class="tx" style="color:#f5efe6">tiene</span></span></div></div>
       <div id="c18" class="clip cap" data-start="30.47" data-duration="1.05" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c18w0" class="cw"><span id="c18h0" class="hl"></span><span id="c18t0" class="tx" style="color:#141414">chiusi</span></span><span id="c18w1" class="cw"><span id="c18h1" class="hl"></span><span id="c18t1" class="tx" style="color:#141414">nei</span></span><span id="c18w2" class="cw"><span id="c18h2" class="hl"></span><span id="c18t2" class="tx" style="color:#141414">suoi</span></span><span id="c18w3" class="cw"><span id="c18h3" class="hl"></span><span id="c18t3" class="tx" style="color:#141414">server</span></span></div></div>
       <div id="c19" class="clip cap" data-start="31.52" data-duration="2.35" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c19w0" class="cw"><span id="c19h0" class="hl"></span><span id="c19t0" class="tx" style="color:#141414">e</span></span><span id="c19w1" class="cw"><span id="c19h1" class="hl"></span><span id="c19t1" class="tx" style="color:#141414">tu</span></span><span id="c19w2" class="cw"><span id="c19h2" class="hl"></span><span id="c19t2" class="tx" style="color:#141414">ci</span></span><span id="c19w3" class="cw"><span id="c19h3" class="hl"></span><span id="c19t3" class="tx" style="color:#141414">parli</span></span><span id="c19w4" class="cw"><span id="c19h4" class="hl"></span><span id="c19t4" class="tx" style="color:#141414">da</span></span><span id="c19w5" class="cw"><span id="c19h5" class="hl"></span><span id="c19t5" class="tx" style="color:#141414">fuori,</span></span><span id="c19w6" class="cw"><span id="c19h6" class="hl"></span><span id="c19t6" class="tx" style="color:#141414">come</span></span><span id="c19w7" class="cw"><span id="c19h7" class="hl"></span><span id="c19t7" class="tx" style="color:#141414">a</span></span><span id="c19w8" class="cw"><span id="c19h8" class="hl"></span><span id="c19t8" class="tx" style="color:#141414">uno</span></span><span id="c19w9" class="cw"><span id="c19h9" class="hl"></span><span id="c19t9" class="tx" style="color:#1f4fd6">sportello.</span></span></div></div>
       <div id="c20" class="clip cap" data-start="33.87" data-duration="1.2" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c20w0" class="cw"><span id="c20h0" class="hl"></span><span id="c20t0" class="tx" style="color:#141414">Qui</span></span><span id="c20w1" class="cw"><span id="c20h1" class="hl"></span><span id="c20t1" class="tx" style="color:#141414">invece</span></span><span id="c20w2" class="cw"><span id="c20h2" class="hl"></span><span id="c20t2" class="tx" style="color:#141414">te</span></span><span id="c20w3" class="cw"><span id="c20h3" class="hl"></span><span id="c20t3" class="tx" style="color:#141414">li</span></span><span id="c20w4" class="cw"><span id="c20h4" class="hl"></span><span id="c20t4" class="tx" style="color:#1f4fd6">danno:</span></span></div></div>
@@ -251,8 +269,8 @@
       <div id="c38" class="clip cap" data-start="64.14" data-duration="1.16" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c38w0" class="cw"><span id="c38h0" class="hl"></span><span id="c38t0" class="tx" style="color:#141414">servono</span></span><span id="c38w1" class="cw"><span id="c38h1" class="hl"></span><span id="c38t1" class="tx" style="color:#141414">server</span></span><span id="c38w2" class="cw"><span id="c38h2" class="hl"></span><span id="c38t2" class="tx" style="color:#1f4fd6">enormi.</span></span></div></div>
       <div id="c41" class="clip cap" data-start="67.91" data-duration="2.19" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c41w0" class="cw"><span id="c41h0" class="hl"></span><span id="c41t0" class="tx" style="color:#141414">Infatti</span></span><span id="c41w1" class="cw"><span id="c41h1" class="hl"></span><span id="c41t1" class="tx" style="color:#141414">la</span></span><span id="c41w2" class="cw"><span id="c41h2" class="hl"></span><span id="c41t2" class="tx" style="color:#141414">stessa</span></span><span id="c41w3" class="cw"><span id="c41h3" class="hl"></span><span id="c41t3" class="tx" style="color:#141414">AI</span></span><span id="c41w4" class="cw"><span id="c41h4" class="hl"></span><span id="c41t4" class="tx" style="color:#141414">te</span></span><span id="c41w5" class="cw"><span id="c41h5" class="hl"></span><span id="c41t5" class="tx" style="color:#141414">la</span></span><span id="c41w6" class="cw"><span id="c41h6" class="hl"></span><span id="c41t6" class="tx" style="color:#141414">vende</span></span></div></div>
       <div id="c42" class="clip cap" data-start="70.1" data-duration="1.31" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c42w0" class="cw"><span id="c42h0" class="hl"></span><span id="c42t0" class="tx" style="color:#141414">già</span></span><span id="c42w1" class="cw"><span id="c42h1" class="hl"></span><span id="c42t1" class="tx" style="color:#1f4fd6">accesa</span></span><span id="c42w2" class="cw"><span id="c42h2" class="hl"></span><span id="c42t2" class="tx" style="color:#141414">sul</span></span><span id="c42w3" class="cw"><span id="c42h3" class="hl"></span><span id="c42t3" class="tx" style="color:#141414">suo</span></span><span id="c42w4" class="cw"><span id="c42h4" class="hl"></span><span id="c42t4" class="tx" style="color:#141414">cloud:</span></span></div></div>
-      <div id="c43" class="clip cap" data-start="71.41" data-duration="2.47" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c43w0" class="cw"><span id="c43h0" class="hl"></span><span id="c43t0" class="tx" style="color:#141414">un</span></span><span id="c43w1" class="cw"><span id="c43h1" class="hl"></span><span id="c43t1" class="tx" style="color:#1f4fd6">dollaro</span></span><span id="c43w2" class="cw"><span id="c43h2" class="hl"></span><span id="c43t2" class="tx" style="color:#141414">ogni</span></span><span id="c43w3" class="cw"><span id="c43h3" class="hl"></span><span id="c43t3" class="tx" style="color:#141414">milione</span></span><span id="c43w4" class="cw"><span id="c43h4" class="hl"></span><span id="c43t4" class="tx" style="color:#141414">di</span></span><span id="c43w5" class="cw"><span id="c43h5" class="hl"></span><span id="c43t5" class="tx" style="color:#141414">token</span></span><span id="c43w6" class="cw"><span id="c43h6" class="hl"></span><span id="c43t6" class="tx" style="color:#141414">che</span></span><span id="c43w7" class="cw"><span id="c43h7" class="hl"></span><span id="c43t7" class="tx" style="color:#141414">le</span></span><span id="c43w8" class="cw"><span id="c43h8" class="hl"></span><span id="c43t8" class="tx" style="color:#141414">mandi,</span></span></div></div>
-      <div id="c44" class="clip cap" data-start="73.88" data-duration="1.83" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c44w0" class="cw"><span id="c44h0" class="hl"></span><span id="c44t0" class="tx" style="color:#1f4fd6">tre</span></span><span id="c44w1" class="cw"><span id="c44h1" class="hl"></span><span id="c44t1" class="tx" style="color:#141414">per</span></span><span id="c44w2" class="cw"><span id="c44h2" class="hl"></span><span id="c44t2" class="tx" style="color:#141414">ogni</span></span><span id="c44w3" class="cw"><span id="c44h3" class="hl"></span><span id="c44t3" class="tx" style="color:#141414">milione</span></span><span id="c44w4" class="cw"><span id="c44h4" class="hl"></span><span id="c44t4" class="tx" style="color:#141414">che</span></span><span id="c44w5" class="cw"><span id="c44h5" class="hl"></span><span id="c44t5" class="tx" style="color:#141414">ti</span></span><span id="c44w6" class="cw"><span id="c44h6" class="hl"></span><span id="c44t6" class="tx" style="color:#141414">risponde.</span></span></div></div>
+      <div id="c43" class="clip cap" data-start="71.41" data-duration="2.47" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px"><div class="ci"><span id="c43w0" class="cw"><span id="c43h0" class="hl"></span><span id="c43t0" class="tx" style="color:#f5efe6">un</span></span><span id="c43w1" class="cw"><span id="c43h1" class="hl"></span><span id="c43t1" class="tx" style="color:#f2c230">dollaro</span></span><span id="c43w2" class="cw"><span id="c43h2" class="hl"></span><span id="c43t2" class="tx" style="color:#f5efe6">ogni</span></span><span id="c43w3" class="cw"><span id="c43h3" class="hl"></span><span id="c43t3" class="tx" style="color:#f5efe6">milione</span></span><span id="c43w4" class="cw"><span id="c43h4" class="hl"></span><span id="c43t4" class="tx" style="color:#f5efe6">di</span></span><span id="c43w5" class="cw"><span id="c43h5" class="hl"></span><span id="c43t5" class="tx" style="color:#f5efe6">token</span></span><span id="c43w6" class="cw"><span id="c43h6" class="hl"></span><span id="c43t6" class="tx" style="color:#f5efe6">che</span></span><span id="c43w7" class="cw"><span id="c43h7" class="hl"></span><span id="c43t7" class="tx" style="color:#f5efe6">le</span></span><span id="c43w8" class="cw"><span id="c43h8" class="hl"></span><span id="c43t8" class="tx" style="color:#f5efe6">mandi,</span></span></div></div>
+      <div id="c44" class="clip cap" data-start="73.88" data-duration="1.83" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px"><div class="ci"><span id="c44w0" class="cw"><span id="c44h0" class="hl"></span><span id="c44t0" class="tx" style="color:#f2c230">tre</span></span><span id="c44w1" class="cw"><span id="c44h1" class="hl"></span><span id="c44t1" class="tx" style="color:#f5efe6">per</span></span><span id="c44w2" class="cw"><span id="c44h2" class="hl"></span><span id="c44t2" class="tx" style="color:#f5efe6">ogni</span></span><span id="c44w3" class="cw"><span id="c44h3" class="hl"></span><span id="c44t3" class="tx" style="color:#f5efe6">milione</span></span><span id="c44w4" class="cw"><span id="c44h4" class="hl"></span><span id="c44t4" class="tx" style="color:#f5efe6">che</span></span><span id="c44w5" class="cw"><span id="c44h5" class="hl"></span><span id="c44t5" class="tx" style="color:#f5efe6">ti</span></span><span id="c44w6" class="cw"><span id="c44h6" class="hl"></span><span id="c44t6" class="tx" style="color:#f5efe6">risponde.</span></span></div></div>
       <div id="c45" class="clip cap" data-start="75.71" data-duration="1.4" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c45w0" class="cw"><span id="c45h0" class="hl"></span><span id="c45t0" class="tx" style="color:#141414">Lo</span></span><span id="c45w1" class="cw"><span id="c45h1" class="hl"></span><span id="c45t1" class="tx" style="color:#141414">stesso</span></span><span id="c45w2" class="cw"><span id="c45h2" class="hl"></span><span id="c45t2" class="tx" style="color:#141414">giorno</span></span><span id="c45w3" class="cw"><span id="c45h3" class="hl"></span><span id="c45t3" class="tx" style="color:#141414">ha</span></span><span id="c45w4" class="cw"><span id="c45h4" class="hl"></span><span id="c45t4" class="tx" style="color:#141414">presentato</span></span></div></div>
       <div id="c46" class="clip cap" data-start="77.11" data-duration="2.13" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px" data-chiaro><div class="ci"><span id="c46w0" class="cw"><span id="c46h0" class="hl"></span><span id="c46t0" class="tx" style="color:#141414">anche</span></span><span id="c46w1" class="cw"><span id="c46h1" class="hl"></span><span id="c46t1" class="tx" style="color:#141414">un</span></span><span id="c46w2" class="cw"><span id="c46h2" class="hl"></span><span id="c46t2" class="tx" style="color:#141414">chip</span></span><span id="c46w3" class="cw"><span id="c46h3" class="hl"></span><span id="c46t3" class="tx" style="color:#141414">nuovo,</span></span><span id="c46w4" class="cw"><span id="c46h4" class="hl"></span><span id="c46t4" class="tx" style="color:#141414">il</span></span><span id="c46w5" class="cw"><span id="c46h5" class="hl"></span><span id="c46t5" class="tx" style="color:#1f4fd6">Trainium</span></span><span id="c46w6" class="cw"><span id="c46h6" class="hl"></span><span id="c46t6" class="tx" style="color:#1f4fd6">3SR,</span></span></div></div>
       <div id="c47" class="clip cap" data-start="79.24" data-duration="1.73" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c47w0" class="cw"><span id="c47h0" class="hl"></span><span id="c47t0" class="tx" style="color:#141414">fatto</span></span><span id="c47w1" class="cw"><span id="c47h1" class="hl"></span><span id="c47t1" class="tx" style="color:#141414">apposta</span></span><span id="c47w2" class="cw"><span id="c47h2" class="hl"></span><span id="c47t2" class="tx" style="color:#141414">per</span></span><span id="c47w3" class="cw"><span id="c47h3" class="hl"></span><span id="c47t3" class="tx" style="color:#141414">far</span></span><span id="c47w4" class="cw"><span id="c47h4" class="hl"></span><span id="c47t4" class="tx" style="color:#141414">rispondere</span></span></div></div>
@@ -264,141 +282,61 @@
       <div id="c53" class="clip cap" data-start="89.36" data-duration="1.83" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c53w0" class="cw"><span id="c53h0" class="hl"></span><span id="c53t0" class="tx" style="color:#141414">la</span></span><span id="c53w1" class="cw"><span id="c53h1" class="hl"></span><span id="c53t1" class="tx" style="color:#141414">benzina</span></span><span id="c53w2" class="cw"><span id="c53h2" class="hl"></span><span id="c53t2" class="tx" style="color:#141414">la</span></span><span id="c53w3" class="cw"><span id="c53h3" class="hl"></span><span id="c53t3" class="tx" style="color:#141414">vendono</span></span><span id="c53w4" class="cw"><span id="c53h4" class="hl"></span><span id="c53t4" class="tx" style="color:#1f4fd6">loro.</span></span></div></div>
       <div id="c54" class="clip cap" data-start="91.19" data-duration="1.53" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c54w0" class="cw"><span id="c54h0" class="hl"></span><span id="c54t0" class="tx" style="color:#f5efe6">Quindi</span></span><span id="c54w1" class="cw"><span id="c54h1" class="hl"></span><span id="c54t1" class="tx" style="color:#f5efe6">la</span></span><span id="c54w2" class="cw"><span id="c54h2" class="hl"></span><span id="c54t2" class="tx" style="color:#f5efe6">prossima</span></span><span id="c54w3" class="cw"><span id="c54h3" class="hl"></span><span id="c54t3" class="tx" style="color:#f5efe6">volta</span></span></div></div>
       <div id="c55" class="clip cap" data-start="92.72" data-duration="2.16" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:46px"><div class="ci"><span id="c55w0" class="cw"><span id="c55h0" class="hl"></span><span id="c55t0" class="tx" style="color:#f5efe6">che</span></span><span id="c55w1" class="cw"><span id="c55h1" class="hl"></span><span id="c55t1" class="tx" style="color:#f5efe6">una</span></span><span id="c55w2" class="cw"><span id="c55h2" class="hl"></span><span id="c55t2" class="tx" style="color:#f5efe6">big</span></span><span id="c55w3" class="cw"><span id="c55h3" class="hl"></span><span id="c55t3" class="tx" style="color:#f5efe6">tech</span></span><span id="c55w4" class="cw"><span id="c55h4" class="hl"></span><span id="c55t4" class="tx" style="color:#f5efe6">ti</span></span><span id="c55w5" class="cw"><span id="c55h5" class="hl"></span><span id="c55t5" class="tx" style="color:#f5efe6">regala</span></span><span id="c55w6" class="cw"><span id="c55h6" class="hl"></span><span id="c55t6" class="tx" style="color:#f5efe6">qualcosa,</span></span></div></div>
-      <div id="c56" class="clip cap" data-start="94.88" data-duration="1.9" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c56w0" class="cw"><span id="c56h0" class="hl"></span><span id="c56t0" class="tx" style="color:#f5efe6">chiediti</span></span><span id="c56w1" class="cw"><span id="c56h1" class="hl"></span><span id="c56t1" class="tx" style="color:#f5efe6">chi</span></span><span id="c56w2" class="cw"><span id="c56h2" class="hl"></span><span id="c56t2" class="tx" style="color:#f5efe6">ti</span></span><span id="c56w3" class="cw"><span id="c56h3" class="hl"></span><span id="c56t3" class="tx" style="color:#f5efe6">vende</span></span><span id="c56w4" class="cw"><span id="c56h4" class="hl"></span><span id="c56t4" class="tx" style="color:#f5efe6">la</span></span><span id="c56w5" class="cw"><span id="c56h5" class="hl"></span><span id="c56t5" class="tx" style="color:#f2c230">benzina.</span></span></div></div>
-      <div id="c57" class="clip cap" data-start="96.78" data-duration="1.47" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c57w0" class="cw"><span id="c57h0" class="hl"></span><span id="c57t0" class="tx" style="color:#141414">Scrivi</span></span><span id="c57w1" class="cw"><span id="c57h1" class="hl"></span><span id="c57t1" class="tx" style="color:#1f4fd6">ERGO</span></span><span id="c57w2" class="cw"><span id="c57h2" class="hl"></span><span id="c57t2" class="tx" style="color:#141414">nei</span></span><span id="c57w3" class="cw"><span id="c57h3" class="hl"></span><span id="c57t3" class="tx" style="color:#141414">commenti</span></span></div></div>
-      <div id="c58" class="clip cap" data-start="98.25" data-duration="3.07" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px" data-chiaro><div class="ci"><span id="c58w0" class="cw"><span id="c58h0" class="hl"></span><span id="c58t0" class="tx" style="color:#141414">e</span></span><span id="c58w1" class="cw"><span id="c58h1" class="hl"></span><span id="c58t1" class="tx" style="color:#141414">ti</span></span><span id="c58w2" class="cw"><span id="c58h2" class="hl"></span><span id="c58t2" class="tx" style="color:#141414">mando</span></span><span id="c58w3" class="cw"><span id="c58h3" class="hl"></span><span id="c58t3" class="tx" style="color:#141414">tutte</span></span><span id="c58w4" class="cw"><span id="c58h4" class="hl"></span><span id="c58t4" class="tx" style="color:#141414">le</span></span><span id="c58w5" class="cw"><span id="c58h5" class="hl"></span><span id="c58t5" class="tx" style="color:#141414">fonti.</span></span></div></div>
-      <div id="vignetta" class="clip" data-start="0" data-duration="101.62" data-track-index="60" data-timeline-label="vignetta"></div>
-      <div id="grana" class="clip" data-start="0" data-duration="101.62" data-track-index="61" data-timeline-label="grana"></div>
-      <audio id="voce" class="clip" src="assets/audio/voce.wav" data-start="0" data-duration="100.32" data-track-index="70" data-volume="0.95" data-timeline-label="voce (../voice/voce-montata.wav, +3,8 dB)"></audio>
-      <audio id="musica-curiosa" class="clip" src="assets/audio/musica-curiosa.wav" data-start="6.15" data-duration="16.21" data-track-index="71" data-volume="1" data-timeline-label="musica curiosa: Voxel Revolution"></audio>
-      <audio id="musica-indagine" class="clip" src="assets/audio/musica-indagine.wav" data-start="21.96" data-duration="33.55" data-track-index="72" data-volume="1" data-timeline-label="musica indagine: Investigations"></audio>
-      <audio id="musica-tesa" class="clip" src="assets/audio/musica-tesa.wav" data-start="55.11" data-duration="46.51" data-track-index="73" data-volume="1" data-timeline-label="musica tesa: Dark Fog"></audio>
-      <audio id="sfx000-rumble" class="clip" src="assets/sfx/rumble.wav" data-start="0" data-duration="3.2" data-track-index="74" data-volume="0.159" data-fade-out="0.25" data-timeline-label="intro: rombo grave"></audio>
-      <audio id="sfx001-hud01" class="clip" src="assets/sfx/hud01.wav" data-start="0.12" data-duration="1.835" data-track-index="75" data-volume="0.161" data-timeline-label="intro: impulso elettronico"></audio>
-      <audio id="sfx002-windy" class="clip" src="assets/sfx/windy.wav" data-start="0.6" data-duration="2.6" data-track-index="76" data-volume="0.114" data-fade-out="0.25" data-timeline-label="intro: tessitura metallica d'ambiente"></audio>
-      <audio id="sfx003-riser" class="clip" src="assets/sfx/riser.wav" data-start="1.7" data-duration="1.4" data-track-index="77" data-volume="0.519" data-fade-out="0.25" data-timeline-label="intro: riser cinematografico"></audio>
-      <audio id="sfx004-swoosh-2" class="clip" src="assets/sfx/swoosh-2.wav" data-start="3.28" data-duration="0.6" data-track-index="74" data-volume="0.122" data-fade-out="0.25" data-timeline-label="intro: il braccio si alza"></audio>
-      <audio id="sfx005-sparkle" class="clip" src="assets/sfx/sparkle.wav" data-start="3.62" data-duration="0.6" data-track-index="75" data-volume="0.262" data-fade-out="0.25" data-timeline-label="intro: i frammenti si raccolgono"></audio>
-      <audio id="sfx006-switch16" class="clip" src="assets/sfx/switch16.wav" data-start="4.06" data-duration="0.456" data-track-index="74" data-volume="0.130" data-timeline-label="intro: struttura 1"></audio>
-      <audio id="sfx007-click02" class="clip" src="assets/sfx/click02.wav" data-start="4.14" data-duration="0.5" data-track-index="76" data-volume="0.119" data-timeline-label="intro: struttura 2"></audio>
-      <audio id="sfx008-select02" class="clip" src="assets/sfx/select02.wav" data-start="4.22" data-duration="1.609" data-track-index="75" data-volume="0.209" data-timeline-label="intro: struttura 3"></audio>
-      <audio id="sfx009-switch16" class="clip" src="assets/sfx/switch16.wav" data-start="4.3" data-duration="0.456" data-track-index="77" data-volume="0.130" data-timeline-label="intro: struttura 4"></audio>
-      <audio id="sfx010-glass002" class="clip" src="assets/sfx/glass002.wav" data-start="4.34" data-duration="0.6" data-track-index="78" data-volume="0.112" data-fade-out="0.25" data-timeline-label="intro: pannelli di vetro"></audio>
-      <audio id="sfx011-revriser" class="clip" src="assets/sfx/revriser.wav" data-start="4.4" data-duration="0.75" data-track-index="79" data-volume="0.172" data-fade-out="0.25" data-timeline-label="intro: energia"></audio>
-      <audio id="sfx012-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="4.44" data-duration="0.5" data-track-index="80" data-volume="0.550" data-fade-out="0.25" data-timeline-label="intro: impatto metallico 1"></audio>
-      <audio id="sfx013-hud03" class="clip" src="assets/sfx/hud03.wav" data-start="4.56" data-duration="1.802" data-track-index="74" data-volume="0.602" data-timeline-label="intro: attivazione dei circuiti"></audio>
-      <audio id="sfx014-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="4.58" data-duration="0.5" data-track-index="81" data-volume="0.550" data-fade-out="0.25" data-timeline-label="intro: impatto metallico 2"></audio>
-      <audio id="sfx015-sparkle" class="clip" src="assets/sfx/sparkle.wav" data-start="4.92" data-duration="0.8" data-track-index="76" data-volume="0.522" data-fade-out="0.25" data-timeline-label="intro: shimmer su ERGO"></audio>
-      <audio id="sfx016-subdrop02" class="clip" src="assets/sfx/subdrop02.wav" data-start="5.11" data-duration="1.4" data-track-index="77" data-volume="0.856" data-fade-out="0.25" data-timeline-label="intro: impatto di bassi su «regala»"></audio>
-      <audio id="sfx017-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="5.12" data-duration="1" data-track-index="78" data-volume="1.000" data-fade-out="0.25" data-timeline-label="intro: colpo su «regala»"></audio>
-      <audio id="sfx018-whoosh-cine-1" class="clip" src="assets/sfx/whoosh-cine-1.wav" data-start="5.9" data-duration="0.9" data-track-index="75" data-volume="0.490" data-fade-out="0.25" data-timeline-label="intro: dentro il cubo"></audio>
-      <audio id="sfx019-typing" class="clip" src="assets/sfx/typing.wav" data-start="6.45" data-duration="1" data-track-index="74" data-volume="0.236" data-fade-out="0.25" data-timeline-label="scarica"></audio>
-      <audio id="sfx020-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="6.52" data-duration="1" data-track-index="76" data-volume="1.000" data-fade-out="0.25" data-timeline-label="timbro 0 €"></audio>
-      <audio id="sfx021-whoosh-corto-1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="8.19" data-duration="0.9" data-track-index="74" data-volume="0.216" data-fade-out="0.25" data-timeline-label="terminale"></audio>
-      <audio id="sfx022-typing" class="clip" src="assets/sfx/typing.wav" data-start="8.66" data-duration="1.4" data-track-index="75" data-volume="0.236" data-fade-out="0.25" data-timeline-label="Ergo scrive codice"></audio>
-      <audio id="sfx023-swish-veloce" class="clip" src="assets/sfx/swish-veloce.wav" data-start="8.93" data-duration="0.494" data-track-index="76" data-volume="0.200" data-timeline-label="ERGO"></audio>
-      <audio id="sfx024-swoosh-1" class="clip" src="assets/sfx/swoosh-1.wav" data-start="10.66" data-duration="0.7" data-track-index="74" data-volume="0.191" data-fade-out="0.25" data-timeline-label="numeri"></audio>
-      <audio id="sfx025-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="11.47" data-duration="0.5" data-track-index="74" data-volume="0.112" data-timeline-label="parametri 1"></audio>
-      <audio id="sfx026-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="11.512" data-duration="0.5" data-track-index="75" data-volume="0.112" data-timeline-label="parametri 2"></audio>
-      <audio id="sfx027-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="11.555" data-duration="0.5" data-track-index="76" data-volume="0.112" data-timeline-label="parametri 3"></audio>
-      <audio id="sfx028-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="11.6" data-duration="0.5" data-track-index="77" data-volume="0.112" data-timeline-label="parametri 4"></audio>
-      <audio id="sfx029-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="11.648" data-duration="0.5" data-track-index="78" data-volume="0.112" data-timeline-label="parametri 5"></audio>
-      <audio id="sfx030-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="11.698" data-duration="0.5" data-track-index="79" data-volume="0.112" data-timeline-label="parametri 6"></audio>
-      <audio id="sfx031-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="11.752" data-duration="0.5" data-track-index="80" data-volume="0.112" data-timeline-label="parametri 7"></audio>
-      <audio id="sfx032-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="11.81" data-duration="0.5" data-track-index="81" data-volume="0.112" data-timeline-label="parametri 8"></audio>
-      <audio id="sfx033-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="11.873" data-duration="0.5" data-track-index="82" data-volume="0.112" data-timeline-label="parametri 9"></audio>
-      <audio id="sfx034-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="11.942" data-duration="0.5" data-track-index="83" data-volume="0.112" data-timeline-label="parametri 10"></audio>
-      <audio id="sfx035-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="12.021" data-duration="0.5" data-track-index="74" data-volume="0.112" data-timeline-label="parametri 11"></audio>
-      <audio id="sfx036-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="12.114" data-duration="0.5" data-track-index="75" data-volume="0.112" data-timeline-label="parametri 12"></audio>
-      <audio id="sfx037-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="12.236" data-duration="0.5" data-track-index="76" data-volume="0.112" data-timeline-label="parametri 13"></audio>
-      <audio id="sfx038-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="12.43" data-duration="0.799" data-track-index="77" data-volume="0.143" data-timeline-label="testa che esplode"></audio>
-      <audio id="sfx039-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="12.53" data-duration="0.5" data-track-index="74" data-volume="0.112" data-timeline-label="parametri 14"></audio>
-      <audio id="sfx040-whoosh-profondo" class="clip" src="assets/sfx/whoosh-profondo.wav" data-start="13.35" data-duration="1.8" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="stacco al nero"></audio>
-      <audio id="sfx041-popup" class="clip" src="assets/sfx/popup.wav" data-start="13.75" data-duration="0.552" data-track-index="75" data-volume="0.106" data-timeline-label="pensa"></audio>
-      <audio id="sfx042-swish-veloce" class="clip" src="assets/sfx/swish-veloce.wav" data-start="18.02" data-duration="0.494" data-track-index="74" data-volume="0.200" data-timeline-label="due parole"></audio>
-      <audio id="sfx043-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="21.13" data-duration="1" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="OPEN"></audio>
-      <audio id="sfx044-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="21.42" data-duration="1.2" data-track-index="75" data-volume="1.000" data-fade-out="0.25" data-timeline-label="WEIGHT"></audio>
-      <audio id="sfx045-whoosh-corto-4" class="clip" src="assets/sfx/whoosh-corto-4.wav" data-start="21.74" data-duration="0.9" data-track-index="76" data-volume="0.204" data-fade-out="0.25" data-timeline-label="la rete"></audio>
-      <audio id="sfx046-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.01" data-duration="0.799" data-track-index="77" data-volume="0.143" data-timeline-label="nodo 1"></audio>
-      <audio id="sfx047-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.11" data-duration="0.799" data-track-index="78" data-volume="0.143" data-timeline-label="nodo 2"></audio>
-      <audio id="sfx048-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.21" data-duration="0.799" data-track-index="74" data-volume="0.143" data-timeline-label="nodo 3"></audio>
-      <audio id="sfx049-swoosh-2" class="clip" src="assets/sfx/swoosh-2.wav" data-start="22.23" data-duration="0.7" data-track-index="79" data-volume="0.122" data-fade-out="0.25" data-timeline-label="si disegnano gli archi"></audio>
-      <audio id="sfx050-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.31" data-duration="0.799" data-track-index="80" data-volume="0.143" data-timeline-label="nodo 4"></audio>
-      <audio id="sfx051-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.41" data-duration="0.799" data-track-index="81" data-volume="0.143" data-timeline-label="nodo 5"></audio>
-      <audio id="sfx052-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="22.51" data-duration="0.799" data-track-index="82" data-volume="0.143" data-timeline-label="nodo 6"></audio>
-      <audio id="sfx053-sparkle" class="clip" src="assets/sfx/sparkle.wav" data-start="24.53" data-duration="1" data-track-index="74" data-volume="0.262" data-fade-out="0.25" data-timeline-label="i numeri sugli archi"></audio>
-      <audio id="sfx054-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="28.61" data-duration="1" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="PESI"></audio>
-      <audio id="sfx055-swoosh-7" class="clip" src="assets/sfx/swoosh-7.wav" data-start="28.85" data-duration="0.7" data-track-index="75" data-volume="0.394" data-fade-out="0.25" data-timeline-label="la rete entra nel server"></audio>
-      <audio id="sfx056-hud01" class="clip" src="assets/sfx/hud01.wav" data-start="30.44" data-duration="1.835" data-track-index="74" data-volume="0.321" data-timeline-label="server chiuso"></audio>
-      <audio id="sfx057-click02" class="clip" src="assets/sfx/click02.wav" data-start="30.79" data-duration="0.5" data-track-index="75" data-volume="0.237" data-timeline-label="lucchetto"></audio>
-      <audio id="sfx058-popup" class="clip" src="assets/sfx/popup.wav" data-start="32.12" data-duration="0.552" data-track-index="75" data-volume="0.106" data-timeline-label="domanda"></audio>
-      <audio id="sfx059-switch16" class="clip" src="assets/sfx/switch16.wav" data-start="33.23" data-duration="0.456" data-track-index="74" data-volume="0.259" data-timeline-label="sportello"></audio>
-      <audio id="sfx060-notif" class="clip" src="assets/sfx/notif.wav" data-start="33.58" data-duration="1.368" data-track-index="75" data-volume="0.160" data-timeline-label="risposta"></audio>
-      <audio id="sfx061-whoosh-corto-8" class="clip" src="assets/sfx/whoosh-corto-8.wav" data-start="33.65" data-duration="0.9" data-track-index="76" data-volume="0.207" data-fade-out="0.25" data-timeline-label="i pesi arrivano"></audio>
-      <audio id="sfx062-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="35.02" data-duration="0.8" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="pacchetto"></audio>
-      <audio id="sfx063-confirm003" class="clip" src="assets/sfx/confirm003.wav" data-start="35.2" data-duration="2" data-track-index="75" data-volume="0.134" data-timeline-label="voce 1"></audio>
-      <audio id="sfx064-confirm003" class="clip" src="assets/sfx/confirm003.wav" data-start="35.86" data-duration="2" data-track-index="74" data-volume="0.134" data-timeline-label="voce 2"></audio>
-      <audio id="sfx065-confirm003" class="clip" src="assets/sfx/confirm003.wav" data-start="36.98" data-duration="2" data-track-index="76" data-volume="0.134" data-timeline-label="voce 3"></audio>
-      <audio id="sfx066-cassa" class="clip" src="assets/sfx/cassa.wav" data-start="38.56" data-duration="1.008" data-track-index="74" data-volume="0.219" data-timeline-label="lo vendi"></audio>
-      <audio id="sfx067-whoosh-corto-1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="38.85" data-duration="0.9" data-track-index="75" data-volume="0.216" data-fade-out="0.25" data-timeline-label="macchina e motore"></audio>
-      <audio id="sfx068-click02" class="clip" src="assets/sfx/click02.wav" data-start="40.31" data-duration="0.5" data-track-index="74" data-volume="0.119" data-timeline-label="chiavi"></audio>
-      <audio id="sfx069-swoosh-1" class="clip" src="assets/sfx/swoosh-1.wav" data-start="41.3" data-duration="0.7" data-track-index="74" data-volume="0.380" data-fade-out="0.25" data-timeline-label="si disegna il motore"></audio>
-      <audio id="sfx070-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="42.81" data-duration="1.2" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="IL MOTORE"></audio>
-      <audio id="sfx071-whoosh-profondo" class="clip" src="assets/sfx/whoosh-profondo.wav" data-start="43.04" data-duration="1.8" data-track-index="75" data-volume="1.000" data-fade-out="0.25" data-timeline-label="stacco al nero"></audio>
-      <audio id="sfx072-riser" class="clip" src="assets/sfx/riser.wav" data-start="45.72" data-duration="1.4" data-track-index="74" data-volume="0.519" data-fade-out="0.25" data-timeline-label="la gara"></audio>
-      <audio id="sfx073-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="48.84" data-duration="1.2" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="Cina in testa"></audio>
-      <audio id="sfx074-whoosh-corto-4" class="clip" src="assets/sfx/whoosh-corto-4.wav" data-start="49.04" data-duration="0.9" data-track-index="75" data-volume="0.204" data-fade-out="0.25" data-timeline-label="la pagina di Amazon"></audio>
-      <audio id="sfx075-swoosh-2" class="clip" src="assets/sfx/swoosh-2.wav" data-start="51.52" data-duration="0.7" data-track-index="74" data-volume="0.243" data-fade-out="0.25" data-timeline-label="la camera sulla tabella"></audio>
-      <audio id="sfx076-swish-veloce" class="clip" src="assets/sfx/swish-veloce.wav" data-start="52.3" data-duration="0.494" data-track-index="74" data-volume="0.200" data-timeline-label="Kimi"></audio>
-      <audio id="sfx077-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="54.51" data-duration="0.799" data-track-index="74" data-volume="0.285" data-timeline-label="Ergo secondo"></audio>
-      <audio id="sfx078-whoosh-profondo" class="clip" src="assets/sfx/whoosh-profondo.wav" data-start="54.81" data-duration="1.8" data-track-index="75" data-volume="1.000" data-fade-out="0.25" data-timeline-label="stacco al nero"></audio>
-      <audio id="sfx079-popup" class="clip" src="assets/sfx/popup.wav" data-start="56.86" data-duration="0.552" data-track-index="74" data-volume="0.211" data-timeline-label="faccia furba"></audio>
-      <audio id="sfx080-whoosh-corto-8" class="clip" src="assets/sfx/whoosh-corto-8.wav" data-start="57.46" data-duration="0.9" data-track-index="74" data-volume="0.207" data-fade-out="0.25" data-timeline-label="i gigabyte"></audio>
-      <audio id="sfx081-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="58.868" data-duration="0.5" data-track-index="74" data-volume="0.112" data-timeline-label="626 GB 1"></audio>
-      <audio id="sfx082-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="58.908" data-duration="0.5" data-track-index="75" data-volume="0.112" data-timeline-label="626 GB 2"></audio>
-      <audio id="sfx083-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="58.951" data-duration="0.5" data-track-index="76" data-volume="0.112" data-timeline-label="626 GB 3"></audio>
-      <audio id="sfx084-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="58.995" data-duration="0.5" data-track-index="77" data-volume="0.112" data-timeline-label="626 GB 4"></audio>
-      <audio id="sfx085-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="59.043" data-duration="0.5" data-track-index="78" data-volume="0.112" data-timeline-label="626 GB 5"></audio>
-      <audio id="sfx086-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="59.094" data-duration="0.5" data-track-index="79" data-volume="0.112" data-timeline-label="626 GB 6"></audio>
-      <audio id="sfx087-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="59.149" data-duration="0.5" data-track-index="80" data-volume="0.112" data-timeline-label="626 GB 7"></audio>
-      <audio id="sfx088-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="59.21" data-duration="0.5" data-track-index="81" data-volume="0.112" data-timeline-label="626 GB 8"></audio>
-      <audio id="sfx089-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="59.28" data-duration="0.5" data-track-index="82" data-volume="0.112" data-timeline-label="626 GB 9"></audio>
-      <audio id="sfx090-tick001" class="clip" src="assets/sfx/tick001.wav" data-start="59.363" data-duration="0.5" data-track-index="83" data-volume="0.112" data-timeline-label="626 GB 10"></audio>
-      <audio id="sfx091-tick002" class="clip" src="assets/sfx/tick002.wav" data-start="59.47" data-duration="0.5" data-track-index="74" data-volume="0.112" data-timeline-label="626 GB 11"></audio>
-      <audio id="sfx092-tick004" class="clip" src="assets/sfx/tick004.wav" data-start="59.73" data-duration="0.5" data-track-index="75" data-volume="0.112" data-timeline-label="626 GB 12"></audio>
-      <audio id="sfx093-pop-bolla" class="clip" src="assets/sfx/pop-bolla.wav" data-start="60.49" data-duration="0.799" data-track-index="74" data-volume="0.143" data-timeline-label="solo i file"></audio>
-      <audio id="sfx094-swoosh-7" class="clip" src="assets/sfx/swoosh-7.wav" data-start="60.82" data-duration="0.7" data-track-index="75" data-volume="0.197" data-fade-out="0.25" data-timeline-label="il tuo PC"></audio>
-      <audio id="sfx095-subdrop02" class="clip" src="assets/sfx/subdrop02.wav" data-start="63.43" data-duration="1.2" data-track-index="74" data-volume="0.481" data-fade-out="0.25" data-timeline-label="memoria insufficiente"></audio>
-      <audio id="sfx096-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="64.39" data-duration="0.5" data-track-index="75" data-volume="0.550" data-fade-out="0.25" data-timeline-label="server 1"></audio>
-      <audio id="sfx097-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="64.46" data-duration="0.5" data-track-index="76" data-volume="0.550" data-fade-out="0.25" data-timeline-label="server 2"></audio>
-      <audio id="sfx098-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="64.53" data-duration="0.5" data-track-index="77" data-volume="0.550" data-fade-out="0.25" data-timeline-label="server 3"></audio>
-      <audio id="sfx099-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="64.6" data-duration="0.5" data-track-index="78" data-volume="0.550" data-fade-out="0.25" data-timeline-label="server 4"></audio>
-      <audio id="sfx100-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="64.67" data-duration="0.5" data-track-index="74" data-volume="0.550" data-fade-out="0.25" data-timeline-label="server 5"></audio>
-      <audio id="sfx101-whoosh-profondo" class="clip" src="assets/sfx/whoosh-profondo.wav" data-start="65" data-duration="1.8" data-track-index="75" data-volume="1.000" data-fade-out="0.25" data-timeline-label="stacco al nero"></audio>
-      <audio id="sfx102-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="67.23" data-duration="1.4" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="AMAZON"></audio>
-      <audio id="sfx103-cassa" class="clip" src="assets/sfx/cassa.wav" data-start="67.43" data-duration="1.008" data-track-index="75" data-volume="0.219" data-timeline-label="soldi"></audio>
-      <audio id="sfx104-whoosh-corto-1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="67.69" data-duration="0.9" data-track-index="76" data-volume="0.216" data-fade-out="0.25" data-timeline-label="la pagina di Hugging Face"></audio>
-      <audio id="sfx105-swoosh-1" class="clip" src="assets/sfx/swoosh-1.wav" data-start="69.62" data-duration="0.7" data-track-index="74" data-volume="0.380" data-fade-out="0.25" data-timeline-label="la camera sui prezzi"></audio>
-      <audio id="sfx106-cassa" class="clip" src="assets/sfx/cassa.wav" data-start="71.59" data-duration="1.008" data-track-index="74" data-volume="0.219" data-timeline-label="1 $"></audio>
-      <audio id="sfx107-cassa" class="clip" src="assets/sfx/cassa.wav" data-start="73.95" data-duration="1.008" data-track-index="74" data-volume="0.219" data-timeline-label="3 $"></audio>
-      <audio id="sfx108-whoosh-corto-4" class="clip" src="assets/sfx/whoosh-corto-4.wav" data-start="75.49" data-duration="0.9" data-track-index="74" data-volume="0.204" data-fade-out="0.25" data-timeline-label="il chip"></audio>
-      <audio id="sfx109-revriser" class="clip" src="assets/sfx/revriser.wav" data-start="76.92" data-duration="0.8" data-track-index="74" data-volume="0.172" data-fade-out="0.25" data-timeline-label="arriva il chip"></audio>
-      <audio id="sfx110-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="77.82" data-duration="1" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="chip"></audio>
-      <audio id="sfx111-hud03" class="clip" src="assets/sfx/hud03.wav" data-start="79.24" data-duration="1.802" data-track-index="74" data-volume="0.302" data-timeline-label="il chip si accende"></audio>
-      <audio id="sfx112-whip" class="clip" src="assets/sfx/whip.wav" data-start="81.46" data-duration="0.235" data-track-index="74" data-volume="0.221" data-timeline-label="più in fretta"></audio>
-      <audio id="sfx113-whoosh-corto-8" class="clip" src="assets/sfx/whoosh-corto-8.wav" data-start="81.78" data-duration="0.9" data-track-index="74" data-volume="0.207" data-fade-out="0.25" data-timeline-label="la licenza"></audio>
-      <audio id="sfx114-swoosh-2" class="clip" src="assets/sfx/swoosh-2.wav" data-start="82.23" data-duration="0.7" data-track-index="75" data-volume="0.243" data-fade-out="0.25" data-timeline-label="la camera sulla soglia"></audio>
-      <audio id="sfx115-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="84.36" data-duration="1.2" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="20 milioni"></audio>
-      <audio id="sfx116-whoosh-corto-1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="87.22" data-duration="0.9" data-track-index="74" data-volume="0.216" data-fade-out="0.25" data-timeline-label="motore e benzina"></audio>
-      <audio id="sfx117-colpo" class="clip" src="assets/sfx/colpo.wav" data-start="88.81" data-duration="1" data-track-index="74" data-volume="1.000" data-fade-out="0.25" data-timeline-label="GRATIS"></audio>
-      <audio id="sfx118-swoosh-7" class="clip" src="assets/sfx/swoosh-7.wav" data-start="89.23" data-duration="0.7" data-track-index="75" data-volume="0.197" data-fade-out="0.25" data-timeline-label="la pompa"></audio>
-      <audio id="sfx119-ticchettio" class="clip" src="assets/sfx/ticchettio.wav" data-start="89.36" data-duration="1.83" data-track-index="76" data-volume="0.299" data-fade-out="0.25" data-timeline-label="il contatore della pompa"></audio>
-      <audio id="sfx120-cassa" class="clip" src="assets/sfx/cassa.wav" data-start="90.69" data-duration="1.008" data-track-index="74" data-volume="0.389" data-timeline-label="LORO"></audio>
-      <audio id="sfx121-whoosh-profondo" class="clip" src="assets/sfx/whoosh-profondo.wav" data-start="90.89" data-duration="1.8" data-track-index="75" data-volume="1.000" data-fade-out="0.25" data-timeline-label="stacco al nero"></audio>
-      <audio id="sfx122-swish-veloce" class="clip" src="assets/sfx/swish-veloce.wav" data-start="91.14" data-duration="0.494" data-track-index="77" data-volume="0.200" data-timeline-label="chi ti vende la benzina"></audio>
-      <audio id="sfx123-whoosh-corto-4" class="clip" src="assets/sfx/whoosh-corto-4.wav" data-start="96.56" data-duration="0.9" data-track-index="74" data-volume="0.204" data-fade-out="0.25" data-timeline-label="il commento"></audio>
-      <audio id="sfx124-typing" class="clip" src="assets/sfx/typing.wav" data-start="97.25" data-duration="0.6" data-track-index="75" data-volume="0.471" data-fade-out="0.25" data-timeline-label="scrive ERGO"></audio>
-      <audio id="sfx125-notif" class="clip" src="assets/sfx/notif.wav" data-start="98.59" data-duration="1.368" data-track-index="74" data-volume="0.320" data-timeline-label="inviato"></audio>
+      <div id="c56" class="clip cap" data-start="94.88" data-duration="3.32" data-track-index="12" data-timeline-label="caption" data-layout-allow-safe-zone style="font-size:50px"><div class="ci"><span id="c56w0" class="cw"><span id="c56h0" class="hl"></span><span id="c56t0" class="tx" style="color:#f5efe6">chiediti</span></span><span id="c56w1" class="cw"><span id="c56h1" class="hl"></span><span id="c56t1" class="tx" style="color:#f5efe6">chi</span></span><span id="c56w2" class="cw"><span id="c56h2" class="hl"></span><span id="c56t2" class="tx" style="color:#f5efe6">ti</span></span><span id="c56w3" class="cw"><span id="c56h3" class="hl"></span><span id="c56t3" class="tx" style="color:#f5efe6">vende</span></span><span id="c56w4" class="cw"><span id="c56h4" class="hl"></span><span id="c56t4" class="tx" style="color:#f5efe6">la</span></span><span id="c56w5" class="cw"><span id="c56h5" class="hl"></span><span id="c56t5" class="tx" style="color:#f2c230">benzina.</span></span></div></div>
+      <div id="vignetta" class="clip" data-start="0" data-duration="98.5" data-track-index="60" data-timeline-label="vignetta"></div>
+      <div id="grana" class="clip" data-start="0" data-duration="98.5" data-track-index="61" data-timeline-label="grana"></div>
+      <audio id="voce" class="clip" src="assets/audio/voce.wav" data-start="0" data-duration="96.82" data-fade-out="0.04" data-track-index="70" data-volume="0.95" data-timeline-label="voce (../voice/voce-montata.wav, +3,8 dB)"></audio>
+      <audio id="musica-curiosa" class="clip" src="assets/audio/musica-curiosa.wav" data-start="6.15" data-duration="16.21" data-track-index="71" data-volume="1" data-timeline-label="musica curiosa: Solaris (ArcticFoxMusic)"></audio>
+      <audio id="musica-indagine" class="clip" src="assets/audio/musica-indagine.wav" data-start="21.96" data-duration="33.55" data-track-index="72" data-volume="1" data-timeline-label="musica indagine: In the Hall of the Mountain King (Kevin MacLeod)"></audio>
+      <audio id="musica-tesa" class="clip" src="assets/audio/musica-tesa.wav" data-start="55.11" data-duration="43.39" data-track-index="73" data-volume="1" data-timeline-label="musica tesa: Moonlight Sonata (Beethoven, YouTube Audio Library)"></audio>
+      <audio id="sfx000" class="clip" src="assets/sfx/sfx-cinematic-sub-drop-04-91084ce8.wav" data-start="0" data-duration="2.5" data-track-index="74" data-volume="0.282" data-fade-out="0.3" data-timeline-label="scene_reveal: intro: rombo grave · Cinematic Sub Drop - 04"></audio>
+      <audio id="sfx001" class="clip" src="assets/sfx/sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8.mp3" data-start="0.1" data-duration="0.583" data-track-index="75" data-volume="0.224" data-timeline-label="glitch: intro: impulso elettronico · Flash digital tune whoosh_BLASTWAVEFX_20045"></audio>
+      <audio id="sfx002" class="clip" src="assets/sfx/sfx-sound-design-sweeper-shimmer-sparkle-air-bee0aa54.mp3" data-start="0.48" data-duration="2.5" data-track-index="76" data-volume="0.282" data-fade-out="0.3" data-timeline-label="scene_reveal: intro: tessitura metallica d'ambiente · Sound design sweeper shimmer sparkle airy_BLASTWAVEFX_30127"></audio>
+      <audio id="sfx003" class="clip" src="assets/sfx/sfx-quick-riser-7-d77cb26a.wav" data-start="0.515" data-duration="2.285" data-track-index="77" data-volume="0.224" data-timeline-label="scale_up: intro: riser cinematografico · QUICK RISER (7)"></audio>
+      <audio id="sfx004" class="clip" src="assets/sfx/sfx-solid-hit-one-d332c84d.wav" data-start="2.5" data-duration="1.997" data-track-index="75" data-volume="0.178" data-timeline-label="emphasis: intro: colpo su «forte» · Solid hit one"></audio>
+      <audio id="sfx005" class="clip" src="assets/sfx/sfx-swoosh-low-7965eb28.mp3" data-start="2.968" data-duration="0.366" data-track-index="74" data-volume="0.224" data-timeline-label="text_enter: intro: il braccio si alza · Swoosh_low"></audio>
+      <audio id="sfx006" class="clip" src="assets/sfx/sfx-whoosh-delay-sparkle-blastwavefx-18828-7c6b32f0.mp3" data-start="3.315" data-duration="2.5" data-track-index="76" data-volume="0.178" data-fade-out="0.3" data-timeline-label="light_flash: intro: i frammenti si raccolgono · Whoosh delay sparkle_BLASTWAVEFX_18828"></audio>
+      <audio id="sfx007" class="clip" src="assets/sfx/sfx-digital-click-8-3f19b38c.mp3" data-start="3.945" data-duration="0.363" data-track-index="74" data-volume="0.224" data-timeline-label="ui_click: intro: struttura 1 · Digital Click - 8"></audio>
+      <audio id="sfx008" class="clip" src="assets/sfx/sfx-digital-click-7-88927760.mp3" data-start="4.167" data-duration="0.435" data-track-index="77" data-volume="0.224" data-timeline-label="ui_click: intro: struttura 3 · Digital Click - 7"></audio>
+      <audio id="sfx009" class="clip" src="assets/sfx/sfx-page-9-whoosh-swish-sounds-5-bff9f226.mp3" data-start="4.286" data-duration="0.575" data-track-index="78" data-volume="0.224" data-timeline-label="scale_up: intro: energia · Page 9 - Whoosh_ Swish Sounds_5"></audio>
+      <audio id="sfx010" class="clip" src="assets/sfx/sfx-digital-click-1-7e47859a.mp3" data-start="4.41" data-duration="0.579" data-track-index="74" data-volume="0.224" data-timeline-label="glitch: intro: attivazione dei circuiti · Digital Click - 1"></audio>
+      <audio id="sfx011" class="clip" src="assets/sfx/sfx-digital-click-3-5fc058b2.mp3" data-start="4.696" data-duration="0.459" data-track-index="75" data-volume="0.178" data-timeline-label="light_flash: intro: shimmer su ERGO · Digital Click - 3"></audio>
+      <audio id="sfx012" class="clip" src="assets/sfx/sfx-cinematic-sub-drop-02-f7f0101a.wav" data-start="5.087" data-duration="2.5" data-track-index="74" data-volume="0.178" data-fade-out="0.3" data-timeline-label="emphasis: intro: colpo su «regala» · Cinematic Sub Drop - 02"></audio>
+      <audio id="sfx013" class="clip" src="assets/sfx/sfx-whoosh-swoosh-swing-fishing-pole-closefu-59f57155.mp3" data-start="5.796" data-duration="0.183" data-track-index="75" data-volume="0.251" data-timeline-label="camera_transition: intro: dentro il cubo · Whoosh_Swoosh_Swing_Fishing_Pole_CloseFull_Fienup_001"></audio>
+      <audio id="sfx014" class="clip" src="assets/sfx/sfx-chalk-drowing-1-dd2d229c.wav" data-start="6.5" data-duration="0.928" data-track-index="75" data-volume="0.224" data-timeline-label="cifra_forte: timbro 0 € · Chalk drowing 1"></audio>
+      <audio id="sfx015" class="clip" src="assets/sfx/sfx-camera-click-57c11974.mp3" data-start="8.594" data-duration="0.473" data-track-index="74" data-volume="0.158" data-timeline-label="ui_click: Ergo scrive codice · camera-click"></audio>
+      <audio id="sfx016" class="clip" src="assets/sfx/sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8.mp3" data-start="10.634" data-duration="0.583" data-track-index="74" data-volume="0.158" data-timeline-label="text_enter: numeri · Flash digital tune whoosh_BLASTWAVEFX_20045"></audio>
+      <audio id="sfx017" class="clip" src="assets/sfx/sfx-multi-pop-6-188170-02bbe678.mp3" data-start="12.4" data-duration="0.408" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: testa che esplode · multi-pop-6-188170"></audio>
+      <audio id="sfx018" class="clip" src="assets/sfx/sfx-page-9-whoosh-swish-sounds-5-bff9f226.mp3" data-start="17.919" data-duration="0.575" data-track-index="74" data-volume="0.200" data-timeline-label="fast_zoom: due parole · Page 9 - Whoosh_ Swish Sounds_5"></audio>
+      <audio id="sfx019" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="21.11" data-duration="0.552" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: OPEN · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx020" class="clip" src="assets/sfx/sfx-multi-pop-6-188170-02bbe678.mp3" data-start="22.034" data-duration="0.408" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: strato 1 · multi-pop-6-188170"></audio>
+      <audio id="sfx021" class="clip" src="assets/sfx/sfx-click-02-74de383e.wav" data-start="22.733" data-duration="0.5" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: strato 4 · Click_02"></audio>
+      <audio id="sfx022" class="clip" src="assets/sfx/sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8.mp3" data-start="24.5" data-duration="0.583" data-track-index="74" data-volume="0.126" data-timeline-label="light_flash: i numeri sugli archi · Flash digital tune whoosh_BLASTWAVEFX_20045"></audio>
+      <audio id="sfx023" class="clip" src="assets/sfx/sfx-click-03-52e0f964.wav" data-start="28.6" data-duration="0.5" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: PESI · Click_03"></audio>
+      <audio id="sfx024" class="clip" src="assets/sfx/sfx-multi-pop-6-188170-02bbe678.mp3" data-start="32.1" data-duration="0.408" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: domanda · multi-pop-6-188170"></audio>
+      <audio id="sfx025" class="clip" src="assets/sfx/sfx-digital-click-8-3f19b38c.mp3" data-start="33.111" data-duration="0.363" data-track-index="74" data-volume="0.158" data-timeline-label="ui_click: sportello · Digital Click - 8"></audio>
+      <audio id="sfx026" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="35.01" data-duration="0.552" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: pacchetto · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx027" class="clip" src="assets/sfx/sfx-digital-click-7-88927760.mp3" data-start="35.8" data-duration="0.435" data-track-index="74" data-volume="0.158" data-timeline-label="ui_click: voce 2 · Digital Click - 7"></audio>
+      <audio id="sfx028" class="clip" src="assets/sfx/sfx-digital-click-3-5fc058b2.mp3" data-start="40.063" data-duration="0.459" data-track-index="74" data-volume="0.158" data-timeline-label="ui_click: chiavi · Digital Click - 3"></audio>
+      <audio id="sfx029" class="clip" src="assets/sfx/sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8.mp3" data-start="45.7" data-duration="0.583" data-track-index="74" data-volume="0.158" data-timeline-label="scale_up: la gara · Flash digital tune whoosh_BLASTWAVEFX_20045"></audio>
+      <audio id="sfx030" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="48.81" data-duration="0.552" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: Cina in testa · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx031" class="clip" src="assets/sfx/sfx-swoosh-low-7965eb28.mp3" data-start="51.445" data-duration="0.366" data-track-index="74" data-volume="0.251" data-timeline-label="camera_transition: la camera sulla tabella · Swoosh_low"></audio>
+      <audio id="sfx032" class="clip" src="assets/sfx/sfx-page-9-whoosh-swish-sounds-5-bff9f226.mp3" data-start="52.186" data-duration="0.575" data-track-index="74" data-volume="0.200" data-timeline-label="fast_zoom: Kimi · Page 9 - Whoosh_ Swish Sounds_5"></audio>
+      <audio id="sfx033" class="clip" src="assets/sfx/sfx-multi-pop-6-188170-02bbe678.mp3" data-start="54.467" data-duration="0.408" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: Ergo secondo · multi-pop-6-188170"></audio>
+      <audio id="sfx034" class="clip" src="assets/sfx/sfx-click-02-74de383e.wav" data-start="56.866" data-duration="0.5" data-track-index="74" data-volume="0.126" data-timeline-label="object_appear: faccia furba · Click_02"></audio>
+      <audio id="sfx035" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="59.71" data-duration="0.552" data-track-index="74" data-volume="0.178" data-timeline-label="counter_complete: 626 GB · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx036" class="clip" src="assets/sfx/sfx-click-03-52e0f964.wav" data-start="64.4" data-duration="0.5" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: server 1 · Click_03"></audio>
+      <audio id="sfx037" class="clip" src="assets/sfx/sfx-chalk-drowing-1-dd2d229c.wav" data-start="67.4" data-duration="0.928" data-track-index="74" data-volume="0.224" data-timeline-label="cifra_forte: soldi · Chalk drowing 1"></audio>
+      <audio id="sfx038" class="clip" src="assets/sfx/sfx-swoosh-low-7965eb28.mp3" data-start="69.545" data-duration="0.366" data-track-index="74" data-volume="0.251" data-timeline-label="camera_transition: la camera sui prezzi · Swoosh_low"></audio>
+      <audio id="sfx039" class="clip" src="assets/sfx/sfx-bongo-reverse-hits-10-1-344ca974.mp3" data-start="71.138" data-duration="0.94" data-track-index="74" data-volume="0.224" data-timeline-label="cifra_forte: 1 $ · Bongo Reverse Hits 10 1"></audio>
+      <audio id="sfx040" class="clip" src="assets/sfx/sfx-hitmarker-2-49ef753b.mp3" data-start="73.918" data-duration="0.066" data-track-index="74" data-volume="0.224" data-timeline-label="cifra_forte: 3 $ · hitmarker_2"></audio>
+      <audio id="sfx041" class="clip" src="assets/sfx/sfx-flash-digital-tune-whoosh-blastwavefx-20-4318a5d8.mp3" data-start="76.9" data-duration="0.583" data-track-index="74" data-volume="0.158" data-timeline-label="scale_up: arriva il chip · Flash digital tune whoosh_BLASTWAVEFX_20045"></audio>
+      <audio id="sfx042" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="77.81" data-duration="0.552" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: chip · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx043" class="clip" src="assets/sfx/sfx-swoosh-low-7965eb28.mp3" data-start="81.378" data-duration="0.366" data-track-index="74" data-volume="0.224" data-timeline-label="whip_pan: più in fretta · Swoosh_low"></audio>
+      <audio id="sfx044" class="clip" src="assets/sfx/sfx-page-9-whoosh-swish-sounds-5-bff9f226.mp3" data-start="82.078" data-duration="0.575" data-track-index="74" data-volume="0.251" data-timeline-label="camera_transition: la camera sulla soglia · Page 9 - Whoosh_ Swish Sounds_5"></audio>
+      <audio id="sfx045" class="clip" src="assets/sfx/sfx-chalk-drowing-1-dd2d229c.wav" data-start="84.333" data-duration="0.928" data-track-index="74" data-volume="0.224" data-timeline-label="cifra_forte: 20 milioni · Chalk drowing 1"></audio>
+      <audio id="sfx046" class="clip" src="assets/sfx/sfx-floraphonic-ui-pop-up-5-197889-eb83c360.mp3" data-start="88.777" data-duration="0.552" data-track-index="74" data-volume="0.126" data-timeline-label="emphasis: GRATIS · floraphonic-ui-pop-up-5-197889"></audio>
+      <audio id="sfx047" class="clip" src="assets/sfx/sfx-bongo-reverse-hits-10-1-344ca974.mp3" data-start="90.238" data-duration="0.94" data-track-index="74" data-volume="0.224" data-timeline-label="cifra_forte: LORO · Bongo Reverse Hits 10 1"></audio>
     </div>
     <script>
       // emoji Lottie: l'adattatore di HyperFrames le porta al tempo del video a ogni seek (loop: true, vedi reel BMW)
@@ -407,7 +345,7 @@
         lottie.loadAnimation({ container: document.getElementById(id), renderer: 'svg', loop: true, autoplay: false, animationData: d });
       }
       const tl = gsap.timeline({ paused: true });
-      for (let k = 0; k < 1219; k++) tl.set('#grana', {x: ((k * 37) % 60) - 30, y: ((k * 53) % 60) - 30}, k / 12);
+      for (let k = 0; k < 1182; k++) tl.set('#grana', {x: ((k * 37) % 60) - 30, y: ((k * 53) % 60) - 30}, k / 12);
       tl.fromTo('#down .file-card', {opacity: 0, y: 60, scale: 0.9}, {opacity: 1, y: 0, scale: 1, duration: 0.42, ease: 'back.out(1.7)'}, 6.3);
       tl.fromTo('#dl-fill', {scaleX: 0}, {scaleX: 1, duration: 1.81, ease: 'power1.inOut'}, 6.45);
       (() => { const o = {v: 0}, el = document.querySelector('#dl-n'); tl.fromTo(o, {v: 0}, {v: 100, duration: 1.81, ease: 'power1.inOut', immediateRender: false, onUpdate: () => { el.textContent = o.v.toLocaleString('it-IT', {minimumFractionDigits: 0, maximumFractionDigits: 0, useGrouping: true}); }}, 6.45); })();
@@ -467,39 +405,15 @@
       tl.fromTo('#ow1', {opacity: 0, y: 80, scale: 1.3}, {opacity: 1, y: 0, scale: 1, duration: 0.3, ease: 'power4.out'}, 21.13);
       tl.fromTo('#ow2', {opacity: 0, y: 80, scale: 1.3}, {opacity: 1, y: 0, scale: 1, duration: 0.3, ease: 'power4.out'}, 21.42);
       tl.fromTo('#ow-sub', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 21.82);
-      tl.fromTo('#nd0', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.01);
-      tl.fromTo('#nd1', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.04);
-      tl.fromTo('#nd2', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.07);
-      tl.fromTo('#nd3', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.1);
-      tl.fromTo('#nd4', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.13);
-      tl.fromTo('#nd5', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.16);
-      tl.fromTo('#nd6', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.19);
-      tl.fromTo('#nd7', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.22);
-      tl.fromTo('#nd8', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.25);
-      tl.fromTo('#nd9', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.28);
-      tl.fromTo('#nd10', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.31);
-      tl.fromTo('#nd11', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 22.34);
-      tl.fromTo('#rete .arco', {strokeDashoffset: (i, el) => +el.getAttribute('stroke-dasharray')}, {strokeDashoffset: 0, duration: 0.8, ease: 'power2.inOut'}, 22.31);
-      tl.fromTo('#ps0', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.53);
-      tl.fromTo('#ps1', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.57);
-      tl.fromTo('#ps2', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.61);
-      tl.fromTo('#ps3', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.65);
-      tl.fromTo('#ps4', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.69);
-      tl.fromTo('#ps5', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.73);
-      tl.fromTo('#ps6', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.77);
-      tl.fromTo('#ps7', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.81);
-      tl.fromTo('#ps8', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.85);
-      tl.fromTo('#ps9', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.89);
-      tl.fromTo('#ps10', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.93);
-      tl.fromTo('#ps11', {opacity: 0, scale: 0.5}, {opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2)'}, 24.97);
-      tl.to('#rete .peso', {backgroundColor: '#2f6bff', color: '#fff', duration: 0.2, stagger: 0.02}, 28.56);
+      tl.to('#f-rete-nero', {opacity: 0, duration: 0.35, ease: 'power2.inOut'}, 29.03);
       tl.fromTo('#pesi-tag', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 28.61);
       tl.to('#pesi-tag', {keyframes: [{x: -9, duration: 0.033}, {x: 9, duration: 0.033}, {x: -6, duration: 0.033}, {x: 0, duration: 0.04}]}, 28.91);
-      tl.to('#pesi-tag', {opacity: 0, duration: 0.2}, 28.83);
-      tl.to('#rete-in', {scale: 0.34, x: 0, y: -120, duration: 0.55, ease: 'power3.inOut'}, 28.93);
+      tl.set('#rete3d', {scale: 0.88, y: -170}, 21.96);
+      tl.to('#pesi-tag', {opacity: 0, duration: 0.15}, 28.88);
+      tl.to('#rete3d', {scale: 0.34, y: -120, borderRadius: 88, duration: 0.55, ease: 'power3.inOut'}, 28.93);
       tl.fromTo('#srv', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(1.6)'}, 30.44);
       tl.fromTo('#server .srv-e', {opacity: 0}, {opacity: 1, duration: 0.3}, 31.29);
-      tl.set('#rete-in', {opacity: 0}, 30.84);
+      tl.to('#rete3d', {opacity: 0, duration: 0.1}, 30.74);
       emoji('e-lucchetto-l', 'lucchetto');
       tl.fromTo('#e-lucchetto', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 30.79);
       tl.to('#e-lucchetto', {opacity: 0, scale: 0.7, duration: 0.18, ease: 'power2.in'}, 33.67);
@@ -527,7 +441,6 @@
       tl.to('#e-chiave', {opacity: 0, scale: 0.7, duration: 0.18, ease: 'power2.in'}, 40.98);
       tl.fromTo('#presta', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 40.31);
       tl.fromTo('#auto-motore .dx', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: 0.35}, 41.33);
-      tl.fromTo('#mot1 .m-l', {strokeDashoffset: (i, el) => +el.getAttribute('stroke-dasharray')}, {strokeDashoffset: 0, duration: 1.48, ease: 'power2.inOut'}, 41.38);
       tl.fromTo('#regala', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 42.81);
       tl.to('#regala', {keyframes: [{x: -9, duration: 0.033}, {x: 9, duration: 0.033}, {x: -6, duration: 0.033}, {x: 0, duration: 0.04}]}, 43.11);
       tl.fromTo('#gara .gara-t', {opacity: 0}, {opacity: 1, duration: 0.3}, 43.44);
@@ -601,10 +514,87 @@
       tl.to('#pg2-cam', {x: 0, y: -6931.465, scale: 1, duration: 0.6, ease: 'power3.inOut'}, 69.7);
       tl.fromTo('#pg2-drift', {scale: 1}, {scale: 1.025, duration: 7.8, ease: 'none'}, 67.91);
       tl.fromTo('[id^="pg2-e0-"]', {scaleX: 0}, {scaleX: 1, duration: 0.28, ease: 'power2.out', stagger: 0.12}, 71.02);
-      tl.fromTo('[id^="pg2-e1-"]', {scaleX: 0}, {scaleX: 1, duration: 0.28, ease: 'power2.out', stagger: 0.12}, 73.95);
       tl.fromTo('#pg2 .pg-sito', {opacity: 0, y: -16}, {opacity: 1, y: 0, duration: 0.3, ease: 'power2.out'}, 68.01);
-      tl.fromTo('#pz1', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 71.59);
-      tl.fromTo('#pz3', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 73.95);
+      tl.fromTo('#px-velo', {opacity: 0}, {opacity: 0.8, duration: 0.45, ease: 'power2.out'}, 71.41);
+      tl.fromTo('#pg2-drift', {filter: 'blur(0px)'}, {filter: 'blur(7px)', duration: 0.6, ease: 'power2.out', immediateRender: false}, 71.41);
+      tl.to('#pg2 .pg-sito', {opacity: 0, duration: 0.25}, 71.41);
+      tl.set('#px-r1', {x: 56.144, y: 628.966, scale: 0.675, transformOrigin: '0 0', opacity: 1}, 71.64);
+      tl.to('#px-r1', {x: 66.148, y: 230, scale: 1.25, boxShadow: '0 30px 60px rgba(0,0,0,0.45)', duration: 0.55, ease: 'power4.out'}, 71.68);
+      tl.fromTo('#px-r1 .px-sott', {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: 'power3.out'}, 72.14);
+      tl.to('#px-r1', {y: 90, scale: 1.0, x: 160.919, opacity: 0.55, duration: 0.45, ease: 'power3.inOut'}, 73.95);
+      tl.set('#px-r3', {x: 331.639, y: 709.011, scale: 0.68, transformOrigin: '0 0', opacity: 1}, 74);
+      tl.to('#px-r3', {x: 42.602, y: 250, scale: 1.25, boxShadow: '0 30px 60px rgba(0,0,0,0.45)', duration: 0.55, ease: 'power4.out'}, 74.04);
+      tl.fromTo('#px-r3 .px-sott', {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: 'power3.out'}, 74.5);
+      tl.fromTo('#px-tu', {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, 71.99);
+      tl.fromTo('#px-ergo', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, 72.09);
+      tl.fromTo('#px-schema .px-eti', {opacity: 0}, {opacity: 0.75, duration: 0.3}, 72.09);
+      tl.fromTo('#px-corsia', {scaleX: 0}, {scaleX: 1, duration: 0.4, ease: 'power3.inOut'}, 72.14);
+      tl.fromTo('#px-gi0', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 72.39);
+      tl.to('#px-gi0', {opacity: 1, duration: 0.12}, 72.39);
+      tl.to('#px-gi0', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 73.27);
+      tl.fromTo('#px-gi1', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 72.58);
+      tl.to('#px-gi1', {opacity: 1, duration: 0.12}, 72.58);
+      tl.to('#px-gi1', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 73.46);
+      tl.fromTo('#px-gi2', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 72.77);
+      tl.to('#px-gi2', {opacity: 1, duration: 0.12}, 72.77);
+      tl.to('#px-gi2', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 73.65);
+      tl.fromTo('#px-gi3', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 72.96);
+      tl.to('#px-gi3', {opacity: 1, duration: 0.12}, 72.96);
+      tl.to('#px-gi3', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 73.84);
+      tl.fromTo('#px-gi4', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 73.15);
+      tl.to('#px-gi4', {opacity: 1, duration: 0.12}, 73.15);
+      tl.to('#px-gi4', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 74.03);
+      tl.fromTo('#px-gi5', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 73.34);
+      tl.to('#px-gi5', {opacity: 1, duration: 0.12}, 73.34);
+      tl.to('#px-gi5', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 74.22);
+      tl.fromTo('#px-gi6', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 73.53);
+      tl.to('#px-gi6', {opacity: 1, duration: 0.12}, 73.53);
+      tl.to('#px-gi6', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 74.41);
+      tl.fromTo('#px-gi7', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 73.72);
+      tl.to('#px-gi7', {opacity: 1, duration: 0.12}, 73.72);
+      tl.to('#px-gi7', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 74.6);
+      tl.fromTo('#px-ergo', {scale: 1}, {scale: 1.06, duration: 0.09, yoyo: true, repeat: 7, ease: 'sine.inOut', immediateRender: false}, 73.34);
+      tl.fromTo('#px-b1-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, 72.54);
+      tl.fromTo('#px-b1', {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: 'power2.out'}, 72.74);
+      tl.fromTo('#px-v1', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.25, ease: 'back.out(2)'}, 73.34);
+      tl.to('#px-in', {opacity: 0.3, duration: 0.3}, 74);
+      tl.fromTo('#px-go0', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.1);
+      tl.to('#px-go0', {opacity: 1, duration: 0.08}, 74.1);
+      tl.to('#px-go0', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 74.6);
+      tl.fromTo('#px-go1', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.2);
+      tl.to('#px-go1', {opacity: 1, duration: 0.08}, 74.2);
+      tl.to('#px-go1', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 74.7);
+      tl.fromTo('#px-go2', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.3);
+      tl.to('#px-go2', {opacity: 1, duration: 0.08}, 74.3);
+      tl.to('#px-go2', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 74.8);
+      tl.fromTo('#px-go3', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.4);
+      tl.to('#px-go3', {opacity: 1, duration: 0.08}, 74.4);
+      tl.to('#px-go3', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 74.9);
+      tl.fromTo('#px-go4', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.5);
+      tl.to('#px-go4', {opacity: 1, duration: 0.08}, 74.5);
+      tl.to('#px-go4', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75);
+      tl.fromTo('#px-go5', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.6);
+      tl.to('#px-go5', {opacity: 1, duration: 0.08}, 74.6);
+      tl.to('#px-go5', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75.1);
+      tl.fromTo('#px-go6', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.7);
+      tl.to('#px-go6', {opacity: 1, duration: 0.08}, 74.7);
+      tl.to('#px-go6', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75.2);
+      tl.fromTo('#px-go7', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.8);
+      tl.to('#px-go7', {opacity: 1, duration: 0.08}, 74.8);
+      tl.to('#px-go7', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75.3);
+      tl.fromTo('#px-go8', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 74.9);
+      tl.to('#px-go8', {opacity: 1, duration: 0.08}, 74.9);
+      tl.to('#px-go8', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75.4);
+      tl.fromTo('#px-go9', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 75);
+      tl.to('#px-go9', {opacity: 1, duration: 0.08}, 75);
+      tl.to('#px-go9', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 75.5);
+      tl.fromTo('#px-tu', {scale: 1}, {scale: 1.06, duration: 0.08, yoyo: true, repeat: 9, ease: 'sine.inOut', immediateRender: false}, 74.6);
+      tl.fromTo('#px-b3-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, 74.15);
+      tl.fromTo('#px-b3', {scaleX: 0}, {scaleX: 1, duration: 1.0, ease: 'power2.inOut'}, 74.3);
+      (() => { const o = {v: 0}; tl.fromTo(o, {v: 0}, {v: 3, duration: 1.0, ease: 'power2.inOut', onUpdate: () => { document.getElementById('px-n3').textContent = Math.max(1, Math.floor(o.v + 0.02)); }}, 74.3); })();
+      tl.fromTo('#px-v3', {opacity: 0}, {opacity: 1, duration: 0.15}, 74.35);
+      tl.fromTo('#px-v3', {scale: 1.6, rotation: -8}, {scale: 1, rotation: 0, duration: 0.28, ease: 'back.out(3)', immediateRender: false}, 75.3);
+      tl.to('#px-schema', {keyframes: [{x: -9, duration: 0.033}, {x: 9, duration: 0.033}, {x: -6, duration: 0.033}, {x: 0, duration: 0.04}]}, 75.32);
       tl.fromTo('#chip-c', {opacity: 0, scale: 0.4, rotation: -20}, {opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: 'back.out(1.6)'}, 77.42);
       tl.fromTo('#chip .chip-e', {opacity: 0}, {opacity: 1, duration: 0.3}, 78.4);
       tl.fromTo('#chip-c', {boxShadow: '0 0 0px rgba(47,107,255,0)'}, {boxShadow: '0 0 90px rgba(47,107,255,0.7)', duration: 0.4, yoyo: true, repeat: 3, ease: 'sine.inOut'}, 79.24);
@@ -631,28 +621,26 @@
       tl.to('#e-ali', {opacity: 0, scale: 0.7, duration: 0.18, ease: 'power2.in'}, 90.99);
       tl.set('#t-chi', {top: 560}, 91.24);
       tl.fromTo('#t-chi', {opacity: 0, scale: 1.35, filter: 'blur(10px)'}, {opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.35, ease: 'power4.out'}, 91.24);
-      tl.to('#t-chi', {opacity: 0, y: -40, duration: 0.2, ease: 'power2.in'}, 96.56);
+      tl.to('#t-chi', {opacity: 0, y: -40, duration: 0.2, ease: 'power2.in'}, 98.28);
       tl.to('#t-chi .titolo', {color: '#ff7a1a', duration: 0.15}, 96.16);
       emoji('e-occhi-l', 'occhi');
       tl.fromTo('#e-occhi', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 94.94);
-      tl.to('#e-occhi', {opacity: 0, scale: 0.7, duration: 0.18, ease: 'power2.in'}, 96.58);
-      tl.fromTo('#commento .comm', {opacity: 0, y: 60, scale: 0.9}, {opacity: 1, y: 0, scale: 1, duration: 0.42, ease: 'back.out(1.7)'}, 96.78);
-      tl.fromTo('#comm-t', {clipPath: 'inset(0 100% 0 0)'}, {clipPath: 'inset(0 0% 0 0)', duration: 0.5, ease: 'steps(4)'}, 97.25);
-      tl.fromTo('#comm-inv', {opacity: 0, scale: 0.6}, {opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.2)'}, 98.59);
-      tl.to('#comm-inv', {keyframes: [{x: -9, duration: 0.033}, {x: 9, duration: 0.033}, {x: -6, duration: 0.033}, {x: 0, duration: 0.04}]}, 98.89);
+      tl.to('#e-occhi', {opacity: 0, scale: 0.7, duration: 0.18, ease: 'power2.in'}, 98.3);
       tl.set(['#scrim', '#vignetta'], {opacity: 0}, 0);
-      tl.set(['#scrim', '#vignetta'], {opacity: 1}, 0);
-      tl.set(['#scrim', '#vignetta'], {opacity: 0}, 6.3);
       tl.set(['#scrim', '#vignetta'], {opacity: 1}, 13.65);
       tl.set(['#scrim', '#vignetta'], {opacity: 0}, 21.96);
+      tl.set(['#scrim', '#vignetta'], {opacity: 1}, 21.96);
+      tl.set(['#scrim', '#vignetta'], {opacity: 0}, 29.18);
       tl.set(['#scrim', '#vignetta'], {opacity: 1}, 43.34);
       tl.set(['#scrim', '#vignetta'], {opacity: 0}, 49.26);
       tl.set(['#scrim', '#vignetta'], {opacity: 1}, 55.11);
       tl.set(['#scrim', '#vignetta'], {opacity: 0}, 57.68);
       tl.set(['#scrim', '#vignetta'], {opacity: 1}, 65.3);
       tl.set(['#scrim', '#vignetta'], {opacity: 0}, 67.91);
+      tl.set(['#scrim', '#vignetta'], {opacity: 1}, 71.41);
+      tl.set(['#scrim', '#vignetta'], {opacity: 0}, 75.71);
       tl.set(['#scrim', '#vignetta'], {opacity: 1}, 91.19);
-      tl.set(['#scrim', '#vignetta'], {opacity: 0}, 96.78);
+      tl.set(['#scrim', '#vignetta'], {opacity: 0}, 98.5);
       tl.set('#c0w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 0);
       tl.set('#c0h0', {scaleX: 0, opacity: 1}, 0);
       tl.to('#c0w0', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 0.04);
@@ -791,6 +779,8 @@
       tl.to('#c2t6', {color: '#f2c230', duration: 0.1, ease: 'none'}, 5.46);
       tl.to('#c2w6', {scale: 1, duration: 0.14, ease: 'power2.out'}, 5.38);
       tl.to('#c2w6', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 5.52);
+      tl.set('#c3', {top: 1390}, 6.3);
+      tl.set('#c3 .tx', {textShadow: 'none'}, 6.3);
       tl.set('#c3w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 5.58);
       tl.set('#c3h0', {scaleX: 0, opacity: 1}, 5.58);
       tl.to('#c3w0', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 5.66);
@@ -798,6 +788,7 @@
       tl.to('#c3t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 5.66);
       tl.to('#c3h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 5.83);
       tl.to('#c3t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 5.89);
+      tl.set('#c3t0', {color: '#141414'}, 6.3);
       tl.to('#c3w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 6.76);
       tl.set('#c3w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 5.58);
       tl.set('#c3h1', {scaleX: 0, opacity: 1}, 5.58);
@@ -806,6 +797,7 @@
       tl.to('#c3t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 5.74);
       tl.to('#c3h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 5.91);
       tl.to('#c3t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 5.97);
+      tl.set('#c3t1', {color: '#141414'}, 6.3);
       tl.to('#c3w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 6.78);
       tl.set('#c3w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 5.58);
       tl.set('#c3h2', {scaleX: 0, opacity: 1}, 5.58);
@@ -813,7 +805,7 @@
       tl.to('#c3h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 5.89);
       tl.to('#c3t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 5.89);
       tl.to('#c3h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 6.54);
-      tl.to('#c3t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 6.6);
+      tl.to('#c3t2', {color: '#141414', duration: 0.1, ease: 'none'}, 6.6);
       tl.to('#c3w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 6.8);
       tl.set('#c3w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 5.58);
       tl.set('#c3h3', {scaleX: 0, opacity: 1}, 5.58);
@@ -821,7 +813,8 @@
       tl.to('#c3h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 6.54);
       tl.to('#c3t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 6.54);
       tl.to('#c3h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 6.76);
-      tl.to('#c3t3', {color: '#f2c230', duration: 0.1, ease: 'none'}, 6.82);
+      tl.to('#c3t3', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 6.82);
+      tl.set('#c3t3', {color: '#1f4fd6'}, 6.3);
       tl.to('#c3w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 6.82);
       tl.set('#c4w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 6.94);
       tl.set('#c4h0', {scaleX: 0, opacity: 1}, 6.94);
@@ -1055,7 +1048,7 @@
       tl.to('#c13h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 22.04);
       tl.to('#c13t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 22.04);
       tl.to('#c13h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 22.48);
-      tl.to('#c13t0', {color: '#141414', duration: 0.1, ease: 'none'}, 22.54);
+      tl.to('#c13t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 22.54);
       tl.to('#c13w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 23.65);
       tl.set('#c13w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 21.96);
       tl.set('#c13h1', {scaleX: 0, opacity: 1}, 21.96);
@@ -1063,7 +1056,7 @@
       tl.to('#c13h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 22.48);
       tl.to('#c13t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 22.48);
       tl.to('#c13h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 22.92);
-      tl.to('#c13t1', {color: '#141414', duration: 0.1, ease: 'none'}, 22.98);
+      tl.to('#c13t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 22.98);
       tl.to('#c13w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 23.67);
       tl.set('#c13w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 21.96);
       tl.set('#c13h2', {scaleX: 0, opacity: 1}, 21.96);
@@ -1071,7 +1064,7 @@
       tl.to('#c13h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 22.92);
       tl.to('#c13t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 22.92);
       tl.to('#c13h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 23.11);
-      tl.to('#c13t2', {color: '#141414', duration: 0.1, ease: 'none'}, 23.17);
+      tl.to('#c13t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 23.17);
       tl.to('#c13w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 23.69);
       tl.set('#c13w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 21.96);
       tl.set('#c13h3', {scaleX: 0, opacity: 1}, 21.96);
@@ -1079,7 +1072,7 @@
       tl.to('#c13h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 23.11);
       tl.to('#c13t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 23.11);
       tl.to('#c13h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 23.36);
-      tl.to('#c13t3', {color: '#141414', duration: 0.1, ease: 'none'}, 23.42);
+      tl.to('#c13t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 23.42);
       tl.to('#c13w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 23.71);
       tl.set('#c13w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 21.96);
       tl.set('#c13h4', {scaleX: 0, opacity: 1}, 21.96);
@@ -1087,7 +1080,7 @@
       tl.to('#c13h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 23.36);
       tl.to('#c13t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 23.36);
       tl.to('#c13h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 23.65);
-      tl.to('#c13t4', {color: '#141414', duration: 0.1, ease: 'none'}, 23.71);
+      tl.to('#c13t4', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 23.71);
       tl.to('#c13w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 23.73);
       tl.set('#c14w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 23.83);
       tl.set('#c14h0', {scaleX: 0, opacity: 1}, 23.83);
@@ -1095,7 +1088,7 @@
       tl.to('#c14h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 23.91);
       tl.to('#c14t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 23.91);
       tl.to('#c14h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 24.08);
-      tl.to('#c14t0', {color: '#141414', duration: 0.1, ease: 'none'}, 24.14);
+      tl.to('#c14t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 24.14);
       tl.to('#c14w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 24.82);
       tl.set('#c14w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 23.83);
       tl.set('#c14h1', {scaleX: 0, opacity: 1}, 23.83);
@@ -1103,7 +1096,7 @@
       tl.to('#c14h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 23.91);
       tl.to('#c14t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 23.91);
       tl.to('#c14h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 24.22);
-      tl.to('#c14t1', {color: '#141414', duration: 0.1, ease: 'none'}, 24.28);
+      tl.to('#c14t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 24.28);
       tl.to('#c14w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 24.84);
       tl.set('#c14w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 23.83);
       tl.set('#c14h2', {scaleX: 0, opacity: 1}, 23.83);
@@ -1111,7 +1104,7 @@
       tl.to('#c14h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 24.22);
       tl.to('#c14t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 24.22);
       tl.to('#c14h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 24.47);
-      tl.to('#c14t2', {color: '#141414', duration: 0.1, ease: 'none'}, 24.53);
+      tl.to('#c14t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 24.53);
       tl.to('#c14w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 24.86);
       tl.set('#c14w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 23.83);
       tl.set('#c14h3', {scaleX: 0, opacity: 1}, 23.83);
@@ -1119,7 +1112,7 @@
       tl.to('#c14h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 24.47);
       tl.to('#c14t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 24.47);
       tl.to('#c14h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 24.64);
-      tl.to('#c14t3', {color: '#141414', duration: 0.1, ease: 'none'}, 24.7);
+      tl.to('#c14t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 24.7);
       tl.to('#c14w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 24.88);
       tl.set('#c14w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 23.83);
       tl.set('#c14h4', {scaleX: 0, opacity: 1}, 23.83);
@@ -1127,7 +1120,7 @@
       tl.to('#c14h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 24.59);
       tl.to('#c14t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 24.59);
       tl.to('#c14h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 24.82);
-      tl.to('#c14t4', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 24.88);
+      tl.to('#c14t4', {color: '#f2c230', duration: 0.1, ease: 'none'}, 24.88);
       tl.to('#c14w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 24.9);
       tl.set('#c15w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 25);
       tl.set('#c15h0', {scaleX: 0, opacity: 1}, 25);
@@ -1135,7 +1128,7 @@
       tl.to('#c15h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 25.08);
       tl.to('#c15t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 25.08);
       tl.to('#c15h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 25.58);
-      tl.to('#c15t0', {color: '#141414', duration: 0.1, ease: 'none'}, 25.64);
+      tl.to('#c15t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 25.64);
       tl.to('#c15w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 26.88);
       tl.set('#c15w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 25);
       tl.set('#c15h1', {scaleX: 0, opacity: 1}, 25);
@@ -1143,7 +1136,7 @@
       tl.to('#c15h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 25.58);
       tl.to('#c15t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 25.58);
       tl.to('#c15h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 26.02);
-      tl.to('#c15t1', {color: '#141414', duration: 0.1, ease: 'none'}, 26.08);
+      tl.to('#c15t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 26.08);
       tl.to('#c15w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 26.9);
       tl.set('#c15w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 25);
       tl.set('#c15h2', {scaleX: 0, opacity: 1}, 25);
@@ -1151,7 +1144,7 @@
       tl.to('#c15h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 26.02);
       tl.to('#c15t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 26.02);
       tl.to('#c15h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 26.88);
-      tl.to('#c15t2', {color: '#141414', duration: 0.1, ease: 'none'}, 26.94);
+      tl.to('#c15t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 26.94);
       tl.to('#c15w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 26.92);
       tl.set('#c16w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h0', {scaleX: 0, opacity: 1}, 27.06);
@@ -1159,7 +1152,7 @@
       tl.to('#c16h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 27.14);
       tl.to('#c16t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 27.14);
       tl.to('#c16h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 27.31);
-      tl.to('#c16t0', {color: '#141414', duration: 0.1, ease: 'none'}, 27.37);
+      tl.to('#c16t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 27.37);
       tl.to('#c16w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.75);
       tl.set('#c16w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h1', {scaleX: 0, opacity: 1}, 27.06);
@@ -1167,7 +1160,7 @@
       tl.to('#c16h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 27.2);
       tl.to('#c16t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 27.2);
       tl.to('#c16h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 27.8);
-      tl.to('#c16t1', {color: '#141414', duration: 0.1, ease: 'none'}, 27.86);
+      tl.to('#c16t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 27.86);
       tl.to('#c16w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.77);
       tl.set('#c16w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h2', {scaleX: 0, opacity: 1}, 27.06);
@@ -1175,7 +1168,7 @@
       tl.to('#c16h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 27.8);
       tl.to('#c16t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 27.8);
       tl.to('#c16h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 28.06);
-      tl.to('#c16t2', {color: '#141414', duration: 0.1, ease: 'none'}, 28.12);
+      tl.to('#c16t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 28.12);
       tl.to('#c16w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.79);
       tl.set('#c16w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h3', {scaleX: 0, opacity: 1}, 27.06);
@@ -1183,7 +1176,7 @@
       tl.to('#c16h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 28.06);
       tl.to('#c16t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 28.06);
       tl.to('#c16h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 28.23);
-      tl.to('#c16t3', {color: '#141414', duration: 0.1, ease: 'none'}, 28.29);
+      tl.to('#c16t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 28.29);
       tl.to('#c16w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.81);
       tl.set('#c16w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h4', {scaleX: 0, opacity: 1}, 27.06);
@@ -1191,7 +1184,7 @@
       tl.to('#c16h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 28.17);
       tl.to('#c16t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 28.17);
       tl.to('#c16h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 28.62);
-      tl.to('#c16t4', {color: '#141414', duration: 0.1, ease: 'none'}, 28.68);
+      tl.to('#c16t4', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 28.68);
       tl.to('#c16w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.83);
       tl.set('#c16w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 27.06);
       tl.set('#c16h5', {scaleX: 0, opacity: 1}, 27.06);
@@ -1199,8 +1192,9 @@
       tl.to('#c16h5', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 28.62);
       tl.to('#c16t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 28.62);
       tl.to('#c16h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 28.79);
-      tl.to('#c16t5', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 28.85);
+      tl.to('#c16t5', {color: '#f2c230', duration: 0.1, ease: 'none'}, 28.85);
       tl.to('#c16w5', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 28.85);
+      tl.set('#c17 .tx', {textShadow: 'none'}, 29.18);
       tl.set('#c17w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 28.93);
       tl.set('#c17h0', {scaleX: 0, opacity: 1}, 28.93);
       tl.to('#c17w0', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 29.01);
@@ -1224,6 +1218,7 @@
       tl.to('#c17t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 29.46);
       tl.to('#c17h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 30.03);
       tl.to('#c17t2', {color: '#141414', duration: 0.1, ease: 'none'}, 30.09);
+      tl.set('#c17t2', {color: '#141414'}, 29.18);
       tl.to('#c17w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 30.33);
       tl.set('#c17w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 28.93);
       tl.set('#c17h3', {scaleX: 0, opacity: 1}, 28.93);
@@ -1232,6 +1227,7 @@
       tl.to('#c17t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 30.03);
       tl.to('#c17h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 30.24);
       tl.to('#c17t3', {color: '#141414', duration: 0.1, ease: 'none'}, 30.3);
+      tl.set('#c17t3', {color: '#141414'}, 29.18);
       tl.to('#c17w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 30.35);
       tl.set('#c17w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 28.93);
       tl.set('#c17h4', {scaleX: 0, opacity: 1}, 28.93);
@@ -1240,6 +1236,7 @@
       tl.to('#c17t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 30.24);
       tl.to('#c17h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 30.41);
       tl.to('#c17t4', {color: '#141414', duration: 0.1, ease: 'none'}, 30.47);
+      tl.set('#c17t4', {color: '#141414'}, 29.18);
       tl.to('#c17w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 30.37);
       tl.set('#c17w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 28.93);
       tl.set('#c17h5', {scaleX: 0, opacity: 1}, 28.93);
@@ -1248,6 +1245,7 @@
       tl.to('#c17t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 30.25);
       tl.to('#c17h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 30.42);
       tl.to('#c17t5', {color: '#141414', duration: 0.1, ease: 'none'}, 30.48);
+      tl.set('#c17t5', {color: '#141414'}, 29.18);
       tl.to('#c17w5', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 30.39);
       tl.set('#c18w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 30.47);
       tl.set('#c18h0', {scaleX: 0, opacity: 1}, 30.47);
@@ -2173,7 +2171,7 @@
       tl.to('#c43h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 71.49);
       tl.to('#c43t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 71.49);
       tl.to('#c43h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 71.66);
-      tl.to('#c43t0', {color: '#141414', duration: 0.1, ease: 'none'}, 71.72);
+      tl.to('#c43t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 71.72);
       tl.to('#c43w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.7);
       tl.set('#c43w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h1', {scaleX: 0, opacity: 1}, 71.41);
@@ -2181,7 +2179,7 @@
       tl.to('#c43h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 71.6);
       tl.to('#c43t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 71.6);
       tl.to('#c43h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 72);
-      tl.to('#c43t1', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 72.06);
+      tl.to('#c43t1', {color: '#f2c230', duration: 0.1, ease: 'none'}, 72.06);
       tl.to('#c43w1', {scale: 1, duration: 0.22, ease: 'power2.out'}, 71.88);
       tl.to('#c43w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.72);
       tl.set('#c43w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
@@ -2190,7 +2188,7 @@
       tl.to('#c43h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 72);
       tl.to('#c43t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 72);
       tl.to('#c43h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 72.31);
-      tl.to('#c43t2', {color: '#141414', duration: 0.1, ease: 'none'}, 72.37);
+      tl.to('#c43t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 72.37);
       tl.to('#c43w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.74);
       tl.set('#c43w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h3', {scaleX: 0, opacity: 1}, 71.41);
@@ -2198,7 +2196,7 @@
       tl.to('#c43h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 72.31);
       tl.to('#c43t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 72.31);
       tl.to('#c43h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 72.63);
-      tl.to('#c43t3', {color: '#141414', duration: 0.1, ease: 'none'}, 72.69);
+      tl.to('#c43t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 72.69);
       tl.to('#c43w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.76);
       tl.set('#c43w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h4', {scaleX: 0, opacity: 1}, 71.41);
@@ -2206,7 +2204,7 @@
       tl.to('#c43h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 72.63);
       tl.to('#c43t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 72.63);
       tl.to('#c43h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 72.8);
-      tl.to('#c43t4', {color: '#141414', duration: 0.1, ease: 'none'}, 72.86);
+      tl.to('#c43t4', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 72.86);
       tl.to('#c43w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.78);
       tl.set('#c43w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h5', {scaleX: 0, opacity: 1}, 71.41);
@@ -2214,7 +2212,7 @@
       tl.to('#c43h5', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 72.74);
       tl.to('#c43t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 72.74);
       tl.to('#c43h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 73.03);
-      tl.to('#c43t5', {color: '#141414', duration: 0.1, ease: 'none'}, 73.09);
+      tl.to('#c43t5', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 73.09);
       tl.to('#c43w5', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.8);
       tl.set('#c43w6', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h6', {scaleX: 0, opacity: 1}, 71.41);
@@ -2222,7 +2220,7 @@
       tl.to('#c43h6', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 73.03);
       tl.to('#c43t6', {color: '#ffffff', duration: 0.1, ease: 'none'}, 73.03);
       tl.to('#c43h6', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 73.2);
-      tl.to('#c43t6', {color: '#141414', duration: 0.1, ease: 'none'}, 73.26);
+      tl.to('#c43t6', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 73.26);
       tl.to('#c43w6', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.82);
       tl.set('#c43w7', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h7', {scaleX: 0, opacity: 1}, 71.41);
@@ -2230,7 +2228,7 @@
       tl.to('#c43h7', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 73.19);
       tl.to('#c43t7', {color: '#ffffff', duration: 0.1, ease: 'none'}, 73.19);
       tl.to('#c43h7', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 73.36);
-      tl.to('#c43t7', {color: '#141414', duration: 0.1, ease: 'none'}, 73.42);
+      tl.to('#c43t7', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 73.42);
       tl.to('#c43w7', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.84);
       tl.set('#c43w8', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 71.41);
       tl.set('#c43h8', {scaleX: 0, opacity: 1}, 71.41);
@@ -2238,7 +2236,7 @@
       tl.to('#c43h8', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 73.31);
       tl.to('#c43t8', {color: '#ffffff', duration: 0.1, ease: 'none'}, 73.31);
       tl.to('#c43h8', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 73.7);
-      tl.to('#c43t8', {color: '#141414', duration: 0.1, ease: 'none'}, 73.76);
+      tl.to('#c43t8', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 73.76);
       tl.to('#c43w8', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 73.86);
       tl.set('#c44w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h0', {scaleX: 0, opacity: 1}, 73.88);
@@ -2246,7 +2244,7 @@
       tl.to('#c44h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 73.96);
       tl.to('#c44t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 73.96);
       tl.to('#c44h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 74.16);
-      tl.to('#c44t0', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 74.22);
+      tl.to('#c44t0', {color: '#f2c230', duration: 0.1, ease: 'none'}, 74.22);
       tl.to('#c44w0', {scale: 1, duration: 0.22, ease: 'power2.out'}, 74.24);
       tl.to('#c44w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.53);
       tl.set('#c44w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
@@ -2255,7 +2253,7 @@
       tl.to('#c44h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 74.16);
       tl.to('#c44t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 74.16);
       tl.to('#c44h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 74.36);
-      tl.to('#c44t1', {color: '#141414', duration: 0.1, ease: 'none'}, 74.42);
+      tl.to('#c44t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 74.42);
       tl.to('#c44w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.55);
       tl.set('#c44w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h2', {scaleX: 0, opacity: 1}, 73.88);
@@ -2263,7 +2261,7 @@
       tl.to('#c44h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 74.36);
       tl.to('#c44t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 74.36);
       tl.to('#c44h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 74.56);
-      tl.to('#c44t2', {color: '#141414', duration: 0.1, ease: 'none'}, 74.62);
+      tl.to('#c44t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 74.62);
       tl.to('#c44w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.57);
       tl.set('#c44w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h3', {scaleX: 0, opacity: 1}, 73.88);
@@ -2271,7 +2269,7 @@
       tl.to('#c44h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 74.56);
       tl.to('#c44t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 74.56);
       tl.to('#c44h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 74.94);
-      tl.to('#c44t3', {color: '#141414', duration: 0.1, ease: 'none'}, 75);
+      tl.to('#c44t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 75);
       tl.to('#c44w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.59);
       tl.set('#c44w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h4', {scaleX: 0, opacity: 1}, 73.88);
@@ -2279,7 +2277,7 @@
       tl.to('#c44h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 74.94);
       tl.to('#c44t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 74.94);
       tl.to('#c44h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 75.11);
-      tl.to('#c44t4', {color: '#141414', duration: 0.1, ease: 'none'}, 75.17);
+      tl.to('#c44t4', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 75.17);
       tl.to('#c44w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.61);
       tl.set('#c44w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h5', {scaleX: 0, opacity: 1}, 73.88);
@@ -2287,7 +2285,7 @@
       tl.to('#c44h5', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 75.06);
       tl.to('#c44t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 75.06);
       tl.to('#c44h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 75.24);
-      tl.to('#c44t5', {color: '#141414', duration: 0.1, ease: 'none'}, 75.3);
+      tl.to('#c44t5', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 75.3);
       tl.to('#c44w5', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.63);
       tl.set('#c44w6', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 73.88);
       tl.set('#c44h6', {scaleX: 0, opacity: 1}, 73.88);
@@ -2295,7 +2293,7 @@
       tl.to('#c44h6', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 75.24);
       tl.to('#c44t6', {color: '#ffffff', duration: 0.1, ease: 'none'}, 75.24);
       tl.to('#c44h6', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 75.53);
-      tl.to('#c44t6', {color: '#141414', duration: 0.1, ease: 'none'}, 75.59);
+      tl.to('#c44t6', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 75.59);
       tl.to('#c44w6', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 75.65);
       tl.set('#c45w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 75.71);
       tl.set('#c45h0', {scaleX: 0, opacity: 1}, 75.71);
@@ -2812,7 +2810,6 @@
       tl.to('#c56t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 95);
       tl.to('#c56h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 95.32);
       tl.to('#c56t0', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 95.38);
-      tl.to('#c56w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.6);
       tl.set('#c56w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 94.88);
       tl.set('#c56h1', {scaleX: 0, opacity: 1}, 94.88);
       tl.to('#c56w1', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 95.32);
@@ -2820,7 +2817,6 @@
       tl.to('#c56t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 95.32);
       tl.to('#c56h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 95.58);
       tl.to('#c56t1', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 95.64);
-      tl.to('#c56w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.62);
       tl.set('#c56w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 94.88);
       tl.set('#c56h2', {scaleX: 0, opacity: 1}, 94.88);
       tl.to('#c56w2', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 95.58);
@@ -2828,7 +2824,6 @@
       tl.to('#c56t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 95.58);
       tl.to('#c56h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 95.75);
       tl.to('#c56t2', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 95.81);
-      tl.to('#c56w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.64);
       tl.set('#c56w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 94.88);
       tl.set('#c56h3', {scaleX: 0, opacity: 1}, 94.88);
       tl.to('#c56w3', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 95.67);
@@ -2836,7 +2831,6 @@
       tl.to('#c56t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 95.67);
       tl.to('#c56h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 96.02);
       tl.to('#c56t3', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 96.08);
-      tl.to('#c56w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.66);
       tl.set('#c56w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 94.88);
       tl.set('#c56h4', {scaleX: 0, opacity: 1}, 94.88);
       tl.to('#c56w4', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 96.02);
@@ -2844,92 +2838,15 @@
       tl.to('#c56t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 96.02);
       tl.to('#c56h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 96.19);
       tl.to('#c56t4', {color: '#f5efe6', duration: 0.1, ease: 'none'}, 96.25);
-      tl.to('#c56w4', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.68);
       tl.set('#c56w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 94.88);
       tl.set('#c56h5', {scaleX: 0, opacity: 1}, 94.88);
       tl.to('#c56w5', {opacity: 1, y: 0, scale: 1.16, rotationX: 0, duration: 0.28, ease: 'back.out(3)'}, 96.17);
       tl.to('#c56h5', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 96.17);
       tl.to('#c56t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 96.17);
-      tl.to('#c56h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 96.6);
-      tl.to('#c56t5', {color: '#f2c230', duration: 0.1, ease: 'none'}, 96.66);
+      tl.to('#c56h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 98.02);
+      tl.to('#c56t5', {color: '#f2c230', duration: 0.1, ease: 'none'}, 98.08);
       tl.to('#c56w5', {scale: 1, duration: 0.22, ease: 'power2.out'}, 96.45);
-      tl.to('#c56w5', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 96.7);
-      tl.set('#c57w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 96.78);
-      tl.set('#c57h0', {scaleX: 0, opacity: 1}, 96.78);
-      tl.to('#c57w0', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 96.86);
-      tl.to('#c57h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 96.86);
-      tl.to('#c57t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 96.86);
-      tl.to('#c57h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 97.31);
-      tl.to('#c57t0', {color: '#141414', duration: 0.1, ease: 'none'}, 97.37);
-      tl.to('#c57w0', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 98.07);
-      tl.set('#c57w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 96.78);
-      tl.set('#c57h1', {scaleX: 0, opacity: 1}, 96.78);
-      tl.to('#c57w1', {opacity: 1, y: 0, scale: 1.16, rotationX: 0, duration: 0.28, ease: 'back.out(3)'}, 97.31);
-      tl.to('#c57h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 97.31);
-      tl.to('#c57t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 97.31);
-      tl.to('#c57h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 97.56);
-      tl.to('#c57t1', {color: '#1f4fd6', duration: 0.1, ease: 'none'}, 97.62);
-      tl.to('#c57w1', {scale: 1, duration: 0.22, ease: 'power2.out'}, 97.59);
-      tl.to('#c57w1', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 98.09);
-      tl.set('#c57w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 96.78);
-      tl.set('#c57h2', {scaleX: 0, opacity: 1}, 96.78);
-      tl.to('#c57w2', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 97.56);
-      tl.to('#c57h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 97.56);
-      tl.to('#c57t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 97.56);
-      tl.to('#c57h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 97.83);
-      tl.to('#c57t2', {color: '#141414', duration: 0.1, ease: 'none'}, 97.89);
-      tl.to('#c57w2', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 98.11);
-      tl.set('#c57w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 96.78);
-      tl.set('#c57h3', {scaleX: 0, opacity: 1}, 96.78);
-      tl.to('#c57w3', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 97.83);
-      tl.to('#c57h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 97.83);
-      tl.to('#c57t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 97.83);
-      tl.to('#c57h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 98.07);
-      tl.to('#c57t3', {color: '#141414', duration: 0.1, ease: 'none'}, 98.13);
-      tl.to('#c57w3', {opacity: 0, y: -22, filter: 'blur(4px)', duration: 0.16, ease: 'power2.in'}, 98.13);
-      tl.set('#c58w0', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h0', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w0', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 98.33);
-      tl.to('#c58h0', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 98.33);
-      tl.to('#c58t0', {color: '#ffffff', duration: 0.1, ease: 'none'}, 98.33);
-      tl.to('#c58h0', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 98.5);
-      tl.to('#c58t0', {color: '#141414', duration: 0.1, ease: 'none'}, 98.56);
-      tl.set('#c58w1', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h1', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w1', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 98.4);
-      tl.to('#c58h1', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 98.4);
-      tl.to('#c58t1', {color: '#ffffff', duration: 0.1, ease: 'none'}, 98.4);
-      tl.to('#c58h1', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 98.57);
-      tl.to('#c58t1', {color: '#141414', duration: 0.1, ease: 'none'}, 98.63);
-      tl.set('#c58w2', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h2', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w2', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 98.55);
-      tl.to('#c58h2', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 98.55);
-      tl.to('#c58t2', {color: '#ffffff', duration: 0.1, ease: 'none'}, 98.55);
-      tl.to('#c58h2', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 98.89);
-      tl.to('#c58t2', {color: '#141414', duration: 0.1, ease: 'none'}, 98.95);
-      tl.set('#c58w3', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h3', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w3', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 98.89);
-      tl.to('#c58h3', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 98.89);
-      tl.to('#c58t3', {color: '#ffffff', duration: 0.1, ease: 'none'}, 98.89);
-      tl.to('#c58h3', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 99.24);
-      tl.to('#c58t3', {color: '#141414', duration: 0.1, ease: 'none'}, 99.3);
-      tl.set('#c58w4', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h4', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w4', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 99.24);
-      tl.to('#c58h4', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 99.24);
-      tl.to('#c58t4', {color: '#ffffff', duration: 0.1, ease: 'none'}, 99.24);
-      tl.to('#c58h4', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 99.41);
-      tl.to('#c58t4', {color: '#141414', duration: 0.1, ease: 'none'}, 99.47);
-      tl.set('#c58w5', {opacity: 0.38, y: 16, scale: 0.92, rotationX: -28, transformPerspective: 520}, 98.25);
-      tl.set('#c58h5', {scaleX: 0, opacity: 1}, 98.25);
-      tl.to('#c58w5', {opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.28, ease: 'back.out(1.6)'}, 99.38);
-      tl.to('#c58h5', {scaleX: 1, duration: 0.16, ease: 'power3.out'}, 99.38);
-      tl.to('#c58t5', {color: '#ffffff', duration: 0.1, ease: 'none'}, 99.38);
-      tl.to('#c58h5', {opacity: 0, scaleX: 1.04, duration: 0.12, ease: 'power2.in'}, 101.14);
-      tl.to('#c58t5', {color: '#141414', duration: 0.1, ease: 'none'}, 101.2);
-      tl.to({}, {duration: 101.62}, 0);
+      tl.to({}, {duration: 98.5}, 0);
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
     </script>

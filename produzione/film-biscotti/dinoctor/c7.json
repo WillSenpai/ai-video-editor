@@ -1,0 +1,2 @@
+[{"name":"edit_project","arguments":{"label":"Claude ha collegato la copia livellata della musica.","changes":[{"op":"merge","path":"/sound/music","value":{"url":"/voice/music-mxg7ki4z-level-mxg7ktws.m4a","seconds":602.9,"gain":-5}}]},"stop":true},
+ {"name":"save_project","arguments":{}}]

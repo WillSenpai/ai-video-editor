@@ -1,0 +1,14 @@
+Pulizia di produzione · 08/12/2026 08:26 · ESEGUITA
+11 elementi · 0.24 GB
+
+    242.2 MB  motion-design-challenge\3d-backgrounds\A10-volumetric-light\frames  (fotogrammi Blender: MP4 già fatto)
+      0.1 MB  amazon-ergo-video\hf\.hyperframes\cache  (cache di HyperFrames)
+      0.0 MB  elmer\bozza-16x9\.hyperframes\artifacts  (cache di HyperFrames)
+      0.0 MB  elmer\bozza-16x9\.hyperframes\cache  (cache di HyperFrames)
+      0.2 MB  elmer\bozza-16x9\renders\render-v0.4.log  (log di render)
+      0.2 MB  elmer\bozza-16x9\renders\render-v0.5.log  (log di render)
+      0.1 MB  iphone-rate-video\bilancia-hf\.hyperframes\artifacts  (cache di HyperFrames)
+      0.0 MB  iphone-rate-video\bilancia-hf\.hyperframes\cache  (cache di HyperFrames)
+      0.5 MB  iphone-rate-video\hf\.hyperframes\artifacts  (cache di HyperFrames)
+      0.1 MB  iphone-rate-video\hf\.hyperframes\cache  (cache di HyperFrames)
+      0.0 MB  iphone-rate-video\riprese-prova  (cartella vuota)

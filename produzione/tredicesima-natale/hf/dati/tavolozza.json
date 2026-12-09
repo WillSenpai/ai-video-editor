@@ -1,0 +1,330 @@
+{
+  "versione": "tavolozza-v1",
+  "tono": "ironico",
+  "musica": [
+    "Dance of the Tuba Plum Fairy",
+    "Christmas Town"
+  ],
+  "ruoli": {
+    "passaggio": [
+      {
+        "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+        "nome": "youtube/whoosh cinematico/Whoosh cinematico 10.wav",
+        "durata": 0.48,
+        "punteggio": 3.574,
+        "motivi": [
+          "ruolo +1.9",
+          "nome del file",
+          "stile +0.2",
+          "musica +0.6"
+        ]
+      },
+      {
+        "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+        "nome": "youtube/whoosh cinematico/Whoosh cinematico 06.wav",
+        "durata": 0.72,
+        "punteggio": 4.025,
+        "motivi": [
+          "ruolo +2.1",
+          "nome del file",
+          "stile -0.3",
+          "musica +0.1"
+        ]
+      },
+      {
+        "assetId": "sfx-whoosh-cinematico-01-c15d25c0",
+        "nome": "youtube/whoosh cinematico/Whoosh cinematico 01.wav",
+        "durata": 1.02,
+        "punteggio": 3.767,
+        "motivi": [
+          "ruolo +1.5",
+          "nome del file",
+          "stile -0.1",
+          "musica +1.0"
+        ]
+      }
+    ],
+    "comparsa": [
+      {
+        "assetId": "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+        "nome": "450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3",
+        "durata": 0.55,
+        "punteggio": 5.809,
+        "motivi": [
+          "ruolo +2.8",
+          "nome del file",
+          "stile +1.7",
+          "musica -0.6",
+          "approvato da William (ironico, comparsa)"
+        ]
+      },
+      {
+        "assetId": "sfx-bubble-pop-293342-1118f13c",
+        "nome": "336 SFX/MIX/bubble-pop-293342.mp3",
+        "durata": 0.91,
+        "punteggio": 6.028,
+        "motivi": [
+          "ruolo +2.8",
+          "nome del file",
+          "stile +1.4",
+          "musica -0.9",
+          "approvato da William (ironico, comparsa)"
+        ]
+      },
+      {
+        "assetId": "sfx-ui-pop-up-14-197900-01a1f148",
+        "nome": "336 SFX/MIX/ui-pop-up-14-197900.mp3",
+        "durata": 1.03,
+        "punteggio": 4.527,
+        "motivi": [
+          "ruolo +2.3",
+          "nome del file",
+          "stile +1.5",
+          "musica -0.7"
+        ]
+      }
+    ],
+    "accento": [
+      {
+        "assetId": "sfx-mouse-click-01-ded80c06",
+        "nome": "youtube/mouse click/Mouse click 01.wav",
+        "durata": 0.31,
+        "punteggio": 5.53,
+        "motivi": [
+          "ruolo +4.2",
+          "nome del file",
+          "stile +0.6",
+          "musica -0.4"
+        ]
+      },
+      {
+        "assetId": "sfx-mouse-click-05-9c66870d",
+        "nome": "youtube/mouse click/Mouse click 05.wav",
+        "durata": 0.56,
+        "punteggio": 5.473,
+        "motivi": [
+          "ruolo +4.6",
+          "nome del file",
+          "stile +0.1",
+          "musica -1.2"
+        ]
+      }
+    ],
+    "impatto": [
+      {
+        "assetId": "sfx-it-s-time-3ff191bc",
+        "nome": "336 SFX/HITS/It's time.wav",
+        "durata": 4.0,
+        "punteggio": 5.408,
+        "motivi": [
+          "ruolo +2.7",
+          "nome del file",
+          "stile -0.0",
+          "musica +1.0",
+          "approvato da William (ironico, impatto)"
+        ]
+      },
+      {
+        "assetId": "sfx-continue-hit-222df3c1",
+        "nome": "336 SFX/HITS/Continue hit.wav",
+        "durata": 2.0,
+        "punteggio": 5.479,
+        "motivi": [
+          "ruolo +2.8",
+          "nome del file",
+          "stile -0.6",
+          "musica +1.1",
+          "approvato da William (ironico, impatto)"
+        ]
+      }
+    ],
+    "cifra": [
+      {
+        "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+        "nome": "336 SFX/MIX/Apple Pay Success Sound Effect.mp3",
+        "durata": 1.5,
+        "punteggio": 6.479,
+        "motivi": [
+          "ruolo +3.2",
+          "nome del file",
+          "stile +0.7",
+          "musica +0.3",
+          "approvato da William (ironico, cifra)"
+        ]
+      },
+      {
+        "assetId": "sfx-freesound-community-cash-register-purcha-f5b8e6e1",
+        "nome": "450 cinematic sound effects/mix/freesound_community-cash-register-purchase-87313.mp3",
+        "durata": 2.81,
+        "punteggio": 4.891,
+        "motivi": [
+          "ruolo +2.1",
+          "nome del file",
+          "stile +0.6",
+          "musica +0.7",
+          "approvato da William (ironico, cifra)"
+        ]
+      }
+    ],
+    "attesa": [
+      {
+        "assetId": "sfx-riser-metallico-fb563c8e",
+        "nome": "youtube/riser metallico/Riser metallico.wav",
+        "durata": 2.15,
+        "punteggio": 2.961,
+        "motivi": [
+          "ruolo +2.2",
+          "nome del file",
+          "stile -0.8",
+          "musica +0.5"
+        ]
+      }
+    ],
+    "glitch": [
+      {
+        "assetId": "sfx-t9-4f834a60",
+        "nome": "450 cinematic sound effects/Glitch transition sounds/T9.wav",
+        "durata": 1.4,
+        "punteggio": 3.849,
+        "motivi": [
+          "ruolo +2.2",
+          "nome del file",
+          "stile -1.1",
+          "musica +0.0",
+          "approvato da William (ironico, glitch)"
+        ]
+      },
+      {
+        "assetId": "sfx-t2-acf0328a",
+        "nome": "450 cinematic sound effects/Glitch transition sounds/T2.wav",
+        "durata": 1.4,
+        "punteggio": 3.917,
+        "motivi": [
+          "ruolo +2.1",
+          "nome del file",
+          "stile -0.8",
+          "musica -0.2",
+          "approvato da William (ironico, glitch)"
+        ]
+      }
+    ],
+    "battuta": [
+      {
+        "assetId": "sfx-metal-gear-alert-sound-effect-2ad2ca82",
+        "nome": "336 SFX/memes/Metal Gear Alert Sound Effect.mp3",
+        "durata": 2.1,
+        "punteggio": 8.023,
+        "motivi": [
+          "ruolo +3.1",
+          "nome del file",
+          "stile +2.2",
+          "musica +2.2",
+          "approvato da William (ironico, battuta)"
+        ]
+      },
+      {
+        "assetId": "sfx-stupid-gag-02-7c601937",
+        "nome": "336 SFX/memes/Stupid Gag 02.mp3",
+        "durata": 0.96,
+        "punteggio": 7.057,
+        "motivi": [
+          "ruolo +2.6",
+          "nome del file",
+          "stile +2.9",
+          "musica +0.2",
+          "approvato da William (ironico, battuta)"
+        ]
+      },
+      {
+        "assetId": "sfx-surprise-pop-4b504019",
+        "nome": "336 SFX/memes/Surprise Pop.mp3",
+        "durata": 1.24,
+        "punteggio": 7.063,
+        "motivi": [
+          "ruolo +2.5",
+          "nome del file",
+          "stile +2.3",
+          "musica +1.2",
+          "approvato da William (ironico, battuta)"
+        ]
+      }
+    ],
+    "contatore": [
+      {
+        "assetId": "sfx-contatore-02-bad2923b",
+        "nome": "youtube/contatore/Contatore 02.wav",
+        "durata": 1.91,
+        "punteggio": 3.4,
+        "motivi": [
+          "ruolo +1.5",
+          "nome del file",
+          "stile +0.3",
+          "musica +1.3"
+        ]
+      },
+      {
+        "assetId": "sfx-contatore-16-8076b5f1",
+        "nome": "youtube/contatore/Contatore 16.wav",
+        "durata": 1.74,
+        "punteggio": 3.347,
+        "motivi": [
+          "ruolo +1.0",
+          "nome del file",
+          "stile +1.1",
+          "musica +0.5"
+        ]
+      },
+      {
+        "assetId": "sfx-contatore-20-99f7c803",
+        "nome": "youtube/contatore/Contatore 20.wav",
+        "durata": 1.37,
+        "punteggio": 3.275,
+        "motivi": [
+          "ruolo +0.5",
+          "nome del file",
+          "stile +1.3",
+          "musica +1.4"
+        ]
+      }
+    ],
+    "digitazione": [
+      {
+        "assetId": "sfx-typing-4895b1c6",
+        "nome": "youtube/typing/Typing.wav",
+        "durata": 6.82,
+        "punteggio": 5.169,
+        "motivi": [
+          "ruolo +4.1",
+          "nome del file",
+          "stile +0.1",
+          "musica -0.1"
+        ]
+      }
+    ]
+  },
+  "eventi": {
+    "text_enter": "passaggio",
+    "scale_up": "passaggio",
+    "fast_zoom": "passaggio",
+    "whip_pan": "passaggio",
+    "camera_transition": "passaggio",
+    "object_appear": "comparsa",
+    "emphasis": "comparsa",
+    "counter_complete": "comparsa",
+    "ui_click": "accento",
+    "notification": "accento",
+    "light_flash": "accento",
+    "cinematic_impact": "impatto",
+    "collision": "impatto",
+    "section_change": "impatto",
+    "colpo_di_scena": "impatto",
+    "scene_reveal": "impatto",
+    "cifra_forte": "cifra",
+    "glitch": "glitch",
+    "battuta": "battuta",
+    "counter_run": "contatore",
+    "typing": "digitazione"
+  },
+  "coesione": 0.36,
+  "creata": "2026-12-08T17:46:53+00:00"
+}

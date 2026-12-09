@@ -1,0 +1,108 @@
+{
+ "tenuti": [
+  [
+   0.0,
+   30.98,
+   0.0
+  ],
+  [
+   31.06,
+   40.49,
+   30.98
+  ],
+  [
+   40.63,
+   50.6,
+   40.402
+  ],
+  [
+   50.69,
+   59.01,
+   50.364
+  ],
+  [
+   59.1,
+   62.93,
+   58.676
+  ],
+  [
+   63.02,
+   65.32,
+   62.498
+  ],
+  [
+   65.45,
+   95.86,
+   64.79
+  ],
+  [
+   96.01,
+   105.14,
+   95.192
+  ],
+  [
+   105.24,
+   111.28,
+   104.314
+  ],
+  [
+   111.45,
+   116.71,
+   110.346
+  ],
+  [
+   116.93,
+   123.27,
+   115.598
+  ],
+  [
+   123.38,
+   132.8,
+   121.93
+  ],
+  [
+   132.98,
+   134.12,
+   131.342
+  ],
+  [
+   134.22,
+   143.73,
+   132.474
+  ],
+  [
+   143.82,
+   145.93,
+   141.976
+  ],
+  [
+   146.08,
+   146.93,
+   144.078
+  ],
+  [
+   147.01,
+   147.6987,
+   144.92
+  ]
+ ],
+ "report": {
+  "durataOriginale": 147.699,
+  "durataMontata": 145.601,
+  "risparmiati": 2.098,
+  "pauseAccorciate": 16,
+  "ripetizioniTolte": [],
+  "ripetizioniVoluteTenute": [],
+  "pauseVolute": [],
+  "sogliaSilenzioDb": -43.7,
+  "pausaMax": 0.18,
+  "sogliaRelativaDb": 28.0,
+  "pausaTenuta": 0.1,
+  "controllo": {
+   "pauseResidue": [],
+   "ripetizioniResidue": [],
+   "ok": true
+  },
+  "trascrizioneMontata": "C:\\Users\\William Casotto\\AI Video Editor\\produzione\\trump-bitcoin\\voce\\voce-montata.json"
+ }
+}

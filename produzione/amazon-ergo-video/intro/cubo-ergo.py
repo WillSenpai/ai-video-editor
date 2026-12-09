@@ -39,7 +39,6 @@ bordi, bordi_e = emissivo('bordi', ARANCIO, 0.0)
 circ, circ_e = emissivo('circuiti', ARANCIO, 0.0)
 led, led_e = emissivo('led', ARANCIO, 0.0)
 scritta, scritta_e = emissivo('scritta', BIANCO, 0.0)
-sorriso, sorriso_e = emissivo('sorriso', ARANCIO, 6.0)
 frag, frag_e = emissivo('frammenti', ARANCIO, 7.0)
 orbita, orbita_e = emissivo('orbite', ARANCIO, 0.0)
 
@@ -117,15 +116,48 @@ cur.font = bpy.data.fonts.load(r'C:/Windows/Fonts/seguibl.ttf'); cur.align_x = '
 cur.size = 0.5; cur.extrude = 0.005; cur.space_character = 1.02
 txt = figlio(bpy.data.objects.new('ERGO', cur)); sc.collection.objects.link(txt)
 txt.data.materials.append(scritta); txt.location = (0, -L - 0.012, 0.07); txt.visible_glossy = False; txt.rotation_euler = (math.radians(90), 0, 0)   # sul vetro; niente riflesso doppio della scritta
-arco = bpy.data.curves.new('sorriso', 'CURVE'); arco.dimensions = '3D'; arco.bevel_depth = 0.022; arco.bevel_resolution = 3
-sp = arco.splines.new('BEZIER'); sp.bezier_points.add(2)
-pts = [(-0.48, 0, -0.17), (0.0, 0, -0.30), (0.50, 0, -0.16)]            # arco ispirato al «sorriso», senza la freccia del marchio
-for bp, p in zip(sp.bezier_points, pts):
-    bp.co = p; bp.handle_left_type = bp.handle_right_type = 'AUTO'
-sorr = figlio(bpy.data.objects.new('sorriso', arco)); sc.collection.objects.link(sorr)
-sorr.data.materials.append(sorriso); sorr.location = (0, -L - 0.03, 0.02); sorr.visible_glossy = False
-kb.anima(arco, 'bevel_factor_end', [(F(4.92), 0.0), (F(5.10), 1.0)])
-kb.anima(arco, 'bevel_factor_start', [(F(4.92), 0.0)])
+# freccia del logo Amazon (William 07/12: «utilizza il logo di Amazon»): i due tracciati arancio del logo ufficiale
+# (theSVG, amazon/default.svg → livelli/amazon-freccia.svg), proporzioni intatte, solo riempiti e appena estrusi.
+# Si rivela da sinistra a destra con un taglio morbido nel materiale; il taglio corre con keyframe Bezier a mano:
+# partenza lenta (maniglia piatta, influenza 70%) e arrivo veloce (maniglia ripida) sull'impatto di «regala» (5,14).
+import addon_utils; addon_utils.enable('io_curve_svg', default_set=True)
+prima = set(bpy.data.objects)
+bpy.ops.import_curve.svg(filepath=os.path.join(QUI, 'livelli', 'amazon-freccia.svg'))
+tracciati = [o for o in bpy.data.objects if o not in prima and o.type == 'CURVE']
+xs = [p.co.x for o in tracciati for sp in o.data.splines for p in sp.bezier_points]
+ys = [p.co.y for o in tracciati for sp in o.data.splines for p in sp.bezier_points]
+X0, X1, Y0, Y1 = min(xs), max(xs), min(ys), max(ys); LARGO = X1 - X0
+SCALA = 0.98 / LARGO                                    # larga come l'arco di prima (circa la scritta ERGO)
+freccia = figlio(bpy.data.objects.new('freccia-amazon', None)); sc.collection.objects.link(freccia)
+freccia.location = (0, -L - 0.03, -0.215); freccia.rotation_euler = (math.radians(90), 0, 0); freccia.scale = (SCALA,) * 3
+MORBIDO = 0.05 * LARGO                                  # larghezza del bordo sfumato del taglio
+m = bpy.data.materials.new('freccia-amazon'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+N = lambda t: nt.nodes.new(t)
+tc, sep, prog, sub, div, mix, tr, sorriso_e, out = N('ShaderNodeTexCoord'), N('ShaderNodeSeparateXYZ'), N('ShaderNodeValue'), N('ShaderNodeMath'), N('ShaderNodeMath'), N('ShaderNodeMixShader'), N('ShaderNodeBsdfTransparent'), N('ShaderNodeEmission'), N('ShaderNodeOutputMaterial')
+prog.label = 'avanzamento freccia'
+sub.operation = 'SUBTRACT'; div.operation = 'DIVIDE'; div.use_clamp = True; div.inputs[1].default_value = MORBIDO
+nt.links.new(tc.outputs['Object'], sep.inputs[0])
+nt.links.new(prog.outputs[0], sub.inputs[0]); nt.links.new(sep.outputs[0], sub.inputs[1]); nt.links.new(sub.outputs[0], div.inputs[0])
+nt.links.new(div.outputs[0], mix.inputs[0]); nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(sorriso_e.outputs[0], mix.inputs[2])
+nt.links.new(mix.outputs[0], out.inputs[0])
+sorriso_e.inputs[0].default_value = (*ARANCIO, 1); sorriso_e.inputs[1].default_value = 4.0
+for o in tracciati:
+    o.parent = freccia; o.location = (-(X0 + X1) / 2, -(Y0 + Y1) / 2, 0); o.rotation_euler = (0, 0, 0); o.scale = (1, 1, 1)
+    o.data.dimensions = '2D'; o.data.fill_mode = 'BOTH'; o.data.extrude = 0.004 / SCALA
+    o.data.materials.clear(); o.data.materials.append(m); o.visible_glossy = False
+    for c in list(o.users_collection):
+        if c != sc.collection: c.objects.unlink(o)
+    if o.name not in sc.collection.objects: sc.collection.objects.link(o)
+# keyframe del taglio: da prima della coda a oltre la punta; maniglie libere = curva di velocità del Graph Editor
+A_INIZIO, A_FINE = F(4.78), F(5.14)
+p0, p1 = X0 - MORBIDO, X1 + MORBIDO
+kb.anima(prog.outputs[0], 'default_value', [(A_INIZIO, p0), (A_FINE, p1)])
+fc = nt.animation_data.action.fcurves.find('nodes["%s"].outputs[0].default_value' % prog.name)
+k0, k1 = fc.keyframe_points; d = A_FINE - A_INIZIO
+for k in (k0, k1): k.interpolation = 'BEZIER'; k.handle_left_type = k.handle_right_type = 'FREE'
+k0.handle_right = (A_INIZIO + 0.70 * d, p0)                      # partenza lenta: maniglia lunga e piatta
+k1.handle_left = (A_FINE - 0.12 * d, p1 - 0.45 * (p1 - p0))      # arrivo veloce: maniglia corta e ripida (≈3,7× la velocità media)
+k0.handle_left = (A_INIZIO - 1, p0); k1.handle_right = (A_FINE + 1, p1)
 
 # ---------------------------------------------------------------- orbite e particelle
 def toro(nome, R, r, mat, seg=128, lati=10):
@@ -196,7 +228,7 @@ chiavi_emissione(bordi_e, [(4.02, 0), (4.22, 9), (4.5, 4), (5.10, 4), (5.16, 16)
 chiavi_emissione(led_e, [(4.15, 0), (4.35, 7), (5.10, 6), (5.16, 18), (5.55, 6)])
 chiavi_emissione(circ_e, [(4.55, 0), (4.62, 4), (4.68, 1), (4.74, 5), (4.85, 3), (5.10, 3), (5.16, 9), (5.55, 3)])
 chiavi_emissione(scritta_e, [(4.85, 0), (4.98, 9), (5.10, 4.2), (5.16, 9), (5.55, 4.2)])
-chiavi_emissione(sorriso_e, [(4.92, 4), (5.16, 10), (5.55, 4)])
+chiavi_emissione(sorriso_e, [(4.78, 4), (5.14, 5), (5.17, 12), (5.55, 4)])   # lampo quando la punta arriva
 chiavi_emissione(orbita_e, [(4.70, 0), (4.95, 4), (5.16, 12), (5.55, 3.5)])
 
 # rotazione: gira durante la costruzione e si ferma con ERGO davanti (yaw +24°, come nell'artwork), poi respira

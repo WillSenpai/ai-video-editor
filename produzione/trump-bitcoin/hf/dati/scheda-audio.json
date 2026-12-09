@@ -1,0 +1,543 @@
+{
+ "revision": "trump-bitcoin-v0.1",
+ "width": 1080,
+ "height": 1920,
+ "tono": "ironico",
+ "gancio": {
+  "fino_ms": 4000,
+  "minGapSeconds": 0.12,
+  "maxPerTenSeconds": 14,
+  "gainDb": 3
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "start_ms": 0,
+   "end_ms": 147600,
+   "objective": "reel trump media bitcoin",
+   "composition": "reel 9:16",
+   "family": "reel",
+   "acceptance": "suoni sotto la voce",
+   "events": [
+    {
+     "id": "E001",
+     "eventType": "object_appear",
+     "target": "monete che cadono (gancio)",
+     "start_ms": 0,
+     "end_ms": 300
+    },
+    {
+     "id": "E002",
+     "eventType": "object_appear",
+     "target": "prime monete atterrano",
+     "start_ms": 450,
+     "end_ms": 750
+    },
+    {
+     "id": "E003",
+     "eventType": "cifra_forte",
+     "target": "speso",
+     "start_ms": 1020,
+     "end_ms": 1320
+    },
+    {
+     "id": "E004",
+     "eventType": "counter_run",
+     "target": "2,5 miliardi",
+     "start_ms": 1300,
+     "end_ms": 2400
+    },
+    {
+     "id": "E005",
+     "eventType": "ui_click",
+     "target": "la pila è completa",
+     "start_ms": 1410,
+     "end_ms": 1710
+    },
+    {
+     "id": "E006",
+     "eventType": "object_appear",
+     "target": "dollari",
+     "start_ms": 2360,
+     "end_ms": 2660
+    },
+    {
+     "id": "E007",
+     "eventType": "object_appear",
+     "target": "bitcoin",
+     "start_ms": 2870,
+     "end_ms": 3170
+    },
+    {
+     "id": "E008",
+     "eventType": "ui_click",
+     "target": "e oggi",
+     "start_ms": 3740,
+     "end_ms": 4040
+    },
+    {
+     "id": "E009",
+     "eventType": "scene_reveal",
+     "target": "il lucchetto chiude la pila",
+     "start_ms": 6450,
+     "end_ms": 6750
+    },
+    {
+     "id": "E010",
+     "eventType": "camera_transition",
+     "target": "transizione 1",
+     "start_ms": 7320,
+     "end_ms": 7620
+    },
+    {
+     "id": "E011",
+     "eventType": "object_appear",
+     "target": "scheda Trump Media",
+     "start_ms": 7590,
+     "end_ms": 7890
+    },
+    {
+     "id": "E012",
+     "eventType": "object_appear",
+     "target": "Truth Social",
+     "start_ms": 10120,
+     "end_ms": 10420
+    },
+    {
+     "id": "E013",
+     "eventType": "cifra_forte",
+     "target": "40% della società",
+     "start_ms": 13410,
+     "end_ms": 13710
+    },
+    {
+     "id": "E014",
+     "eventType": "camera_transition",
+     "target": "transizione 2",
+     "start_ms": 14560,
+     "end_ms": 14860
+    },
+    {
+     "id": "E015",
+     "eventType": "object_appear",
+     "target": "calendario 2025",
+     "start_ms": 15340,
+     "end_ms": 15640
+    },
+    {
+     "id": "E016",
+     "eventType": "object_appear",
+     "target": "moneta bitcoin",
+     "start_ms": 17260,
+     "end_ms": 17560
+    },
+    {
+     "id": "E017",
+     "eventType": "counter_run",
+     "target": "100.000 dollari",
+     "start_ms": 19420,
+     "end_ms": 20320
+    },
+    {
+     "id": "E018",
+     "eventType": "camera_transition",
+     "target": "transizione 3",
+     "start_ms": 20520,
+     "end_ms": 20820
+    },
+    {
+     "id": "E019",
+     "eventType": "object_appear",
+     "target": "targa del consigliere",
+     "start_ms": 21600,
+     "end_ms": 21900
+    },
+    {
+     "id": "E020",
+     "eventType": "typing",
+     "target": "citazione sarà",
+     "start_ms": 25930,
+     "end_ms": 26050
+    },
+    {
+     "id": "E021",
+     "eventType": "typing",
+     "target": "citazione fantastico,",
+     "start_ms": 26130,
+     "end_ms": 26250
+    },
+    {
+     "id": "E022",
+     "eventType": "typing",
+     "target": "citazione restate",
+     "start_ms": 26840,
+     "end_ms": 26960
+    },
+    {
+     "id": "E023",
+     "eventType": "typing",
+     "target": "citazione dentro,",
+     "start_ms": 27260,
+     "end_ms": 27380
+    },
+    {
+     "id": "E024",
+     "eventType": "typing",
+     "target": "citazione tenete",
+     "start_ms": 27740,
+     "end_ms": 27860
+    },
+    {
+     "id": "E025",
+     "eventType": "typing",
+     "target": "citazione duro.",
+     "start_ms": 28100,
+     "end_ms": 28220
+    },
+    {
+     "id": "E026",
+     "eventType": "camera_transition",
+     "target": "transizione 4",
+     "start_ms": 28280,
+     "end_ms": 28580
+    },
+    {
+     "id": "E027",
+     "eventType": "object_appear",
+     "target": "totale 2,5 miliardi",
+     "start_ms": 28500,
+     "end_ms": 28800
+    },
+    {
+     "id": "E028",
+     "eventType": "cifra_forte",
+     "target": "azioni",
+     "start_ms": 32290,
+     "end_ms": 32590
+    },
+    {
+     "id": "E029",
+     "eventType": "cifra_forte",
+     "target": "obbligazioni convertibili",
+     "start_ms": 34710,
+     "end_ms": 35010
+    },
+    {
+     "id": "E030",
+     "eventType": "object_appear",
+     "target": "se il titolo sale",
+     "start_ms": 39330,
+     "end_ms": 39630
+    },
+    {
+     "id": "E031",
+     "eventType": "camera_transition",
+     "target": "transizione 5",
+     "start_ms": 40060,
+     "end_ms": 40360
+    },
+    {
+     "id": "E032",
+     "eventType": "camera_transition",
+     "target": "il titolo scende",
+     "start_ms": 41170,
+     "end_ms": 41470
+    },
+    {
+     "id": "E033",
+     "eventType": "object_appear",
+     "target": "fine novembre",
+     "start_ms": 41880,
+     "end_ms": 42180
+    },
+    {
+     "id": "E034",
+     "eventType": "scene_reveal",
+     "target": "timbro RIMBORSO",
+     "start_ms": 49690,
+     "end_ms": 49990
+    },
+    {
+     "id": "E035",
+     "eventType": "camera_transition",
+     "target": "transizione 6",
+     "start_ms": 50140,
+     "end_ms": 50440
+    },
+    {
+     "id": "E036",
+     "eventType": "object_appear",
+     "target": "cassa",
+     "start_ms": 51950,
+     "end_ms": 52250
+    },
+    {
+     "id": "E037",
+     "eventType": "object_appear",
+     "target": "vende criptovalute",
+     "start_ms": 52370,
+     "end_ms": 52670
+    },
+    {
+     "id": "E038",
+     "eventType": "counter_run",
+     "target": "450 milioni",
+     "start_ms": 55240,
+     "end_ms": 55940
+    },
+    {
+     "id": "E039",
+     "eventType": "scene_reveal",
+     "target": "lucchetto sulla garanzia",
+     "start_ms": 59010,
+     "end_ms": 59310
+    },
+    {
+     "id": "E040",
+     "eventType": "camera_transition",
+     "target": "transizione 7",
+     "start_ms": 60840,
+     "end_ms": 61140
+    },
+    {
+     "id": "E041",
+     "eventType": "object_appear",
+     "target": "moneta",
+     "start_ms": 61060,
+     "end_ms": 61360
+    },
+    {
+     "id": "E042",
+     "eventType": "cifra_forte",
+     "target": "-20%",
+     "start_ms": 63980,
+     "end_ms": 64280
+    },
+    {
+     "id": "E043",
+     "eventType": "ui_click",
+     "target": "aggiungine altra",
+     "start_ms": 67240,
+     "end_ms": 67540
+    },
+    {
+     "id": "E044",
+     "eventType": "battuta",
+     "target": "notifica richiesta di margine 1",
+     "start_ms": 68740,
+     "end_ms": 69040
+    },
+    {
+     "id": "E045",
+     "eventType": "object_appear",
+     "target": "notifica richiesta di margine 2",
+     "start_ms": 70490,
+     "end_ms": 70790
+    },
+    {
+     "id": "E046",
+     "eventType": "object_appear",
+     "target": "notifica richiesta di margine 3",
+     "start_ms": 71040,
+     "end_ms": 71340
+    },
+    {
+     "id": "E047",
+     "eventType": "camera_transition",
+     "target": "transizione 8",
+     "start_ms": 71380,
+     "end_ms": 71680
+    },
+    {
+     "id": "E048",
+     "eventType": "typing",
+     "target": "terminale Arkham",
+     "start_ms": 71600,
+     "end_ms": 72200
+    },
+    {
+     "id": "E049",
+     "eventType": "camera_transition",
+     "target": "bitcoin che escono dal portafoglio",
+     "start_ms": 77360,
+     "end_ms": 77660
+    },
+    {
+     "id": "E050",
+     "eventType": "counter_run",
+     "target": "1.700 bitcoin",
+     "start_ms": 77650,
+     "end_ms": 78450
+    },
+    {
+     "id": "E051",
+     "eventType": "counter_run",
+     "target": "6.434 bitcoin",
+     "start_ms": 83900,
+     "end_ms": 84800
+    },
+    {
+     "id": "E052",
+     "eventType": "cifra_forte",
+     "target": "40% dei bitcoin",
+     "start_ms": 86310,
+     "end_ms": 86610
+    },
+    {
+     "id": "E053",
+     "eventType": "scene_reveal",
+     "target": "200 milioni: il lucchetto",
+     "start_ms": 92810,
+     "end_ms": 93110
+    },
+    {
+     "id": "E054",
+     "eventType": "camera_transition",
+     "target": "transizione 9",
+     "start_ms": 93820,
+     "end_ms": 94120
+    },
+    {
+     "id": "E055",
+     "eventType": "battuta",
+     "target": "Facci caso ai numeri",
+     "start_ms": 94060,
+     "end_ms": 94360
+    },
+    {
+     "id": "E056",
+     "eventType": "counter_run",
+     "target": "30 milioni di interessi",
+     "start_ms": 97010,
+     "end_ms": 97810
+    },
+    {
+     "id": "E057",
+     "eventType": "cifra_forte",
+     "target": "5,5 milioni di ricavi",
+     "start_ms": 102120,
+     "end_ms": 102420
+    },
+    {
+     "id": "E058",
+     "eventType": "scene_reveal",
+     "target": "più di 4 anni di ricavi",
+     "start_ms": 106360,
+     "end_ms": 106660
+    },
+    {
+     "id": "E059",
+     "eventType": "camera_transition",
+     "target": "transizione 10",
+     "start_ms": 107480,
+     "end_ms": 107780
+    },
+    {
+     "id": "E060",
+     "eventType": "object_appear",
+     "target": "titolo prova di tutto",
+     "start_ms": 107700,
+     "end_ms": 108000
+    },
+    {
+     "id": "E061",
+     "eventType": "scene_reveal",
+     "target": "RITIRATO",
+     "start_ms": 114140,
+     "end_ms": 114440
+    },
+    {
+     "id": "E062",
+     "eventType": "counter_run",
+     "target": "100 mila al mese",
+     "start_ms": 117370,
+     "end_ms": 118170
+    },
+    {
+     "id": "E063",
+     "eventType": "object_appear",
+     "target": "fusione nucleare",
+     "start_ms": 125840,
+     "end_ms": 126140
+    },
+    {
+     "id": "E064",
+     "eventType": "camera_transition",
+     "target": "transizione 11",
+     "start_ms": 126660,
+     "end_ms": 126960
+    },
+    {
+     "id": "E065",
+     "eventType": "cifra_forte",
+     "target": "più di 5 miliardi",
+     "start_ms": 130380,
+     "end_ms": 130680
+    },
+    {
+     "id": "E066",
+     "eventType": "battuta",
+     "target": "meno di uno",
+     "start_ms": 131940,
+     "end_ms": 132240
+    },
+    {
+     "id": "E067",
+     "eventType": "object_appear",
+     "target": "grafico",
+     "start_ms": 132490,
+     "end_ms": 132790
+    },
+    {
+     "id": "E068",
+     "eventType": "counter_run",
+     "target": "3,18 dollari",
+     "start_ms": 135170,
+     "end_ms": 136170
+    },
+    {
+     "id": "E069",
+     "eventType": "camera_transition",
+     "target": "transizione 12",
+     "start_ms": 137280,
+     "end_ms": 137580
+    },
+    {
+     "id": "E070",
+     "eventType": "object_appear",
+     "target": "comunicato",
+     "start_ms": 137500,
+     "end_ms": 137800
+    },
+    {
+     "id": "E071",
+     "eventType": "ui_click",
+     "target": "bilancio solido",
+     "start_ms": 139390,
+     "end_ms": 139690
+    },
+    {
+     "id": "E072",
+     "eventType": "ui_click",
+     "target": "previste",
+     "start_ms": 140140,
+     "end_ms": 140440
+    },
+    {
+     "id": "E073",
+     "eventType": "ui_click",
+     "target": "meccanismo",
+     "start_ms": 142790,
+     "end_ms": 143090
+    },
+    {
+     "id": "E074",
+     "eventType": "scene_reveal",
+     "target": "finale: lucchetto",
+     "start_ms": 144710,
+     "end_ms": 145010
+    }
+   ]
+  }
+ ]
+}

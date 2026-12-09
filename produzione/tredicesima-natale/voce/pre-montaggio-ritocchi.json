@@ -1,0 +1,34 @@
+[
+ {
+  "nome": "ritocco1",
+  "a": 54.86,
+  "b": 62.77,
+  "g": -4.06,
+  "tolto": "Così lo Stato ha un guadagno totale di circa 14,5 miliardi di IRPEF. Un bel biglietto d'augurio per il Natale.",
+  "nuovo": "Così lo Stato ha un guadagno totale di circa 14,5 miliardi di IRPEF. Un bel biglietto d'augurio per il Natale."
+ },
+ {
+  "nome": "ritocco2",
+  "a": 63.865,
+  "b": 74.315,
+  "g": -2.81,
+  "tolto": "Questi scendono a 209 euro a testa, contro i 211 dell'anno e in tutto sono 8,4 miliardi, mezzo miliardo in meno rispetto all'anno scorso.",
+  "nuovo": "Questi scendono a 209 euro a testa, contro i 211 dell'anno scorso e in tutto sono 8,4 miliardi, mezzo miliardo in meno rispetto all'anno scorso."
+ },
+ {
+  "nome": "ritocco3",
+  "a": 91.14,
+  "b": 98.975,
+  "g": -2.09,
+  "tolto": "Il bello è che a dicembre una famiglia spende in media un 922 euro, come l'anno scorso, al netto dell'inflazione.",
+  "nuovo": "Il bello è che a dicembre una famiglia spende in media 1922 euro, come l'anno scorso, al netto dell'inflazione."
+ },
+ {
+  "nome": "ritocco4",
+  "a": 122.8,
+  "b": 127.805,
+  "g": -2.67,
+  "tolto": "Quindi quest'anno fatti tu un regalo, mettine da parte una fetta. Tanto lo Stato la sua l'ha già presa.",
+  "nuovo": "Quindi quest'anno fatti tu un regalo. Mettine da parte una fetta. Tanto lo Stato la sua l'ha già presa."
+ }
+]

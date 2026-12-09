@@ -2,6 +2,8 @@
 
 Valgono anche `AGENTS.md` (produzione video, approvazione prima di ogni render) e `../CLAUDE.md` (graphify).
 
+**Ogni nuovo video segue `produzione/studio-video/WORKFLOW.md`** (idea e approvazioni dalla pagina «Studio video» da telefono, voce generata con `voce_studio.py`).
+
 ## Motion design
 - Per qualsiasi animazione o motion graphics usa la skill `motion-knowledge-system` (vault `motion-knowledge/`).
 - **Cerca prima di implementare:** `node motion-knowledge/scripts/cerca.mjs "<cosa deve fare l'animazione>"`. Riusa o fai varianti delle tecniche esistenti; preferisci quelle con stato `validated`/`implemented` nel motore richiesto. Non duplicare con un altro nome.
@@ -15,14 +17,16 @@ Valgono anche `AGENTS.md` (produzione video, approvazione prima di ogni render) 
 - Dopo ogni render lancia `node verifica-render.mjs` (in `ore-libere-hf`, incluso in `npm run render`): errore fuori da -14 ± 1 LUFS o sopra -1 dBTP. I volumi si calcolano in `build.mjs` dalle misure (`audio-livelli.mjs`); una voce mono in stereo misura +3 dB. Lo stesso script tiene in `renders/` solo le ultime due versioni delle prove (`prova-vX.Y[-web].mp4`): nomina sempre così i render di prova.
 
 ## Suoni ed errori audio (regola di William, 07/12/2026)
-- **Effetti sonori: solo il pacchetto UR.FASTEDITOR di William** (`produzione/sistema-audio/config/politica-audio.json`). Niente altre fonti; se nessun suono del pacchetto va bene, silenzio. Meme e armi solo con il criterio di tono (skill `audio-production`).
+- **Effetti sonori: solo il pacchetto UR.FASTEDITOR di William** (`produzione/sistema-audio/config/politica-audio.json`). Niente altre fonti; se nessun suono del pacchetto va bene, silenzio.
+- **Eccezione scelta da William (08/12/2026):** mouse click, typing, contatore dei numeri, riser metallico e whoosh cinematici vengono **soltanto** dai 7 video YouTube che ha indicato. Sono in `produzione/sistema-audio/suoni-youtube/` e in `politica-audio.json` (`soloPacchetto.altreFonti`). Per tutti gli altri ruoli restano i suoni del pacchetto già scelti. Le sostituzioni le decide William. Meme e armi solo con il criterio di tono (skill `audio-production`).
 - **Prima** di lavorare sull'audio di un progetto: `produzione\sistema-audio\audio.cmd lezioni --progetto <nome>` (regole, alt, errori recenti). Un **alt** non è un divieto: ferma il lavoro finché non si ragiona e si registra la decisione con `audio.cmd ragiona`.
+- **Gancio dei primi secondi** (William, 08/12/2026): i primi 4 s, fino al primo colpo forte, devono tenere chi scorre: suono al fotogramma 0, un effetto su ogni momento e parola chiave, più forti (+3 dB). Il planner lo fa da solo (zona gancio); dettagli nella skill `audio-production`.
 - **Ogni** errore su voce registrata o suoni (commento di William, controllo automatico o trovato da te) va registrato subito con `audio.cmd errore`, per categoria e sottocategoria; a fine progetto `audio.cmd chiudi-progetto`.
 
 ## Voce: niente pause e niente ripetizioni (regola ferrea di William, 25/11/2026)
 - Ogni registrazione di voce passa da `produzione/sistema-audio/voce_montaggio.py` prima del montaggio video: accorcia a 0,10 s ogni pausa più lunga di 0,18 s (silenzi, respiri ed esitazioni fino a 28 dB sotto il parlato) e toglie la prima copia di ogni sequenza di 1-4 parole ripetuta subito dopo.
 - Il programma rimisura il file montato e lo ritrascrive: se resta anche una pausa o una ripetizione esce con errore.
-- **Pause volute** (William, 02/12/2026): nel copione passato con `--copione` si scrive `[PAUSA 1,5]` tra due parole; lì il silenzio resta lungo esattamente così (accorciato o allungato con silenzio). Tutte le altre pause si tagliano come sempre. **Un video non va in anteprima né in render con una voce che non ha superato questo controllo.**
+- **Pause volute** (William, 02/12/2026): nel copione passato con `--copione` si scrive `[PAUSA 1,5]` tra due parole; lì il silenzio resta lungo esattamente così (accorciato o allungato con silenzio). Tutte le altre pause si tagliano come sempre. **Voci generate con Voice Studio** (William, 09/12/2026): nello script niente parole tra parentesi quadre, né tag né `[PAUSA x]`. **Un video non va in anteprima né in render con una voce che non ha superato questo controllo.**
 - La voce parte al **fotogramma 0** del video (William, 26/11/2026): niente secondi muti all'inizio, chi scorre deve sentire subito il parlato. La prima caption è già visibile al primo fotogramma.
 - Caption e animazioni usano i tempi della voce montata (`dati/mappa-tempi.json` nei progetti HyperFrames), mai quelli della registrazione intera.
 

@@ -1,0 +1,5 @@
+[{"name":"set_text","arguments":{"scene":0,"shot":4,"op":"remove","id":"text-mxeqj5et-6152"}},
+ {"name":"add_preset","arguments":{"scene":0,"shot":4,"id":"dc-ch-huge","words":"OPEN\nWEIGHT","y":42},"as":"o5"},
+ {"name":"set_text","arguments":{"scene":0,"shot":4,"op":"change","id":"{{o5.text}}","color":"#F5EFE6","accent":"#FF7A1A"}},
+ {"name":"save_project","arguments":{}},
+ {"name":"look_at_shot","arguments":{"scene":0,"shot":4,"seconds":2.0,"width":270},"img":"x05","quiet":true}]

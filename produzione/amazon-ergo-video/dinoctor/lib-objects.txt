@@ -1,0 +1,25 @@
+{
+ "style": "docu",
+ "objects": [
+  {
+   "id": "dc-photo",
+   "name": "Photo print"
+  },
+  {
+   "id": "dc-logo",
+   "name": "Logo spot"
+  },
+  {
+   "id": "dc-news",
+   "name": "Newspaper"
+  },
+  {
+   "id": "dc-frame",
+   "name": "Picture frame"
+  },
+  {
+   "id": "dc-screen",
+   "name": "Screen"
+  }
+ ]
+}

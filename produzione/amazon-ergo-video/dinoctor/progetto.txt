@@ -1,0 +1,327 @@
+{
+ "style": "docu",
+ "format": "vertical",
+ "scenes": [
+  {
+   "index": 0,
+   "id": "scene-mxeq4qv5-1195",
+   "name": "Scene 1",
+   "shots": [
+    {
+     "index": 0,
+     "id": "shot-mxeq4qv5-1196",
+     "seconds": 5.62,
+     "camera": "dc-push",
+     "place": "Black card",
+     "cast": [
+      {
+       "id": "member-mxeqms99-15228",
+       "name": "Ergo",
+       "ref": "upload",
+       "source": "object"
+      }
+     ],
+     "actions": 0,
+     "texts": [
+      "e te la REGALA"
+     ],
+     "transition": "flash-white",
+     "voice": true,
+     "keyframes": 0
+    },
+    {
+     "index": 1,
+     "id": "shot-mxeq6ghw-2354",
+     "seconds": 2.9,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "Amazon Ergo download",
+      "GRATIS"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 2,
+     "id": "shot-mxeqhy1w-3071",
+     "seconds": 5.24,
+     "camera": "dc-push",
+     "place": "Black card",
+     "cast": [
+      {
+       "id": "member-mxeqj591-5498",
+       "name": "Ergo",
+       "ref": "upload",
+       "source": "object"
+      }
+     ],
+     "actions": 0,
+     "texts": [
+      "1.100 MILIARDI"
+     ],
+     "transition": "fade-black-blur",
+     "voice": true,
+     "keyframes": 0
+    },
+    {
+     "index": 3,
+     "id": "shot-mxeqhy1w-3072",
+     "seconds": 5.92,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "MA ALLORA\nPERCHÉ?"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 4,
+     "id": "shot-mxeqhy1w-3073",
+     "seconds": 2.39,
+     "camera": "push-in",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "OPEN\nWEIGHT"
+     ],
+     "transition": "ink-ring",
+     "voice": true
+    },
+    {
+     "index": 5,
+     "id": "shot-mxeqhy1w-3074",
+     "seconds": 6.97,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "PESI"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 6,
+     "id": "shot-mxeqhy1w-3075",
+     "seconds": 4.94,
+     "camera": "dc-push",
+     "place": "Long hallway",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "Mi scrivi una funzione?\nEcco qui ✓",
+      "SPORTELLO"
+     ],
+     "transition": "light-dissolve",
+     "voice": true
+    },
+    {
+     "index": 7,
+     "id": "shot-mxeqhy1w-3076",
+     "seconds": 5.2,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "Li scarichi\nLi modifichi\nCi costruisci un prodotto\nLo puoi vendere"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 8,
+     "id": "shot-mxeqhy1w-3077",
+     "seconds": 4.27,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "MACCHINA\nMOTORE"
+     ],
+     "transition": "whip-blur",
+     "voice": true
+    },
+    {
+     "index": 9,
+     "id": "shot-mxeqhy1w-3078",
+     "seconds": 3.66,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "United States, China"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 10,
+     "id": "shot-mxeqhy1w-3079",
+     "seconds": 8.11,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "Kimi K3.1 Pro 77.9\nAmazon Ergo 74.2",
+      "DeepSWE · dati Amazon"
+     ],
+     "transition": "fade-black-blur",
+     "voice": true
+    },
+    {
+     "index": 11,
+     "id": "shot-mxeqhy1w-3080",
+     "seconds": 2.5,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "LA PARTE\nPIÙ FURBA"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 12,
+     "id": "shot-mxeqhy1w-3081",
+     "seconds": 7.69,
+     "camera": "dc-push",
+     "place": "Night office",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "626 GB",
+      "SERVER ENORMI"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 13,
+     "id": "shot-mxeqhy1w-3082",
+     "seconds": 2.61,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "AMAZON"
+     ],
+     "transition": "punch-in",
+     "voice": true
+    },
+    {
+     "index": 14,
+     "id": "shot-mxeqhy1w-3083",
+     "seconds": 3.5,
+     "camera": "dc-push",
+     "place": "Black card",
+     "cast": [
+      {
+       "id": "member-mxeqj6cw-8690",
+       "name": "Ergo",
+       "ref": "upload",
+       "source": "object"
+      }
+     ],
+     "actions": 0,
+     "texts": [
+      "AMAZON BEDROCK"
+     ],
+     "transition": "cut",
+     "voice": true,
+     "keyframes": 0
+    },
+    {
+     "index": 15,
+     "id": "shot-mxeqhy1w-3084",
+     "seconds": 4.3,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "1 $\n3 $"
+     ],
+     "transition": "light-dissolve",
+     "voice": true
+    },
+    {
+     "index": 16,
+     "id": "shot-mxeqhy1w-3085",
+     "seconds": 6.29,
+     "camera": "dc-push",
+     "place": "Black card",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "TRAINIUM 3SR\nAWS · nuovo chip"
+     ],
+     "transition": "fade-black-blur",
+     "voice": true
+    },
+    {
+     "index": 17,
+     "id": "shot-mxeqhy1w-3086",
+     "seconds": 5.44,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "20 MILIONI $",
+      "ACCORDO\nCON AMAZON"
+     ],
+     "transition": "cut",
+     "voice": true
+    },
+    {
+     "index": 18,
+     "id": "shot-mxeqhy1w-3087",
+     "seconds": 3.75,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "MOTORE: GRATIS\nBENZINA: LORO"
+     ],
+     "transition": "fade-black-blur",
+     "voice": true
+    },
+    {
+     "index": 19,
+     "id": "shot-mxeqhy1w-3088",
+     "seconds": 5.52,
+     "camera": "dc-push",
+     "place": "Plain studio",
+     "cast": [],
+     "actions": 0,
+     "texts": [
+      "CHI TI VENDE\nLA BENZINA?"
+     ],
+     "transition": "cut",
+     "voice": true
+    }
+   ]
+  }
+ ],
+ "script": {
+  "title": "Amazon Ergo",
+  "lines": 20
+ },
+ "media": 1
+}

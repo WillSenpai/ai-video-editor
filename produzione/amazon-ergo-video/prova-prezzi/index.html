@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="lib/gsap.min.js"></script>
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #fff; font-family: 'Archivo Black', sans-serif; }
+  #scena { position: absolute; inset: 0; overflow: hidden; }
+  #pagina { position: absolute; left: 0; top: -10835.07px; width: 1620px; transform-origin: 540px 11355.07px; }
+  #velo { position: absolute; inset: 0; background: #0b0b0e; opacity: 0; }
+  .ev { position: absolute; border-radius: 10px; background: rgba(255,212,0,0.55); mix-blend-mode: multiply; }
+  .rit { position: absolute; padding: 16px 24px; border-radius: 18px; background: #fff; transform-origin: 50% 50%; z-index: 5; }
+  .rit img { display: block; }
+  .rit .sott { position: absolute; left: 24px; bottom: 10px; width: 64px; height: 9px; border-radius: 5px; background: #ff7a1a; transform-origin: 0 50%; transform: scaleX(0); }
+  #schema { position: absolute; left: 0; top: 0; width: 1080px; height: 1360px; z-index: 6; }
+  #tu, #ergo { position: absolute; top: 580px; width: 170px; height: 170px; opacity: 0; }
+  #tu { left: 130px; } #ergo { left: 745px; top: 545px; width: 240px; height: 240px; }
+  .eti { position: absolute; top: 765px; width: 170px; text-align: center; font: 700 30px Arial, sans-serif; color: #f5efe6; opacity: 0.75; }
+  #corsia { position: absolute; left: 320px; top: 664px; width: 440px; height: 3px; background: repeating-linear-gradient(90deg, rgba(245,239,230,0.35) 0 14px, transparent 14px 26px); transform-origin: 0 50%; }
+  .g { position: absolute; left: 0; padding: 6px 14px; border-radius: 20px; font: 700 30px Arial, sans-serif; opacity: 0; white-space: nowrap; }
+  #flusso-in .g { top: 612px; background: #f5efe6; color: #141414; }
+  #flusso-out .g { background: #ff7a1a; color: #141414; }
+  .riga { position: absolute; left: 130px; width: 820px; opacity: 0; }
+  .riga > span { display: block; font-size: 42px; color: #f5efe6; margin-bottom: 14px; }
+  .pista { position: relative; height: 40px; border-radius: 12px; background: rgba(245,239,230,0.12); }
+  .pista b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 12px; transform-origin: 0 50%; transform: scaleX(0); }
+  .pista .tacca { position: absolute; top: -8px; bottom: -8px; width: 4px; background: #0b0b0e; z-index: 2; }
+  .val { position: absolute; right: 0; top: -12px; font-size: 62px; color: #f5efe6; opacity: 0; transform-origin: 100% 50%; }
+  .cap { position: absolute; left: 70px; top: 1390px; width: 940px; font-size: 50px; line-height: 1.12; color: #f5efe6; text-shadow: 0 3px 12px rgba(0,0,0,0.5); z-index: 9; }
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="4.4" data-width="1080" data-height="1920" data-fps="30">
+  <div id="scena" class="clip" data-start="0" data-duration="4.4" data-track-index="0" data-track-kind="graphics" data-layout-allow-overlap>
+    <img id="pagina" src="assets/pagina.png" alt="">
+    <div id="velo"></div>
+    <i id="ev1" class="ev" style="left:110.791px;top:518px;width:722.163px;height:109.488px"></i><div id="r1" class="rit" style="left:92.791px;top:504px"><img src="assets/ritaglio-1.png" alt="" style="width:710.163px;height:105.488px"><i class="sott"></i></div>
+    <div id="r3" class="rit" style="left:503.442px;top:620.791px"><img src="assets/ritaglio-3.png" alt="" style="width:747.837px;height:105.488px"><i class="sott"></i></div>
+    <div id="schema">
+      <svg id="tu" viewBox="0 0 170 170"><circle cx="85" cy="85" r="80" fill="none" stroke="#f5efe6" stroke-width="6"/><circle cx="85" cy="66" r="26" fill="#f5efe6"/><path d="M38 136 Q85 84 132 136" fill="#f5efe6"/></svg>
+      <img id="ergo" src="assets/cubo-ergo.png" alt="Ergo">
+      <div class="eti" style="left:130px">TU</div><div class="eti" style="left:780px">AMAZON</div>
+      <div id="corsia"></div>
+      <div id="flusso-in"><div id="gi0" class="g">un</div><div id="gi1" class="g">dol</div><div id="gi2" class="g">laro</div><div id="gi3" class="g">ogni</div><div id="gi4" class="g">mil</div><div id="gi5" class="g">ione</div><div id="gi6" class="g">di</div><div id="gi7" class="g">token</div></div>
+      <div id="flusso-out"><div id="go0" class="g" style="top:676px">tre</div><div id="go1" class="g" style="top:724px">per</div><div id="go2" class="g" style="top:676px">ogni</div><div id="go3" class="g" style="top:724px">mil</div><div id="go4" class="g" style="top:676px">ione</div><div id="go5" class="g" style="top:724px">che</div><div id="go6" class="g" style="top:676px">ti</div><div id="go7" class="g" style="top:724px">ris</div><div id="go8" class="g" style="top:676px">pon</div><div id="go9" class="g" style="top:724px">de</div></div>
+      <div id="b1-riga" class="riga" style="top:880px"><span>CHE LE MANDI</span><div class="pista"><b id="b1" style="width:273px;background:#f5efe6"></b></div><div id="v1" class="val">1 $</div></div>
+      <div id="b3-riga" class="riga" style="top:1080px"><span>CHE TI RISPONDE</span><div class="pista"><b id="b3" style="width:820px;background:#ff7a1a"></b><i class="tacca" style="left:271px"></i><i class="tacca" style="left:544px"></i></div><div id="v3" class="val" style="color:#ff7a1a"><span id="n3">1</span> $</div></div>
+    </div>
+    <div id="cap1" class="cap">un dollaro ogni milione di token che le mandi,</div>
+    <div id="cap2" class="cap" style="opacity:0">tre per ogni milione che ti risponde.</div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({paused: true});
+  tl.to('#velo', {opacity: 0.8, duration: 0.45, ease: 'power2.out'}, 0.33);
+  tl.to('#pagina', {filter: 'blur(7px)', scale: 1.04, duration: 0.6, ease: 'power2.out'}, 0.33);
+  tl.to('#ev1', {opacity: 0, duration: 0.2}, 0.33);
+  tl.fromTo('#r1', {x: 0, y: 0, scale: 1, boxShadow: '0 0 0 rgba(0,0,0,0)'}, {x: 68.128, y: -254, scale: 1.25, boxShadow: '0 30px 60px rgba(0,0,0,0.45)', duration: 0.55, ease: 'power4.out'}, 0.37);
+  tl.fromTo('#r1 .sott', {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: 'power3.out'}, 0.8300000000000001);
+  tl.fromTo('#tu', {opacity: 0, x: -60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, 0.6799999999999999);
+  tl.fromTo('#ergo', {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.4, ease: 'power4.out'}, 0.78);
+  tl.fromTo('#corsia', {scaleX: 0}, {scaleX: 1, duration: 0.4, ease: 'power3.inOut'}, 0.8300000000000001);
+  tl.fromTo('#gi0', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 1.08);
+  tl.to('#gi0', {opacity: 1, duration: 0.12}, 1.08);
+  tl.to('#gi0', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 1.96);
+  tl.fromTo('#gi1', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 1.27);
+  tl.to('#gi1', {opacity: 1, duration: 0.12}, 1.27);
+  tl.to('#gi1', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 2.15);
+  tl.fromTo('#gi2', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 1.46);
+  tl.to('#gi2', {opacity: 1, duration: 0.12}, 1.46);
+  tl.to('#gi2', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 2.34);
+  tl.fromTo('#gi3', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 1.65);
+  tl.to('#gi3', {opacity: 1, duration: 0.12}, 1.65);
+  tl.to('#gi3', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 2.53);
+  tl.fromTo('#gi4', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 1.84);
+  tl.to('#gi4', {opacity: 1, duration: 0.12}, 1.84);
+  tl.to('#gi4', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 2.72);
+  tl.fromTo('#gi5', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 2.03);
+  tl.to('#gi5', {opacity: 1, duration: 0.12}, 2.03);
+  tl.to('#gi5', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 2.91);
+  tl.fromTo('#gi6', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 2.22);
+  tl.to('#gi6', {opacity: 1, duration: 0.12}, 2.22);
+  tl.to('#gi6', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 3.1);
+  tl.fromTo('#gi7', {x: 330, opacity: 0}, {x: 720, duration: 1.0, ease: 'none'}, 2.41);
+  tl.to('#gi7', {opacity: 1, duration: 0.12}, 2.41);
+  tl.to('#gi7', {opacity: 0, scale: 0.5, duration: 0.14, ease: 'power2.in'}, 3.29);
+  tl.fromTo('#ergo', {scale: 1}, {scale: 1.06, duration: 0.09, yoyo: true, repeat: 7, ease: 'sine.inOut'}, 2.03);
+  tl.fromTo('#b1-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, 1.23);
+  tl.fromTo('#b1', {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: 'power2.out'}, 1.43);
+  tl.fromTo('#v1', {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.25, ease: 'back.out(2)'}, 2.03);
+  tl.to('#r1', {y: '-=150', scale: 1.0, opacity: 0.55, duration: 0.45, ease: 'power3.inOut'}, 2.64);
+  tl.fromTo('#r3', {x: 0, y: 0, scale: 1, opacity: 0, boxShadow: '0 0 0 rgba(0,0,0,0)'}, {x: -361.36, y: -350.791, scale: 1.25, opacity: 1, boxShadow: '0 30px 60px rgba(0,0,0,0.45)', duration: 0.55, ease: 'power4.out'}, 2.69);
+  tl.fromTo('#r3 .sott', {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: 'power3.out'}, 3.14);
+  tl.to('#flusso-in', {opacity: 0.3, duration: 0.3}, 2.69);
+  tl.fromTo('#go0', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 2.79);
+  tl.to('#go0', {opacity: 1, duration: 0.08}, 2.79);
+  tl.to('#go0', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.29);
+  tl.fromTo('#go1', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 2.89);
+  tl.to('#go1', {opacity: 1, duration: 0.08}, 2.89);
+  tl.to('#go1', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.39);
+  tl.fromTo('#go2', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 2.99);
+  tl.to('#go2', {opacity: 1, duration: 0.08}, 2.99);
+  tl.to('#go2', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.49);
+  tl.fromTo('#go3', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.09);
+  tl.to('#go3', {opacity: 1, duration: 0.08}, 3.09);
+  tl.to('#go3', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.59);
+  tl.fromTo('#go4', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.19);
+  tl.to('#go4', {opacity: 1, duration: 0.08}, 3.19);
+  tl.to('#go4', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.69);
+  tl.fromTo('#go5', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.29);
+  tl.to('#go5', {opacity: 1, duration: 0.08}, 3.29);
+  tl.to('#go5', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.79);
+  tl.fromTo('#go6', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.39);
+  tl.to('#go6', {opacity: 1, duration: 0.08}, 3.39);
+  tl.to('#go6', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.89);
+  tl.fromTo('#go7', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.49);
+  tl.to('#go7', {opacity: 1, duration: 0.08}, 3.49);
+  tl.to('#go7', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 3.99);
+  tl.fromTo('#go8', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.59);
+  tl.to('#go8', {opacity: 1, duration: 0.08}, 3.59);
+  tl.to('#go8', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 4.09);
+  tl.fromTo('#go9', {x: 700, opacity: 0}, {x: 330, duration: 0.6, ease: 'none'}, 3.69);
+  tl.to('#go9', {opacity: 1, duration: 0.08}, 3.69);
+  tl.to('#go9', {opacity: 0, scale: 0.5, duration: 0.1, ease: 'power2.in'}, 4.19);
+  tl.fromTo('#tu', {scale: 1}, {scale: 1.06, duration: 0.08, yoyo: true, repeat: 9, ease: 'sine.inOut'}, 3.29);
+  tl.fromTo('#b3-riga', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: 'power3.out'}, 2.84);
+  tl.fromTo('#b3', {scaleX: 0}, {scaleX: 1, duration: 1.0, ease: 'power2.inOut'}, 2.99);
+  (() => { const o = {v: 0}; tl.fromTo(o, {v: 0}, {v: 3, duration: 1.0, ease: 'power2.inOut', onUpdate: () => { document.getElementById('n3').textContent = Math.max(1, Math.ceil(o.v - 0.001)); }}, 2.99); })();
+  tl.fromTo('#v3', {opacity: 0}, {opacity: 1, duration: 0.15}, 3.04);
+  tl.fromTo('#v3', {scale: 1.6, rotation: -8}, {scale: 1, rotation: 0, duration: 0.28, ease: 'back.out(3)', immediateRender: false}, 3.99);
+  tl.fromTo('#schema', {x: 0}, {keyframes: [{x: -10}, {x: 8}, {x: -5}, {x: 0}], duration: 0.22, ease: 'none'}, 4.01);
+  tl.set('#cap1', {opacity: 0}, 2.57); tl.set('#cap2', {opacity: 1}, 2.57);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+</script>
+</body></html>

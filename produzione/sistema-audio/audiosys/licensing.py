@@ -36,6 +36,9 @@ LICENSE_DEFAULTS = {
     # la redistribuzione dei file da soli resta da decidere caso per caso.
     "owned-by-william": dict(listen="allowed", download="allowed", store="allowed", sync="allowed", modify="allowed",
                              commercial="allowed", redistribute="unknown", aiTraining="unknown", attributionRequired=False),
+    # Musica dai canali YouTube «no copyright» (decisione di William, 07/12/2026: uso hobby, mai venduto, credito sempre in descrizione).
+    "youtube-free-credit": dict(listen="allowed", download="allowed", store="allowed", sync="allowed", modify="allowed",
+                                commercial="unknown", redistribute="prohibited", aiTraining="unknown", attributionRequired=True),
     "generated-test": dict(listen="allowed", download="allowed", store="allowed", sync="allowed", modify="allowed",
                            commercial="allowed", redistribute="allowed", aiTraining="allowed", attributionRequired=False),
 }

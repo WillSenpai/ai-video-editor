@@ -1,0 +1,29 @@
+{
+  "nota": "Canali fidati per la musica (PIANO-MUSICA.md fase 2, 08/12/2026). Bensound tolto da William. Si cerca qui per primi; si risale sempre all'artista originale.",
+  "escludiTitoli": ["mix", "1 hour", "hour", "compilation", "playlist", "best of", "top 10", "full album", "live", "stream"],
+  "durataMin": 60,
+  "durataMax": 480,
+  "paroleChiave": ["spooky", "mystery", "mysterious", "dark", "cinematic", "curious", "quirky", "suspense", "tension", "epic", "happy", "halloween", "horror", "detective", "investigation", "comedy", "funny", "playful", "upbeat", "technology", "corporate", "dramatic", "thriller", "circus", "magic", "fairy"],
+  "canali": {
+    "infraction": {
+      "nome": "Infraction",
+      "url": "https://www.youtube.com/@Infraction/videos",
+      "credito": "Music from #InAudio: https://inaudio.org/ · {titolo} by Infraction"
+    },
+    "mokka": {
+      "nome": "MOKKA",
+      "url": "https://www.youtube.com/@MokkaMusic/videos",
+      "credito": "Music from #InAudio: https://inaudio.org/ · {titolo} by MOKKA"
+    },
+    "macleod": {
+      "nome": "Kevin MacLeod",
+      "url": "https://www.youtube.com/@incompetech_kmac/videos",
+      "credito": "\"{titolo}\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+    },
+    "breakingcopyright": {
+      "nome": "BreakingCopyright",
+      "url": "https://www.youtube.com/@BreakingCopyright/videos",
+      "credito": "{titolo} · BreakingCopyright · {url}"
+    }
+  }
+}

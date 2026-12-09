@@ -1,3 +1,5 @@
+> Superato dal 09/12/2026: il flusso in vigore è `produzione/studio-video/WORKFLOW.md`. Questo file resta come storico.
+
 # Revisione obbligatoria prima di esportare
 
 Regola permanente richiesta da William, valida per ogni produzione e per ogni versione. Prima di creare un nuovo video esportato o un pacchetto del progetto, presentare uno storyboard visuale completo, ricevere la revisione di William e ottenere la sua approvazione finale esplicita della versione corrente.

@@ -1,6 +1,6 @@
 ---
 name: audio-production
-description: Sistema audio del progetto (produzione/sistema-audio) per effetti sonori dal pacchetto di William, voce registrata da William, sincronizzazione al frame, ducking, mix e loudness con FFmpeg, registro degli errori audio e alt da ragionare. Usala per qualsiasi lavoro su effetti sonori, voce, mix o musica di un video, prima di scegliere un suono o scrivere comandi FFmpeg da zero.
+description: Sistema audio del progetto (produzione/sistema-audio) per effetti sonori dal pacchetto di William, voce dei video (Voice Studio o registrata), sincronizzazione al frame, ducking, mix e loudness con FFmpeg, registro degli errori audio e alt da ragionare. Usala per qualsiasi lavoro su effetti sonori, voce, mix o musica di un video, prima di scegliere un suono o scrivere comandi FFmpeg da zero.
 ---
 
 # Audio production
@@ -13,7 +13,7 @@ Il sistema vive in `produzione/sistema-audio/`. La guida operativa completa è `
 ## Vincoli che prevalgono
 - **Effetti: solo il pacchetto UR.FASTEDITOR di William** (`config/politica-audio.json`). Ricerca e piano dei cue vedono solo quello; il mix si blocca se compare un altro suono. Niente fonti esterne (Kenney, Pixabay, Openverse, librerie AI): se nessun suono del pacchetto va bene, silenzio.
 - **Meme e armi** sono nel pacchetto, ma valgono solo con il criterio di tono: ogni scheda di scena dichiara `"tono"` (informativo, ironico, cinematografico, bambini, scuola, delicato). Meme solo con tono ironico, sull'evento `battuta`, uno ogni 20 s; armi una per video, con tono ironico o cinematografico, sugli eventi `colpo_di_scena` o `cifra_forte`. Vietati entrambi con tono bambini, scuola o delicato.
-- La voce è registrata da William, niente voce sintetica salvo sua richiesta. Lavora sempre su copie: gli originali in `archivio/originali/` sono in sola lettura. Le regole ferree della voce (pause, ripetizioni, fotogramma 0) sono in CLAUDE.md.
+- Dal 09/12/2026 la voce la genera Claude con Voice Studio («Voce Video», `voce_studio.py`); William dà il verdetto all'ascolto. Voci a pagamento e profilo `will` solo su sua richiesta. Lavora sempre su copie: gli originali in `archivio/originali/` sono in sola lettura. Le regole ferree della voce (pause, ripetizioni, fotogramma 0) sono in CLAUDE.md.
 - Prima di qualunque render, anche di prova, serve l'approvazione esplicita di William. I mix audio di prova sono «prova tecnica, non approvata».
 - Musica: decisioni in memoria (`musica-scelta`): YouTube «no copyright», download dal sito ufficiale, 3 proposte, sceglie William.
 

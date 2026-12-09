@@ -9,7 +9,7 @@ Usa questa skill per preparare e revisionare una narrazione discorsiva. Conserva
 
 ## Voce predefinita del progetto
 
-William registra personalmente il copione per i propri video. Il copywriter fornisce un testo completo leggibile, con indicazioni di pausa ed enfasi separate dalle parole da pronunciare. Attendi il file originale, conservalo e lavora su una copia; verifica la voce senza appiattire la sua espressività. La sintesi vocale e il profilo `will` si usano soltanto su richiesta esplicita successiva di William. I controlli di sintesi sottostanti si applicano solo se egli sceglie questa opzione.
+Dal 09/12/2026 la voce la genera Claude con Voice Studio («Voce Video», `produzione/sistema-audio/voce_studio.py`, vedi `produzione/studio-video/WORKFLOW.md`, fase 3); le indicazioni qui sotto valgono anche quando William registra di persona. Il copywriter fornisce un testo completo leggibile, con indicazioni di pausa ed enfasi separate dalle parole da pronunciare. Attendi il file originale, conservalo e lavora su una copia; verifica la voce senza appiattire la sua espressività. La sintesi vocale e il profilo `will` si usano soltanto su richiesta esplicita successiva di William. I controlli di sintesi sottostanti si applicano solo se egli sceglie questa opzione.
 
 ## Controlli obbligatori
 
@@ -29,4 +29,4 @@ La voce personale rimane locale salvo autorizzazione esplicita per file e destin
 
 Confronta la registrazione con il copione e la trascrizione per segnare false partenze, ripetizioni, correzioni in corsa e pause tecniche. La trascrizione automatica e il rilevamento dei silenzi propongono candidati. Verifica il parlato prima di tagliare parole dubbie. Rimuovi ripartenze e pause vuote confermate, preservando respiri, pause espressive e consonanti. Lavora su copia, con tagli puliti e dissolvenze brevi dove servono. Se manca una lettura corretta, segnala la frase da riregistrare. Conserva la mappa dei tagli e ricalcola trascrizione, caption e cue sulla traccia montata. Controlla le giunzioni e presenta il confronto dei punti dubbi prima dell'approvazione.
 
-- Per il controllo prima della consegna applica la sezione «Revisione audio prima della consegna» in produzione/flusso-produzione/pipeline-video-v2.md. Cerca doppie letture estese, trascrivi di nuovo il montato, ascolta la traccia intera e riascolta ogni giunzione.
+- Per il controllo prima della consegna applica la sezione «Revisione audio prima della consegna» in produzione/flusso-produzione/pipeline-video-v2.md (storico) e la fase 3 di produzione/studio-video/WORKFLOW.md. Cerca doppie letture estese, trascrivi di nuovo il montato, ascolta la traccia intera e riascolta ogni giunzione.

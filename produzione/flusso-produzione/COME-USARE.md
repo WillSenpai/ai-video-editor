@@ -1,3 +1,5 @@
+> Superato dal 09/12/2026: il flusso in vigore è `produzione/studio-video/WORKFLOW.md`. Questo file resta come storico.
+
 # Squadra di produzione video
 
 Apri `C:\Users\William Casotto\AI Video Editor` come progetto in una nuova sessione Codex. Richiedi, per esempio: «Usa il regista video e la sua squadra per creare un reel su [argomento] per [pubblico], durata [tempo].»

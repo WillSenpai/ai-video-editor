@@ -1,3 +1,5 @@
+> Superato dal 09/12/2026: il flusso in vigore è `produzione/studio-video/WORKFLOW.md`. Questo file resta come storico.
+
 # Pipeline video V2
 
 La regia parte dal pubblico, da ciò che deve ricordare e da un'idea visiva specifica per il video. Confronta apertura e scene chiave con i due lavori recenti disponibili. Annota eventuali ripetizioni di composizione, ritmo e transizioni e le scelte che ne conseguono.

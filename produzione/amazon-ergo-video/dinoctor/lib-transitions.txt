@@ -1,0 +1,1055 @@
+{
+ "style": "docu",
+ "transitions": [
+  {
+   "id": "cut",
+   "name": "Cut",
+   "group": "Simple",
+   "note": "No transition: a straight cut"
+  },
+  {
+   "id": "through-window",
+   "name": "Through the window",
+   "group": "Seamless",
+   "note": "An opening appears in the picture, the camera flies into it and comes out in the next shot",
+   "seconds": 0.73
+  },
+  {
+   "id": "falling-away",
+   "name": "Falling away",
+   "group": "Seamless",
+   "note": "Everything drops out of the picture, then the frame itself, and the next shot rises to meet it",
+   "seconds": 0.87
+  },
+  {
+   "id": "whip-blur",
+   "name": "Whip with blur",
+   "group": "Seamless",
+   "note": "A very fast pan along one long strip that holds both shots",
+   "seconds": 0.47
+  },
+  {
+   "id": "zoom-split",
+   "name": "Zoom through",
+   "group": "Seamless",
+   "note": "A hard zoom with the colours pulling apart and one frame of light at the join",
+   "seconds": 0.6
+  },
+  {
+   "id": "iris-glow",
+   "name": "Iris with glow",
+   "group": "Seamless",
+   "note": "A soft circle opens from any point, with a coloured glow on its edge",
+   "seconds": 0.73
+  },
+  {
+   "id": "ink-ring",
+   "name": "Ink and dirt ring",
+   "group": "Seamless",
+   "note": "A rough ring of ink and dirt tears outward and leaves the next shot behind it",
+   "seconds": 0.6
+  },
+  {
+   "id": "cloud-roll",
+   "name": "Cloud roll",
+   "group": "Seamless",
+   "note": "Soft clouds roll up and over the picture and part on the next shot",
+   "seconds": 0.93
+  },
+  {
+   "id": "crumpled-paper",
+   "name": "Crumpled paper",
+   "group": "Seamless",
+   "note": "A ball of crushed newsprint flies in, opens across the frame, and the next shot presses out of it",
+   "seconds": 1
+  },
+  {
+   "id": "torn-paper",
+   "name": "Torn paper",
+   "group": "Seamless",
+   "note": "A sheet with a white torn edge slides over the picture, and the next shot is printed on it",
+   "seconds": 0.73
+  },
+  {
+   "id": "flash-white",
+   "name": "White flash",
+   "group": "Seamless",
+   "note": "Three frames of light over the cut",
+   "seconds": 0.1
+  },
+  {
+   "id": "flash-invert",
+   "name": "Negative blink",
+   "group": "Seamless",
+   "note": "One frame of negative, then the next shot",
+   "seconds": 0.03
+  },
+  {
+   "id": "flash-tint",
+   "name": "Colour flash",
+   "group": "Seamless",
+   "note": "Three frames of one strong colour over the cut",
+   "seconds": 0.1
+  },
+  {
+   "id": "flash-blur",
+   "name": "Blur blink",
+   "group": "Seamless",
+   "note": "Four frames of soft focus that hide the cut",
+   "seconds": 0.13
+  },
+  {
+   "id": "ink-splat",
+   "name": "Ink splat",
+   "group": "Big hits",
+   "note": "A cartoon splat of ink bursts from one point and fills the frame, then opens on the next shot",
+   "seconds": 0.73
+  },
+  {
+   "id": "slime-splat",
+   "name": "Slime splat",
+   "group": "Big hits",
+   "note": "A wet splat of slime runs and drips until it fills the frame, then opens on the next shot",
+   "seconds": 0.8
+  },
+  {
+   "id": "fire-smoke",
+   "name": "Fire and smoke",
+   "group": "Big hits",
+   "note": "Cartoon flames and black smoke rise and swallow the frame, and the next shot is left behind them",
+   "seconds": 1
+  },
+  {
+   "id": "cartoon-blast",
+   "name": "Cartoon explosion",
+   "group": "Big hits",
+   "note": "Round puffs burst out past the frame, burn down to black, and holes open on the next shot",
+   "seconds": 0.87
+  },
+  {
+   "id": "smoke-roll",
+   "name": "Black smoke roll",
+   "group": "Big hits",
+   "note": "Fat black smoke rolls across from one side and leaves the next shot behind it",
+   "seconds": 0.93
+  },
+  {
+   "id": "dust-burst",
+   "name": "Dust burst",
+   "group": "Big hits",
+   "note": "A puff of dust and grit bursts off one point, fills the frame and thins out on the next shot",
+   "seconds": 0.73
+  },
+  {
+   "id": "black-cubes",
+   "name": "Black cubes",
+   "group": "Big hits",
+   "note": "Black cubes burst out across the frame, then fly apart on the next shot",
+   "seconds": 0.8
+  },
+  {
+   "id": "glow-burst",
+   "name": "Glow burst",
+   "group": "Big hits",
+   "note": "The picture blows out into hot light, and the next shot comes down out of it",
+   "seconds": 0.47
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning strike",
+   "group": "Big hits",
+   "note": "The picture goes dark, a bolt strikes twice, and the next shot is there in the flash",
+   "seconds": 0.4
+  },
+  {
+   "id": "glitch-tear",
+   "name": "Digital glitch",
+   "group": "Big hits",
+   "note": "The picture tears sideways in bands with its colours pulled apart, a few frames long",
+   "seconds": 0.33
+  },
+  {
+   "id": "rainbow-smear",
+   "name": "Rainbow smear",
+   "group": "Big hits",
+   "note": "The picture stretches and smears into split colours, and the next shot snaps back out of it",
+   "seconds": 0.47
+  },
+  {
+   "id": "comic-pow",
+   "name": "Comic burst",
+   "group": "Big hits",
+   "note": "A comic book star pops up with a hit and opens wide on the next shot",
+   "seconds": 0.53
+  },
+  {
+   "id": "lens-trunk",
+   "name": "Tree crosses the lens",
+   "group": "Story moves",
+   "note": "A dark tree trunk passes close to the camera and carries the next shot in behind it",
+   "seconds": 0.67
+  },
+  {
+   "id": "lens-shoulder",
+   "name": "Shoulder crosses the lens",
+   "group": "Story moves",
+   "note": "A dark shoulder and head pass close to the camera and carry the next shot in behind them",
+   "seconds": 0.67
+  },
+  {
+   "id": "world-change",
+   "name": "World changes behind",
+   "group": "Story moves",
+   "note": "The person stays sharp while the world behind blurs and swaps. Put them in the same spot in both shots",
+   "seconds": 0.53
+  },
+  {
+   "id": "back-to-laptop",
+   "name": "Pull back to a laptop",
+   "group": "Story moves",
+   "note": "The camera pulls back until this shot is a laptop screen in the next shot, then the laptop drops away. A vert…",
+   "seconds": 1
+  },
+  {
+   "id": "back-to-tv",
+   "name": "Pull back to a TV",
+   "group": "Story moves",
+   "note": "The camera pulls back until this shot is a TV in the next shot, then the TV drops away",
+   "seconds": 1
+  },
+  {
+   "id": "colour-panels",
+   "name": "Colour panels",
+   "group": "Story moves",
+   "note": "Panels of strong colour slide in side by side, then the one holding the next shot grows to fill the frame",
+   "seconds": 0.87
+  },
+  {
+   "id": "punch-in",
+   "name": "Punch in cut",
+   "group": "Story moves",
+   "note": "Two hard jumps closer, then a cut to the next shot that settles with a kick",
+   "seconds": 0.3
+  },
+  {
+   "id": "page-turn",
+   "name": "Page turn",
+   "group": "Story moves",
+   "note": "The shot swings away like a page in a book, and the next one lies under it",
+   "seconds": 0.73
+  },
+  {
+   "id": "film-roll",
+   "name": "Film strip roll",
+   "group": "Story moves",
+   "note": "The shot shrinks onto a strip of film, the strip rolls on to the next frame, and it fills the screen",
+   "seconds": 0.87
+  },
+  {
+   "id": "tv-off",
+   "name": "TV switch off",
+   "group": "Story moves",
+   "note": "The picture squeezes to a white line and a dot, and the next shot switches on the same way",
+   "seconds": 0.53
+  },
+  {
+   "id": "shutter",
+   "name": "Shutter blinds",
+   "group": "Story moves",
+   "note": "Slats flip shut across the frame in a wave, then flip open on the next shot",
+   "seconds": 0.67
+  },
+  {
+   "id": "star-zoom",
+   "name": "Fly through a star",
+   "group": "Story moves",
+   "note": "A star opens in the picture with a coloured rim and the camera flies through it",
+   "seconds": 0.73
+  },
+  {
+   "id": "cartoon-iris",
+   "name": "Cartoon iris",
+   "group": "Story moves",
+   "note": "A black circle closes on one point like an old cartoon, then opens on the next shot",
+   "seconds": 0.67
+  },
+  {
+   "id": "pixel-break",
+   "name": "Pixel break up",
+   "group": "Story moves",
+   "note": "The picture coarsens into big blocks, the blocks swap, and it sharpens into the next shot",
+   "seconds": 0.6
+  },
+  {
+   "id": "light-sweep",
+   "name": "Light sweep",
+   "group": "Story moves",
+   "note": "A broad band of light sweeps across and leaves the next shot behind it",
+   "seconds": 0.53
+  },
+  {
+   "id": "push-bounce",
+   "name": "Side push",
+   "group": "Story moves",
+   "note": "The next shot shoves this one out sideways and lands with a small bounce",
+   "seconds": 0.47
+  },
+  {
+   "id": "spin-swap",
+   "name": "Spin",
+   "group": "Story moves",
+   "note": "The picture spins away faster and faster, and the next shot spins in and stops dead",
+   "seconds": 0.53
+  },
+  {
+   "id": "paint-drip",
+   "name": "Paint drip",
+   "group": "Hand drawn",
+   "note": "Thick paint runs down the frame on fat drips, and a second run clears it",
+   "seconds": 0.87
+  },
+  {
+   "id": "spray-paint",
+   "name": "Spray paint",
+   "group": "Hand drawn",
+   "note": "A spray can fills the frame in sweeps, then the paint clears the same way",
+   "seconds": 0.8
+  },
+  {
+   "id": "brush-wipe",
+   "name": "Paint brush",
+   "group": "Hand drawn",
+   "note": "Big rough brush strokes go back and forth, and the next shot follows the paint",
+   "seconds": 0.8
+  },
+  {
+   "id": "marker-scribble",
+   "name": "Marker scribble",
+   "group": "Hand drawn",
+   "note": "A fat marker scribbles over the frame, and the next shot shows through the scribble",
+   "seconds": 0.8
+  },
+  {
+   "id": "stamp-hit",
+   "name": "Stamp hit",
+   "group": "Hand drawn",
+   "note": "A rough stamp slams down with the next shot inside it, then opens to fill the frame",
+   "seconds": 0.73
+  },
+  {
+   "id": "comic-dots",
+   "name": "Comic dots",
+   "group": "Hand drawn",
+   "note": "Printed dots grow across the frame and join up into the next shot",
+   "seconds": 0.73
+  },
+  {
+   "id": "dark-pass",
+   "name": "Dark shape passes",
+   "group": "Across the lens",
+   "note": "A soft dark shape crosses close to the lens, and the next shot is behind its trailing edge",
+   "seconds": 0.87
+  },
+  {
+   "id": "leaves-pass",
+   "name": "Leaves pass",
+   "group": "Across the lens",
+   "note": "A bunch of dark leaves drifts past the lens, and the next shot is there when they clear",
+   "seconds": 1
+  },
+  {
+   "id": "figure-past",
+   "name": "Figure walks past",
+   "group": "Across the lens",
+   "note": "A dark figure grows past the camera and its shoulder wipes to the next shot. Can use your cut-out",
+   "seconds": 1
+  },
+  {
+   "id": "rise-dark",
+   "name": "Dark rises",
+   "group": "Across the lens",
+   "note": "Soft dark ground rises until the frame is dark, then the next shot rises out of it",
+   "seconds": 0.93
+  },
+  {
+   "id": "fog-fly",
+   "name": "Fly through fog",
+   "group": "Across the lens",
+   "note": "Sheets of fog pass the lens as the camera flies through, and they part on the next shot",
+   "seconds": 1.07
+  },
+  {
+   "id": "object-wipe",
+   "name": "Big sheet crosses",
+   "group": "Across the lens",
+   "note": "A huge bent sheet flies across and carries the cut. Can carry your own picture",
+   "seconds": 0.67
+  },
+  {
+   "id": "swarm-carry",
+   "name": "Flying things carry over",
+   "group": "Across the lens",
+   "note": "A cloud of things bursts out and keeps flying while the world behind smears and swaps",
+   "seconds": 1.33
+  },
+  {
+   "id": "shot-to-print",
+   "name": "Shot becomes a photo",
+   "group": "Into a picture",
+   "note": "The whole frame steps back into a white-edged print, which lands on the next shot and slides away",
+   "seconds": 1.07
+  },
+  {
+   "id": "shot-to-poster",
+   "name": "Shot becomes a poster",
+   "group": "Into a picture",
+   "note": "The frame pulls back into a poster on the next shot's wall, and the camera moves on past it",
+   "seconds": 1.13
+  },
+  {
+   "id": "print-grow",
+   "name": "Photo grows into the shot",
+   "group": "Into a picture",
+   "note": "A print with the next shot on it drops in, straightens, and grows until you are inside it",
+   "seconds": 1.2
+  },
+  {
+   "id": "fly-into-screen",
+   "name": "Fly into a screen",
+   "group": "Into a picture",
+   "note": "The camera pushes into a screen in the picture, and the next shot is already playing on it",
+   "seconds": 1
+  },
+  {
+   "id": "lens-portal",
+   "name": "Magnifying glass",
+   "group": "Into a picture",
+   "note": "A magnifying glass slides over the picture with the next scene inside, then grows past the frame",
+   "seconds": 1.27
+  },
+  {
+   "id": "scene-to-tile",
+   "name": "Shot becomes a tile",
+   "group": "Into a picture",
+   "note": "The shot shrinks to one tile in a grid on a page, and another tile grows into the next shot",
+   "seconds": 1.2
+  },
+  {
+   "id": "page-to-ground",
+   "name": "Page becomes the ground",
+   "group": "Into a picture",
+   "note": "The flat picture tips back into the ground, and the next shot is the world above it",
+   "seconds": 1.13
+  },
+  {
+   "id": "stack-tilt",
+   "name": "Tilt down to the next",
+   "group": "Into a picture",
+   "note": "The next picture sits below this one, joined by a soft band, and the camera tilts down",
+   "seconds": 0.93
+  },
+  {
+   "id": "sky-seam",
+   "name": "Sky seam",
+   "group": "Into a picture",
+   "note": "Up to the top of this picture, across on the sky, and down into the next",
+   "seconds": 1.07
+  },
+  {
+   "id": "split-push",
+   "name": "Split and push",
+   "group": "Into a picture",
+   "note": "The next shot pushes in and stops short, both hold for a moment, then it takes over",
+   "seconds": 1.4
+  },
+  {
+   "id": "macro-pull",
+   "name": "Pull back from close",
+   "group": "Into a picture",
+   "note": "The next shot starts very close and soft, then pulls back fast with a long settle",
+   "seconds": 1.07
+  },
+  {
+   "id": "white-bloom",
+   "name": "Bloom from a point",
+   "group": "Light and fire",
+   "note": "Light grows from one spot you choose until it fills the frame, and the shots swap at the peak",
+   "seconds": 0.8
+  },
+  {
+   "id": "light-dissolve",
+   "name": "Light dissolve",
+   "group": "Light and fire",
+   "note": "The picture blows out to light while the next one fades up through it, and the focus comes last",
+   "seconds": 1.07
+  },
+  {
+   "id": "flash-swap",
+   "name": "Flash swap",
+   "group": "Light and fire",
+   "note": "A few bright frames swap the shot. Type two words with a slash and the word changes under the flash",
+   "seconds": 0.53
+  },
+  {
+   "id": "fire-flash",
+   "name": "Fireball",
+   "group": "Light and fire",
+   "note": "A soft ball of fire bursts from one spot, and the next shot comes up overexposed and orange",
+   "seconds": 0.67
+  },
+  {
+   "id": "color-leak",
+   "name": "Color light flash",
+   "group": "Light and fire",
+   "note": "Colored light washes in from the side, blooms to white, and the next shot appears through it",
+   "seconds": 0.6
+  },
+  {
+   "id": "lightning-seam",
+   "name": "Lightning seam",
+   "group": "Light and fire",
+   "note": "The picture dims, a jagged line strikes, and it blooms to white along its length",
+   "seconds": 0.67
+  },
+  {
+   "id": "electric-edge",
+   "name": "Electric edge",
+   "group": "Light and fire",
+   "note": "A jagged bright line moves across the frame, and the next shot is on its far side",
+   "seconds": 0.73
+  },
+  {
+   "id": "crack-open",
+   "name": "Crack open",
+   "group": "Light and fire",
+   "note": "A crack runs up and down the picture and opens on the next shot, with a white-hot edge",
+   "seconds": 0.93
+  },
+  {
+   "id": "wave-split",
+   "name": "Wave split",
+   "group": "Light and fire",
+   "note": "A wavy edge slides across with a bright seam, and leaves the next shot behind it",
+   "seconds": 0.8
+  },
+  {
+   "id": "flame-burn",
+   "name": "Burn from the edges",
+   "group": "Light and fire",
+   "note": "The picture burns away from every edge toward the middle, with glowing char and embers",
+   "seconds": 1.2
+  },
+  {
+   "id": "burn-hole",
+   "name": "Burn hole",
+   "group": "Light and fire",
+   "note": "A wavy hole burns open from one spot, with the next shot waiting inside it",
+   "seconds": 1.07
+  },
+  {
+   "id": "vein-wipe",
+   "name": "Creeping edges",
+   "group": "Light and fire",
+   "note": "An uneven edge creeps in from all sides until it covers the frame, then lets go the same way",
+   "seconds": 1.07
+  },
+  {
+   "id": "ink-negative",
+   "name": "Ink with negative",
+   "group": "Light and fire",
+   "note": "A blot grows and turns what it touches to a negative, and the next shot follows inside",
+   "seconds": 1.2
+  },
+  {
+   "id": "fade-black-blur",
+   "name": "Black pause, blur in",
+   "group": "Light and fire",
+   "note": "Fades down, rests on black, and the next shot arrives out of focus",
+   "seconds": 1.2
+  },
+  {
+   "id": "iris-disc",
+   "name": "Iris to a disc",
+   "group": "Shapes and words",
+   "note": "The picture closes to a circle on paper, the circle turns to one color, and it opens on the next shot",
+   "seconds": 1.33
+  },
+  {
+   "id": "disc-portal",
+   "name": "Color disc door",
+   "group": "Shapes and words",
+   "note": "A color disc appears, the next shot shows through it tinted, and it grows while the tint drains",
+   "seconds": 1
+  },
+  {
+   "id": "ring-tunnel",
+   "name": "Ring tunnel",
+   "group": "Shapes and words",
+   "note": "Rings grow from one spot and carry you through to the next shot at the end of the tunnel",
+   "seconds": 1.07
+  },
+  {
+   "id": "squeeze-swap",
+   "name": "Squeeze swap",
+   "group": "Shapes and words",
+   "note": "Two bars close on the middle and squash the picture, then open on the next shot",
+   "seconds": 0.67
+  },
+  {
+   "id": "same-word",
+   "name": "Same word burst",
+   "group": "Shapes and words",
+   "note": "One word holds still while the pictures behind it swap, faster and faster",
+   "seconds": 1
+  },
+  {
+   "id": "word-fill",
+   "name": "Word filled with the picture",
+   "group": "Shapes and words",
+   "note": "The picture stays but only inside giant letters, and they shrink down on the next shot",
+   "seconds": 1.4
+  },
+  {
+   "id": "word-zoom",
+   "name": "Fly through a word",
+   "group": "Shapes and words",
+   "note": "A word grows past the frame with the next shot inside its letters",
+   "seconds": 1
+  },
+  {
+   "id": "icon-zoom",
+   "name": "Fly through a shape",
+   "group": "Shapes and words",
+   "note": "A shape or your own cut-out grows past the frame with the next shot inside it",
+   "seconds": 1
+  },
+  {
+   "id": "figure-flood",
+   "name": "Figure floods with color",
+   "group": "Shapes and words",
+   "note": "A figure fills with color from the feet up, and the color tears out across the frame",
+   "seconds": 1.33
+  },
+  {
+   "id": "radial-whip",
+   "name": "Radial whip",
+   "group": "Shapes and words",
+   "note": "The picture spins and blurs away from the middle, and the next one settles out of the spin",
+   "seconds": 0.53
+  },
+  {
+   "id": "twist-fringe",
+   "name": "Twist into the next",
+   "group": "Shapes and words",
+   "note": "The picture twists with its colors pulling apart, and the next arrives huge and soft",
+   "seconds": 0.6
+  },
+  {
+   "id": "zoom-cross",
+   "name": "Zooming dissolve",
+   "group": "Shapes and words",
+   "note": "One zoom runs through both shots while they cross. Line up a shape in each at the chosen spot",
+   "seconds": 1
+  },
+  {
+   "id": "world-open",
+   "name": "World opens behind",
+   "group": "Person stays",
+   "note": "The person stays sharp and still while a soft opening shows the next world behind them",
+   "seconds": 0.87
+  },
+  {
+   "id": "world-burn",
+   "name": "World burns behind",
+   "group": "Person stays",
+   "note": "The person stays sharp while a burn opens behind them onto the next world",
+   "seconds": 1.07
+  },
+  {
+   "id": "world-card",
+   "name": "Card opens behind",
+   "group": "Person stays",
+   "note": "A white-edged card opens behind the person and grows into the whole background",
+   "seconds": 1
+  },
+  {
+   "id": "match-zoom-in",
+   "name": "Match zoom in",
+   "group": "Match cuts",
+   "note": "One zoom in through both shots, the next world rushing up as this one rushes past",
+   "seconds": 0.67
+  },
+  {
+   "id": "match-zoom-out",
+   "name": "Match zoom out",
+   "group": "Match cuts",
+   "note": "One zoom out through both shots, the next world arriving as this one falls away",
+   "seconds": 0.67
+  },
+  {
+   "id": "match-spin",
+   "name": "Match spin",
+   "group": "Match cuts",
+   "note": "One unbroken turn of the frame across both shots, zooming as it goes",
+   "seconds": 0.73
+  },
+  {
+   "id": "match-spin-back",
+   "name": "Match spin back",
+   "group": "Match cuts",
+   "note": "The same unbroken turn the other way",
+   "seconds": 0.73
+  },
+  {
+   "id": "match-pan-left",
+   "name": "Match pan left",
+   "group": "Match cuts",
+   "note": "The camera really turns left, and the next shot finishes the same turn",
+   "seconds": 0.6
+  },
+  {
+   "id": "match-pan-right",
+   "name": "Match pan right",
+   "group": "Match cuts",
+   "note": "The camera really turns right, and the next shot finishes the same turn",
+   "seconds": 0.6
+  },
+  {
+   "id": "match-tilt-up",
+   "name": "Match tilt up",
+   "group": "Match cuts",
+   "note": "The camera tilts up off this shot and comes up onto the next",
+   "seconds": 0.6
+  },
+  {
+   "id": "match-tilt-down",
+   "name": "Match tilt down",
+   "group": "Match cuts",
+   "note": "The camera tilts down off this shot and comes down onto the next",
+   "seconds": 0.6
+  },
+  {
+   "id": "match-roll",
+   "name": "Match roll",
+   "group": "Match cuts",
+   "note": "The frame rolls through the change and lands level in the next shot",
+   "seconds": 0.67
+  },
+  {
+   "id": "match-dissolve",
+   "name": "Match dissolve",
+   "group": "Match cuts",
+   "note": "Holds the frame still while the world changes around the subject",
+   "seconds": 0.8
+  },
+  {
+   "id": "zoom-blur",
+   "name": "Zoom blur",
+   "group": "Smooth",
+   "note": "The camera rushes forward through a soft blur",
+   "seconds": 0.6
+  },
+  {
+   "id": "pull-blur",
+   "name": "Pull blur",
+   "group": "Smooth",
+   "note": "The camera rushes backward through a soft blur",
+   "seconds": 0.6
+  },
+  {
+   "id": "spin-soft",
+   "name": "Soft spin",
+   "group": "Smooth",
+   "note": "A slow roll while the shots melt together",
+   "seconds": 0.8
+  },
+  {
+   "id": "slide-zoom",
+   "name": "Slide and zoom",
+   "group": "Smooth",
+   "note": "The shots slide edge to edge, swelling as they pass",
+   "seconds": 0.67
+  },
+  {
+   "id": "parallax",
+   "name": "Parallax push",
+   "group": "Smooth",
+   "note": "The next shot moves faster than this one",
+   "seconds": 0.67
+  },
+  {
+   "id": "stretch",
+   "name": "Stretch whip",
+   "group": "Smooth",
+   "note": "The frame stretches and snaps into the next shot",
+   "seconds": 0.47
+  },
+  {
+   "id": "flip-zoom",
+   "name": "Flip and zoom",
+   "group": "Smooth",
+   "note": "The camera swings around and closer as the shots melt",
+   "seconds": 0.73
+  },
+  {
+   "id": "cut",
+   "name": "Cut",
+   "group": "Simple",
+   "note": "Straight to the next shot",
+   "seconds": 0
+  },
+  {
+   "id": "fade",
+   "name": "Fade",
+   "group": "Simple",
+   "note": "Melts into the next shot",
+   "seconds": 0.5
+  },
+  {
+   "id": "dip",
+   "name": "Dip to black",
+   "group": "Simple",
+   "note": "Goes dark, then comes back",
+   "seconds": 0.67
+  },
+  {
+   "id": "flash",
+   "name": "White flash",
+   "group": "Simple",
+   "note": "A bright burst, good on a hit",
+   "seconds": 0.47
+  },
+  {
+   "id": "slide",
+   "name": "Slide",
+   "group": "Wipes",
+   "note": "The next shot pushes in",
+   "seconds": 0.53
+  },
+  {
+   "id": "push-up",
+   "name": "Push up",
+   "group": "Wipes",
+   "note": "The next shot rises from below",
+   "seconds": 0.53
+  },
+  {
+   "id": "wipe",
+   "name": "Wipe",
+   "group": "Wipes",
+   "note": "A clean edge crosses the frame",
+   "seconds": 0.53
+  },
+  {
+   "id": "doors",
+   "name": "Doors",
+   "group": "Wipes",
+   "note": "Opens from the middle",
+   "seconds": 0.6
+  },
+  {
+   "id": "blinds",
+   "name": "Blinds",
+   "group": "Wipes",
+   "note": "Slats open across the frame",
+   "seconds": 0.67
+  },
+  {
+   "id": "clock",
+   "name": "Clock",
+   "group": "Wipes",
+   "note": "Sweeps round like a clock",
+   "seconds": 0.67
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "group": "Wipes",
+   "note": "A circle opens up",
+   "seconds": 0.67
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "group": "Wipes",
+   "note": "A diamond opens up",
+   "seconds": 0.6
+  },
+  {
+   "id": "pixel-dissolve",
+   "name": "Pixel dissolve",
+   "group": "Pixel",
+   "note": "Random blocks swap over",
+   "seconds": 0.67
+  },
+  {
+   "id": "pixel-wipe",
+   "name": "Pixel wipe",
+   "group": "Pixel",
+   "note": "Blocks sweep across",
+   "seconds": 0.67
+  },
+  {
+   "id": "pixel-rain",
+   "name": "Pixel rain",
+   "group": "Pixel",
+   "note": "Blocks fall from the top",
+   "seconds": 0.73
+  },
+  {
+   "id": "pixel-iris",
+   "name": "Pixel iris",
+   "group": "Pixel",
+   "note": "Blocks open from the centre",
+   "seconds": 0.73
+  },
+  {
+   "id": "pixel-glitch",
+   "name": "Pixel glitch",
+   "group": "Pixel",
+   "note": "Your Part 2 glitch: rows jump and break",
+   "seconds": 0.6
+  },
+  {
+   "id": "pixel-spin",
+   "name": "Pixel spin",
+   "group": "Pixel",
+   "note": "Blocks swap while the camera rolls",
+   "seconds": 0.87
+  },
+  {
+   "id": "pixel-orbit",
+   "name": "Pixel orbit",
+   "group": "Pixel",
+   "note": "Blocks swap while the camera circles",
+   "seconds": 0.93
+  },
+  {
+   "id": "pixelate",
+   "name": "Pixelate",
+   "group": "Pixel",
+   "note": "The image gets chunkier, then swaps",
+   "seconds": 0.8
+  },
+  {
+   "id": "run-wipe",
+   "name": "Run across",
+   "group": "Character",
+   "note": "Your dino-run wipe: reveals the next shot",
+   "seconds": 0.93
+  },
+  {
+   "id": "char-reveal",
+   "name": "Character window",
+   "group": "Character",
+   "note": "The next shot grows through the character's shape",
+   "seconds": 0.93
+  },
+  {
+   "id": "char-slam",
+   "name": "Giant slam",
+   "group": "Character",
+   "note": "A giant character lands and shakes the shot",
+   "seconds": 1
+  },
+  {
+   "id": "puzzle",
+   "name": "Puzzle shake",
+   "group": "Break apart",
+   "note": "Your Part 5 idea: it shakes, then falls apart as puzzle pieces",
+   "seconds": 1.33
+  },
+  {
+   "id": "shatter",
+   "name": "Shatter",
+   "group": "Break apart",
+   "note": "Bursts outward in pieces",
+   "seconds": 0.93
+  },
+  {
+   "id": "crumble",
+   "name": "Crumble",
+   "group": "Break apart",
+   "note": "Pieces fall from the bottom up",
+   "seconds": 1.13
+  },
+  {
+   "id": "whip-left",
+   "name": "Whip pan",
+   "group": "Camera",
+   "note": "The camera snaps sideways, blurred, onto the next shot",
+   "seconds": 0.4
+  },
+  {
+   "id": "whip-up",
+   "name": "Whip up",
+   "group": "Camera",
+   "note": "The camera snaps upward, blurred, onto the next shot",
+   "seconds": 0.4
+  },
+  {
+   "id": "crash-through",
+   "name": "Crash through",
+   "group": "Camera",
+   "note": "The camera flies straight through into the next shot",
+   "seconds": 0.67
+  },
+  {
+   "id": "spin-zoom",
+   "name": "Spin zoom",
+   "group": "Camera",
+   "note": "The frame spins and zooms all the way through",
+   "seconds": 0.8
+  },
+  {
+   "id": "orbit-turn",
+   "name": "Orbit turn",
+   "group": "Camera",
+   "note": "The camera swings around the subject into the next shot",
+   "seconds": 0.8
+  },
+  {
+   "id": "tumble",
+   "name": "Tumble",
+   "group": "Camera",
+   "note": "Flips over end to end",
+   "seconds": 0.8
+  },
+  {
+   "id": "drop",
+   "name": "Drop",
+   "group": "Camera",
+   "note": "Falls into the next shot with a thud",
+   "seconds": 0.67
+  },
+  {
+   "id": "light-leak",
+   "name": "Light leak",
+   "group": "Cinematic",
+   "note": "Warm film light washes across",
+   "seconds": 0.93
+  },
+  {
+   "id": "film-burn",
+   "name": "Film burn",
+   "group": "Cinematic",
+   "note": "A glowing edge burns through",
+   "seconds": 1
+  },
+  {
+   "id": "dream",
+   "name": "Dream blur",
+   "group": "Cinematic",
+   "note": "Goes soft and bright, then clears",
+   "seconds": 1
+  },
+  {
+   "id": "bloom",
+   "name": "Bloom",
+   "group": "Cinematic",
+   "note": "Blown out in a soft white glow",
+   "seconds": 0.87
+  }
+ ],
+ "transitions_more": "38 more: narrow with search, or raise limit."
+}

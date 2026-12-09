@@ -1,0 +1,77 @@
+{
+ "style": "docu",
+ "places": [
+  {
+   "id": "dc-forest",
+   "name": "Forest road"
+  },
+  {
+   "id": "dc-sky",
+   "name": "Storm road"
+  },
+  {
+   "id": "dc-office",
+   "name": "Night office"
+  },
+  {
+   "id": "dc-desk",
+   "name": "Case desk"
+  },
+  {
+   "id": "dc-studio",
+   "name": "Plain studio"
+  },
+  {
+   "id": "dc-citynight",
+   "name": "Quiet city"
+  },
+  {
+   "id": "dc-room",
+   "name": "Empty room"
+  },
+  {
+   "id": "dc-hallway",
+   "name": "Long hallway"
+  },
+  {
+   "id": "dc-horizon",
+   "name": "Open plain"
+  },
+  {
+   "id": "dc-stage",
+   "name": "Dark stage"
+  },
+  {
+   "id": "dc-black",
+   "name": "Black card"
+  },
+  {
+   "id": "dc-loud-red",
+   "name": "Loud red"
+  },
+  {
+   "id": "dc-loud-orange",
+   "name": "Loud orange"
+  },
+  {
+   "id": "dc-loud-teal",
+   "name": "Loud teal"
+  },
+  {
+   "id": "dc-loud-green",
+   "name": "Loud green"
+  },
+  {
+   "id": "dc-loud-blue",
+   "name": "Loud blue"
+  },
+  {
+   "id": "dc-loud-amber",
+   "name": "Loud amber"
+  },
+  {
+   "id": "dc-loud-pink",
+   "name": "Loud pink"
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "totale": 602.833,
+ "fine_clip": 598.833,
+ "apertura": 4.0,
+ "fine": 4.0,
+ "voci": [
+  {
+   "tipo": "capitolo",
+   "numero": "I",
+   "titolo": "Gli ingredienti",
+   "start": 4.0,
+   "durata": 2.4
+  },
+  {
+   "tipo": "ponte",
+   "clip": "01",
+   "sorgente": "A",
+   "inizio": 14,
+   "fine": 30,
+   "velocita": 4,
+   "durata": 4.0,
+   "inquadratura": "pieno",
+   "start": 6.4
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "02",
+   "sorgente": "A",
+   "inizio": 0.0,
+   "fine": 12.02,
+   "durata": 12.0333,
+   "inquadratura": "pieno",
+   "start": 10.4
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "03",
+   "sorgente": "A",
+   "inizio": 122.13,
+   "fine": 128.42,
+   "durata": 6.3,
+   "inquadratura": "stretto",
+   "start": 22.4333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "04",
+   "sorgente": "A",
+   "inizio": 140.89,
+   "fine": 155.57,
+   "durata": 14.6667,
+   "inquadratura": "pieno",
+   "start": 28.7333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "05",
+   "sorgente": "A",
+   "inizio": 202.62,
+   "fine": 213.93,
+   "durata": 11.3333,
+   "inquadratura": "stretto",
+   "start": 43.4
+  },
+  {
+   "tipo": "capitolo",
+   "numero": "II",
+   "titolo": "L'impasto",
+   "start": 54.733,
+   "durata": 2.4
+  },
+  {
+   "tipo": "ponte",
+   "clip": "06",
+   "sorgente": "A",
+   "inizio": 380,
+   "fine": 420,
+   "velocita": 5,
+   "durata": 8.0,
+   "inquadratura": "mani",
+   "start": 57.1333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "07",
+   "sorgente": "A",
+   "inizio": 262.55,
+   "fine": 280.95,
+   "durata": 18.4333,
+   "inquadratura": "pieno",
+   "start": 65.1333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "08",
+   "sorgente": "A",
+   "inizio": 282.62,
+   "fine": 291.11,
+   "durata": 8.5,
+   "inquadratura": "stretto",
+   "start": 83.5667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "09",
+   "sorgente": "A",
+   "inizio": 294.3,
+   "fine": 299.91,
+   "durata": 5.6333,
+   "inquadratura": "pieno",
+   "start": 92.0667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "10",
+   "sorgente": "A",
+   "inizio": 317.47,
+   "fine": 323.35,
+   "durata": 5.9333,
+   "inquadratura": "pieno",
+   "start": 97.7
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "11",
+   "sorgente": "A",
+   "inizio": 324.9,
+   "fine": 361.82,
+   "durata": 36.9333,
+   "inquadratura": "stretto",
+   "start": 103.6333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "12",
+   "sorgente": "A",
+   "inizio": 420,
+   "fine": 450,
+   "velocita": 5,
+   "durata": 6.0,
+   "inquadratura": "mani",
+   "start": 140.5667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "13",
+   "sorgente": "A",
+   "inizio": 571.55,
+   "fine": 576.03,
+   "durata": 4.5,
+   "inquadratura": "stretto",
+   "start": 146.5667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "14",
+   "sorgente": "A",
+   "inizio": 578.21,
+   "fine": 586.82,
+   "durata": 8.6333,
+   "inquadratura": "pieno",
+   "start": 151.0667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "15",
+   "sorgente": "A",
+   "inizio": 600.62,
+   "fine": 607.82,
+   "durata": 7.2,
+   "inquadratura": "pieno",
+   "start": 159.7
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "16",
+   "sorgente": "A",
+   "inizio": 644.62,
+   "fine": 653.12,
+   "durata": 8.5,
+   "inquadratura": "stretto",
+   "start": 166.9
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "17",
+   "sorgente": "A",
+   "inizio": 675.62,
+   "fine": 688.37,
+   "durata": 12.7333,
+   "inquadratura": "pieno",
+   "start": 175.4
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "18",
+   "sorgente": "A",
+   "inizio": 690.16,
+   "fine": 700.08,
+   "durata": 9.9667,
+   "inquadratura": "stretto",
+   "start": 188.1333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "19",
+   "sorgente": "A",
+   "inizio": 715,
+   "fine": 760,
+   "velocita": 5,
+   "durata": 9.0,
+   "inquadratura": "mani",
+   "start": 198.1
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "20",
+   "sorgente": "A",
+   "inizio": 765.62,
+   "fine": 766.89,
+   "durata": 1.3,
+   "inquadratura": "stretto",
+   "start": 207.1
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "21",
+   "sorgente": "A",
+   "inizio": 770.19,
+   "fine": 777.01,
+   "durata": 6.8333,
+   "inquadratura": "pieno",
+   "start": 208.4
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "22",
+   "sorgente": "A",
+   "inizio": 782.79,
+   "fine": 783.89,
+   "durata": 1.0667,
+   "inquadratura": "stretto",
+   "start": 215.2333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "23",
+   "sorgente": "A",
+   "inizio": 786.98,
+   "fine": 792.33,
+   "durata": 5.3667,
+   "inquadratura": "pieno",
+   "start": 216.3
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "24",
+   "sorgente": "A",
+   "inizio": 794.39,
+   "fine": 796.09,
+   "durata": 1.7,
+   "inquadratura": "stretto",
+   "start": 221.6667
+  },
+  {
+   "tipo": "capitolo",
+   "numero": "III",
+   "titolo": "La sfoglia",
+   "start": 223.367,
+   "durata": 2.4
+  },
+  {
+   "tipo": "ponte",
+   "clip": "25",
+   "sorgente": "B",
+   "inizio": 0,
+   "fine": 22,
+   "velocita": 4,
+   "durata": 5.5,
+   "inquadratura": "mani",
+   "start": 225.7667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "26",
+   "sorgente": "B",
+   "inizio": 22.22,
+   "fine": 33.42,
+   "durata": 11.2,
+   "inquadratura": "pieno",
+   "start": 231.2667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "27",
+   "sorgente": "B",
+   "inizio": 44.15,
+   "fine": 75.13,
+   "durata": 31.0,
+   "inquadratura": "stretto",
+   "start": 242.4667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "28",
+   "sorgente": "B",
+   "inizio": 79.42,
+   "fine": 104.96,
+   "durata": 25.5333,
+   "inquadratura": "pieno",
+   "start": 273.4667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "29",
+   "sorgente": "B",
+   "inizio": 105.02,
+   "fine": 108.03,
+   "durata": 3.0,
+   "inquadratura": "stretto",
+   "start": 299.0
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "30",
+   "sorgente": "B",
+   "inizio": 120.95,
+   "fine": 123.34,
+   "durata": 2.4333,
+   "inquadratura": "stretto",
+   "start": 302.0
+  },
+  {
+   "tipo": "capitolo",
+   "numero": "IV",
+   "titolo": "Le formine",
+   "start": 304.433,
+   "durata": 2.4
+  },
+  {
+   "tipo": "ponte",
+   "clip": "31",
+   "sorgente": "B",
+   "inizio": 125,
+   "fine": 140,
+   "velocita": 3,
+   "durata": 5.0,
+   "inquadratura": "mani",
+   "start": 306.8333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "32",
+   "sorgente": "B",
+   "inizio": 139.91,
+   "fine": 144.98,
+   "durata": 5.0667,
+   "inquadratura": "pieno",
+   "start": 311.8333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "33",
+   "sorgente": "B",
+   "inizio": 151.08,
+   "fine": 159.01,
+   "durata": 7.9667,
+   "inquadratura": "stretto",
+   "start": 316.9
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "34",
+   "sorgente": "B",
+   "inizio": 181.25,
+   "fine": 183.4,
+   "durata": 2.1667,
+   "inquadratura": "pieno",
+   "start": 324.8667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "35",
+   "sorgente": "B",
+   "inizio": 199.92,
+   "fine": 206.19,
+   "durata": 6.3,
+   "inquadratura": "stretto",
+   "start": 327.0333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "36",
+   "sorgente": "B",
+   "inizio": 230,
+   "fine": 280,
+   "velocita": 5,
+   "durata": 10.0,
+   "inquadratura": "mani",
+   "start": 333.3333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "37",
+   "sorgente": "B",
+   "inizio": 285.35,
+   "fine": 298.97,
+   "durata": 13.6667,
+   "inquadratura": "pieno",
+   "start": 343.3333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "38",
+   "sorgente": "B",
+   "inizio": 314.48,
+   "fine": 322.77,
+   "durata": 8.3,
+   "inquadratura": "stretto",
+   "start": 357.0
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "39",
+   "sorgente": "B",
+   "inizio": 362.15,
+   "fine": 371.66,
+   "durata": 9.5,
+   "inquadratura": "pieno",
+   "start": 365.3
+  },
+  {
+   "tipo": "ponte",
+   "clip": "40",
+   "sorgente": "B",
+   "inizio": 380,
+   "fine": 480,
+   "velocita": 6,
+   "durata": 16.6667,
+   "inquadratura": "mani",
+   "start": 374.8
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "41",
+   "sorgente": "B",
+   "inizio": 487.52,
+   "fine": 502.08,
+   "durata": 14.5667,
+   "inquadratura": "stretto",
+   "start": 391.4667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "42",
+   "sorgente": "B",
+   "inizio": 504.15,
+   "fine": 516.38,
+   "durata": 12.2667,
+   "inquadratura": "pieno",
+   "start": 406.0333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "43",
+   "sorgente": "B",
+   "inizio": 520.72,
+   "fine": 521.99,
+   "durata": 1.3,
+   "inquadratura": "stretto",
+   "start": 418.3
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "44",
+   "sorgente": "B",
+   "inizio": 523.75,
+   "fine": 545.32,
+   "durata": 21.5667,
+   "inquadratura": "pieno",
+   "start": 419.6
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "45",
+   "sorgente": "B",
+   "inizio": 551.9,
+   "fine": 555.02,
+   "durata": 3.1667,
+   "inquadratura": "pieno",
+   "start": 441.1667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "46",
+   "sorgente": "B",
+   "inizio": 573.51,
+   "fine": 579.81,
+   "durata": 6.3,
+   "inquadratura": "pieno",
+   "start": 444.3333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "47",
+   "sorgente": "B",
+   "inizio": 590,
+   "fine": 650,
+   "velocita": 5,
+   "durata": 12.0,
+   "inquadratura": "mani",
+   "start": 450.6333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "48",
+   "sorgente": "B",
+   "inizio": 725.61,
+   "fine": 737.66,
+   "durata": 12.0333,
+   "inquadratura": "stretto",
+   "start": 462.6333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "49",
+   "sorgente": "B",
+   "inizio": 739.17,
+   "fine": 765.83,
+   "durata": 26.6667,
+   "inquadratura": "pieno",
+   "start": 474.6667
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "50",
+   "sorgente": "B",
+   "inizio": 900.42,
+   "fine": 904.92,
+   "durata": 4.5,
+   "inquadratura": "pieno",
+   "start": 501.3333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "51",
+   "sorgente": "B",
+   "inizio": 919.22,
+   "fine": 921.02,
+   "durata": 1.8,
+   "inquadratura": "stretto",
+   "start": 505.8333
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "52",
+   "sorgente": "B",
+   "inizio": 946.62,
+   "fine": 967.82,
+   "durata": 21.2,
+   "inquadratura": "pieno",
+   "start": 507.6333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "53",
+   "sorgente": "B",
+   "inizio": 990,
+   "fine": 1080,
+   "velocita": 6,
+   "durata": 15.0,
+   "inquadratura": "mani",
+   "start": 528.8333
+  },
+  {
+   "tipo": "capitolo",
+   "numero": "V",
+   "titolo": "Il forno",
+   "start": 543.833,
+   "durata": 2.4
+  },
+  {
+   "tipo": "dialogo",
+   "clip": "54",
+   "sorgente": "B",
+   "inizio": 658.45,
+   "fine": 692.59,
+   "durata": 34.1667,
+   "inquadratura": "stretto",
+   "start": 546.2333
+  },
+  {
+   "tipo": "ponte",
+   "clip": "55",
+   "sorgente": "C",
+   "inizio": 0,
+   "fine": 18.4,
+   "velocita": 1,
+   "durata": 18.4333,
+   "inquadratura": "pieno",
+   "start": 580.4
+  }
+ ],
+ "musiche": [
+  {
+   "titolo": "Carefree",
+   "file": "audio/musica-1.wav",
+   "start": 0.0,
+   "durata": 198.1
+  },
+  {
+   "titolo": "Easy Lemon",
+   "file": "audio/musica-2.wav",
+   "start": 198.1,
+   "durata": 108.733
+  },
+  {
+   "titolo": "Wholesome",
+   "file": "audio/musica-3.wav",
+   "start": 306.833,
+   "durata": 296.0
+  }
+ ]
+}

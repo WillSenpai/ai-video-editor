@@ -6,54 +6,252 @@
     "Render: -14 ± 1 LUFS e non oltre -1 dBTP (verifica-render.mjs blocca).",
     "Timeline HyperFrames: voce, musica ed effetti su tracce separate, mai un master unico.",
     "Effetti: solo il pacchetto UR.FASTEDITOR di William (politica-audio.json, il mix blocca).",
-    "Niente render, neanche di prova, senza l'ok di William."
+    "Niente render, neanche di prova, senza l'ok di William.",
+    "Gancio (William 08/12): i primi 4 s, fino al primo colpo forte, sono la zona gancio: un suono al fotogramma 0, un effetto su ogni momento visivo e parola chiave, +3 dB, densità permissiva (0,12 s tra due). Il planner la applica da solo (regole-sfx.json gancioPredefinito)."
   ],
   "categorie": {
     "voce": {
       "titolo": "Audio registrati da William",
       "sottocategorie": {
-        "pause": {"descrizione": "pause tagliate quando erano volute, o rimaste troppo lunghe",
-                  "domande": ["Il copione ha [PAUSA x] dove serve silenzio?", "Le domande al pubblico hanno il loro tempo?"]},
-        "ripetizioni": {"descrizione": "ripetizioni rimaste nella voce, o ripetizioni volute tagliate",
-                        "domande": ["Ho confrontato la trascrizione di ogni blocco di parlato con il copione?", "Le ripetizioni scritte nel copione sono protette con --copione?"]},
-        "parole-tagliate": {"descrizione": "un taglio ha lasciato una parola monca o una sillaba",
-                            "domande": ["Ho ascoltato ogni punto di taglio, non solo letto la trascrizione?", "Il taglio cade nel silenzio tra due parole e non dentro una parola legata?"]},
-        "respiri-rumore": {"descrizione": "respiri, click o rumori rimasti o tagliati male",
-                           "domande": ["La soglia di voce_montaggio è adatta a questa registrazione (respiri a -35/-40 dB)?"]},
-        "volume-loudness": {"descrizione": "voce troppo alta o bassa, squilibrio tra registrazioni, loudness fuori misura",
-                            "domande": ["I volumi vengono dalle misure (audio-livelli.mjs) e non a occhio?", "La voce è mono messa in stereo (+3 dB)?"]},
-        "sincronia": {"descrizione": "caption, animazioni o effetti fuori tempo rispetto alla voce",
-                      "domande": ["I tempi vengono dalla voce montata e non dalla registrazione intera?", "Le prime parole sono state controllate a orecchio (whisper sbaglia dopo un silenzio iniziale)?"]},
-        "trattamento": {"descrizione": "denoise, compressione o equalizzazione che peggiorano la voce",
-                        "domande": ["Ho usato il profilo scelto da William (voce_ore_libere, V4) e confrontato con l'originale?"]},
-        "testo-letto": {"descrizione": "nella voce c'è qualcosa che non doveva essere letto (tag, note) o manca una frase",
-                        "domande": ["La trascrizione completa corrisponde al copione, tag esclusi?"]}
+        "pause": {
+          "descrizione": "pause tagliate quando erano volute, o rimaste troppo lunghe",
+          "domande": [
+            "Il copione ha [PAUSA x] dove serve silenzio?",
+            "Le domande al pubblico hanno il loro tempo?"
+          ]
+        },
+        "ripetizioni": {
+          "descrizione": "ripetizioni rimaste nella voce, o ripetizioni volute tagliate",
+          "domande": [
+            "Ho confrontato la trascrizione di ogni blocco di parlato con il copione?",
+            "Le ripetizioni scritte nel copione sono protette con --copione?"
+          ]
+        },
+        "parole-tagliate": {
+          "descrizione": "un taglio ha lasciato una parola monca o una sillaba",
+          "domande": [
+            "Ho ascoltato ogni punto di taglio, non solo letto la trascrizione?",
+            "Il taglio cade nel silenzio tra due parole e non dentro una parola legata?"
+          ]
+        },
+        "respiri-rumore": {
+          "descrizione": "respiri, click o rumori rimasti o tagliati male",
+          "domande": [
+            "La soglia di voce_montaggio è adatta a questa registrazione (respiri a -35/-40 dB)?"
+          ]
+        },
+        "volume-loudness": {
+          "descrizione": "voce troppo alta o bassa, squilibrio tra registrazioni, loudness fuori misura",
+          "domande": [
+            "I volumi vengono dalle misure (audio-livelli.mjs) e non a occhio?",
+            "La voce è mono messa in stereo (+3 dB)?"
+          ]
+        },
+        "sincronia": {
+          "descrizione": "caption, animazioni o effetti fuori tempo rispetto alla voce",
+          "domande": [
+            "I tempi vengono dalla voce montata e non dalla registrazione intera?",
+            "Le prime parole sono state controllate a orecchio (whisper sbaglia dopo un silenzio iniziale)?"
+          ]
+        },
+        "trattamento": {
+          "descrizione": "denoise, compressione o equalizzazione che peggiorano la voce",
+          "domande": [
+            "Ho usato il profilo scelto da William (voce_ore_libere, V4) e confrontato con l'originale?"
+          ]
+        },
+        "testo-letto": {
+          "descrizione": "nella voce c'è qualcosa che non doveva essere letto (tag, note) o manca una frase",
+          "domande": [
+            "La trascrizione completa corrisponde al copione, tag esclusi?"
+          ]
+        }
       }
     },
     "suoni": {
       "titolo": "Effetti sonori",
       "sottocategorie": {
-        "scelta-stile": {"descrizione": "suono sbagliato o fuori stile per il momento",
-                         "domande": ["Il suono descrive davvero il movimento visivo (whoosh per uno spostamento, hit per un impatto)?", "William ha già bocciato questo suono o un suo simile?"]},
-        "troppi": {"descrizione": "troppi effetti, il video diventa rumoroso",
-                   "domande": ["Questo momento ha bisogno di un suono o il silenzio funziona meglio?", "Quanti effetti ci sono nei 10 s intorno?"],
-                   "trigger": {"tipo": "densita", "perDieciSecondi": 4}},
-        "volume-copre-voce": {"descrizione": "effetto troppo forte o sopra una parola importante",
-                              "domande": ["L'effetto cade su una parola chiave della voce?", "Si capisce ancora la voce con l'effetto acceso?"],
-                              "trigger": {"tipo": "sopraVoce", "gainMinDb": -18}},
-        "fuori-tempo": {"descrizione": "effetto in anticipo o in ritardo sul movimento",
-                        "domande": ["Il punto di sync è il colpo (transiente) o il picco, non l'inizio del file?", "Ho controllato il fotogramma con un'anteprima?"]},
-        "ripetizione-suono": {"descrizione": "lo stesso suono sentito troppe volte",
-                              "domande": ["Questo suono è già nel video? Ci sono varianti nel pacchetto?"]},
-        "coda-tagliata": {"descrizione": "il suono si interrompe di colpo o si accavalla male con il successivo",
-                          "domande": ["La coda finisce prima del taglio di scena o ha una dissolvenza?"]},
-        "fuori-contesto": {"descrizione": "meme o armi usati nel momento o nel video sbagliato",
-                           "domande": ["Il tono del video e il momento consentono un meme o un'arma (politica-audio.json)?", "Lo farebbe ridere o lo infastidirebbe?"],
-                           "trigger": {"tipo": "speciale"}},
-        "intensita-durata": {"descrizione": "effetto troppo lungo o troppo forte per un movimento leggero",
-                             "domande": ["Durata e intensità del suono sono proporzionate al movimento?"]},
-        "fonte-non-ammessa": {"descrizione": "suono che non viene dal pacchetto di William",
-                              "domande": ["Il suono che sto copiando nel progetto viene dall'archivio, pacchetto UR.FASTEDITOR?"]}
+        "scelta-stile": {
+          "descrizione": "suono sbagliato o fuori stile per il momento",
+          "domande": [
+            "Il suono descrive davvero il movimento visivo (whoosh per uno spostamento, hit per un impatto)?",
+            "William ha già bocciato questo suono o un suo simile?"
+          ]
+        },
+        "troppi": {
+          "descrizione": "troppi effetti, il video diventa rumoroso",
+          "domande": [
+            "Questo momento ha bisogno di un suono o il silenzio funziona meglio?",
+            "Quanti effetti ci sono nei 10 s intorno?"
+          ],
+          "trigger": {
+            "tipo": "densita",
+            "perDieciSecondi": 4
+          }
+        },
+        "volume-copre-voce": {
+          "descrizione": "effetto troppo forte o sopra una parola importante",
+          "domande": [
+            "L'effetto cade su una parola chiave della voce?",
+            "Si capisce ancora la voce con l'effetto acceso?"
+          ],
+          "trigger": {
+            "tipo": "sopraVoce",
+            "gainMinDb": -18
+          }
+        },
+        "fuori-tempo": {
+          "descrizione": "effetto in anticipo o in ritardo sul movimento",
+          "domande": [
+            "Il punto di sync è il colpo (transiente) o il picco, non l'inizio del file?",
+            "Ho controllato il fotogramma con un'anteprima?"
+          ]
+        },
+        "ripetizione-suono": {
+          "descrizione": "lo stesso suono sentito troppe volte",
+          "domande": [
+            "Questo suono è già nel video? Ci sono varianti nel pacchetto?"
+          ]
+        },
+        "coda-tagliata": {
+          "descrizione": "il suono si interrompe di colpo o si accavalla male con il successivo",
+          "domande": [
+            "La coda finisce prima del taglio di scena o ha una dissolvenza?"
+          ]
+        },
+        "fuori-contesto": {
+          "descrizione": "meme o armi usati nel momento o nel video sbagliato",
+          "domande": [
+            "Il tono del video e il momento consentono un meme o un'arma (politica-audio.json)?",
+            "Lo farebbe ridere o lo infastidirebbe?"
+          ],
+          "trigger": {
+            "tipo": "speciale"
+          }
+        },
+        "intensita-durata": {
+          "descrizione": "effetto troppo lungo o troppo forte per un movimento leggero",
+          "domande": [
+            "Durata e intensità del suono sono proporzionate al movimento?"
+          ]
+        },
+        "fonte-non-ammessa": {
+          "descrizione": "suono che non viene dal pacchetto di William",
+          "domande": [
+            "Il suono che sto copiando nel progetto viene dall'archivio, pacchetto UR.FASTEDITOR?"
+          ]
+        },
+        "gancio-debole": {
+          "descrizione": "pochi effetti o effetti troppo bassi nei primi secondi: chi scorre non viene trattenuto (William 08/12/2026)",
+          "domande": [
+            "La scheda audio ha la zona gancio (scene_card.gancio) fino al primo colpo forte?",
+            "Nei primi 4 s c'è un suono su ogni momento visivo e sulle parole chiave?",
+            "Il primo suono parte al fotogramma 0?"
+          ],
+          "trigger": {
+            "tipo": "gancio",
+            "secondi": 4,
+            "minimo": 6
+          }
+        }
+      }
+    },
+    "musica": {
+      "titolo": "Musica di sottofondo",
+      "sottocategorie": {
+        "spinta-mancata": {
+          "descrizione": "in un momento importante la musica non è salita",
+          "domande": [
+            "Questa frase è un momento chiave (rivelazione, svolta, domanda)?",
+            "Energia e intonazione della voce qui sono sopra la media? Di quanto (z)?"
+          ],
+          "regola": {
+            "tipo": "soglieGiu"
+          }
+        },
+        "spinta-sbagliata": {
+          "descrizione": "la musica è salita dove non serviva",
+          "domande": [
+            "La frase era davvero un momento chiave o solo detta con più forza?",
+            "Una spinta ogni 20 s è troppo per questo video?"
+          ],
+          "regola": {
+            "tipo": "soglieSu"
+          }
+        },
+        "troppo-alta": {
+          "descrizione": "la musica copre la voce o disturba",
+          "domande": [
+            "La distanza dalla voce nella banda del parlato è almeno 12 dB?",
+            "Il brano ha strumenti nella banda della voce (1-4 kHz)?"
+          ],
+          "regola": {
+            "tipo": "distanza",
+            "verso": 1
+          }
+        },
+        "troppo-bassa": {
+          "descrizione": "la musica non si sente, il video sembra vuoto",
+          "domande": [
+            "La musica è percepibile nelle pause?",
+            "La distanza dalla voce è troppo grande per questo brano?"
+          ],
+          "regola": {
+            "tipo": "distanza",
+            "verso": -1
+          }
+        },
+        "vuoto-fuori-posto": {
+          "descrizione": "il vuoto prima del climax cade nel punto sbagliato o stona",
+          "domande": [
+            "Il climax scelto è la frase giusta?",
+            "Il vuoto taglia una parola o una frase della voce?"
+          ]
+        },
+        "brano-sbagliato": {
+          "descrizione": "il brano non è adatto alla parte del video",
+          "domande": [
+            "Il brano ha l'emozione della parte (riferimento di William)?",
+            "C'è un'alternativa di contrasto migliore?"
+          ]
+        },
+        "passaggio-brusco": {
+          "descrizione": "il passaggio tra due brani o un taglio si sente",
+          "domande": [
+            "Il taglio cade su un cambio di sezione del brano?",
+            "Serve una dissolvenza più lunga?"
+          ]
+        },
+        "cambio-mancato": {
+          "descrizione": "qui l'argomento cambiava e il brano doveva cambiare",
+          "domande": [
+            "Qui il discorso cambia davvero argomento o è la stessa idea detta in altro modo?",
+            "La parte precedente dura almeno 15 s?"
+          ],
+          "regola": {
+            "tipo": "cambioGiu"
+          }
+        },
+        "cambio-sbagliato": {
+          "descrizione": "il brano è cambiato dove il discorso continuava",
+          "domande": [
+            "Le frasi prima e dopo parlano della stessa cosa?",
+            "Il cambio taglia una spinta o una frase chiave?"
+          ],
+          "regola": {
+            "tipo": "cambioSu"
+          }
+        },
+        "troppi-cambi": {
+          "descrizione": "troppi brani diversi, il video sembra un collage",
+          "domande": [
+            "Quanti brani ci sono in 60 s?",
+            "Una parte dura meno di 20 s?"
+          ],
+          "regola": {
+            "tipo": "partiLunghe"
+          }
+        }
       }
     }
   },

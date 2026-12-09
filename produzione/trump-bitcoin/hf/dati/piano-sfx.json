@@ -1,0 +1,1457 @@
+{
+  "planVersion": 1,
+  "fps": "30/1",
+  "sampleRate": 48000,
+  "revision": "trump-bitcoin-v0.1",
+  "tono": "ironico",
+  "cues": [
+    {
+      "cueId": "A-E001",
+      "visualEventId": "E001",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 0,
+      "timeSeconds": 0.0,
+      "audioRole": "sfx",
+      "assetId": "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.023417,
+      "startSample": 0,
+      "durationSeconds": 0.552,
+      "gainDb": -23,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": "offset oltre l'inizio: anticipo troncato",
+      "gancio": true
+    },
+    {
+      "cueId": "A-E002",
+      "visualEventId": "E002",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 14,
+      "timeSeconds": 0.466667,
+      "audioRole": "sfx",
+      "assetId": "sfx-bubble-pop-293342-1118f13c",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.11325,
+      "startSample": 16964,
+      "durationSeconds": 0.912,
+      "gainDb": -23,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null,
+      "gancio": true
+    },
+    {
+      "cueId": "A-E003",
+      "visualEventId": "E003",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 31,
+      "timeSeconds": 1.033333,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 46155,
+      "durationSeconds": 1.497688,
+      "gainDb": -18,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null,
+      "gancio": true
+    },
+    {
+      "cueId": "A-E004",
+      "visualEventId": "E004",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 39,
+      "timeSeconds": 1.3,
+      "audioRole": "sfx",
+      "lengthSeconds": 1.1796,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-16-8076b5f1",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.029604,
+      "startSample": 60979,
+      "durationSeconds": 1.744,
+      "gainDb": -23,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null,
+      "gancio": true
+    },
+    {
+      "cueId": "A-E005",
+      "visualEventId": "E005",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 42,
+      "timeSeconds": 1.4,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.12 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E006",
+      "visualEventId": "E006",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 71,
+      "timeSeconds": 2.366667,
+      "audioRole": "sfx",
+      "assetId": "sfx-ui-pop-up-14-197900-01a1f148",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.024375,
+      "startSample": 112430,
+      "durationSeconds": 1.032,
+      "gainDb": -23,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null,
+      "gancio": true
+    },
+    {
+      "cueId": "A-E007",
+      "visualEventId": "E007",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 86,
+      "timeSeconds": 2.866667,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-floraphonic-ui-pop-up-5-197889-eb83c360: ripetuto entro 8 s",
+        "sfx-bubble-pop-293342-1118f13c: ripetuto entro 8 s",
+        "sfx-ui-pop-up-14-197900-01a1f148: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E008",
+      "visualEventId": "E008",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 112,
+      "timeSeconds": 3.733333,
+      "audioRole": "sfx",
+      "assetId": "sfx-mouse-click-01-ded80c06",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.031396,
+      "startSample": 177693,
+      "durationSeconds": 0.311333,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: accento"
+      ],
+      "warning": null,
+      "gancio": true
+    },
+    {
+      "cueId": "A-E009",
+      "visualEventId": "E009",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 194,
+      "timeSeconds": 6.466667,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E010",
+      "visualEventId": "E010",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 220,
+      "timeSeconds": 7.333333,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.12625,
+      "startSample": 345940,
+      "durationSeconds": 0.482667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E011",
+      "visualEventId": "E011",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 228,
+      "timeSeconds": 7.6,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E012",
+      "visualEventId": "E012",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 304,
+      "timeSeconds": 10.133333,
+      "audioRole": "sfx",
+      "assetId": "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.023417,
+      "startSample": 485276,
+      "durationSeconds": 0.552,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E013",
+      "visualEventId": "E013",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 402,
+      "timeSeconds": 13.4,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 639755,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E014",
+      "visualEventId": "E014",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 437,
+      "timeSeconds": 14.566667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.232208,
+      "startSample": 688054,
+      "durationSeconds": 0.722667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E015",
+      "visualEventId": "E015",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 460,
+      "timeSeconds": 15.333333,
+      "audioRole": "sfx",
+      "assetId": "sfx-bubble-pop-293342-1118f13c",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.11325,
+      "startSample": 730564,
+      "durationSeconds": 0.912,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E016",
+      "visualEventId": "E016",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 518,
+      "timeSeconds": 17.266667,
+      "audioRole": "silence",
+      "reason": "densità: troppi effetti nei 10 s precedenti"
+    },
+    {
+      "cueId": "A-E017",
+      "visualEventId": "E017",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 583,
+      "timeSeconds": 19.433333,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.9813,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-02-bad2923b",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.031271,
+      "startSample": 931299,
+      "durationSeconds": 1.914667,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E018",
+      "visualEventId": "E018",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 616,
+      "timeSeconds": 20.533333,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-08-9ee8d270",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.121875,
+      "startSample": 979750,
+      "durationSeconds": 0.626667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E019",
+      "visualEventId": "E019",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 648,
+      "timeSeconds": 21.6,
+      "audioRole": "silence",
+      "reason": "densità: troppi effetti nei 10 s precedenti"
+    },
+    {
+      "cueId": "A-E020",
+      "visualEventId": "E020",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 778,
+      "timeSeconds": 25.933333,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.2057,
+      "fadeOutSeconds": 0.0514,
+      "assetId": "sfx-typing-4895b1c6",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.035667,
+      "startSample": 1243088,
+      "durationSeconds": 6.818,
+      "gainDb": -27,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: digitazione"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E021",
+      "visualEventId": "E021",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 784,
+      "timeSeconds": 26.133333,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E022",
+      "visualEventId": "E022",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 805,
+      "timeSeconds": 26.833333,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-typing-4895b1c6: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E023",
+      "visualEventId": "E023",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 818,
+      "timeSeconds": 27.266667,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-typing-4895b1c6: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E024",
+      "visualEventId": "E024",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 832,
+      "timeSeconds": 27.733333,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-typing-4895b1c6: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E025",
+      "visualEventId": "E025",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 843,
+      "timeSeconds": 28.1,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-typing-4895b1c6: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E026",
+      "visualEventId": "E026",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 848,
+      "timeSeconds": 28.266667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.12625,
+      "startSample": 1350740,
+      "durationSeconds": 0.482667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E027",
+      "visualEventId": "E027",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 855,
+      "timeSeconds": 28.5,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E028",
+      "visualEventId": "E028",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 969,
+      "timeSeconds": 32.3,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 1546955,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E029",
+      "visualEventId": "E029",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 1041,
+      "timeSeconds": 34.7,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-freesound-community-cash-register-purcha-f5b8e6e1: durata 2.81 s oltre 3× la prevista (0.60 s)",
+        "sfx-apple-pay-success-sound-effect-0ac18926: ripetuto entro 8 s"
+      ]
+    },
+    {
+      "cueId": "A-E030",
+      "visualEventId": "E030",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 1180,
+      "timeSeconds": 39.333333,
+      "audioRole": "sfx",
+      "assetId": "sfx-ui-pop-up-14-197900-01a1f148",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.024375,
+      "startSample": 1886830,
+      "durationSeconds": 1.032,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E031",
+      "visualEventId": "E031",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 1202,
+      "timeSeconds": 40.066667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.232208,
+      "startSample": 1912054,
+      "durationSeconds": 0.722667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E032",
+      "visualEventId": "E032",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 1235,
+      "timeSeconds": 41.166667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-08-9ee8d270",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.121875,
+      "startSample": 1970150,
+      "durationSeconds": 0.626667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E033",
+      "visualEventId": "E033",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 1256,
+      "timeSeconds": 41.866667,
+      "audioRole": "sfx",
+      "assetId": "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.023417,
+      "startSample": 2008476,
+      "durationSeconds": 0.552,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E034",
+      "visualEventId": "E034",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 1491,
+      "timeSeconds": 49.7,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E035",
+      "visualEventId": "E035",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 1504,
+      "timeSeconds": 50.133333,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.12625,
+      "startSample": 2400340,
+      "durationSeconds": 0.482667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E036",
+      "visualEventId": "E036",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 1558,
+      "timeSeconds": 51.933333,
+      "audioRole": "sfx",
+      "assetId": "sfx-bubble-pop-293342-1118f13c",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.11325,
+      "startSample": 2487364,
+      "durationSeconds": 0.912,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E037",
+      "visualEventId": "E037",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 1571,
+      "timeSeconds": 52.366667,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E038",
+      "visualEventId": "E038",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 1657,
+      "timeSeconds": 55.233333,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.7784,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-05-dd9ccfeb",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.028354,
+      "startSample": 2649839,
+      "durationSeconds": 1.797333,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E039",
+      "visualEventId": "E039",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 1770,
+      "timeSeconds": 59.0,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E040",
+      "visualEventId": "E040",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 1825,
+      "timeSeconds": 60.833333,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.232208,
+      "startSample": 2908854,
+      "durationSeconds": 0.722667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E041",
+      "visualEventId": "E041",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 1832,
+      "timeSeconds": 61.066667,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E042",
+      "visualEventId": "E042",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 1919,
+      "timeSeconds": 63.966667,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 3066955,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E043",
+      "visualEventId": "E043",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 2017,
+      "timeSeconds": 67.233333,
+      "audioRole": "sfx",
+      "assetId": "sfx-mouse-click-05-9c66870d",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.037646,
+      "startSample": 3225393,
+      "durationSeconds": 0.562,
+      "gainDb": -24,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: accento"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E044",
+      "visualEventId": "E044",
+      "sceneId": "S1",
+      "eventType": "battuta",
+      "frame": 2062,
+      "timeSeconds": 68.733333,
+      "audioRole": "sfx",
+      "assetId": "sfx-metal-gear-alert-sound-effect-2ad2ca82",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.128812,
+      "startSample": 3293017,
+      "durationSeconds": 2.102857,
+      "gainDb": -22,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: battuta"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E045",
+      "visualEventId": "E045",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 2115,
+      "timeSeconds": 70.5,
+      "audioRole": "sfx",
+      "assetId": "sfx-ui-pop-up-14-197900-01a1f148",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.024375,
+      "startSample": 3382830,
+      "durationSeconds": 1.032,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E046",
+      "visualEventId": "E046",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 2131,
+      "timeSeconds": 71.033333,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E047",
+      "visualEventId": "E047",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 2141,
+      "timeSeconds": 71.366667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-08-9ee8d270",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.121875,
+      "startSample": 3419750,
+      "durationSeconds": 0.626667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E048",
+      "visualEventId": "E048",
+      "sceneId": "S1",
+      "eventType": "typing",
+      "frame": 2148,
+      "timeSeconds": 71.6,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E049",
+      "visualEventId": "E049",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 2321,
+      "timeSeconds": 77.366667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.12625,
+      "startSample": 3707540,
+      "durationSeconds": 0.482667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E050",
+      "visualEventId": "E050",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 2330,
+      "timeSeconds": 77.666667,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E051",
+      "visualEventId": "E051",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 2517,
+      "timeSeconds": 83.9,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.9796,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-16-8076b5f1",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.029604,
+      "startSample": 4025779,
+      "durationSeconds": 1.744,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E052",
+      "visualEventId": "E052",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 2589,
+      "timeSeconds": 86.3,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 4138955,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E053",
+      "visualEventId": "E053",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 2784,
+      "timeSeconds": 92.8,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E054",
+      "visualEventId": "E054",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 2815,
+      "timeSeconds": 93.833333,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.232208,
+      "startSample": 4492854,
+      "durationSeconds": 0.722667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E055",
+      "visualEventId": "E055",
+      "sceneId": "S1",
+      "eventType": "battuta",
+      "frame": 2822,
+      "timeSeconds": 94.066667,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E056",
+      "visualEventId": "E056",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 2910,
+      "timeSeconds": 97.0,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.8813,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-02-bad2923b",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.031271,
+      "startSample": 4654499,
+      "durationSeconds": 1.914667,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E057",
+      "visualEventId": "E057",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 3064,
+      "timeSeconds": 102.133333,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 4898955,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E058",
+      "visualEventId": "E058",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 3191,
+      "timeSeconds": 106.366667,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E059",
+      "visualEventId": "E059",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 3224,
+      "timeSeconds": 107.466667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-08-9ee8d270",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.121875,
+      "startSample": 5152550,
+      "durationSeconds": 0.626667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E060",
+      "visualEventId": "E060",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 3231,
+      "timeSeconds": 107.7,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E061",
+      "visualEventId": "E061",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 3424,
+      "timeSeconds": 114.133333,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    },
+    {
+      "cueId": "A-E062",
+      "visualEventId": "E062",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 3521,
+      "timeSeconds": 117.366667,
+      "audioRole": "sfx",
+      "lengthSeconds": 0.8784,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-05-dd9ccfeb",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.028354,
+      "startSample": 5632239,
+      "durationSeconds": 1.797333,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E063",
+      "visualEventId": "E063",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 3775,
+      "timeSeconds": 125.833333,
+      "audioRole": "sfx",
+      "assetId": "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+      "intensity": "low",
+      "priority": 1,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.023417,
+      "startSample": 6038876,
+      "durationSeconds": 0.552,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: comparsa"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E064",
+      "visualEventId": "E064",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 3800,
+      "timeSeconds": 126.666667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-10-52453fc7",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.12625,
+      "startSample": 6073940,
+      "durationSeconds": 0.482667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E065",
+      "visualEventId": "E065",
+      "sceneId": "S1",
+      "eventType": "cifra_forte",
+      "frame": 3911,
+      "timeSeconds": 130.366667,
+      "audioRole": "sfx",
+      "assetId": "sfx-apple-pay-success-sound-effect-0ac18926",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.071771,
+      "startSample": 6254155,
+      "durationSeconds": 1.497688,
+      "gainDb": -21,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: cifra"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E066",
+      "visualEventId": "E066",
+      "sceneId": "S1",
+      "eventType": "battuta",
+      "frame": 3958,
+      "timeSeconds": 131.933333,
+      "audioRole": "sfx",
+      "assetId": "sfx-stupid-gag-02-7c601937",
+      "intensity": "medium",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.023167,
+      "startSample": 6331688,
+      "durationSeconds": 0.96,
+      "gainDb": -22,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: battuta"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E067",
+      "visualEventId": "E067",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 3975,
+      "timeSeconds": 132.5,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E068",
+      "visualEventId": "E068",
+      "sceneId": "S1",
+      "eventType": "counter_run",
+      "frame": 4055,
+      "timeSeconds": 135.166667,
+      "audioRole": "sfx",
+      "lengthSeconds": 1.0796,
+      "fadeOutSeconds": 0.12,
+      "assetId": "sfx-contatore-16-8076b5f1",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.029604,
+      "startSample": 6486579,
+      "durationSeconds": 1.744,
+      "gainDb": -26,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: contatore"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E069",
+      "visualEventId": "E069",
+      "sceneId": "S1",
+      "eventType": "camera_transition",
+      "frame": 4118,
+      "timeSeconds": 137.266667,
+      "audioRole": "sfx",
+      "assetId": "sfx-whoosh-cinematico-06-c72b70ef",
+      "intensity": "medium",
+      "priority": 3,
+      "syncPoint": "peak",
+      "syncOffsetSeconds": 0.232208,
+      "startSample": 6577654,
+      "durationSeconds": 0.722667,
+      "gainDb": -20,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: passaggio"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E070",
+      "visualEventId": "E070",
+      "sceneId": "S1",
+      "eventType": "object_appear",
+      "frame": 4125,
+      "timeSeconds": 137.5,
+      "audioRole": "silence",
+      "reason": "densità: a meno di 0.6 s dal cue precedente"
+    },
+    {
+      "cueId": "A-E071",
+      "visualEventId": "E071",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 4182,
+      "timeSeconds": 139.4,
+      "audioRole": "sfx",
+      "assetId": "sfx-mouse-click-01-ded80c06",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.031396,
+      "startSample": 6689693,
+      "durationSeconds": 0.311333,
+      "gainDb": -24,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: accento"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E072",
+      "visualEventId": "E072",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 4204,
+      "timeSeconds": 140.133333,
+      "audioRole": "silence",
+      "reason": "densità: troppi effetti nei 10 s precedenti"
+    },
+    {
+      "cueId": "A-E073",
+      "visualEventId": "E073",
+      "sceneId": "S1",
+      "eventType": "ui_click",
+      "frame": 4284,
+      "timeSeconds": 142.8,
+      "audioRole": "sfx",
+      "assetId": "sfx-mouse-click-05-9c66870d",
+      "intensity": "low",
+      "priority": 2,
+      "syncPoint": "transient",
+      "syncOffsetSeconds": 0.037646,
+      "startSample": 6852593,
+      "durationSeconds": 0.562,
+      "gainDb": -24,
+      "voiceSafe": true,
+      "overSpeech": true,
+      "why": [
+        "tavolozza: accento"
+      ],
+      "warning": null
+    },
+    {
+      "cueId": "A-E074",
+      "visualEventId": "E074",
+      "sceneId": "S1",
+      "eventType": "scene_reveal",
+      "frame": 4341,
+      "timeSeconds": 144.7,
+      "audioRole": "silence",
+      "reason": "nessun candidato adatto (licenza, ripetizione, intensità o durata)",
+      "discarded": [
+        "sfx-continue-hit-222df3c1: durata 2.00 s oltre 3× la prevista (0.60 s)",
+        "sfx-it-s-time-3ff191bc: durata 4.00 s oltre 3× la prevista (0.60 s)"
+      ]
+    }
+  ],
+  "tavolozza": {
+    "passaggio": [
+      "sfx-whoosh-cinematico-10-52453fc7",
+      "sfx-whoosh-cinematico-06-c72b70ef",
+      "sfx-whoosh-cinematico-08-9ee8d270"
+    ],
+    "comparsa": [
+      "sfx-floraphonic-ui-pop-up-5-197889-eb83c360",
+      "sfx-bubble-pop-293342-1118f13c",
+      "sfx-ui-pop-up-14-197900-01a1f148"
+    ],
+    "accento": [
+      "sfx-mouse-click-01-ded80c06",
+      "sfx-mouse-click-05-9c66870d"
+    ],
+    "impatto": [
+      "sfx-continue-hit-222df3c1",
+      "sfx-it-s-time-3ff191bc"
+    ],
+    "cifra": [
+      "sfx-apple-pay-success-sound-effect-0ac18926",
+      "sfx-freesound-community-cash-register-purcha-f5b8e6e1"
+    ],
+    "attesa": [
+      "sfx-riser-metallico-fb563c8e"
+    ],
+    "glitch": [
+      "sfx-t2-acf0328a",
+      "sfx-t9-4f834a60"
+    ],
+    "battuta": [
+      "sfx-metal-gear-alert-sound-effect-2ad2ca82",
+      "sfx-stupid-gag-02-7c601937",
+      "sfx-surprise-pop-4b504019"
+    ],
+    "contatore": [
+      "sfx-contatore-16-8076b5f1",
+      "sfx-contatore-02-bad2923b",
+      "sfx-contatore-05-dd9ccfeb"
+    ],
+    "digitazione": [
+      "sfx-typing-4895b1c6"
+    ]
+  },
+  "summary": {
+    "visualEvents": 74,
+    "sfx": 45,
+    "silences": 29,
+    "distinctAssets": 15
+  },
+  "createdAt": "2026-12-09T14:49:49+00:00",
+  "alt": []
+}

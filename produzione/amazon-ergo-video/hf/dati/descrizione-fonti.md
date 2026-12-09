@@ -9,9 +9,9 @@
 
 ## Musica
 
-- "Voxel Revolution" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
-- "Investigations" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
-- "Dark Fog" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+- Music: Solaris by ArcticFoxMusic · https://youtu.be/9xAc9MUCUBc
+- "Hall of the Mountain King" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+- Music: Moonlight Sonata - Beethoven (YouTube Audio Library) https://youtu.be/q91NKLjxXyg
 
 ## Marchi
 

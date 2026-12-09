@@ -1,0 +1,12 @@
+{
+  "name": "tredicesima-natale-reel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npx --yes hyperframes@0.9.86 preview",
+    "check": "npx --yes hyperframes@0.9.86 check",
+    "render": "npx --yes hyperframes@0.9.86 render && node verifica-render.mjs",
+    "render:leggero": "node build.mjs --leggero && npx --yes hyperframes@0.9.86 render --browser-gpu --workers 8 -o renders/prova-v0.3.mp4 && node verifica-render.mjs && node build.mjs"
+  }
+}

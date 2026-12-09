@@ -1,0 +1,120 @@
+{
+ "style": "docu",
+ "worlds": [
+  {
+   "id": "dw-paper-yellow",
+   "name": "Paper yellow",
+   "note": "Loud yellow paper with soft blotches, and black words"
+  },
+  {
+   "id": "dw-dark-cinema",
+   "name": "Dark cinema",
+   "note": "Your picture, dark and rich, between black bars"
+  },
+  {
+   "id": "dw-neon",
+   "name": "Neon night",
+   "note": "Near black, a faint grid, and two colored lights"
+  },
+  {
+   "id": "dw-blue-board",
+   "name": "Blue board",
+   "note": "A drafting board in deep blue, with white plan lines"
+  },
+  {
+   "id": "dw-cream-disc",
+   "name": "Cream and red disc",
+   "note": "A big red disc on cream paper"
+  },
+  {
+   "id": "dw-gold",
+   "name": "Gold",
+   "note": "Dark luxury: gold fans and a warm glow"
+  },
+  {
+   "id": "dw-red-blue",
+   "name": "Red and blue split",
+   "note": "The frame split in two colors, with a seam of light"
+  },
+  {
+   "id": "dw-one-accent",
+   "name": "Black and white, one color",
+   "note": "Everything gray, except one red disc and one red word"
+  },
+  {
+   "id": "dw-dark-room",
+   "name": "Dark room",
+   "note": "A bare dark wall and one warm lamp"
+  },
+  {
+   "id": "dw-orange",
+   "name": "Orange punch",
+   "note": "Bright orange with darker folded bands"
+  },
+  {
+   "id": "dw-newsprint",
+   "name": "Newsprint",
+   "note": "Gray pictures on pale paper, with printed dots"
+  },
+  {
+   "id": "dw-code-green",
+   "name": "Code green",
+   "note": "Black and green, for machines and numbers"
+  },
+  {
+   "id": "dw-violet",
+   "name": "Violet map",
+   "note": "Deep violet with height lines and a pink glow"
+  },
+  {
+   "id": "dw-teal-board",
+   "name": "Teal lattice",
+   "note": "Teal with a pale crossed lattice"
+  },
+  {
+   "id": "dw-blood",
+   "name": "Blood red",
+   "note": "Dark red weave and heavy corners, for the moment it turns"
+  },
+  {
+   "id": "dw-kraft",
+   "name": "Brown card",
+   "note": "Plain brown card with crossed pen lines"
+  },
+  {
+   "id": "dw-pink",
+   "name": "Pink pop",
+   "note": "Hot pink with printed dots"
+  },
+  {
+   "id": "dw-parchment",
+   "name": "Old map",
+   "note": "Aged paper and brown height lines"
+  },
+  {
+   "id": "dw-slate",
+   "name": "Chalk slate",
+   "note": "Dark slate with a pale bent grid"
+  },
+  {
+   "id": "dw-cork",
+   "name": "Evidence board",
+   "note": "A cork board under a lamp, for pinning things up"
+  },
+  {
+   "id": "dw-film-noir",
+   "name": "Old film",
+   "note": "Your picture in black and white, between bars"
+  },
+  {
+   "id": "dw-dark-grain",
+   "name": "Dark grain",
+   "note": "Your picture crushed dark and worn, with heavy grain and black corners"
+  },
+  {
+   "id": "dw-podcast",
+   "name": "Warm studio",
+   "note": "A warm dark room, skin kept rich, soft black corners"
+  }
+ ]
+}

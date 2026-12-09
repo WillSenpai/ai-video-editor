@@ -1,0 +1,6 @@
+[{"name":"new_project","arguments":{"style":"docu","format":"vertical"}},
+ {"name":"new_project","arguments":{"style":"docu","format":"vertical","confirm":true},"stop":true},
+ {"name":"save_project","arguments":{"path":"C:/Users/William Casotto/AI Video Editor/produzione/amazon-ergo-video/dinoctor/amazon-ergo-docu.dino"}},
+ {"name":"sound_effects","arguments":{"on":false}},
+ {"name":"library","arguments":{},"save":"libreria-docu.txt"},
+ {"name":"how_to","arguments":{},"save":"how-to.txt"}]

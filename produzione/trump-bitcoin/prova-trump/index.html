@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #10131a; font-family: 'Archivo Black', sans-serif; }
+      #fondo { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 36%, rgba(247,147,26,0.20) 0%, transparent 62%), #10131a; }
+      #griglia { position: absolute; inset: 0; background-image: linear-gradient(rgba(246,241,231,0.05) 2px, transparent 2px), linear-gradient(90deg, rgba(246,241,231,0.05) 2px, transparent 2px); background-size: 80px 80px; }
+      /* personaggio a pezzi rigidi: tutti i livelli condividono le coordinate della foto ritagliata (900 x 1380) */
+      #figura { position: absolute; left: 245px; top: 710px; width: 900px; height: 1380px; z-index: 5; filter: drop-shadow(14px 26px 30px rgba(0,0,0,0.5)); }
+      #figura img, #figura canvas { position: absolute; left: 0; top: 0; width: 900px; height: 1380px; }
+      .perno { position: absolute; left: 0; top: 0; width: 900px; height: 1380px; }
+      #braccio { transform-origin: 130px 935px; }
+      #testa { transform-origin: 540px 380px; }
+      .btc { position: absolute; border-radius: 50%; box-shadow: 0 0 0 7px #c46f0a, 0 16px 26px rgba(0,0,0,0.45); background: #f7931a; z-index: 8; }
+      .btc img { display: block; width: 100%; height: 100%; }
+      #timbro { position: absolute; left: 90px; top: 300px; z-index: 12; padding: 18px 40px; border: 12px solid #e0393e; border-radius: 22px; color: #e0393e; font-size: 150px; line-height: 1; transform-origin: 50% 50%; background: rgba(16,19,26,0.35); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="4" data-width="1080" data-height="1920" data-fps="30">
+      <div id="fondo" class="clip" data-start="0" data-duration="4" data-track-index="0"></div>
+      <div id="griglia" class="clip" data-start="0" data-duration="4" data-track-index="1"></div>
+      <!-- Trump: foto ufficiali della Casa Bianca (pubblico dominio), busto / avambraccio / testa separati come nel tutorial -->
+      <div id="figura" class="clip" data-start="0" data-duration="4" data-track-index="2" data-layout-allow-overflow>
+        <canvas id="busto" width="900" height="1380"></canvas>
+        <div id="pBraccio" class="perno"><img id="braccio" src="assets/p-braccio.png" alt=""></div>
+        <div id="pTesta" class="perno"><canvas id="testa" width="900" height="1380"></canvas></div>
+      </div>
+      <div id="pila" class="clip" data-start="0" data-duration="4" data-track-index="3" style="position:absolute;inset:0;z-index:8">
+        <div id="m0" class="btc" style="left:40px;top:1500px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m1" class="btc" style="left:200px;top:1500px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+        <div id="m2" class="btc" style="left:120px;top:1365px;width:150px;height:150px"><img src="assets/bitcoin.svg" alt=""></div>
+      </div>
+      <div id="timbro" class="clip" data-start="2.4" data-duration="1.6" data-track-index="4">−20%</div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const io = 'sine.inOut';
+      // entrata: la figura sale dal basso
+      tl.fromTo('#figura', {y: 900}, {y: 0, duration: 0.5, ease: 'back.out(1.6)'}, 0);
+      // braccio col pollice: 0° → −8° → 0° ogni 2 s circa (tutorial: easy ease 70%, loopOut)
+      tl.fromTo('#braccio', {rotation: 0}, {keyframes: [{rotation: 3, duration: 0.12, ease: 'sine.out'}, {rotation: -16, duration: 0.18, ease: 'power3.out'}, {rotation: -9, duration: 0.22, ease: io}, {rotation: -10, duration: 0.5, ease: io}, {rotation: -6, duration: 0.12, ease: 'sine.out'}, {rotation: -15, duration: 0.16, ease: 'power3.out'}, {rotation: -9, duration: 0.22, ease: io}, {rotation: -9, duration: 0.38, ease: io}]}, 0.45);
+      // testa: oscilla 3 fotogrammi prima del braccio, piccola per non scoprire il taglio
+      tl.fromTo('#testa', {rotation: 0, y: 0}, {keyframes: [{rotation: -3, y: -4, duration: 0.55, ease: io}, {rotation: 2.5, y: 2, duration: 0.55, ease: io}, {rotation: -3, y: -4, duration: 0.55, ease: io}, {rotation: 0, y: 0, duration: 0.25, ease: io}]}, 0.35);
+      // monete che cadono nella pila
+      ['#m0', '#m1', '#m2'].forEach((m, i) => tl.fromTo(m, {y: -1700, rotation: -40 + i * 30}, {y: 0, rotation: 0, duration: 0.5, ease: 'bounce.out'}, 0.55 + i * 0.3));
+      // −20%: timbro, scossa, il sorriso si spegne (deformatore del viso), braccio che cala
+      tl.fromTo('#timbro', {scale: 2.6, rotation: -2, opacity: 0}, {scale: 1, rotation: -8, opacity: 1, duration: 0.16, ease: 'power4.in'}, 2.4);
+      tl.fromTo('#root', {x: 0, y: 0}, {keyframes: [{x: -14, y: 8, duration: 0.04}, {x: 10, y: -6, duration: 0.04}, {x: -6, y: 4, duration: 0.04}, {x: 0, y: 0, duration: 0.05}]}, 2.56);
+      tl.to('#testa', {keyframes: [{rotation: 2, y: 5, duration: 0.3, ease: 'power2.out'}, {rotation: 1, y: 3, duration: 0.6, ease: io}, {rotation: 2.2, y: 5, duration: 0.5, ease: io}]}, 2.56);
+      tl.to('#braccio', {rotation: 9, duration: 0.5, ease: 'power2.inOut'}, 2.85);
+      tl.to('#m2', {x: -260, y: 520, rotation: -140, duration: 0.6, ease: 'power2.in'}, 2.7);
+      // ── viso animato su una sola foto (deformatore localizzato, come Liquify / Puppet nei tutorial) ──
+      // Il canvas #testa disegna p-testa.png e sopra una griglia fine solo sulla zona del volto;
+      // ogni vertice si sposta in funzione del tempo: ammiccamenti e sorriso che si spegne.
+      const cvT = document.getElementById('testa'), cx2 = cvT.getContext('2d');
+      const imgT = new Image(); imgT.src = 'assets/p-testa.png';
+      const caricaT = new Promise((ok) => { if (imgT.complete && imgT.naturalWidth) ok(); else imgT.onload = ok; });
+      const ZX0 = 420, ZX1 = 700, ZY0 = 140, ZY1 = 360, PASSO = 4;   // zona del volto (coordinate del livello)
+      const NC = (ZX1 - ZX0) / PASSO, NR = (ZY1 - ZY0) / PASSO;
+      const lm = (v, a, b) => Math.min(b, Math.max(a, v));
+      const sm = (a, b, v) => { const u = lm((v - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+      // occhi: centro x, metà larghezza, sopracciglio, bordo alto, palpebra inferiore
+      const OCCHI = [{x: 497, w: 24, s: 186, t: 199, l: 215}, {x: 590, w: 23, s: 181, t: 198, l: 214}];
+      // sorriso che si spegne: [x, y, dx, dy, raggio]
+      const ESPR = [
+        [527, 190, 1, -10, 12], [560, 183, -1, -10, 12],      // interno sopracciglia su (preoccupato)
+        [480, 187, 0, 3, 12], [613, 180, 0, 3, 12],        // esterno sopracciglia giù
+        [500, 297, 7, 14, 13], [583, 295, -7, 14, 13],       // angoli della bocca giù e verso il centro
+        [543, 291, 0, 3, 14], [543, 310, 0, -6, 14], [543, 332, 0, -4, 16],       // labbra un po' più chiuse
+        [487, 267, 0, 6, 18], [600, 267, 0, 6, 18],        // guance che si rilassano
+      ];
+      function chiusura(t) {   // ammiccamenti: 0 aperto, 1 chiuso
+        let b = 0;
+        for (const t0 of [1.05, 3.3]) {
+          const u = t - t0;
+          if (u > 0 && u < 0.07) b = Math.max(b, u / 0.07);
+          else if (u >= 0.07 && u < 0.1) b = 1;
+          else if (u >= 0.1 && u < 0.2) b = Math.max(b, 1 - (u - 0.1) / 0.1);
+        }
+        return b * b * (3 - 2 * b);
+      }
+      function espressione(t) { const u = lm((t - 2.52) / 0.38, 0, 1); return 1 - Math.pow(1 - u, 3); }
+      function sposta(x, y, B, e) {
+        let X = x, Y = y;
+        for (const [px, py, dx, dy, r] of ESPR) {
+          const g = Math.exp(-((x - px) ** 2 + (y - py) ** 2) / (2 * r * r)) * e; X += dx * g; Y += dy * g;
+        }
+        if (B > 0) for (const o of OCCHI) {
+          const wx = 1 - sm(o.w * 0.75, o.w * 1.35, Math.abs(x - o.x));
+          if (wx <= 0 || y < o.s || y > o.l) continue;
+          const wy = y <= o.t ? (y - o.s) / (o.t - o.s) : 1;   // la pelle della palpebra si stira fino alla palpebra inferiore
+          Y += (o.l - 1 - y) * B * wx * wy;
+        }
+        return [X, Y];
+      }
+      function tri(s, d) {
+        const cx = (d[0][0] + d[1][0] + d[2][0]) / 3, cy = (d[0][1] + d[1][1] + d[2][1]) / 3;
+        const D = d.map(([x, y]) => { const l = Math.hypot(x - cx, y - cy) || 1; return [x + (x - cx) / l * 0.6, y + (y - cy) / l * 0.6]; });
+        const [[x0, y0], [x1, y1], [x2, y2]] = s, [[u0, v0], [u1, v1], [u2, v2]] = d;
+        const det = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0);
+        if (Math.abs(det) < 1e-6) return;
+        const a = ((u1 - u0) * (y2 - y0) - (u2 - u0) * (y1 - y0)) / det, b = ((v1 - v0) * (y2 - y0) - (v2 - v0) * (y1 - y0)) / det;
+        const c = ((u2 - u0) * (x1 - x0) - (u1 - u0) * (x2 - x0)) / det, dd = ((v2 - v0) * (x1 - x0) - (v1 - v0) * (x2 - x0)) / det;
+        const e = u0 - a * x0 - c * y0, f = v0 - b * x0 - dd * y0;
+        cx2.save();
+        cx2.beginPath(); cx2.moveTo(D[0][0], D[0][1]); cx2.lineTo(D[1][0], D[1][1]); cx2.lineTo(D[2][0], D[2][1]); cx2.closePath(); cx2.clip();
+        cx2.transform(a, b, c, dd, e, f);
+        const sx = Math.floor(Math.min(x0, x1, x2)) - 2, sy = Math.floor(Math.min(y0, y1, y2)) - 2;
+        cx2.drawImage(imgT, sx, sy, PASSO + 4, PASSO + 4, sx, sy, PASSO + 4, PASSO + 4);
+        cx2.restore();
+      }
+      function viso(t) {
+        const B = chiusura(t), e = espressione(t);
+        cx2.setTransform(1, 0, 0, 1, 0, 0); cx2.clearRect(0, 0, cvT.width, cvT.height);
+        cx2.imageSmoothingQuality = 'high';
+        cx2.drawImage(imgT, 0, 0);
+        if (B === 0 && e === 0) return;
+        const V0 = [], V = [];
+        for (let r = 0; r <= NR; r++) for (let c = 0; c <= NC; c++) { const x = ZX0 + c * PASSO, y = ZY0 + r * PASSO; V0.push([x, y]); V.push(sposta(x, y, B, e)); }
+        for (let r = 0; r < NR; r++) for (let c = 0; c < NC; c++) {
+          const i = r * (NC + 1) + c, j = i + 1, k = i + NC + 1, l = k + 1;
+          const fermo = [i, j, k, l].every((q) => V[q][0] === V0[q][0] && Math.abs(V[q][1] - V0[q][1]) < 0.02 && Math.abs(V[q][0] - V0[q][0]) < 0.02);
+          if (fermo) continue;   // celle che non si muovono: resta la foto originale sotto
+          tri([V0[i], V0[j], V0[k]], [V[i], V[j], V[k]]);
+          tri([V0[j], V0[l], V0[k]], [V[j], V[l], V[k]]);
+        }
+      }
+      // ── gesti del corpo sulla stessa foto (griglia come i perni Puppet): respiro, spalla col pollice, sobbalzo, accasciamento ──
+      // Dal centro verso l'esterno: il busto guida, spalle e braccia seguono; testa e avambraccio vanno dove va il loro attacco.
+      const cvB = document.getElementById('busto'), cb = cvB.getContext('2d');
+      const imgB = new Image(); imgB.src = 'assets/p-busto.png';
+      const caricaB = new Promise((ok) => { if (imgB.complete && imgB.naturalWidth) ok(); else imgB.onload = ok; });
+      const BY0 = 240, BY1 = 1380, BX0 = 0, BX1 = 900, BP = 12;
+      const BNC = (BX1 - BX0) / BP, BNR = (BY1 - BY0) / BP;
+      const SP_S = {x: 230, y: 420}, SP_D = {x: 760, y: 440}, PETTO = {x: 540, y: 580}, COLLO_B = {x: 540, y: 380}, GOMITO = {x: 130, y: 935};
+      const eo = (u) => 1 - Math.pow(1 - lm(u, 0, 1), 3), eio = (u) => { u = lm(u, 0, 1); return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+      function gesti(t) {
+        const rotB = gsap.getProperty('#braccio', 'rotation') || 0;
+        return {
+          respiro: 3.5 * Math.sin((2 * Math.PI * t) / 1.7),                       // il petto si gonfia e si sgonfia
+          spalla: lm(-rotB / 16, 0, 1) * 14,                                        // la spalla accompagna il pollice
+          sobbalzo: t < 2.56 ? 0 : t < 2.7 ? 26 * eo((t - 2.56) / 0.14) : 26 * (1 - eio((t - 2.7) / 0.25)),
+          crollo: 30 * eio((t - 2.85) / 0.5),                                       // si accascia dopo il colpo
+          piega: -12 * eio((t - 2.85) / 0.5),                                        // il busto si piega di lato
+        };
+      }
+      // peso del braccio intero (spalla → gomito) per lato: si muove come un osso, non come gomma
+      const bracS = (x, y) => (1 - sm(250, 370, x)) * sm(330, 430, y) * (1 - sm(1030, 1170, y));
+      const bracD = (x, y) => sm(650, 760, x) * sm(350, 450, y) * (1 - sm(1030, 1170, y));
+      const gauss = (x, y, p, s) => Math.exp(-((x - p.x) ** 2 + (y - p.y) ** 2) / (2 * s * s));
+      function deformaB(x, y, g) {
+        const alto = 1 - sm(1150, 1320, y);   // gambe ferme, si muove il busto
+        const leva = lm((1250 - y) / 850, 0, 1.15);                                   // più in alto, più si muove
+        const gp = gauss(x, y, PETTO, 230), aS = bracS(x, y), aD = bracD(x, y);
+        let dx = 0, dy = 0;
+        dy -= g.respiro * gp; dx += g.respiro * 0.25 * ((x - PETTO.x) / 230) * gp;  // respiro
+        dy -= g.spalla * Math.max(aS, gauss(x, y, SP_S, 110));                       // spalla col pollice
+        dy -= g.sobbalzo * Math.max(Math.max(aS, aD), gauss(x, y, SP_S, 120), gauss(x, y, SP_D, 120));   // spalle su
+        dy += g.crollo * leva * (0.55 + 0.45 * Math.max(aS, aD, gauss(x, y, SP_S, 140), gauss(x, y, SP_D, 140)));  // spalle che cadono
+        dx += g.crollo * 0.35 * Math.sign(PETTO.x - x) * Math.max(gauss(x, y, SP_S, 140), gauss(x, y, SP_D, 140));  // e vanno in dentro
+        dx += g.piega * leva;
+        return [x + dx * alto, y + dy * alto];
+      }
+      function triB(s, d) {
+        const cx = (d[0][0] + d[1][0] + d[2][0]) / 3, cy = (d[0][1] + d[1][1] + d[2][1]) / 3;
+        const D = d.map(([x, y]) => { const l = Math.hypot(x - cx, y - cy) || 1; return [x + (x - cx) / l * 0.6, y + (y - cy) / l * 0.6]; });
+        const [[x0, y0], [x1, y1], [x2, y2]] = s, [[u0, v0], [u1, v1], [u2, v2]] = d;
+        const det = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0);
+        if (Math.abs(det) < 1e-6) return;
+        const a = ((u1 - u0) * (y2 - y0) - (u2 - u0) * (y1 - y0)) / det, b = ((v1 - v0) * (y2 - y0) - (v2 - v0) * (y1 - y0)) / det;
+        const c = ((u2 - u0) * (x1 - x0) - (u1 - u0) * (x2 - x0)) / det, dd = ((v2 - v0) * (x1 - x0) - (v1 - v0) * (x2 - x0)) / det;
+        const e = u0 - a * x0 - c * y0, f = v0 - b * x0 - dd * y0;
+        cb.save();
+        cb.beginPath(); cb.moveTo(D[0][0], D[0][1]); cb.lineTo(D[1][0], D[1][1]); cb.lineTo(D[2][0], D[2][1]); cb.closePath(); cb.clip();
+        cb.transform(a, b, c, dd, e, f);
+        const sx = Math.floor(Math.min(x0, x1, x2)) - 2, sy = Math.floor(Math.min(y0, y1, y2)) - 2;
+        cb.drawImage(imgB, sx, sy, BP + 4, BP + 4, sx, sy, BP + 4, BP + 4);
+        cb.restore();
+      }
+      function corpo(t) {
+        const g = gesti(t);
+        cb.setTransform(1, 0, 0, 1, 0, 0); cb.clearRect(0, 0, cvB.width, cvB.height); cb.imageSmoothingQuality = 'high';
+        const V0 = [], V = [];
+        for (let r = 0; r <= BNR; r++) for (let c = 0; c <= BNC; c++) { const x = BX0 + c * BP, y = BY0 + r * BP; V0.push([x, y]); V.push(deformaB(x, y, g)); }
+        cb.drawImage(imgB, 0, BY1 - 40, 900, 40, 0, BY1 - 40, 900, 40);
+        for (let r = 0; r < BNR; r++) for (let c = 0; c < BNC; c++) {
+          const i = r * (BNC + 1) + c, j = i + 1, k = i + BNC + 1, l = k + 1;
+          triB([V0[i], V0[j], V0[k]], [V[i], V[j], V[k]]);
+          triB([V0[j], V0[l], V0[k]], [V[j], V[l], V[k]]);
+        }
+        // testa e avambraccio seguono il punto del corpo a cui sono attaccati
+        const [nx, ny] = deformaB(COLLO_B.x, COLLO_B.y, g), [gx, gy] = deformaB(GOMITO.x, GOMITO.y, g);
+        document.getElementById('pTesta').style.transform = `translate(${(nx - COLLO_B.x).toFixed(2)}px, ${(ny - COLLO_B.y).toFixed(2)}px)`;
+        document.getElementById('pBraccio').style.transform = `translate(${(gx - GOMITO.x).toFixed(2)}px, ${(gy - GOMITO.y).toFixed(2)}px)`;
+      }
+      // protocollo hf-seek: viso e corpo dipendono solo dal tempo
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+      let ultimoT = null, codaT = Promise.resolve();
+      window.__hf.buildReady.viso = Promise.all([caricaT, caricaB]).then(() => { viso(0); corpo(0); });
+      const vaiT = (t) => (codaT = codaT.then(() => Promise.all([caricaT, caricaB])).then(() => { const q = lm(t, 0, 4); if (q !== ultimoT) { ultimoT = q; viso(q); corpo(q); } }));
+      window.addEventListener('hf-seek', (ev) => { const pr = vaiT(ev.detail.time); if (ev.detail.waitUntil) ev.detail.waitUntil(pr); });
+      tl.eventCallback('onUpdate', () => vaiT(tl.time()));
+      vaiT(0);
+      tl.set({}, {}, 4);
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+    </script>
+  </body>
+</html>

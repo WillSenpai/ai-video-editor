@@ -1,0 +1,40 @@
+# Dinoctor project format (for edit_project and the other edit tools)
+
+Project { style, format: "horizontal" (16:9, 960x540 preview) | "vertical" (9:16), scenes: Scene[], sound?, script?, media? }
+- style: one id from list_styles. Every id below (characters, places, lights, cameras...) must come from library for this style.
+Scene { id, name, shots: Shot[], footage?: true (never plays, only used inside other shots), trying?: true (a sample on trial), markers? }
+- Every scene needs at least one shot. The film = scenes without footage/trying, in order.
+
+Shot (paths look like /scenes/0/shots/1/seconds; get_shot shows a real one, copy its shape):
+- seconds: length in seconds (30 frames a second). Transitions and outros add frames on top (see below).
+- place: { id, name, sky, horizon, floor (colours), dark, stars, clouds, orb: "none"|"sun"|"moon", walls, items: PlaceItem[], ground? (-3..3) }.
+  Pick a place from library "places" and copy its id/name; the page fills the colours. items: { id, kind (an object id), x, z, size }.
+- lighting: { preset (a light id from library "lights"), ambient (#hex), level (0..1 how much of the ambient), lights: [{ id, color, x (-14..14), y (0.2..12 height), z (-12..12), intensity, flicker }] }.
+- cast: Member[] { id, name, source: "character"|"object", ref (an id from library characters/objects), x (-12..12 left/right; leave it out to auto-space), z (near/far: 0 is the front line, NEGATIVE is farther, about -25..5), y (height above ground, -3..10), size (1 normal, 0.3..4), spin (deg, like a wheel), turn (deg, like on a stage), facing: "left"|"right", tint?, glow?: {color, strength, pulse}, blend?: {opacity 0..100, mode} }.
+- camera: a move id from library "cameras". strength: 0..100 (how big the move is). wiggle: handheld shake, 0 = locked off (1 is normal).
+- cameraKeys?: CameraBeat[] { at (seconds), x, y, z (where it looks), distance (2..40), height (0.3..30), angle (deg around, -360..360), roll (-3.2..3.2), ease? } — directs the camera moment by moment and wins over camera.
+- actions: SceneAction[] { id, type (an action id from library "actions"), actor (a cast member id), target? (another member id, for actions marked needsTarget), when: "start"|"middle"|"end", at? (% 0..100 through the shot, exact), speed?, amount? }.
+- emotions: { id, member, emotion (an emotion id), at (% through the shot) }[]. talks: { id, member, from, to (%) }[]. looks?: { id, member, target, from, to (%) }[].
+- texts: SceneText[] { id, words, preset (library "text_presets"), x, y (% of the frame, centre of the text: 50,50 is the middle), size (1 normal, 0.3..3), action (library "text_animations"), when: "start"|"middle"|"end", at?, until? (% through the shot it appears/leaves), font?, color?, lineWords?, sweep: {on, loop, when}, glow: {on, color, pulse} }.
+- transition: how it changes into the NEXT shot: a transition id from library "transitions" ("cut" = none). transitionSeconds? overrides its length. transitionColor?, transitionWord?, transitionAt? [0..1, 0..1] for the ones that use them.
+- outro: { camera?: outro camera id, effect?: outro effect id, character?: { move, ref, size } } — plays at the end of the shot, before the transition.
+- adjust?: whole-picture looks, see library "looks": { grain|noise|vignette|hold|curve|warp|paper|duotone: { on: true, ...settings } }. Set them with set_look.
+- elements?: the Effects menu, moving elements and pieces placed by hand (styles that have them): see library "elements". Add and change them with set_element. Samples, Presets (hooks, labels, cards): add_preset. Documentary worlds: set_world. Each sound's volume, fades, trims, effect and ending: sound_fx.
+- mask?, lens? { target: member id|"lead"|"manual", distance, blur, range, show }, paths? (members walk along points [x, z] over timing % ranges), notes?, voice?, sound?.
+- thumb: a picture the page takes by itself. Never write it.
+
+Timing units: shot.seconds and keyframe "at" are SECONDS; actions/emotions/talks/looks/texts at/from/to/until are PERCENT (0..100) of the shot.
+
+Keyframes (shot.keys): { "<track>": [{ at (seconds into the shot), values: { name: number }, hold?: { name: string|boolean }, ease?: "smooth"|"even"|"fast-start"|"slow-start"|"punch"|"bounce"|"custom", bez? [x1,y1,x2,y2] }] }, keys sorted by at.
+Tracks and what they can animate:
+- "cast:<member id>": x, y, z, size, spin, turn
+- "item:<place item id>": x, z, size
+- "text:<text id>": x, y, size
+- "light:<light id>": x, y, z, intensity (hold: color)
+- "scene:light": level (hold: ambient)
+- "mask:shot": x, y, w, h, turn, feather (hold: shape, invert)
+- "element:<element id>": amount, size, x, y, rot
+- "adjust:<group>": that look's number settings, like "adjust:grain": amount, size
+A value with no key uses the thing's own setting. Each key's ease is how it travels on to the next key. Put a key at 0 with the start values when you animate something.
+
+Ids: new things need unique ids (like "member-claude-1", "text-claude-2"). After any change, use look_at_shot to see it.

@@ -1,0 +1,86 @@
+{
+ "scene": 0,
+ "shot": 0,
+ "value": {
+  "id": "shot-mxeq4qv5-1196",
+  "place": {
+   "id": "dc-studio",
+   "name": "Plain studio",
+   "sky": "#B9B3AA",
+   "horizon": "#A39D94",
+   "floor": "#8E887F",
+   "dark": false,
+   "stars": false,
+   "clouds": false,
+   "orb": "none",
+   "walls": false,
+   "backdrop": {
+    "url": "/docu/studio.jpg",
+    "w": 1080,
+    "h": 1936
+   },
+   "items": []
+  },
+  "lighting": {
+   "preset": "dc-plain",
+   "ambient": "#FFFFFF",
+   "level": 1,
+   "lights": []
+  },
+  "seconds": 5.9,
+  "cast": [],
+  "camera": "dc-push",
+  "strength": 0,
+  "actions": [],
+  "texts": [],
+  "lens": {
+   "target": "lead",
+   "distance": 10,
+   "blur": 3.9,
+   "range": 2.6,
+   "show": false
+  },
+  "wiggle": 0.18,
+  "outro": {},
+  "emotions": [],
+  "talks": [],
+  "paths": {
+   "members": {}
+  },
+  "notes": {
+   "strokes": [],
+   "labels": [],
+   "memo": ""
+  },
+  "transition": "cut",
+  "kit": {
+   "blurIn": 0,
+   "soft": 1,
+   "tintPeople": true
+  },
+  "adjust": {
+   "grain": {
+    "on": false,
+    "amount": 18,
+    "size": 1
+   },
+   "vignette": {
+    "on": true,
+    "amount": 46,
+    "softness": 62,
+    "tone": "darker"
+   },
+   "curve": {
+    "on": true,
+    "shadows": -0.02,
+    "mids": 0,
+    "highlights": 0.01,
+    "contrast": 16,
+    "brightness": -3
+   }
+  },
+  "line": "line-mxeq6ghw-2352",
+  "voice": "/voice/rec-mxeq6nn2-mxeq6nn2.wav",
+  "voiceWords": []
+ }
+}

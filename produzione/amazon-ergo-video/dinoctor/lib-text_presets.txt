@@ -1,0 +1,762 @@
+{
+ "style": "docu",
+ "text_presets": [
+  {
+   "id": "dc-bold",
+   "name": "Bold",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-behind",
+   "name": "Behind the person",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-bar",
+   "name": "Highlight bar",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-keybar",
+   "name": "Keyword bar",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-tag",
+   "name": "Name tag",
+   "note": "font Docu Label"
+  },
+  {
+   "id": "dc-type",
+   "name": "Typewriter",
+   "note": "font Docu Type"
+  },
+  {
+   "id": "dc-handle",
+   "name": "Your handle",
+   "note": "font Docu Label"
+  },
+  {
+   "id": "dc-circle",
+   "name": "Red circle",
+   "note": "font Docu Label"
+  },
+  {
+   "id": "dc-marker",
+   "name": "Highlighter",
+   "note": "font Docu Label"
+  },
+  {
+   "id": "dc-slam",
+   "name": "Slam",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-oneword",
+   "name": "Word by word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-cap-plain",
+   "name": "Plain",
+   "group": "Captions",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-cap-outline",
+   "name": "Outlined",
+   "group": "Captions",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-cap-box",
+   "name": "Word boxes",
+   "group": "Captions",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-cap-yellow",
+   "name": "Yellow",
+   "group": "Captions",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-cap-key",
+   "name": "Keyword color",
+   "group": "Captions",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-cap-serif",
+   "name": "Soft serif",
+   "group": "Captions",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-rows",
+   "name": "Rows of headlines",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-split",
+   "name": "Split-color word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-torn",
+   "name": "Torn black bar",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-count",
+   "name": "Number counts up",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-lower",
+   "name": "Name card",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-stamp",
+   "name": "Date stamp",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-tape",
+   "name": "Tape label",
+   "note": "font Docu Type"
+  },
+  {
+   "id": "dc-price",
+   "name": "Price tag",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-page",
+   "name": "Web page",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-clip",
+   "name": "News clipping",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-redact",
+   "name": "Blacked-out file",
+   "note": "font Docu Type"
+  },
+  {
+   "id": "dc-map",
+   "name": "Map pin",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-polaroid",
+   "name": "Instant photo",
+   "note": "font Docu Hand"
+  },
+  {
+   "id": "dc-film",
+   "name": "Film strip",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-panels",
+   "name": "Color panels",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-chapter",
+   "name": "Chapter title",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-quote",
+   "name": "Big quote",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-timeline",
+   "name": "Timeline",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-bars",
+   "name": "Number bars",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ghost",
+   "name": "Ghost word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-outfill",
+   "name": "Outline fills",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-retype",
+   "name": "Delete and retype",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-scramble",
+   "name": "Number scramble",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-cutnum",
+   "name": "Number off the edge",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-heronum",
+   "name": "Glowing number",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-digits",
+   "name": "Digit by digit",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-twotone",
+   "name": "Two-tone headline",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-keyline",
+   "name": "Keyword and pill",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-pill",
+   "name": "Label pill",
+   "note": "font Docu Label"
+  },
+  {
+   "id": "dc-growbar",
+   "name": "Bar swaps its word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-scatter",
+   "name": "Letters settle",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-phrases",
+   "name": "One phrase at a time",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-impact",
+   "name": "Tall impact words",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-stack",
+   "name": "Locked word block",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-write",
+   "name": "Handwriting",
+   "note": "font Docu Hand"
+  },
+  {
+   "id": "dc-badge",
+   "name": "Pop badge",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-brighten",
+   "name": "Name brightens",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-inscene",
+   "name": "Year in the scene",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-echo",
+   "name": "Echo lines",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-strike",
+   "name": "Cross out and replace",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-picword",
+   "name": "Picture in the letters",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-tracking",
+   "name": "Slow wide title",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-strip",
+   "name": "Number strip",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-footnote",
+   "name": "Number with a note",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ground",
+   "name": "Words on the ground",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-riseline",
+   "name": "Rise from a line",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-solid",
+   "name": "Solid turning letters",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-wander",
+   "name": "Floating letters",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-set-center",
+   "name": "Center subject, words low",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-set-two",
+   "name": "Two people talking",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-set-date",
+   "name": "Big date card",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-set-desk",
+   "name": "Evidence on a desk",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-set-wall",
+   "name": "Photo wall",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-hook-words",
+   "name": "Hook words",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-hook-caps",
+   "name": "Red keyword caps",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-hook-slant",
+   "name": "Slanted capitals",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-word-in-word",
+   "name": "Word inside a word",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-over-word",
+   "name": "Small line over a red word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-gold-words",
+   "name": "Gold words",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-ink-reveal",
+   "name": "Ink reveal",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-smoke-reveal",
+   "name": "Smoke reveal",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-burn-hole",
+   "name": "Burnt hole",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-eye-bar",
+   "name": "Eye bar",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-giant-word",
+   "name": "Giant word",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-dot-swarm",
+   "name": "Tracked points",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-grunge",
+   "name": "Grunge frame",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-leak",
+   "name": "Light leak",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-flash",
+   "name": "Flash hit",
+   "note": "font Docu Page"
+  },
+  {
+   "id": "dc-behind-word",
+   "name": "Picture behind a word",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-split-talk",
+   "name": "Two people",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-plate",
+   "name": "Tilted plate",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-gold",
+   "name": "Gold letters",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-bar",
+   "name": "Wide bar",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-neon",
+   "name": "Neon box",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-ribbon",
+   "name": "Ribbon",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-warp",
+   "name": "Warped letters",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-ch-depth",
+   "name": "Words in depth",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-tag",
+   "name": "Paper tag",
+   "note": "font Docu Type"
+  },
+  {
+   "id": "dc-ch-huge",
+   "name": "Tiny and huge",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-screen",
+   "name": "Old screen",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-seam",
+   "name": "Glowing seam",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-disc",
+   "name": "Disc on paper",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-ch-bignum",
+   "name": "Big number behind",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-board",
+   "name": "Color board",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-spot",
+   "name": "Spotlight",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ch-wall",
+   "name": "Wall sign",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-q-pointer",
+   "name": "Quote with a line",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-q-band",
+   "name": "Torn paper quote",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-caution",
+   "name": "Caution tape",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-year",
+   "name": "Year ticker",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-q-disc",
+   "name": "Red disc name",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-cornertag",
+   "name": "Corner tag",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-neonsign",
+   "name": "Neon sign",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-q-note",
+   "name": "Taped note",
+   "note": "font Docu Hand"
+  },
+  {
+   "id": "dc-q-side",
+   "name": "Quote with a side line",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-place",
+   "name": "Place label",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-q-page",
+   "name": "Marked page",
+   "note": "font Docu Serif"
+  },
+  {
+   "id": "dc-ex-badges",
+   "name": "Icon badges",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-hub",
+   "name": "Center and spokes",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-chain",
+   "name": "Dashed links",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-org",
+   "name": "Who answers to whom",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-line",
+   "name": "Line chart",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-tilt",
+   "name": "Tilted line chart",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-peak",
+   "name": "Rise and crash",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-bars",
+   "name": "Bars with bright tops",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-dots",
+   "name": "Dot count",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-pie",
+   "name": "Pie chart",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-ring",
+   "name": "Ring progress",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-gauge",
+   "name": "Dial",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-tug",
+   "name": "Tug of war bar",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-balance",
+   "name": "Balance",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-score",
+   "name": "Score panel",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-board",
+   "name": "Scoreboard",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-list",
+   "name": "Check list",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-liquid",
+   "name": "Liquid fill",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-mark",
+   "name": "Page with one line",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-scroll",
+   "name": "Tilted web page",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-browser",
+   "name": "Search on a screen",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-wall",
+   "name": "Wall of cards",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-chat",
+   "name": "Chat bubbles",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-notify",
+   "name": "Floating notices",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-click",
+   "name": "Hand and click",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-email",
+   "name": "Email",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-post",
+   "name": "Post card",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-audio",
+   "name": "Sound clip",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-monitor",
+   "name": "Picture in a monitor",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-screens",
+   "name": "Video wall",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-lens",
+   "name": "Zoom circle",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-realmap",
+   "name": "Real map",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-realregion",
+   "name": "Map: a country and its cities",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-realroute",
+   "name": "Map: a route",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-map",
+   "name": "Map with a region",
+   "note": "font Docu Bold"
+  },
+  {
+   "id": "dc-ex-route",
+   "name": "Map with a route",
+   "note": "font Docu Bold"
+  }
+ ],
+ "text_presets_more": "10 more: narrow with search, or raise limit."
+}

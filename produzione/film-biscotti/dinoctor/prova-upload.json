@@ -1,0 +1,2 @@
+[{"name":"upload","arguments":{"path":"C:/Users/William Casotto/AI Video Editor/produzione/film-biscotti/dinoctor/clip/03.mp4","as":"video-background","shot_id":"shot-film-003","name":"clip 03"}},
+ {"name":"get_shot","arguments":{"shot_id":"shot-film-003"},"save":"s003.txt"}]

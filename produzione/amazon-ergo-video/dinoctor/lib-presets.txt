@@ -1,0 +1,881 @@
+{
+ "style": "docu",
+ "presets": [
+  {
+   "id": "dc-hook-words",
+   "name": "Hook words",
+   "group": "Hook",
+   "note": "One word at a time, and the one that matters lands in big red serif"
+  },
+  {
+   "id": "dc-hook-caps",
+   "name": "Red keyword caps",
+   "group": "Hook",
+   "note": "Small white words, then one red serif word in capitals"
+  },
+  {
+   "id": "dc-hook-slant",
+   "name": "Slanted capitals",
+   "group": "Hook",
+   "note": "Tall leaning capitals, one beat at a time, the marked word in color"
+  },
+  {
+   "id": "dc-word-in-word",
+   "name": "Word inside a word",
+   "group": "Hook",
+   "note": "One big red word with a small white word laid across its middle"
+  },
+  {
+   "id": "dc-over-word",
+   "name": "Small line over a red word",
+   "group": "Hook",
+   "note": "A small white line, then a big word in color under it"
+  },
+  {
+   "id": "dc-gold-words",
+   "name": "Gold words",
+   "group": "Hook",
+   "note": "Words in shining gold, with a small line over them"
+  },
+  {
+   "id": "dc-ink-reveal",
+   "name": "Ink reveal",
+   "group": "Hook",
+   "note": "Your picture spreads out of black ink from where you put it"
+  },
+  {
+   "id": "dc-smoke-reveal",
+   "name": "Smoke reveal",
+   "group": "Hook",
+   "note": "Your picture comes through soft smoke"
+  },
+  {
+   "id": "dc-burn-hole",
+   "name": "Burnt hole",
+   "group": "Hook",
+   "note": "A hole burns open with a glowing edge and your picture inside"
+  },
+  {
+   "id": "dc-eye-bar",
+   "name": "Eye bar",
+   "group": "Hook",
+   "note": "A flickering band over someone's eyes. Drag it onto the face"
+  },
+  {
+   "id": "dc-giant-word",
+   "name": "Giant word",
+   "group": "Hook",
+   "note": "One word so big it runs off the frame, with a small word over it"
+  },
+  {
+   "id": "dc-dot-swarm",
+   "name": "Tracked points",
+   "group": "Hook",
+   "note": "Red points light up in clusters over the picture"
+  },
+  {
+   "id": "dc-grunge",
+   "name": "Grunge frame",
+   "group": "Hook",
+   "note": "Worn dark edges, flickering scratches and dust over everything"
+  },
+  {
+   "id": "dc-leak",
+   "name": "Light leak",
+   "group": "Hook",
+   "note": "A burst of light sweeps across and is gone"
+  },
+  {
+   "id": "dc-flash",
+   "name": "Flash hit",
+   "group": "Hook",
+   "note": "A hard flash on the beat, falling away"
+  },
+  {
+   "id": "dc-behind-word",
+   "name": "Picture behind a word",
+   "group": "Hook",
+   "note": "A faded picture, moving like cloth, behind one big red word"
+  },
+  {
+   "id": "dc-split-talk",
+   "name": "Two people",
+   "group": "Hook",
+   "note": "Two pictures slide in side by side, a glowing seam between, names low"
+  },
+  {
+   "id": "dc-torn",
+   "name": "Torn black bar",
+   "group": "Signs and labels",
+   "note": "A black bar with a torn edge wipes across the frame, your words on it"
+  },
+  {
+   "id": "dc-count",
+   "name": "Number counts up",
+   "group": "Signs and labels",
+   "note": "A number counts up inside a sticker. Any words after it go underneath"
+  },
+  {
+   "id": "dc-lower",
+   "name": "Name card",
+   "group": "Signs and labels",
+   "note": "A name and a job low in the frame, opening out from a color edge"
+  },
+  {
+   "id": "dc-stamp",
+   "name": "Date stamp",
+   "group": "Signs and labels",
+   "note": "A rubber stamp comes down at a slant and leaves patchy ink"
+  },
+  {
+   "id": "dc-tape",
+   "name": "Tape label",
+   "group": "Signs and labels",
+   "note": "A strip of masking tape pressed on, with typed words"
+  },
+  {
+   "id": "dc-price",
+   "name": "Price tag",
+   "group": "Signs and labels",
+   "note": "A paper tag on a string swings down and the price counts up"
+  },
+  {
+   "id": "dc-page",
+   "name": "Web page",
+   "group": "Paper and screens",
+   "note": "A made-up video page with your picture, and a view count climbing"
+  },
+  {
+   "id": "dc-clip",
+   "name": "News clipping",
+   "group": "Paper and screens",
+   "note": "A cutting from a paper, with a marker going over your words"
+  },
+  {
+   "id": "dc-redact",
+   "name": "Blacked-out file",
+   "group": "Paper and screens",
+   "note": "A typed page where black bars wipe out everything but your words"
+  },
+  {
+   "id": "dc-map",
+   "name": "Map pin",
+   "group": "Paper and screens",
+   "note": "A pin drops onto a made-up map with a small bounce. Drag it where it should land"
+  },
+  {
+   "id": "dc-polaroid",
+   "name": "Instant photo",
+   "group": "Paper and screens",
+   "note": "A photo drops in, turning as it comes, with a handwritten caption"
+  },
+  {
+   "id": "dc-film",
+   "name": "Film strip",
+   "group": "Paper and screens",
+   "note": "A strip of film runs slowly past with your pictures in it"
+  },
+  {
+   "id": "dc-set-desk",
+   "name": "Evidence on a desk",
+   "group": "Paper and screens",
+   "note": "Prints at different depths on a dark desk, with a label on top"
+  },
+  {
+   "id": "dc-set-wall",
+   "name": "Photo wall",
+   "group": "Paper and screens",
+   "note": "Pictures pop onto a wall one after another"
+  },
+  {
+   "id": "dc-panels",
+   "name": "Color panels",
+   "group": "Full cards",
+   "note": "Panels slide in side by side with one word in each and your picture showing through"
+  },
+  {
+   "id": "dc-chapter",
+   "name": "Chapter title",
+   "group": "Full cards",
+   "note": "A small label between two lines, and a big title sharpening under it"
+  },
+  {
+   "id": "dc-quote",
+   "name": "Big quote",
+   "group": "Full cards",
+   "note": "Someone's words, one at a time, under a giant quote mark"
+  },
+  {
+   "id": "dc-timeline",
+   "name": "Timeline",
+   "group": "Full cards",
+   "note": "A line draws across the frame and stops at each date"
+  },
+  {
+   "id": "dc-bars",
+   "name": "Number bars",
+   "group": "Full cards",
+   "note": "Numbers side by side as bars that grow, with the biggest in color"
+  },
+  {
+   "id": "dc-set-center",
+   "name": "Center subject, words low",
+   "group": "Full cards",
+   "note": "Whoever is in the shot stays in the middle, with the words under them"
+  },
+  {
+   "id": "dc-set-two",
+   "name": "Two people talking",
+   "group": "Full cards",
+   "note": "Two pictures side by side, with room for their words"
+  },
+  {
+   "id": "dc-set-date",
+   "name": "Big date card",
+   "group": "Full cards",
+   "note": "A soft room and a date, big and hard, that lands with a hit"
+  },
+  {
+   "id": "dc-ch-plate",
+   "name": "Tilted plate",
+   "group": "Chapter cards",
+   "note": "A tilted plate stands over a sliding checkerboard floor"
+  },
+  {
+   "id": "dc-ch-gold",
+   "name": "Gold letters",
+   "group": "Chapter cards",
+   "note": "Metal letters gather from all over a dark starfield"
+  },
+  {
+   "id": "dc-ch-bar",
+   "name": "Wide bar",
+   "group": "Chapter cards",
+   "note": "One wide bar across the frame, with a small tag on its shoulder"
+  },
+  {
+   "id": "dc-ch-neon",
+   "name": "Neon box",
+   "group": "Chapter cards",
+   "note": "A neon box with a trembling edge, the words wiping on inside"
+  },
+  {
+   "id": "dc-ch-ribbon",
+   "name": "Ribbon",
+   "group": "Chapter cards",
+   "note": "A ribbon unrolls from the middle, and keeps waving gently"
+  },
+  {
+   "id": "dc-ch-warp",
+   "name": "Warped letters",
+   "group": "Chapter cards",
+   "note": "Period letters warp into an arch, flying in over a dusk sky"
+  },
+  {
+   "id": "dc-ch-depth",
+   "name": "Words in depth",
+   "group": "Chapter cards",
+   "note": "Far copies drift through a dark set while the title lands on the floor"
+  },
+  {
+   "id": "dc-ch-tag",
+   "name": "Paper tag",
+   "group": "Chapter cards",
+   "note": "A manila tag on a string swings to rest under a lamp"
+  },
+  {
+   "id": "dc-ch-huge",
+   "name": "Tiny and huge",
+   "group": "Chapter cards",
+   "note": "A tiny spaced line over one huge word, with smoke turning behind"
+  },
+  {
+   "id": "dc-ch-screen",
+   "name": "Old screen",
+   "group": "Chapter cards",
+   "note": "The title glows on an old screen in a dark room as the camera pulls back"
+  },
+  {
+   "id": "dc-ch-seam",
+   "name": "Glowing seam",
+   "group": "Chapter cards",
+   "note": "Two colors open from a glowing seam behind the title"
+  },
+  {
+   "id": "dc-ch-disc",
+   "name": "Disc on paper",
+   "group": "Chapter cards",
+   "note": "A big disc on cream paper with the number in it, and a serif title under it"
+  },
+  {
+   "id": "dc-ch-bignum",
+   "name": "Big number behind",
+   "group": "Chapter cards",
+   "note": "A huge outlined number slides slowly behind a solid title"
+  },
+  {
+   "id": "dc-ch-board",
+   "name": "Color board",
+   "group": "Chapter cards",
+   "note": "A strong color with a faint grid sliding past, and a chalky line"
+  },
+  {
+   "id": "dc-ch-spot",
+   "name": "Spotlight",
+   "group": "Chapter cards",
+   "note": "A spotlight sweeps across a dark wall and finds the title"
+  },
+  {
+   "id": "dc-ch-wall",
+   "name": "Wall sign",
+   "group": "Chapter cards",
+   "note": "A big wall seen from below against the sky, a title in solid letters on it"
+  },
+  {
+   "id": "dc-q-pointer",
+   "name": "Quote with a line",
+   "group": "Quotes and signs",
+   "note": "Words type on, one in color, with a thin bent line drawing down to the speaker"
+  },
+  {
+   "id": "dc-q-band",
+   "name": "Torn paper quote",
+   "group": "Quotes and signs",
+   "note": "A band of torn paper wipes across with the quote on it"
+  },
+  {
+   "id": "dc-caution",
+   "name": "Caution tape",
+   "group": "Quotes and signs",
+   "note": "Striped tape across the frame with your words sliding along it"
+  },
+  {
+   "id": "dc-year",
+   "name": "Year ticker",
+   "group": "Quotes and signs",
+   "note": "A year rolls like a counter, a brush line draws under it, and it can shrink to the top"
+  },
+  {
+   "id": "dc-q-disc",
+   "name": "Red disc name",
+   "group": "Quotes and signs",
+   "note": "Cream paper and a red disc to stand someone in front of, with their name"
+  },
+  {
+   "id": "dc-cornertag",
+   "name": "Corner tag",
+   "group": "Quotes and signs",
+   "note": "A small color box opens with a year or a place in it, and stays"
+  },
+  {
+   "id": "dc-neonsign",
+   "name": "Neon sign",
+   "group": "Quotes and signs",
+   "note": "A sign of neon tube stutters on, then hums. It stays in the scene"
+  },
+  {
+   "id": "dc-q-note",
+   "name": "Taped note",
+   "group": "Quotes and signs",
+   "note": "A note on a ruled card, handwritten and taped on at a slant"
+  },
+  {
+   "id": "dc-q-side",
+   "name": "Quote with a side line",
+   "group": "Quotes and signs",
+   "note": "A clean quote, word by word, beside a color line that grows"
+  },
+  {
+   "id": "dc-place",
+   "name": "Place label",
+   "group": "Quotes and signs",
+   "note": "A small glowing dot, a thin line and a place name"
+  },
+  {
+   "id": "dc-q-page",
+   "name": "Marked page",
+   "group": "Quotes and signs",
+   "note": "A page with your words on it and a marker going over the ones you pick"
+  },
+  {
+   "id": "dc-ex-badges",
+   "name": "Icon badges",
+   "group": "Explainers",
+   "note": "Icons in round badges, popping in one after another"
+  },
+  {
+   "id": "dc-ex-hub",
+   "name": "Center and spokes",
+   "group": "Explainers",
+   "note": "A center with lines growing out to icons. Give it your picture to put that in the middle"
+  },
+  {
+   "id": "dc-ex-chain",
+   "name": "Dashed links",
+   "group": "Explainers",
+   "note": "Icons joined by dashed lines that draw from one to the next"
+  },
+  {
+   "id": "dc-ex-org",
+   "name": "Who answers to whom",
+   "group": "Explainers",
+   "note": "A chart of boxes that builds down from the top. One box lights up"
+  },
+  {
+   "id": "dc-ex-line",
+   "name": "Line chart",
+   "group": "Explainers",
+   "note": "A line that draws itself, with its number riding on the tip"
+  },
+  {
+   "id": "dc-ex-tilt",
+   "name": "Tilted line chart",
+   "group": "Explainers",
+   "note": "The line chart standing at an angle on a grid floor while the view turns"
+  },
+  {
+   "id": "dc-ex-peak",
+   "name": "Rise and crash",
+   "group": "Explainers",
+   "note": "The frame follows a line up to its peak, then it turns color and shows the fall"
+  },
+  {
+   "id": "dc-ex-bars",
+   "name": "Bars with bright tops",
+   "group": "Explainers",
+   "note": "Bars rise one after another, each with a lit top. The tallest takes the color"
+  },
+  {
+   "id": "dc-ex-dots",
+   "name": "Dot count",
+   "group": "Explainers",
+   "note": "A grid of dots or small people, filling up to your number"
+  },
+  {
+   "id": "dc-ex-pie",
+   "name": "Pie chart",
+   "group": "Explainers",
+   "note": "Slices sweep round one after another, with labels"
+  },
+  {
+   "id": "dc-ex-ring",
+   "name": "Ring progress",
+   "group": "Explainers",
+   "note": "Up to three rings sweep to their numbers, the first one big in the middle"
+  },
+  {
+   "id": "dc-ex-gauge",
+   "name": "Dial",
+   "group": "Explainers",
+   "note": "A half dial with ticks. The needle swings past the number and settles"
+  },
+  {
+   "id": "dc-ex-tug",
+   "name": "Tug of war bar",
+   "group": "Explainers",
+   "note": "Two sides of one bar: it starts level, then slides to the real split"
+  },
+  {
+   "id": "dc-ex-balance",
+   "name": "Balance",
+   "group": "Explainers",
+   "note": "A balance with a number on each side. The heavier side goes down"
+  },
+  {
+   "id": "dc-ex-score",
+   "name": "Score panel",
+   "group": "Explainers",
+   "note": "A panel of rows, each a bar of small cells filling up"
+  },
+  {
+   "id": "dc-ex-board",
+   "name": "Scoreboard",
+   "group": "Explainers",
+   "note": "A board whose digits roll. Add it again later with new numbers"
+  },
+  {
+   "id": "dc-ex-list",
+   "name": "Check list",
+   "group": "Explainers",
+   "note": "A page where each line gets ticked in turn"
+  },
+  {
+   "id": "dc-ex-liquid",
+   "name": "Liquid fill",
+   "group": "Explainers",
+   "note": "An icon that fills with a wavy level as the number counts"
+  },
+  {
+   "id": "dc-ex-mark",
+   "name": "Page with one line",
+   "group": "Explainers",
+   "note": "A page where one line gets marked and the rest goes out of focus"
+  },
+  {
+   "id": "dc-ex-scroll",
+   "name": "Tilted web page",
+   "group": "Explainers",
+   "note": "A long made-up web page at an angle, scrolling slowly, with your lines marked as they pass"
+  },
+  {
+   "id": "dc-ex-browser",
+   "name": "Search on a screen",
+   "group": "Explainers",
+   "note": "A made-up browser: the pointer clicks, your search types itself, your results drop in"
+  },
+  {
+   "id": "dc-ex-wall",
+   "name": "Wall of cards",
+   "group": "Explainers",
+   "note": "A big wall of cards on a tilted plane, coming on in a wave. One lifts off"
+  },
+  {
+   "id": "dc-ex-chat",
+   "name": "Chat bubbles",
+   "group": "Explainers",
+   "note": "Bubbles stacking up, one at a time, with a typing mark before each"
+  },
+  {
+   "id": "dc-ex-notify",
+   "name": "Floating notices",
+   "group": "Explainers",
+   "note": "Notice cards floating in depth, popping on one by one"
+  },
+  {
+   "id": "dc-ex-click",
+   "name": "Hand and click",
+   "group": "Explainers",
+   "note": "A hand glides in and presses a button with a soft burst. The words can change"
+  },
+  {
+   "id": "dc-ex-email",
+   "name": "Email",
+   "group": "Explainers",
+   "note": "A mail window with your message typing itself"
+  },
+  {
+   "id": "dc-ex-post",
+   "name": "Post card",
+   "group": "Explainers",
+   "note": "A made-up post with your picture and words, and its likes climbing"
+  },
+  {
+   "id": "dc-ex-audio",
+   "name": "Sound clip",
+   "group": "Explainers",
+   "note": "A clip card whose wave plays while the time counts up"
+  },
+  {
+   "id": "dc-ex-monitor",
+   "name": "Picture in a monitor",
+   "group": "Explainers",
+   "note": "A monitor with your pictures swapping every second"
+  },
+  {
+   "id": "dc-ex-screens",
+   "name": "Video wall",
+   "group": "Explainers",
+   "note": "A wall of screens coming on one by one, each changing at its own pace. One is picked out"
+  },
+  {
+   "id": "dc-ex-lens",
+   "name": "Zoom circle",
+   "group": "Explainers",
+   "note": "A circle shows part of a picture up close, with a line back to the spot"
+  },
+  {
+   "id": "dc-ex-realmap",
+   "name": "Real map",
+   "group": "Explainers",
+   "note": "The real world: type a country or a city, and the map flies there with real borders and coastlines, in your c…"
+  },
+  {
+   "id": "dc-ex-realregion",
+   "name": "Map: a country and its cities",
+   "group": "Explainers",
+   "note": "The real country lights up, and its cities pin on in their true places, joined by lines"
+  },
+  {
+   "id": "dc-ex-realroute",
+   "name": "Map: a route",
+   "group": "Explainers",
+   "note": "A journey drawn along the real shortest path, stop by stop, with something traveling along it"
+  },
+  {
+   "id": "dc-ex-floor",
+   "name": "Floor plan",
+   "group": "Explainers",
+   "note": "Walls draw themselves, then a small figure walks from room to room"
+  },
+  {
+   "id": "dc-ex-city",
+   "name": "Block city",
+   "group": "Explainers",
+   "note": "White blocks rise and the view turns slowly, with pins rising on chosen blocks"
+  },
+  {
+   "id": "dc-ex-tick",
+   "name": "Ring with discs",
+   "group": "Explainers",
+   "note": "A ring of ticks clicks round, as discs pop on and fill with icons or your pictures"
+  },
+  {
+   "id": "dc-ex-stack",
+   "name": "Photo stack",
+   "group": "Explainers",
+   "note": "Photos land on a table one after another. The top one's corner lifts, then lies flat"
+  },
+  {
+   "id": "dc-ex-rise",
+   "name": "Rising filmstrip",
+   "group": "Explainers",
+   "note": "Tall frames rise out of a line in turn, as a thin outline draws around them"
+  },
+  {
+   "id": "dc-ex-news",
+   "name": "Newspaper pile",
+   "group": "Explainers",
+   "note": "Newspapers land on a pile, one after another, each with your headline"
+  },
+  {
+   "id": "dc-ex-calendar",
+   "name": "Flipping calendar",
+   "group": "Explainers",
+   "note": "A block calendar whose pages tear away, stopping on the last date"
+  },
+  {
+   "id": "dc-ex-path",
+   "name": "Photos on a path",
+   "group": "Explainers",
+   "note": "Photos on discs along a dotted, winding path that draws from one to the next"
+  },
+  {
+   "id": "dc-ex-years",
+   "name": "Year row",
+   "group": "Explainers",
+   "note": "A row of years slides past and eases to a stop on one, which lights up"
+  },
+  {
+   "id": "dc-ex-clock",
+   "name": "Big clock",
+   "group": "Explainers",
+   "note": "A clock whose hands run forward and ease to your time"
+  },
+  {
+   "id": "dc-circle",
+   "name": "Red circle",
+   "group": "Mark up",
+   "note": "Draws itself around something. Drag it where it should go"
+  },
+  {
+   "id": "dc-marker",
+   "name": "Highlighter bar",
+   "group": "Mark up",
+   "note": "Wipes across a headline. Drag it onto the words"
+  },
+  {
+   "id": "shape-pen",
+   "name": "Draw",
+   "group": "Mark up",
+   "note": "Draw anything on the picture"
+  },
+  {
+   "id": "dc-slam",
+   "name": "Big word slam",
+   "group": "Words",
+   "note": "A big word comes down and lands with a small hit"
+  },
+  {
+   "id": "dc-oneword",
+   "name": "Word by word",
+   "group": "Words",
+   "note": "One word at a time, each sharpening as it comes"
+  },
+  {
+   "id": "dc-rows",
+   "name": "Rows of headlines",
+   "group": "Words",
+   "note": "Rows of your headlines sliding opposite ways, behind everything"
+  },
+  {
+   "id": "dc-split",
+   "name": "Split-color word",
+   "group": "Words",
+   "note": "A word cut across the middle, each half its own color, sliding together"
+  },
+  {
+   "id": "dc-ghost",
+   "name": "Ghost word",
+   "group": "Words",
+   "note": "A giant pale copy drifts slowly behind the sharp word"
+  },
+  {
+   "id": "dc-outfill",
+   "name": "Outline fills",
+   "group": "Words",
+   "note": "An outline, then the color fills it from left to right"
+  },
+  {
+   "id": "dc-retype",
+   "name": "Delete and retype",
+   "group": "Words",
+   "note": "Types some words, takes them back, types the real ones"
+  },
+  {
+   "id": "dc-scramble",
+   "name": "Number scramble",
+   "group": "Words",
+   "note": "Digits roll and lock on one at a time"
+  },
+  {
+   "id": "dc-cutnum",
+   "name": "Number off the edge",
+   "group": "Words",
+   "note": "A figure so huge the frame cuts it off, still drifting"
+  },
+  {
+   "id": "dc-heronum",
+   "name": "Glowing number",
+   "group": "Words",
+   "note": "A hero figure with a bright core and a slow glow"
+  },
+  {
+   "id": "dc-digits",
+   "name": "Digit by digit",
+   "group": "Words",
+   "note": "A big figure builds up one digit at a time"
+  },
+  {
+   "id": "dc-twotone",
+   "name": "Two-tone headline",
+   "group": "Words",
+   "note": "Two lines, each glowing in its own color"
+  },
+  {
+   "id": "dc-keyline",
+   "name": "Keyword and pill",
+   "group": "Words",
+   "note": "A big word, a line under it, and a small pill with a note"
+  },
+  {
+   "id": "dc-pill",
+   "name": "Label pill",
+   "group": "Words",
+   "note": "A small rounded label pops on and holds"
+  },
+  {
+   "id": "dc-growbar",
+   "name": "Bar swaps its word",
+   "group": "Words",
+   "note": "A bar grows, and rolls to the next word each time"
+  },
+  {
+   "id": "dc-scatter",
+   "name": "Letters settle",
+   "group": "Words",
+   "note": "Letters fly in at mixed sizes, then settle into the words"
+  },
+  {
+   "id": "dc-phrases",
+   "name": "One phrase at a time",
+   "group": "Words",
+   "note": "Short phrases replace each other, the last word glowing"
+  },
+  {
+   "id": "dc-impact",
+   "name": "Tall impact words",
+   "group": "Words",
+   "note": "Tall condensed words press in and keep creeping forward"
+  },
+  {
+   "id": "dc-stack",
+   "name": "Locked word block",
+   "group": "Words",
+   "note": "Each line sized to the same width, so the words lock together"
+  },
+  {
+   "id": "dc-write",
+   "name": "Handwriting",
+   "group": "Words",
+   "note": "Writes itself on, letter after letter, then a line draws under it"
+  },
+  {
+   "id": "dc-badge",
+   "name": "Pop badge",
+   "group": "Words",
+   "note": "A round badge pops on with a figure rolling inside"
+  },
+  {
+   "id": "dc-brighten",
+   "name": "Name brightens",
+   "group": "Words",
+   "note": "A dim name brightens from left to right, with a line under it"
+  },
+  {
+   "id": "dc-inscene",
+   "name": "Year in the scene",
+   "group": "Words",
+   "note": "A big year hangs in the scene and moves with the camera"
+  },
+  {
+   "id": "dc-echo",
+   "name": "Echo lines",
+   "group": "Words",
+   "note": "Outlined copies open out above and below the word"
+  },
+  {
+   "id": "dc-strike",
+   "name": "Cross out and replace",
+   "group": "Words",
+   "note": "A line goes through a word, and the real one lands under it"
+  },
+  {
+   "id": "dc-picword",
+   "name": "Picture in the letters",
+   "group": "Words",
+   "note": "Giant letters filled with your picture, which keeps moving"
+  },
+  {
+   "id": "dc-tracking",
+   "name": "Slow wide title",
+   "group": "Words",
+   "note": "A quiet title whose letters keep opening apart, slowly"
+  },
+  {
+   "id": "dc-strip",
+   "name": "Number strip",
+   "group": "Words",
+   "note": "A color strip opens across the frame with a figure counting"
+  },
+  {
+   "id": "dc-footnote",
+   "name": "Number with a note",
+   "group": "Words",
+   "note": "A figure, what it means, and a small note under a thin line"
+  },
+  {
+   "id": "dc-ground",
+   "name": "Words on the ground",
+   "group": "Words",
+   "note": "Words lie flat on the ground, going away from the camera"
+  },
+  {
+   "id": "dc-riseline",
+   "name": "Rise from a line",
+   "group": "Words",
+   "note": "A line draws across and the words rise from behind it"
+  },
+  {
+   "id": "dc-solid",
+   "name": "Solid turning letters",
+   "group": "Words",
+   "note": "Thick letters with real depth, turning slowly in the air"
+  },
+  {
+   "id": "dc-wander",
+   "name": "Floating letters",
+   "group": "Words",
+   "note": "Letters arrive one by one and keep floating slightly"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[{"name":"music","arguments":{"path":"C:/Users/William Casotto/AI Video Editor/produzione/film-biscotti/dinoctor/musica-film.mp3","name":"Carefree, Easy Lemon, Wholesome (Kevin MacLeod)","duck":0,"gain":0}},
+ {"name":"look_at_shot","arguments":{"shot_id":"shot-film-cap-I","seconds":1.5,"width":480},"img":"d-cap1.jpg"},
+ {"name":"look_at_shot","arguments":{"shot_id":"shot-film-002","seconds":3,"width":480},"img":"d-002.jpg"},
+ {"name":"look_at_shot","arguments":{"shot_id":"shot-film-003","seconds":2,"width":480},"img":"d-003.jpg"},
+ {"name":"look_at_shot","arguments":{"shot_id":"shot-film-006","seconds":2,"width":480},"img":"d-006.jpg"},
+ {"name":"look_at_shot","arguments":{"shot_id":"shot-film-apertura","seconds":2,"width":480},"img":"d-ap.jpg"}]

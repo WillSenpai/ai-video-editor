@@ -1,0 +1,19 @@
+{
+  "file": "Magic-Drums.mp3",
+  "titolo": "Magic Drums",
+  "canale": "Kevin MacLeod",
+  "canaleUrl": "https://www.youtube.com/channel/UCSZXFhRIx6b0dFX3xS8L1yQ",
+  "url": "https://www.youtube.com/watch?v=4MQ_GXXXq6M",
+  "durata": 119,
+  "pubblicato": "20180819",
+  "scaricato": "2026-12-08",
+  "progetto": null,
+  "fonte": "YouTube (estratto audio con yt-dlp)",
+  "righeCredito": [
+    "New Music in the Public Domain for Beat Saber.",
+    "Music and data files are not currently distributed anywhere but here.",
+    "https://www.patreon.com/kmacleod"
+  ],
+  "credito": "\"Magic Drums\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "uso": "hobby, non monetizzato; credito sempre in descrizione"
+}

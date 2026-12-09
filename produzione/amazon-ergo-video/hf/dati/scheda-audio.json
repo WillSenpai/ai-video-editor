@@ -1,0 +1,725 @@
+{
+ "revision": "amazon-ergo-v0.6-audio",
+ "width": 1080,
+ "height": 1920,
+ "tono": "informativo",
+ "gancio": {
+  "fino_ms": 5390,
+  "minGapSeconds": 0.12,
+  "maxPerTenSeconds": 14,
+  "gainDb": 3
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "start_ms": 0,
+   "end_ms": 98500,
+   "objective": "reel Amazon Ergo",
+   "composition": "reel 9:16",
+   "family": "reel",
+   "acceptance": "suoni del pacchetto sotto la voce",
+   "events": [
+    {
+     "id": "E001",
+     "eventType": "scene_reveal",
+     "target": "intro: rombo grave",
+     "start_ms": 0,
+     "end_ms": 300
+    },
+    {
+     "id": "E002",
+     "eventType": "glitch",
+     "target": "intro: impulso elettronico",
+     "start_ms": 120,
+     "end_ms": 420
+    },
+    {
+     "id": "E003",
+     "eventType": "scene_reveal",
+     "target": "intro: tessitura metallica d'ambiente",
+     "start_ms": 600,
+     "end_ms": 900
+    },
+    {
+     "id": "E004",
+     "eventType": "scale_up",
+     "target": "intro: riser cinematografico",
+     "start_ms": 1700,
+     "end_ms": 2000
+    },
+    {
+     "id": "E005",
+     "eventType": "emphasis",
+     "target": "intro: colpo su «forte»",
+     "start_ms": 2500,
+     "end_ms": 2800
+    },
+    {
+     "id": "E006",
+     "eventType": "text_enter",
+     "target": "intro: il braccio si alza",
+     "start_ms": 3020,
+     "end_ms": 3320
+    },
+    {
+     "id": "E007",
+     "eventType": "light_flash",
+     "target": "intro: i frammenti si raccolgono",
+     "start_ms": 3620,
+     "end_ms": 3920
+    },
+    {
+     "id": "E008",
+     "eventType": "ui_click",
+     "target": "intro: struttura 1",
+     "start_ms": 4060,
+     "end_ms": 4360
+    },
+    {
+     "id": "E009",
+     "eventType": "ui_click",
+     "target": "intro: struttura 2",
+     "start_ms": 4140,
+     "end_ms": 4440
+    },
+    {
+     "id": "E010",
+     "eventType": "ui_click",
+     "target": "intro: struttura 3",
+     "start_ms": 4220,
+     "end_ms": 4520
+    },
+    {
+     "id": "E011",
+     "eventType": "ui_click",
+     "target": "intro: struttura 4",
+     "start_ms": 4300,
+     "end_ms": 4600
+    },
+    {
+     "id": "E012",
+     "eventType": "collision",
+     "target": "intro: pannelli di vetro",
+     "start_ms": 4340,
+     "end_ms": 4640
+    },
+    {
+     "id": "E013",
+     "eventType": "scale_up",
+     "target": "intro: energia",
+     "start_ms": 4400,
+     "end_ms": 4700
+    },
+    {
+     "id": "E014",
+     "eventType": "emphasis",
+     "target": "intro: impatto metallico 1",
+     "start_ms": 4440,
+     "end_ms": 4740
+    },
+    {
+     "id": "E015",
+     "eventType": "glitch",
+     "target": "intro: attivazione dei circuiti",
+     "start_ms": 4560,
+     "end_ms": 4860
+    },
+    {
+     "id": "E016",
+     "eventType": "emphasis",
+     "target": "intro: impatto metallico 2",
+     "start_ms": 4580,
+     "end_ms": 4880
+    },
+    {
+     "id": "E017",
+     "eventType": "light_flash",
+     "target": "intro: shimmer su ERGO",
+     "start_ms": 4920,
+     "end_ms": 5220
+    },
+    {
+     "id": "E018",
+     "eventType": "cinematic_impact",
+     "target": "intro: impatto di bassi su «regala»",
+     "start_ms": 5110,
+     "end_ms": 5410
+    },
+    {
+     "id": "E019",
+     "eventType": "emphasis",
+     "target": "intro: colpo su «regala»",
+     "start_ms": 5120,
+     "end_ms": 5420
+    },
+    {
+     "id": "E020",
+     "eventType": "camera_transition",
+     "target": "intro: dentro il cubo",
+     "start_ms": 5900,
+     "end_ms": 6200
+    },
+    {
+     "id": "E021",
+     "eventType": "ui_click",
+     "target": "scarica",
+     "start_ms": 6450,
+     "end_ms": 6750
+    },
+    {
+     "id": "E022",
+     "eventType": "cifra_forte",
+     "target": "timbro 0 €",
+     "start_ms": 6520,
+     "end_ms": 6820
+    },
+    {
+     "id": "E023",
+     "eventType": "transition_cut",
+     "target": "terminale",
+     "start_ms": 8190,
+     "end_ms": 8490
+    },
+    {
+     "id": "E024",
+     "eventType": "ui_click",
+     "target": "Ergo scrive codice",
+     "start_ms": 8660,
+     "end_ms": 8960
+    },
+    {
+     "id": "E025",
+     "eventType": "fast_zoom",
+     "target": "ERGO",
+     "start_ms": 8930,
+     "end_ms": 9230
+    },
+    {
+     "id": "E026",
+     "eventType": "text_enter",
+     "target": "numeri",
+     "start_ms": 10660,
+     "end_ms": 10960
+    },
+    {
+     "id": "E027",
+     "eventType": "object_appear",
+     "target": "testa che esplode",
+     "start_ms": 12430,
+     "end_ms": 12730
+    },
+    {
+     "id": "E028",
+     "eventType": "counter_complete",
+     "target": "parametri",
+     "start_ms": 12530,
+     "end_ms": 12830
+    },
+    {
+     "id": "E029",
+     "eventType": "section_change",
+     "target": "stacco al nero",
+     "start_ms": 13350,
+     "end_ms": 13650
+    },
+    {
+     "id": "E030",
+     "eventType": "object_appear",
+     "target": "pensa",
+     "start_ms": 13750,
+     "end_ms": 14050
+    },
+    {
+     "id": "E031",
+     "eventType": "fast_zoom",
+     "target": "due parole",
+     "start_ms": 18020,
+     "end_ms": 18320
+    },
+    {
+     "id": "E032",
+     "eventType": "emphasis",
+     "target": "OPEN",
+     "start_ms": 21130,
+     "end_ms": 21430
+    },
+    {
+     "id": "E033",
+     "eventType": "cinematic_impact",
+     "target": "WEIGHT",
+     "start_ms": 21420,
+     "end_ms": 21720
+    },
+    {
+     "id": "E034",
+     "eventType": "transition_cut",
+     "target": "la rete",
+     "start_ms": 21740,
+     "end_ms": 22040
+    },
+    {
+     "id": "E035",
+     "eventType": "object_appear",
+     "target": "strato 1",
+     "start_ms": 22060,
+     "end_ms": 22360
+    },
+    {
+     "id": "E036",
+     "eventType": "text_enter",
+     "target": "si disegnano gli archi",
+     "start_ms": 22230,
+     "end_ms": 22530
+    },
+    {
+     "id": "E037",
+     "eventType": "object_appear",
+     "target": "strato 2",
+     "start_ms": 22280,
+     "end_ms": 22580
+    },
+    {
+     "id": "E038",
+     "eventType": "object_appear",
+     "target": "strato 3",
+     "start_ms": 22500,
+     "end_ms": 22800
+    },
+    {
+     "id": "E039",
+     "eventType": "object_appear",
+     "target": "strato 4",
+     "start_ms": 22720,
+     "end_ms": 23020
+    },
+    {
+     "id": "E040",
+     "eventType": "object_appear",
+     "target": "strato 5",
+     "start_ms": 22940,
+     "end_ms": 23240
+    },
+    {
+     "id": "E041",
+     "eventType": "light_flash",
+     "target": "i numeri sugli archi",
+     "start_ms": 24530,
+     "end_ms": 24830
+    },
+    {
+     "id": "E042",
+     "eventType": "emphasis",
+     "target": "PESI",
+     "start_ms": 28610,
+     "end_ms": 28910
+    },
+    {
+     "id": "E043",
+     "eventType": "text_enter",
+     "target": "la rete entra nel server",
+     "start_ms": 28850,
+     "end_ms": 29150
+    },
+    {
+     "id": "E044",
+     "eventType": "glitch",
+     "target": "server chiuso",
+     "start_ms": 30440,
+     "end_ms": 30740
+    },
+    {
+     "id": "E045",
+     "eventType": "ui_click",
+     "target": "lucchetto",
+     "start_ms": 30790,
+     "end_ms": 31090
+    },
+    {
+     "id": "E046",
+     "eventType": "object_appear",
+     "target": "domanda",
+     "start_ms": 32120,
+     "end_ms": 32420
+    },
+    {
+     "id": "E047",
+     "eventType": "ui_click",
+     "target": "sportello",
+     "start_ms": 33230,
+     "end_ms": 33530
+    },
+    {
+     "id": "E048",
+     "eventType": "notification",
+     "target": "risposta",
+     "start_ms": 33580,
+     "end_ms": 33880
+    },
+    {
+     "id": "E049",
+     "eventType": "transition_cut",
+     "target": "i pesi arrivano",
+     "start_ms": 33650,
+     "end_ms": 33950
+    },
+    {
+     "id": "E050",
+     "eventType": "emphasis",
+     "target": "pacchetto",
+     "start_ms": 35020,
+     "end_ms": 35320
+    },
+    {
+     "id": "E051",
+     "eventType": "ui_click",
+     "target": "voce 1",
+     "start_ms": 35200,
+     "end_ms": 35500
+    },
+    {
+     "id": "E052",
+     "eventType": "ui_click",
+     "target": "voce 2",
+     "start_ms": 35860,
+     "end_ms": 36160
+    },
+    {
+     "id": "E053",
+     "eventType": "ui_click",
+     "target": "voce 3",
+     "start_ms": 36980,
+     "end_ms": 37280
+    },
+    {
+     "id": "E054",
+     "eventType": "cifra_forte",
+     "target": "lo vendi",
+     "start_ms": 38560,
+     "end_ms": 38860
+    },
+    {
+     "id": "E055",
+     "eventType": "transition_cut",
+     "target": "macchina e motore",
+     "start_ms": 38850,
+     "end_ms": 39150
+    },
+    {
+     "id": "E056",
+     "eventType": "ui_click",
+     "target": "chiavi",
+     "start_ms": 40310,
+     "end_ms": 40610
+    },
+    {
+     "id": "E057",
+     "eventType": "text_enter",
+     "target": "il chip cade",
+     "start_ms": 41200,
+     "end_ms": 41500
+    },
+    {
+     "id": "E058",
+     "eventType": "collision",
+     "target": "il chip atterra",
+     "start_ms": 41760,
+     "end_ms": 42060
+    },
+    {
+     "id": "E059",
+     "eventType": "cinematic_impact",
+     "target": "IL MOTORE",
+     "start_ms": 42810,
+     "end_ms": 43110
+    },
+    {
+     "id": "E060",
+     "eventType": "section_change",
+     "target": "stacco al nero",
+     "start_ms": 43040,
+     "end_ms": 43340
+    },
+    {
+     "id": "E061",
+     "eventType": "scale_up",
+     "target": "la gara",
+     "start_ms": 45720,
+     "end_ms": 46020
+    },
+    {
+     "id": "E062",
+     "eventType": "emphasis",
+     "target": "Cina in testa",
+     "start_ms": 48840,
+     "end_ms": 49140
+    },
+    {
+     "id": "E063",
+     "eventType": "transition_cut",
+     "target": "la pagina di Amazon",
+     "start_ms": 49040,
+     "end_ms": 49340
+    },
+    {
+     "id": "E064",
+     "eventType": "camera_transition",
+     "target": "la camera sulla tabella",
+     "start_ms": 51520,
+     "end_ms": 51820
+    },
+    {
+     "id": "E065",
+     "eventType": "fast_zoom",
+     "target": "Kimi",
+     "start_ms": 52300,
+     "end_ms": 52600
+    },
+    {
+     "id": "E066",
+     "eventType": "object_appear",
+     "target": "Ergo secondo",
+     "start_ms": 54510,
+     "end_ms": 54810
+    },
+    {
+     "id": "E067",
+     "eventType": "section_change",
+     "target": "stacco al nero",
+     "start_ms": 54810,
+     "end_ms": 55110
+    },
+    {
+     "id": "E068",
+     "eventType": "object_appear",
+     "target": "faccia furba",
+     "start_ms": 56860,
+     "end_ms": 57160
+    },
+    {
+     "id": "E069",
+     "eventType": "cifra_forte",
+     "target": "i gigabyte",
+     "start_ms": 57460,
+     "end_ms": 57760
+    },
+    {
+     "id": "E070",
+     "eventType": "counter_complete",
+     "target": "626 GB",
+     "start_ms": 59730,
+     "end_ms": 60030
+    },
+    {
+     "id": "E071",
+     "eventType": "object_appear",
+     "target": "solo i file",
+     "start_ms": 60490,
+     "end_ms": 60790
+    },
+    {
+     "id": "E072",
+     "eventType": "text_enter",
+     "target": "il tuo PC",
+     "start_ms": 60820,
+     "end_ms": 61120
+    },
+    {
+     "id": "E073",
+     "eventType": "cinematic_impact",
+     "target": "memoria insufficiente",
+     "start_ms": 63430,
+     "end_ms": 63730
+    },
+    {
+     "id": "E074",
+     "eventType": "emphasis",
+     "target": "server 1",
+     "start_ms": 64390,
+     "end_ms": 64690
+    },
+    {
+     "id": "E075",
+     "eventType": "emphasis",
+     "target": "server 2",
+     "start_ms": 64460,
+     "end_ms": 64760
+    },
+    {
+     "id": "E076",
+     "eventType": "emphasis",
+     "target": "server 3",
+     "start_ms": 64530,
+     "end_ms": 64830
+    },
+    {
+     "id": "E077",
+     "eventType": "emphasis",
+     "target": "server 4",
+     "start_ms": 64600,
+     "end_ms": 64900
+    },
+    {
+     "id": "E078",
+     "eventType": "emphasis",
+     "target": "server 5",
+     "start_ms": 64670,
+     "end_ms": 64970
+    },
+    {
+     "id": "E079",
+     "eventType": "section_change",
+     "target": "stacco al nero",
+     "start_ms": 65000,
+     "end_ms": 65300
+    },
+    {
+     "id": "E080",
+     "eventType": "cinematic_impact",
+     "target": "AMAZON",
+     "start_ms": 67230,
+     "end_ms": 67530
+    },
+    {
+     "id": "E081",
+     "eventType": "cifra_forte",
+     "target": "soldi",
+     "start_ms": 67430,
+     "end_ms": 67730
+    },
+    {
+     "id": "E082",
+     "eventType": "transition_cut",
+     "target": "la pagina di Hugging Face",
+     "start_ms": 67690,
+     "end_ms": 67990
+    },
+    {
+     "id": "E083",
+     "eventType": "camera_transition",
+     "target": "la camera sui prezzi",
+     "start_ms": 69620,
+     "end_ms": 69920
+    },
+    {
+     "id": "E084",
+     "eventType": "cifra_forte",
+     "target": "1 $",
+     "start_ms": 71590,
+     "end_ms": 71890
+    },
+    {
+     "id": "E085",
+     "eventType": "cifra_forte",
+     "target": "3 $",
+     "start_ms": 73950,
+     "end_ms": 74250
+    },
+    {
+     "id": "E086",
+     "eventType": "transition_cut",
+     "target": "il chip",
+     "start_ms": 75490,
+     "end_ms": 75790
+    },
+    {
+     "id": "E087",
+     "eventType": "scale_up",
+     "target": "arriva il chip",
+     "start_ms": 76920,
+     "end_ms": 77220
+    },
+    {
+     "id": "E088",
+     "eventType": "emphasis",
+     "target": "chip",
+     "start_ms": 77820,
+     "end_ms": 78120
+    },
+    {
+     "id": "E089",
+     "eventType": "glitch",
+     "target": "il chip si accende",
+     "start_ms": 79240,
+     "end_ms": 79540
+    },
+    {
+     "id": "E090",
+     "eventType": "whip_pan",
+     "target": "più in fretta",
+     "start_ms": 81460,
+     "end_ms": 81760
+    },
+    {
+     "id": "E091",
+     "eventType": "transition_cut",
+     "target": "la licenza",
+     "start_ms": 81780,
+     "end_ms": 82080
+    },
+    {
+     "id": "E092",
+     "eventType": "camera_transition",
+     "target": "la camera sulla soglia",
+     "start_ms": 82230,
+     "end_ms": 82530
+    },
+    {
+     "id": "E093",
+     "eventType": "cifra_forte",
+     "target": "20 milioni",
+     "start_ms": 84360,
+     "end_ms": 84660
+    },
+    {
+     "id": "E094",
+     "eventType": "transition_cut",
+     "target": "motore e benzina",
+     "start_ms": 87220,
+     "end_ms": 87520
+    },
+    {
+     "id": "E095",
+     "eventType": "emphasis",
+     "target": "GRATIS",
+     "start_ms": 88810,
+     "end_ms": 89110
+    },
+    {
+     "id": "E096",
+     "eventType": "text_enter",
+     "target": "la pompa",
+     "start_ms": 89230,
+     "end_ms": 89530
+    },
+    {
+     "id": "E097",
+     "eventType": "cifra_forte",
+     "target": "LORO",
+     "start_ms": 90690,
+     "end_ms": 90990
+    },
+    {
+     "id": "E098",
+     "eventType": "section_change",
+     "target": "stacco al nero",
+     "start_ms": 90890,
+     "end_ms": 91190
+    },
+    {
+     "id": "E099",
+     "eventType": "fast_zoom",
+     "target": "chi ti vende la benzina",
+     "start_ms": 91140,
+     "end_ms": 91440
+    },
+    {
+     "id": "E100",
+     "eventType": "counter_complete",
+     "target": "il contatore della pompa",
+     "start_ms": 91190,
+     "end_ms": 91490
+    }
+   ]
+  }
+ ]
+}

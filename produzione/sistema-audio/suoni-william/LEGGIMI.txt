@@ -1,0 +1,2 @@
+Copia navigabile del pacchetto UR.FASTEDITOR di William (collegamenti fisici all'archivio, nessuno spazio in più).
+Gli originali stanno in ../archivio/originali (nomi in codice). Non modificare questi file: sono gli stessi dell'archivio.

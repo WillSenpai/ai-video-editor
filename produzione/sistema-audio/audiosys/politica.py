@@ -1,4 +1,4 @@
-"""Politica degli effetti (William, 07/12/2026): solo il suo pacchetto; meme e armi solo con criterio di tono.
+"""Politica degli effetti (William, 07/12/2026): solo il suo pacchetto (dal 08/12 più i suoni YouTube che ha scelto lui); meme e armi solo con criterio di tono.
 
 La configurazione è in config/politica-audio.json (AUDIOSYS_POLITICA la sostituisce, per i test).
 """
@@ -22,9 +22,16 @@ def fuori_pacchetto(card: dict, pol: dict | None = None) -> str | None:
     if not sp.get("attivo") or card.get("type") != "sfx":
         return None
     pack = (card.get("source") or {}).get("pack")
-    if pack != sp["pack"]:
-        return f"fonte non ammessa ({pack or 'sconosciuta'}): si usa solo il pacchetto «{sp['pack']}»"
+    ammessi = [sp["pack"]] + [f["pack"] for f in sp.get("altreFonti", [])]
+    if pack not in ammessi:
+        return f"fonte non ammessa ({pack or 'sconosciuta'}): si usano solo {', '.join('«' + a + '»' for a in ammessi)}"
     return None
+
+
+def ruoli_riservati(pol: dict | None = None) -> dict[str, str]:
+    """Ruoli della tavolozza che William ha riservato a una fonte scelta da lui: {ruolo: pack}."""
+    pol = pol or politica()
+    return {r: f["pack"] for f in (pol.get("soloPacchetto") or {}).get("altreFonti", []) for r in f.get("ruoli", [])}
 
 
 def tipo_speciale(card: dict, pol: dict | None = None) -> str | None:
